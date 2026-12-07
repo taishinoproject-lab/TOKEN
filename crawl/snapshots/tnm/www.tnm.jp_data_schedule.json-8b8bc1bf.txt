@@ -4290,7 +4290,6 @@ season_winter: 1
 date_start: 2026/9/15
 date_end: 2026/11/8
 room: 東洋館
-img: uid000451_2026081315501618b67094.jpg
 ---
 no_room: 377
 no_date: 704
@@ -4301,8 +4300,10 @@ season_summer: 0
 season_autumn: 0
 season_winter: 0
 date_start: 2027/1/1
-date_end: 2027/1/24
+date_end: 2027/1/31
 room: 本館
+desc: 干支をテーマにした特集展示や長谷川等伯筆の国宝「松林図屛風」（1月1日～17日 本館12室にて展示）をはじめ、本館、東洋館の各展示室で新年を祝う吉祥作品や名品をご覧いただけます。新たな年のはじまりを、ぜひ当館でお迎えください。
+img: newyearcelebration_tnm.jpg
 ---
 no_room: 378
 no_date: 801
