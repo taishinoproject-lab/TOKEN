@@ -1,149 +1,117 @@
-# 巡回の反映 2026-11-16（公開メンタリング 11/26 向け・タスク1）
+# 巡回の反映 2026-12-14（PR #26）
 
-- ブランチ: `data/2026-11-16-crawl`（`work/2026-11-16-prep` から分岐。基準は `origin/main`）
-- **この PR は、巡回の PR #5〜#10 を置き換えます。** 11/16 のスナップショット（`crawl/2026-11-16` と同じ内容）を含みます。#5〜#10 を閉じる操作はオーナーが行ってください。
-- 手順: [docs/crawler-runbook.md](../docs/crawler-runbook.md) §8.2 のとおり（スナップショットは 11/16 のものを使用。追加した巡回先2件だけ、その館を `crawl:fetch` で取得）
-- 検査: `npm run crawl:verify`（すべての引用を本文で確認）、`npm run lint`、`npm test`（311件）、`npm run build`（エラー0件）がすべて成功
-- このセッションにかかった時間の目安: 本文の末尾「作業時間の目安」を参照
+- ブランチ: `crawl/2026-12-14`（GitHub Actions が作成。基準は `origin/main`）
+- **この PR は、巡回の PR #23〜#25 を置き換えます。** 巡回は毎回 `main` のスナップショットと比べるため、11/23・11/30・12/7 の変化はこの PR の差分にも含まれています。#23 で加えた東博の出典（閉室のお知らせ）は、下の東博の変更で不要になりました。#23〜#25 を閉じる操作はオーナーが行ってください。
+- 手順: [docs/crawler-runbook.md](../docs/crawler-runbook.md) §8.2 のとおり（スナップショットは 12/14 のものを使用。差し替えた巡回先1件だけ、2026-12-15 に `crawl:fetch -- --venue tokugawa-art-museum` で取得）
+- 検査: `npm run crawl:verify`（253件すべてを本文で確認）、`npm run lint`、`npm test`（335件）、`npm run build`（エラー0件、警告 102件 → 101件）がすべて成功
+- `dist/index.html` のトップ「いま会える刀」（基準日 12/15）: 鍋島乕徹・城井兼光・日本号・太刀 銘 信房作 の4口。会期が終わった東博の観世正宗は出ていない
 
 ## 変更点（館ごと。コミットも館ごと）
 
 | 館 | 変更 |
 |---|---|
-| 東京国立博物館 | 10/27〜の刀剣展示の**作品リスト（item id=8467）を巡回先に追加**。`2026-tnm-honkan-13-1027` を作品リストの16口で置き換え、`confirmed` に。題名を「東博コレクション展 刀剣」に（ID は変更なし）。**会期（〜2027-01-24）と展示期間（〜12/13）を分けて記録**（判断済みの (d)）。旧データの「国宝 短刀 銘 国光（名物 相州国光）」「重要文化財 大太刀 直次」は作品リストにないため外した。本文から消えた「展示室番号の変更」の引用（3件）を外した |
-| 刀剣博物館 | 「虎徹と助広」に開催中のページの引用を追加。**目録PDFを巡回先に追加**し、前期（10/24〜11/23）・後期（11/25〜12/20）を登録。終了した「鈴木嘉定コレクション寄贈品展」は、ページから消えた引用を外した（年間スケジュールの引用は残る） |
-| 徳川美術館 | 内容の変更なし。終了した「ときめく箱」の引用を「過去の展覧会」の欄の表記に直した |
-| 福岡市博物館 | 内容の変更なし（第Ⅱ〜Ⅳ期を 11/16 の本文で確認） |
-| 佐野美術館 | 終了した「名刀のいろは」の展覧会ページから主な出品作品が消えたため、**巡回先から外し、会期中（10/7）の本文を照合元として残した**。展覧会のデータは変更なし |
-| 備前長船刀剣博物館 | 題名の「（仮題）」が外れたのに合わせた（ID は変更なし）。古備前展（12/5〜）に出品物「重要文化財 太刀 銘 信房作」（寄贈品）を追加。「現在の展示」が次回展示の内容に入れ替わったため、お守り刀展の引用1件を外した。**コラボ企画に関わる記述は掲載していません**（D-009・D-012-4） |
-| 江戸東京博物館 | **`2026-edo-tokyo-museum-bizen-den` を展覧会データから外した**（判断済みの (b)）。公式サイトのトップと展覧会一覧（2026-11-16 閲覧）に記載がなく、出典も空。館のデータは残した |
-| 真田宝物館 | 判断済みの (c)：**公式サイトで確認できたため、外さずに会期を直した**（下の要確認 1）。会期未定 → 2026-06-27〜2026-12-14、前期・後期を追加。まとめサイトの出典と、裏付けのない料金を外した |
-| ふくやま美術館 | 内容の変更なし（「虎徹と助広」を 11/16 の本文で確認） |
-| 石川県立・京都国立・林原・九州国立・致道 | 開催中・開催予定の刀剣が主題の展覧会は本文になく、データの変更なし（林原「サムライたちの物語」6/14 終了、致道「武装美伝」8/31 終了は、終了済みのため追加していない） |
-
-### prep.md の (b)(c)(d) の結果
-
-- **(b) 江戸東京博物館**: 公式サイトで確認できず → 外した。確認したページ: <https://www.edo-tokyo-museum.or.jp/>、<https://www.edo-tokyo-museum.or.jp/s-exhibition/>（開催中の企画展は「日米交流 知のかけはし」10/24〜12/6、特集展示は「浮世絵の異国趣味」）。
-- **(c) 真田宝物館**: 公式サイト <https://www.sanadahoumotsukan.com/event-info.php?n=189> に「特別展「松代城 花の丸ー真田家の御殿ー」」「2026年6月27日(土)～2026年12月14日(月)」「前期:6月27日(土)～9月14日(月)」「後期:9月16日(水)～12月14日(月)」とある。巡回の対象外のドメインのため、スナップショットと引用の照合はしていない（`confidence` は `unverified` のまま）。
-- **(d) 東京国立博物館**: 引用と元ページは下の自動生成部分の `2026-tnm-honkan-13-1027` を参照。展示期間の根拠は、年間スケジュールの「刀（名物 観世正宗）… date_start: 2026/10/27 date_end: 2026/12/13 room: 本館3室」と、料金・開館のページの「2026年12月14日(月)～2027年4月25日(日)まで、本館2～3室は展示環境整備のため閉室します。」。
+| 東京国立博物館 | 作品リスト（item id=8467）の会期が「2026年10月27日（火） ～ 2026年12月13日（日）」に変わったため、`2026-tnm-honkan-13-1027` の**会期を 2027-01-24 → 2026-12-13 に直した**。読み取りで作っていた展示期間「12月13日まで」は、会期と同じになったため外した（11/23 の要確認 1 はこれで解消）。展示室一覧からは3室「刀剣」の欄が消えた（12/14 から本館2〜3室は閉室） |
+| 備前長船刀剣博物館 | 「現在の展示」が古備前展になり、**展示品一覧（32口）が出たため、全行を引用付きで出品物にした**（`exhibits` 1件 → 32件）。刀との結び付けは、既存の No.32「太刀 銘 信房作」（当館蔵＝寄贈の重要文化財 `nobufusa-tachi-2`）だけ。ほかの31口は、指定・号が本文にないため結び付けていない（§9.1）。所蔵の「当館」は `note` で「備前長船刀剣博物館」と書いた。**コラボ企画に関わる記述は掲載していません**（D-009・D-012-4）。年間展示予定のページは、お守り刀展の「終了」の表記などだけで変更なし |
+| 徳川美術館 | お知らせのページに「名刀のいろは」の展覧会ページへのリンクが出たため、§7 の注記どおり**巡回先をお知らせから展覧会ページ（`/exhibitions/%e5%90%8d…/`）に差し替えた**。`2027-tokugawa-art-museum-meito-no-iroha` の題名を本文の表記「とくびとさのび 名刀のいろは」に合わせ（ID は変更なし）、公式URL、一般料金（2,000円）、主な展示作品のうち刀剣7口を引用付きで入れた。刀との結び付けはしていない（下の要確認 2）。鉄隕石・拵・直垂は刀剣でないため入れていない。協力企業・コラボの特設サイトの記述は掲載していない。名品コレクション展示「武家のシンボル」は 12/13 に終了（作品リストPDFは変化なし、データは変更なし） |
+| 致道博物館 | 館データの住所の引用（前の企画展の問合せ先の欄）がページから消えたため、開催中の企画展の主催の欄「(山形県鶴岡市家中新町10-18 ℡.0235-22-1199)」に引用を直した。住所の値は変えていない。この欄も、企画展の終了（2027-01-31）後に消える見込み |
+| 石川県立・京都国立・林原・九州国立 | 展示の入れ替え（茶道具・書・工芸など）、料金の表記、リンクの追加だけで、刀剣が主題の開催中・開催予定の展覧会はない。データの変更なし |
+| 刀剣博物館・福岡市博物館・ふくやま美術館 | 本文の変化なし（11/23 に見送りになった刀剣博物館・福岡市博物館は、12/14 は取得できた） |
 
 ## 要確認
 
-1. **真田宝物館「松代城 花の丸」は刀剣が主題の展示ではない可能性が高い。** 公式ページの説明は「絵図や古文書などの歴史資料から…花の丸御殿をご紹介」で、刀剣の記載がない。手順書 §3.2 では刀剣が主題でない展示は登録しない決まり。会期は直したが、**展覧会データから外すかどうかはオーナーの判断**（外す場合は1件の削除で済む）。
-2. **東京国立博物館の 12/14 以降。** 作品リストの会期は 2027-01-24 までだが、12/14 から本館2〜3室が閉室する。作品リストに刀ごとの終了日は書かれていない（終了日が書かれているのは年間スケジュールの観世正宗だけ）。16口すべてを「12月13日まで」の展示期間に入れた。12/14 以降に別の展示室へ移るのか、会期が短縮されるのかは本文から分からない。
-3. **`2027-tnm-honkan-13-0101`（2027-01-01〜03-14、石田正宗）** は、本文に裏付けがなく（年間スケジュールにも記載なし）、3室の閉室期間（〜2027-04-25）と重なる。`unverified` のまま、値は変えていない。外すかどうかはオーナーの判断。
-4. **熱田神宮**: 11/2・11/9・11/16 の3回とも robots.txt が HTTP 503 で巡回を見送り。データは変えていない。**2026-10-07 以降は確認できていない**（開催中の「村正」「東海現代刀匠刀剣展」、11/25 開始の「北陸道と山陰道」を含む8件）。
-5. **静嘉堂文庫美術館**: 10/26 以降、robots.txt を取得できず巡回を見送り。データは変えていない（展覧会の登録なし）。**2026-10-07 以降は確認できていない**。
-6. **終了した展覧会の引用の扱い。** 会期の終了後にページから記載が消えたものは、(1) 個別ページは巡回先から外して会期中の本文を照合元に残す（佐野「名刀のいろは」、東博 8/4〜10/25 の作品リスト id=8466）、(2) 一覧ページは、残っている欄の表記に引用を直すか、引用を外して出典の題名に取得日を書く（刀剣博物館「鈴木嘉定」、徳川「ときめく箱」）、とした。この扱いを手順書に書き足すかどうか。
-7. **刀剣博物館の目録PDF**: 指定・種別・長さ・所蔵者の行と、銘の一覧は取り出せるが、行と銘の対応は本文から決まらない。出品物は「虎徹」「助広」の2行のままにした（個別の刀はタスク2の PR で、PDF を目で確かめられたものだけを扱う）。
-8. **巡回の対象外の館**（上杉神社 稽照殿、豊田市博物館、奥出雲たたらと刀剣館、星と森の詩美術館、福山城博物館、敦賀市立博物館）: 巡回の対象の14館（D-006・D-021）のドメインではないため、巡回先に追加していない。開催中・開催予定の展覧会の出品リストは、この PR では確認できていない。坂城町 鉄の展示館「清麿と山浦一門」は 11/15 に会期終了（データは変更なし）。
-9. **京都国立博物館** 名品ギャラリー「金工 銘に刻む」（2027-02-10〜03-22）: 題名だけでは刀剣の展示か分からないため、登録していない。
-10. `work/2026-11-16-prep` は、このブランチに含まれる形で push された（単独のブランチとしては push していない）。
+1. **［東京国立博物館］平成館 考古展示室「銘文大刀と古墳時代の社会」（2026-12-08〜2027-06-20）** — 江田船山古墳出土の銀象嵌銘大刀の展示。刀剣が主題の展示か（§3.2）、古墳時代の文字資料の展示かを迷い、登録していない。
+   - 本文: 「銘文大刀と古墳時代の社会」「考古展示室 2026年12月8日（火） ～ 2027年6月20日（日）」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=change&lang=ja
+   - いまのデータ: 登録なし
+   - 選択肢: (1) 登録しない（考古資料として扱う） (2) 刀剣の展示として登録する（出品リストのページを巡回先に足す必要がある）
+2. **［徳川美術館］「名刀のいろは」の主な展示作品と刀の結び付け** — 本文に作品ごとの展示期間・展示替えの記載がなく、会期まで4か月あるため、すべて結び付けていない。
+   - 「重要文化財 刀 金象嵌銘 正宗磨上 本阿弥(花押) 名物 池田正宗」→ `ikeda-masamune`（号・種別・銘・指定が一致。§9.1 の A と C は満たす）
+   - 「国宝 太刀 銘 来孫太郎作 (花押)正応五年壬辰八月十三日□」→ `rai-magotaro-tachi-1` は銘が「来孫太郎作／（花押）正応五□辰八月十三日以下不明」で、表記が食い違う（C を満たさない）
+   - 「国宝 太刀 銘 正恒」→ `masatsune-tachi-1`（国宝・徳川美術館）の可能性があるが、行に所蔵者がない
+   - 「国宝 短刀 無銘 正宗 名物 庖丁正宗」→ 庖丁正宗は所蔵者の違う複数の刀があり、行に所蔵者がない（§9.2）
+   - 選択肢: (1) 出品リストが公開されるまで結び付けない (2) `ikeda-masamune` だけ、会期全体の展示として結び付ける
+3. **［備前長船刀剣博物館］古備前展の31口の刀匠（`smith_id`）** — 銘だけの行（吉包、景光、長義、勝光、祐定、正恒、包平、友成、長光など）で、同名・代違いの刀工がいるものもあるため、刀匠にも結び付けていない。ビルドの検証で「出品リスト32件のうち31件が、刀剣にも刀匠にもリンクしていません」の警告が1件増えた（徳川の7口でも同じ警告が1件）。
+   - 選択肢: (1) このまま (2) 登録済みの刀匠と名前が一致し、代違いのいない刀匠だけ結び付ける（別の PR）
+4. **［備前長船刀剣博物館］`nobufusa-tachi-2` の時代・法量** — 展示品一覧に「32 太刀 銘 信房作 62.3 1.8 平安時代末期（12世紀） 当館蔵」とあり、刀のデータに時代・刃長・反りを足せる。このPRでは刀のデータ（`data/swords.json`）は変えていない。
+   - 選択肢: (1) 足す（別の PR） (2) 足さない
+5. **［熱田神宮］robots.txt が HTTP 503 で見送り（11/2 から7回連続）** — **2026-10-07 以降は確認できていない**。登録済みの8件（開催中の「北陸道と山陰道」12/24 まで を含む。トップの「会期終了が近い展覧会」に出ている）。データは変えていない。GitHub Actions（国外のサーバー）からの接続が拒まれている可能性がある（§8.3）。
+   - 選択肢: (1) このまま (2) 国内から手動で巡回する (3) 熱田神宮の展覧会に「要確認」を付ける（`unverified` に下げる）
+6. **［静嘉堂文庫美術館］robots.txt を取得できず見送り（10/26 から）** — **2026-10-07 以降は確認できていない**。展覧会の登録はないため、データへの影響はない。
+7. **［佐野美術館］12/14 は robots.txt を取得できず見送り** — 12/7 の巡回では取得できていた（PR #25）。開催中・開催予定の展覧会の登録はないため、データへの影響はない。翌週も続くかを見る。
+8. **本文が変わらなかった館の最終確認日** — 刀剣博物館・福岡市博物館・ふくやま美術館などは、ページは取得できている（11/23 の見送りを除く）が本文が変わらないため、`verified_at` が 11/16 のまま（ビルドで「最終確認日が14日より前」の警告）。本文が変わらない週も `verified_at` を巡回日に進めるかどうか。
+   - 選択肢: (1) 進める（手順書に書き足す） (2) 本文に変化があったときだけ進める（いまのまま）
 
 <!-- crawl:report:auto:start -->
 
 ## 自動生成の要約（npm run crawl:report）
 
-### 巡回の結果（2026-11-16）
+### 巡回の結果（2026-12-14）
 
-新規 2 / 変化あり 25 / 変化なし 12 / 失敗 0 / 見送り 6
+新規 1 / 変化あり 15 / 変化なし 23 / 失敗 0 / 見送り 9
 
 | 館 | URL | 結果 |
 |---|---|---|
-| tnm | https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&hid=12&lang=ja | changed（+125行 / −118行） |
-| tnm | https://www.tnm.jp/modules/r_exhibition/index.php?controller=change&lang=ja | changed（+11行 / −20行） |
-| tnm | https://www.tnm.jp/data/schedule.json | changed（+23行 / −7行） |
-| tnm | https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja | changed（+12行 / −7行） |
-| bizen-osafune-token-museum | https://www.city.setouchi.lg.jp/site/token/111308.html | changed（+11行 / −6行） |
-| bizen-osafune-token-museum | https://www.city.setouchi.lg.jp/site/token/1315.html | changed（+44行 / −450行） |
+| tnm | https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&hid=12&lang=ja | changed（+38行 / −191行） |
+| tnm | https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja | changed（+3行 / −5行） |
+| tnm | https://www.tnm.jp/modules/r_exhibition/index.php?controller=change&lang=ja | changed（+54行 / −8行） |
+| tnm | https://www.tnm.jp/data/schedule.json | changed（+3行 / −2行） |
+| tnm | https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja | changed（+2行 / −4行） |
+| bizen-osafune-token-museum | https://www.city.setouchi.lg.jp/site/token/111308.html | changed（+4行 / −4行） |
+| bizen-osafune-token-museum | https://www.city.setouchi.lg.jp/site/token/1315.html | changed（+282行 / −11行） |
 | atsuta-jingu | https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/ | skipped（robots.txt で禁止されています） |
 | atsuta-jingu | https://www.atsutajingu.or.jp/houmotukan_kusanagi/schedule/index02.html | skipped（robots.txt で禁止されています） |
 | atsuta-jingu | https://www.atsutajingu.or.jp/houmotukan_kusanagi/schedule/ | skipped（robots.txt で禁止されています） |
-| touken-museum | https://www.touken.or.jp/museum/exhibition/exhibition.html | changed（+11行 / −9行） |
+| touken-museum | https://www.touken.or.jp/museum/exhibition/exhibition.html | unchanged |
 | touken-museum | https://www.touken.or.jp/museum/exhibition/tabid290.html | unchanged |
 | touken-museum | https://www.touken.or.jp/museum/exhibition/schedule.html | unchanged |
-| touken-museum | https://www.touken.or.jp/museum/information/admission.html | changed（+3行 / −1行） |
+| touken-museum | https://www.touken.or.jp/museum/information/admission.html | unchanged |
 | touken-museum | https://www.touken.or.jp/access/ | unchanged |
+| touken-museum | https://www.touken.or.jp/Portals/0/pdf/museum/%E8%99%8E%E5%BE%B9%E3%81%A8%E5%8A%A9%E5%BA%83_%E5%88%80%E5%89%A3%E5%8D%9A%E7%94%A8%E7%9B%AE%E9%8C%B2.pdf | unchanged |
 | seikado-bunko-art-museum | https://www.seikado.or.jp/exhibition/schedule/ | skipped（robots.txt で禁止されています） |
 | seikado-bunko-art-museum | https://www.seikado.or.jp/exhibition/current_exhibition/ | skipped（robots.txt で禁止されています） |
 | seikado-bunko-art-museum | https://www.seikado.or.jp/guide/access/ | skipped（robots.txt で禁止されています） |
-| tokugawa-art-museum | https://www.tokugawa-art-museum.jp/exhibitions/ | changed（+5行 / −12行） |
+| tokugawa-art-museum | https://www.tokugawa-art-museum.jp/exhibitions/ | changed（+7行 / −13行） |
 | tokugawa-art-museum | https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf | unchanged |
-| tokugawa-art-museum | https://www.tokugawa-art-museum.jp/news/%E3%81%A8%E3%81%8F%E3%81%B3%E3%81%A8%E3%81%95%E3%81%AE%E3%81%B3%E3%80%80%E6%9D%A5%E6%98%A5%E9%96%8B%E5%82%AC/ | changed（+1行 / −1行） |
+| tokugawa-art-museum | https://www.tokugawa-art-museum.jp/news/%E3%81%A8%E3%81%8F%E3%81%B3%E3%81%A8%E3%81%95%E3%81%AE%E3%81%B3%E3%80%80%E6%9D%A5%E6%98%A5%E9%96%8B%E5%82%AC/ | changed（+6行 / −5行） |
 | tokugawa-art-museum | https://www.tokugawa-art-museum.jp/visitor-information/ | unchanged |
-| sano-art-museum | https://sanobi.or.jp/exhibition/ | changed（+49行 / −93行） |
-| sano-art-museum | https://sanobi.or.jp/exhibition/upcoming/ | changed（+111行 / −42行） |
-| sano-art-museum | https://sanobi.or.jp/exhibition/?y=2026 | changed（+1行 / −1行） |
-| ishikawa-prefectural-museum-of-art | https://www.ishibi.pref.ishikawa.jp/exhibition/ | changed（+60行 / −47行） |
-| ishikawa-prefectural-museum-of-art | https://www.ishibi.pref.ishikawa.jp/access/ | changed（+1行 / −1行） |
-| kyoto-national-museum | https://www.kyohaku.go.jp/jp/exhibitions/ | changed（+2行 / −2行） |
-| kyoto-national-museum | https://www.kyohaku.go.jp/jp/visit/access/ | unchanged |
-| hayashibara-museum-of-art | https://www.hayashibara-museumofart.jp/list/exhibition/ | changed（+0行 / −6行） |
+| tokugawa-art-museum | https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/ | new（+144行 / −0行） |
+| sano-art-museum | https://sanobi.or.jp/exhibition/ | skipped（robots.txt で禁止されています） |
+| sano-art-museum | https://sanobi.or.jp/exhibition/upcoming/ | skipped（robots.txt で禁止されています） |
+| sano-art-museum | https://sanobi.or.jp/exhibition/?y=2026 | skipped（robots.txt で禁止されています） |
+| ishikawa-prefectural-museum-of-art | https://www.ishibi.pref.ishikawa.jp/exhibition/ | changed（+51行 / −56行） |
+| ishikawa-prefectural-museum-of-art | https://www.ishibi.pref.ishikawa.jp/access/ | unchanged |
+| kyoto-national-museum | https://www.kyohaku.go.jp/jp/exhibitions/ | changed（+7行 / −9行） |
+| kyoto-national-museum | https://www.kyohaku.go.jp/jp/visit/access/ | changed（+2行 / −0行） |
+| hayashibara-museum-of-art | https://www.hayashibara-museumofart.jp/list/exhibition/ | changed（+6行 / −0行） |
 | hayashibara-museum-of-art | https://www.hayashibara-museumofart.jp/data/guide/ | unchanged |
-| fukuyama-museum-of-art | https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/319657.html | changed（+4行 / −2行） |
-| fukuyama-museum-of-art | https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/373411.html | changed（+1行 / −0行） |
-| fukuyama-museum-of-art | https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html | changed（+1行 / −0行） |
-| fukuyama-museum-of-art | https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/253394.html | changed（+1行 / −0行） |
-| fukuoka-city-museum | https://museum.city.fukuoka.jp/topics/kuroda.html | changed（+0行 / −5行） |
-| fukuoka-city-museum | https://museum.city.fukuoka.jp/topics/pdf/kuroda_list01.pdf | unchanged |
+| fukuyama-museum-of-art | https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/319657.html | unchanged |
+| fukuyama-museum-of-art | https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/373411.html | unchanged |
+| fukuyama-museum-of-art | https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html | unchanged |
+| fukuyama-museum-of-art | https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/253394.html | unchanged |
+| fukuoka-city-museum | https://museum.city.fukuoka.jp/topics/kuroda.html | unchanged |
 | fukuoka-city-museum | https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf | unchanged |
 | fukuoka-city-museum | https://museum.city.fukuoka.jp/topics/pdf/kuroda_list03.pdf | unchanged |
 | fukuoka-city-museum | https://museum.city.fukuoka.jp/topics/pdf/kuroda_list04.pdf | unchanged |
-| fukuoka-city-museum | https://museum.city.fukuoka.jp/exhibition/ | changed（+0行 / −5行） |
-| kyushu-national-museum | https://www.kyuhaku.jp/exhibition/exhibition_schedule.html | changed（+10行 / −0行） |
+| fukuoka-city-museum | https://museum.city.fukuoka.jp/exhibition/ | unchanged |
+| fukuoka-city-museum | https://museum.city.fukuoka.jp/exhibition/630/ | unchanged |
+| fukuoka-city-museum | https://museum.city.fukuoka.jp/archives/leaflet/081/index.html | unchanged |
+| fukuoka-city-museum | https://museum.city.fukuoka.jp/archives/leaflet/081/index02.html | unchanged |
+| kyushu-national-museum | https://www.kyuhaku.jp/exhibition/exhibition_schedule.html | changed（+2行 / −0行） |
 | kyushu-national-museum | https://www.kyuhaku.jp/visit/visit_top.html | unchanged |
-| chido-museum | https://www.chido.jp/exhibition/ | changed（+42行 / −15行） |
-| tnm | https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja | new（+764行 / −0行） |
-| touken-museum | https://www.touken.or.jp/Portals/0/pdf/museum/%E8%99%8E%E5%BE%B9%E3%81%A8%E5%8A%A9%E5%BA%83_%E5%88%80%E5%89%A3%E5%8D%9A%E7%94%A8%E7%9B%AE%E9%8C%B2.pdf | new（+193行 / −0行） |
+| chido-museum | https://www.chido.jp/exhibition/ | changed（+6行 / −39行） |
 
 ### data/exhibitions.json
 
-追加 0件 / 変更 18件 / 削除 1件
+追加 0件 / 変更 3件 / 削除 0件
 
 #### 変更
 
-- **2026-touken-museum-kotetsu-to-sukehiro** 新刀・東西の巨匠 虎徹と助広
-  - `official_url`: https://www.touken.or.jp/museum/exhibition/schedule.html → https://www.touken.or.jp/museum/exhibition/exhibition.html
-  - `periods`: 0件 → 2件
-  - `exhibits`: 2件 → 2件（内容を変更）
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - `list_url`: （なし） → https://www.touken.or.jp/Portals/0/pdf/museum/%E8%99%8E%E5%BE%B9%E3%81%A8%E5%8A%…
-  - 根拠の引用:
-    - 「10月24日(土) ～ 12月20日(日) 新刀・東西の巨匠 虎徹と助広 ふくやま美術館との合同展として、新刀期の東西の名刀匠である虎徹と助広を中心とした特別展を開催します。」 — https://www.touken.or.jp/museum/exhibition/schedule.html
-    - 「特別展 入館料 10/24～12/20の期間 大人 1,500円（1,200円※）」 — https://www.touken.or.jp/museum/information/admission.html
-    - 「特別展 新刀・東西の巨匠 虎徹と助広 Master Swordsmiths of East and West : KOTETSU and SUKEHIRO 会期/period 2026年10月24日(土)～12月20日(日)」 — https://www.touken.or.jp/museum/exhibition/exhibition.html
-    - 「前期 10/24- 11/23 後期 11/25- 12/20」 — https://www.touken.or.jp/Portals/0/pdf/museum/%E8%99%8E%E5%BE%B9%E3%81%A8%E5%8A%A9%E5%BA%83_%E5%88%80%E5%89%A3%E5%8D%9A%E7%94%A8%E7%9B%AE%E9%8C%B2.pdf
-- **2026-tnm-honkan-13-0804** 東博コレクション展 刀剣
-  - 根拠の引用:
-    - 「刀剣 作品リスト 刀剣 国宝 短刀（名物 厚藤四郎） 粟田口吉光 鎌倉時代・13世紀 本館 3室 2026年8月4日（火） ～ 2026年10月25日（日）」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「平安時代から江戸時代制作された16口を展示します。」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「東博コレクション展（平常展）観覧料 一般 1,000円」 — https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja
-    - 「国宝 太刀（名物 三日月宗近） 1口 三条宗近 平安時代・12世紀」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「国宝 太刀 1口 長船長光 鎌倉時代・13世紀 F-19989」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重文 刀 1口 大隅掾正弘 江戸時代・慶長11年(1606)」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重文 刀 1口 南紀重国 江戸時代・17世紀 文化庁蔵」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重文 直刀 （号 水龍剣） 1口 奈良時代・8世紀」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重文 太刀 1口 古青江貞次 鎌倉時代・13世紀」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「国宝 短刀（名物 厚藤四郎） 1口 粟田口吉光 鎌倉時代・13世紀 F-19547」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重文 太刀 1口 手掻包永 鎌倉時代・13世紀 兵庫・姫路神社蔵」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重文 太刀（号 今荒波） 1口 備前一文字 鎌倉時代・13世紀」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重美 太刀 1口 長船景光 鎌倉時代・延慶2年(1309)」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重文 太刀 1口 越中則重 鎌倉時代・14世紀 文化庁蔵」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重美 短刀 1口 伝相州正宗 鎌倉時代・14世紀」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「太刀 1口 奥州宝寿 鎌倉時代・13世紀」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「脇指 1口 金房政次 安土桃山時代・天正18年(1590)」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「重美 短刀 1口 小野繁慶 江戸時代・17世紀」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
-    - 「刀 1口 大和守元平 江戸時代・寛政8年(1796)」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja
 - **2026-tnm-honkan-13-1027** 東博コレクション展 刀剣
-  - `title`: 総合文化展 本館13室 刀剣 → 東博コレクション展 刀剣
-  - `official_url`: https://www.tnm.jp/ → https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467
-  - `periods`: 0件 → 1件
-  - `exhibits`: 3件 → 16件
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - `confidence`: unverified → confirmed
-  - `list_url`: （なし） → https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467
+  - `end_date`: 2027-01-24 → 2026-12-13
+  - `periods`: 1件 → 0件
+  - `exhibits`: 16件 → 16件（内容を変更）
+  - `verified_at`: 2026-11-16 → 2026-12-14
   - 根拠の引用:
-    - 「刀剣 作品リスト 刀剣 国宝 刀（名物 観世正宗）（部分） 相州正宗 鎌倉時代・14世紀 本館 3室 2026年10月27日（火） ～ 2027年1月24日（日）」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja
+    - 「刀剣 作品リスト 刀剣 国宝 刀（名物 観世正宗）（部分） 相州正宗 鎌倉時代・14世紀 本館 3室 2026年10月27日（火） ～ 2026年12月13日（日）」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja
     - 「平安時代から江戸時代制作された16口を展示します。」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja
     - 「name: 刀（名物 観世正宗） info: 相州正宗 鎌倉時代・14世紀 season_spring: 0 season_summer: 0 season_autumn: 1 season_winter: 1 date_start: 2026/10/27 date_end: 2026/12/13 room: 本館3室」 — https://www.tnm.jp/data/schedule.json
     - 「2026年12月14日(月)～2027年4月25日(日)まで、本館2～3室は展示環境整備のため閉室します。」 — https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja
@@ -164,120 +132,74 @@
     - 「脇指 1口 相州綱広 安土桃山時代・元亀4年(1573) F-15824」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja
     - 「刀 1口 堀川国広 安土桃山時代・17世紀 F-17299」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja
     - 「刀 1口 運寿是一 江戸時代・嘉永6年(1853) F-283」 — https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja
-- **2027-tnm-honkan-13-0101** 総合文化展 本館13室 刀剣
-- **2026-bizen-osafune-omamori-gatana** 秋季特別展「第19回お守り刀展覧会」
-  - `list_url`: https://www.city.setouchi.lg.jp/site/token/1315.html → （なし）
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「令和8年10月3日（土曜日）～11月23日（月曜日・祝日） 秋季特別展「第19回お守り刀展覧会」」 — https://www.city.setouchi.lg.jp/site/token/111308.html
-    - 「本展では現代刀職が制作したお守り刀を、総合・刀身・外装・研磨の4部門から審査し、優れた作品を展示します。」 — https://www.city.setouchi.lg.jp/site/token/111308.html
-    - 「料金 一般：1000円（800円）、高大生：600円、中学生以下：無料 ※（ ）内は20名以上の団体料金 ※65歳以上の方：800円（必須：年齢の分かる証明書提示） ※高大生は学生証提示必須 ※障がい者手帳提示の方と付添者1名：無料 開催場所 備前長船刀剣博物館 1・2階展示室 冬季特別展」 — https://www.city.setouchi.lg.jp/site/token/111308.html
 - **2026-bizen-osafune-ko-bizen** 冬季特別展「古備前―刀剣王国の黎明―」
-  - `title`: 冬季特別展「古備前―刀剣王国の黎明（仮題）」 → 冬季特別展「古備前―刀剣王国の黎明―」
-  - `exhibits`: 0件 → 1件
-  - `verified_at`: 2026-10-07 → 2026-11-16
+  - `exhibits`: 1件 → 32件
+  - `verified_at`: 2026-11-16 → 2026-12-14
   - 根拠の引用:
     - 「令和8年12月5日（土曜日）～令和9年2月14日（日曜日） 冬季特別展「古備前―刀剣王国の黎明―」」 — https://www.city.setouchi.lg.jp/site/token/111308.html
     - 「料金 一般：1200円（1000円）、高大生：800円、中学生以下：無料 ※（ ）内は20名以上の団体料金 ※65歳以上の方：1000円（必須：年齢の分かる証明書提示） ※高大生は学生証提示必須 ※障がい者手帳提示の方と付添者1名：無料 開催場所 備前長船刀剣博物館 1・2階展示室 テーマ展「華やぐ刀剣」 — https://www.city.setouchi.lg.jp/site/token/111308.html
     - 「本展は貴重な作品の受贈を記念し、ご寄贈いただいた「重要文化財 太刀 銘 信房作」をはじめ、古備前に連なる刀剣の数々を展示いたします。」 — https://www.city.setouchi.lg.jp/site/token/1315.html
     - 「国宝「太刀 銘 信房作」（致道博物館蔵）の展示はございません。」 — https://www.city.setouchi.lg.jp/site/token/1315.html
     - 「期間 令和8年12月5日（土曜日）～ 令和9年2月14日（日曜日）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
-- **2027-bizen-osafune-tosogu** テーマ展「華やぐ刀剣―刃文と装いの美―」
-  - `title`: テーマ展「華やぐ刀剣―刃文と装いの美―（仮題）」 → テーマ展「華やぐ刀剣―刃文と装いの美―」
-  - `verified_at`: 2026-10-07 → 2026-11-16
+    - 「1 太刀 銘 吉包 70.8 2.2 平安時代末期（12世紀） 個人蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「2 太刀 銘 備前国長船住藤原俊光造／昭和三十年十一月吉祥日 68.5 2.1 昭和30年（1955年） 当館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「3 小太刀 銘 吉房 55.0 1.4 鎌倉時代中期（13世紀） 当館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「4 刀 無銘 （吉岡一文字） 68.6 1.8 鎌倉時代末期（14世紀） 個人蔵（当館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「5 太刀 銘 備前国長船住左近（以下切れ） 68.0 2.2 鎌倉時代中期（13世紀） 個人蔵（当館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「6 刀 折返銘 景光 67.2 2.1 鎌倉時代末期（14世紀） 個人蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「7 短刀 銘 備州長船住長義／応安五年十二月日 24.1 0.1 南北朝時代（1372年） 個人蔵（当館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「8 刀 無銘 （真守） 69.0 2.0 南北朝時代（14世紀） 個人蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「9 太刀 銘 国宗 65.9 1.7 鎌倉時代中期（13世紀） 個人蔵（当館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「10 刀 銘 備前国吉井住清則／寛正三年二月日 64.2 1.5 室町時代中期（1462年） 当館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「11 脇指 銘 備州長船盛景 34.0 0.7 南北朝時代（14世紀） 当館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「12 小太刀 銘 雲生 54.6 1.6 鎌倉時代末期（13世紀） 個人蔵（当館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「13 短刀 銘 備州住長船勝光 長享二年九月日／於御陣作之 23.4 なし 室町時代後期（1488年） 当館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「14 刀 銘 横山上野大掾藤原祐定／備州長船住人 69.3 1.0 江戸時代中期（17世紀） 個人蔵（当館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「15 刀 銘 崇神天皇於神前鍛之 慶応二丙寅四月日 ／備陽長船鍛冶正統 横山俊左衛門尉祐包 友成五十八代孫 76.4 1.8 江戸時代末期（1866年） 個人蔵（当館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「16 太刀 銘 正恒 76.4 1.8 平安時代後期（12世紀） 岡山県立博物館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「17 太刀 無銘 （包平） 75.1 2.0 平安時代後期（12世紀） 林原美術館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「18 太刀 銘 近房 68.7 1.8 平安時代末期～鎌倉時代初期 （12世紀） 岡山県立博物館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「19 太刀 銘 真（以下切れ） 71.3 2.2 鎌倉時代初期（13世紀） 名古屋刀剣博物館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「20 太刀 銘 正恒 77.7 2.8 平安時代末期（12世紀） 個人蔵（林原美術館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「21 刀 無銘 （利恒） 80.0 2.9 鎌倉時代初期（13世紀） 当館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「22 太刀 銘 正恒 71.6 1.8 平安時代末期（12世紀） 個人蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「23 太刀 朱銘 友成 74.9 2.6 平安時代末期（12世紀） 名古屋刀剣博物館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「24 太刀 銘 貞光 78.8 2.5 平安時代末期（12世紀） 個人蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「25 太刀 銘 秀近 69.5 2.0 鎌倉時代初期（13世紀） 個人蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「26 脇指 無銘 （助真） 56.5 1.3 鎌倉時代中期（13世紀） 個人蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「27 脇指 無銘 （長光） 53.2 1.4 鎌倉時代中期（13世紀） 個人蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「28 太刀 銘 信房 68.0 2.2 鎌倉時代前期（13世紀） 林原美術館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「29 太刀 銘 行秀 68.9 3.0 鎌倉時代初期（13世紀） 個人蔵（林原美術館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「30 脇指 銘 則重 33.5 内反り 鎌倉時代初期（13世紀） 個人蔵（当館寄託）」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「31 刀 折返銘 正恒 （附）金梨子地五七桐紋散金蒔絵鞘糸巻太刀拵 69.7 2.1 平安時代末期～鎌倉時代初期 （12～13世紀） 個人蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+    - 「32 太刀 銘 信房作 62.3 1.8 平安時代末期（12世紀） 当館蔵」 — https://www.city.setouchi.lg.jp/site/token/1315.html
+- **2027-tokugawa-art-museum-meito-no-iroha** とくびとさのび 名刀のいろは
+  - `title`: とくび と さのび 名刀のいろは → とくびとさのび 名刀のいろは
+  - `official_url`: https://www.tokugawa-art-museum.jp/news/%E3%81%A8%E3%81%8F%E3%81%B3%E3%81%A8%E3%… → https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81…
+  - `exhibits`: 0件 → 7件
+  - `verified_at`: 2026-11-16 → 2026-12-15
+  - `admission`: （なし） → 一般 2,000円
   - 根拠の引用:
-    - 「令和9年2月20日（土曜日）～4月18日（日曜日） テーマ展「華やぐ刀剣―刃文と装いの美―」」 — https://www.city.setouchi.lg.jp/site/token/111308.html
-    - 「料金 一般：500円（400円）、高大生：300円（250円）、中学生以下：無料 ※（ ）内は20名以上の団体料金 ※65歳以上の方：400円（必須：年齢の分かる証明書提示） ※高大生は学生証提示必須 ※障がい者手帳提示の方と付添者1名：無料 開催場所 備前長船刀剣博物館 2階展示室 「刀剣の見方」」 — https://www.city.setouchi.lg.jp/site/token/111308.html
-- **2026-touken-museum-suzuki-collection** 鈴木嘉定コレクション寄贈品展
-  - 根拠の引用:
-    - 「9月5日(土) ～ 10月12日(月・祝) 鈴木嘉定コレクション寄贈品展」 — https://www.touken.or.jp/museum/exhibition/schedule.html
-- **2027-touken-museum-juyo-shinshitei-72** 第72回重要刀剣等新指定展
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「2027年1月9日(土) ～ 3月7日(日) 第72回重要刀剣等新指定展」 — https://www.touken.or.jp/museum/exhibition/schedule.html
-    - 「第72回重要刀剣等新指定展 2027年1月9日(土) ～ 3月7日(日) 次回展示」 — https://www.touken.or.jp/Portals/0/pdf/museum/%E8%99%8E%E5%BE%B9%E3%81%A8%E5%8A%A9%E5%BA%83_%E5%88%80%E5%89%A3%E5%8D%9A%E7%94%A8%E7%9B%AE%E9%8C%B2.pdf
-- **2027-touken-museum-kanzo-meihin** 刀剣博物館 館蔵名品展(仮)
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「3月20日(土) ～ 5月23日(日) 刀剣博物館 館蔵名品展(仮) 刀剣博物館の館蔵品を中心に、刀剣・刀装・刀装具その他工芸分野の枠を越えた様々な作品を展示します。」 — https://www.touken.or.jp/museum/exhibition/schedule.html
-- **2026-fukuoka-city-museum-kuroda-meiho-4-2** 企画展「黒田家の名宝 4」 第Ⅱ期
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「「黒田家名宝展示」展示予定（2026-2027）」 — https://museum.city.fukuoka.jp/topics/kuroda.html
-    - 「黒田家の名宝４ 第Ⅱ期 10月20日（火）～12月27日（日）」 — https://museum.city.fukuoka.jp/topics/kuroda.html
-    - 「■場所／福岡市博物館 企画展示室 ■観覧料（常設展・企画展共通）／一般200円・高大生150円・中学生以下無料」 — https://museum.city.fukuoka.jp/topics/kuroda.html
-    - 「企画展「黒田家の名宝 4」 ⦿国宝 ◎重要文化財 〇重要美術品 □県指定文化財」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf
-    - 「第Ⅱ期展示 10 月 20 日(火)～12 月 27 日(日)」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf
-    - 「〇刀 二字国俊」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf
-    - 「刀 名物 城井兼光」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf
-    - 「刀 和泉守兼定」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf
-    - 「刀 和泉守兼定 刀 行光」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf
-    - 「※ 【通年展示】大身鎗 名物 日本号」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf
-- **2027-fukuoka-city-museum-kuroda-meiho-4-3** 企画展「黒田家の名宝 4」 第Ⅲ期
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「「黒田家名宝展示」展示予定（2026-2027）」 — https://museum.city.fukuoka.jp/topics/kuroda.html
-    - 「黒田家の名宝４ 第Ⅲ期 1月5日（火）～2月28日（日）」 — https://museum.city.fukuoka.jp/topics/kuroda.html
-    - 「■場所／福岡市博物館 企画展示室 ■観覧料（常設展・企画展共通）／一般200円・高大生150円・中学生以下無料」 — https://museum.city.fukuoka.jp/topics/kuroda.html
-    - 「企画展「黒田家の名宝 4」 ⦿国宝 ◎重要文化財 〇重要美術品 □県指定文化財」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list03.pdf
-    - 「第Ⅲ期展示 1 月 5 日(火)～2 月 28 日(日)」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list03.pdf
-    - 「⦿刀 名物 圧切長谷部」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list03.pdf
-    - 「⦿太刀 名物 日光一文字」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list03.pdf
-    - 「薙刀 名物 権藤鎮教」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list03.pdf
-    - 「※ 【通年展示】大身鎗 名物 日本号」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list03.pdf
-- **2027-fukuoka-city-museum-kuroda-meiho-4-4** 企画展「黒田家の名宝 4」 第Ⅳ期
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「「黒田家名宝展示」展示予定（2026-2027）」 — https://museum.city.fukuoka.jp/topics/kuroda.html
-    - 「黒田家の名宝４ 第Ⅳ期 3月2日（火）～4月25日（日）」 — https://museum.city.fukuoka.jp/topics/kuroda.html
-    - 「■場所／福岡市博物館 企画展示室 ■観覧料（常設展・企画展共通）／一般200円・高大生150円・中学生以下無料」 — https://museum.city.fukuoka.jp/topics/kuroda.html
-    - 「企画展「黒田家の名宝 4」 ⦿国宝 ◎重要文化財 〇重要美術品 □県指定文化財」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list04.pdf
-    - 「第Ⅳ期展示 3 月 2 日(火)～4 月 25 日(日)」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list04.pdf
-    - 「脇差 名物 碇切」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list04.pdf
-    - 「太刀 銘 一 伝吉岡一文字」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list04.pdf
-    - 「太刀 銘 一 伝吉岡一文字 刀 大仙兼元」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list04.pdf
-    - 「脇差 銘 備州長船成光」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list04.pdf
-    - 「※ 【通年展示】大身鎗 名物 日本号」 — https://museum.city.fukuoka.jp/topics/pdf/kuroda_list04.pdf
-- **2026-tokugawa-art-museum-tokimeku-hako** 特別展 ときめく箱
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「特別展 ときめく箱 2026.10.08 (木) 2026.11.15 (日)」 — https://www.tokugawa-art-museum.jp/exhibitions/
-    - 「徳川美術館・ 蓬左文庫入館料 Admission Fees 個人 一般 2,000 円」 — https://www.tokugawa-art-museum.jp/visitor-information/
-- **2026-tokugawa-art-museum-meihin-buke-no-symbol** 名品コレクション展示「武家のシンボル －武具･刀剣－」
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「【展示室１】 武家のシンボル － 武具･刀剣 －」 — https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf
-    - 「名品コレクション展示室 令和８年(2026) ９月１５日(火)～１２月１３日(日)」 — https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf
-    - 「凡例：⦿は国宝、◎は重要文化財、〇は重要美術品を示します。」 — https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf
-    - 「14 〇 太刀 銘 近村 徳川家正(徳川宗家17代)氏寄贈 平安 12」 — https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf
-    - 「15 ◎ 刀 無銘 助真 徳川慶勝(尾張家14代)･茂徳(同家15代)所持 鎌倉 13」 — https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf
-    - 「16 脇指 額銘 月山利安 室町 15」 — https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf
-    - 「17 短刀 無銘 保昌貞吉 鎌倉 13-14」 — https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf
-- **2027-tokugawa-art-museum-meito-no-iroha** とくび と さのび 名刀のいろは
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「展覧会「とくび と さのび 名刀のいろは」について、徳川美術館の開催日程のご案内です。 会期：令和9年（2027） 4月17日（土）～6月13日（日）」 — https://www.tokugawa-art-museum.jp/news/%E3%81%A8%E3%81%8F%E3%81%B3%E3%81%A8%E3%81%95%E3%81%AE%E3%81%B3%E3%80%80%E6%9D%A5%E6%98%A5%E9%96%8B%E5%82%AC/
-- **2027-fukuyama-museum-of-art-kotetsu-to-sukehiro** 新刀・東西の巨匠 虎徹と助広
-  - `exhibits`: 2件 → 2件（内容を変更）
-  - `verified_at`: 2026-10-07 → 2026-11-16
-  - 根拠の引用:
-    - 「【新刀・東西の巨匠 虎徹と助広】 2027年1月24日（日）～3月22日（月・休） 前期：2月21日（日）まで、後期：2月23日（火・祝）から」 — https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/319657.html
-- **2026-sanada-treasure-museum-hana-no-maru** 特別展「松代城 花の丸ー真田家の御殿ー」
-  - `title`: 企画展「松代城 花の丸―真田家の御殿―」 → 特別展「松代城 花の丸ー真田家の御殿ー」
-  - `start_date`: 2026-07-02 → 2026-06-27
-  - `end_date`: null → 2026-12-14
-  - `official_url`: https://www.sanadahoumotsukan.com/ → https://www.sanadahoumotsukan.com/event-info.php?n=189
-  - `admission`: 一般 600円 → （なし）
-  - `periods`: 0件 → 2件
-  - `verified_at`: 2026-10-07 → 2026-11-16
-
-#### 削除
-
-- **2026-edo-tokyo-museum-bizen-den** 秋季企画展「館蔵 備前伝とゆかりの刀剣(仮称)」
+    - 「特別展 とくびとさのび 名刀のいろは 2027.04.17 (土)2027.06.13 (日)」 — https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/
+    - 「特別展 とくびとさのび 名刀のいろは 2027.04.17 (土)2027.06.13 (日)」 — https://www.tokugawa-art-museum.jp/exhibitions/
+    - 「入館料 Admission Fee 個人 一般 2,000 円」 — https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/
+    - 「国宝 太刀 銘 正恒 平安時代 12世紀」 — https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/
+    - 「国宝 太刀 銘 来孫太郎作 (花押)正応五年壬辰八月十三日□ 鎌倉時代 正応5年（1292）」 — https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/
+    - 「国宝 短刀 無銘 正宗 名物 庖丁正宗 鎌倉時代 14世紀」 — https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/
+    - 「重要文化財 太刀 銘 真守造 平安～鎌倉時代 12～13世紀 高松松平家歴史資料（香川県立ミュージアム保管）」 — https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/
+    - 「重要文化財 刀 無銘 正宗 名物 石田正宗 鎌倉時代 14世紀 東京国立博物館蔵」 — https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/
+    - 「重要文化財 刀 金象嵌銘 正宗磨上 本阿弥(花押) 名物 池田正宗 鎌倉時代 14世紀」 — https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/
+    - 「剣 銘 二十五代二十六代兼房 天鉄刀Ⅲ空宙博 令和2年（2020） 岐阜かかみがはら航空宇宙博物館蔵」 — https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/
 
 ### data/venues.json
 
-追加 0件 / 変更 0件 / 削除 0件
+追加 0件 / 変更 1件 / 削除 0件
+
+#### 変更
+
+- **chido-museum** 
+  - 根拠の引用:
+    - 「主 催：公益財団法人致道博物館 (山形県鶴岡市家中新町10-18 ℡.0235-22-1199)」 — https://www.chido.jp/exhibition/
 
 ### data/smiths.json
 
@@ -288,7 +210,3 @@
 追加 0件 / 変更 0件 / 削除 0件
 
 <!-- crawl:report:auto:end -->
-
-## 作業時間の目安
-
-（PR の本文に記載）
