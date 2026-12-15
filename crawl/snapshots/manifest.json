@@ -371,6 +371,15 @@
     },
     {
       "venue_id": "tokugawa-art-museum",
+      "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+      "type": "html",
+      "file": "tokugawa-art-museum/www.tokugawa_art_museum.jp_exhibitions_e5_90_8d_e5_88_80_e3_81_ae_e3_81_84_e3_82-87efef5e.txt",
+      "changed_at": "2026-12-15",
+      "fetched_at": "2026-12-15",
+      "sha256": "7c12ff5345c69554c178e62aed7ee34033fc9697fe61916eeb2c92f11a7f7bf2"
+    },
+    {
+      "venue_id": "tokugawa-art-museum",
       "url": "https://www.tokugawa-art-museum.jp/news/%E3%81%A8%E3%81%8F%E3%81%B3%E3%81%A8%E3%81%95%E3%81%AE%E3%81%B3%E3%80%80%E6%9D%A5%E6%98%A5%E9%96%8B%E5%82%AC/",
       "type": "html",
       "file": "tokugawa-art-museum/www.tokugawa_art_museum.jp_news_E3_81_A8_E3_81_8F_E3_81_B3_E3_81_A8_E3_81_95_E3_-bcfa1e44.txt",
