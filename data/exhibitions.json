@@ -636,134 +636,80 @@
     "venue_id": "tnm",
     "room": "本館3室",
     "start_date": "2026-10-27",
-    "end_date": "2027-01-24",
+    "end_date": "2026-12-13",
     "official_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467",
     "list_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467",
     "admission": "一般 1,000円",
-    "periods": [
-      {
-        "id": "12月13日まで",
-        "start_date": "2026-10-27",
-        "end_date": "2026-12-13"
-      }
-    ],
+    "periods": [],
     "exhibits": [
       {
-        "label": "重文 短刀 相州国光",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "重文 短刀 相州国光"
       },
       {
         "label": "国宝 刀（名物 観世正宗） 相州正宗",
         "sword_id": "kanze-masamune",
         "smith_id": "masamune",
-        "period_ids": [
-          "12月13日まで"
-        ],
         "note": "年間スケジュールに記載の展示期間は 2026年10月27日〜12月13日"
       },
       {
-        "label": "重文 短刀 青江次直",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "重文 短刀 青江次直"
       },
       {
-        "label": "重美 太刀 豊後友行",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "重美 太刀 豊後友行"
       },
       {
         "label": "重美 太刀 伯耆安綱",
-        "smith_id": "yasutsuna",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "smith_id": "yasutsuna"
       },
       {
         "label": "重文 太刀 豊後行平",
-        "smith_id": "bungo-yukihira",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "smith_id": "bungo-yukihira"
       },
       {
-        "label": "太刀 山城了戒",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "太刀 山城了戒"
       },
       {
         "label": "重文 太刀 手掻包永",
-        "period_ids": [
-          "12月13日まで"
-        ],
         "note": "個人蔵"
       },
       {
         "label": "重文 太刀 長船光忠",
-        "smith_id": "osafune-mitsutada",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "smith_id": "osafune-mitsutada"
       },
       {
-        "label": "太刀 長船元重",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "太刀 長船元重"
       },
       {
-        "label": "刀 伝筑州左",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "刀 伝筑州左"
       },
       {
-        "label": "重文 太刀 長船則光",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "重文 太刀 長船則光"
       },
       {
-        "label": "刀 関兼元",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "刀 関兼元"
       },
       {
-        "label": "脇指 相州綱広",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "脇指 相州綱広"
       },
       {
         "label": "刀 堀川国広",
-        "smith_id": "horikawa-kunihiro",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "smith_id": "horikawa-kunihiro"
       },
       {
-        "label": "刀 運寿是一",
-        "period_ids": [
-          "12月13日まで"
-        ]
+        "label": "刀 運寿是一"
       }
     ],
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
-        "quote": "刀剣 作品リスト 刀剣 国宝 刀（名物 観世正宗）（部分） 相州正宗 鎌倉時代・14世紀 本館 3室 2026年10月27日（火） ～ 2027年1月24日（日）"
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
+        "quote": "刀剣 作品リスト 刀剣 国宝 刀（名物 観世正宗）（部分） 相州正宗 鎌倉時代・14世紀 本館 3室 2026年10月27日（火） ～ 2026年12月13日（日）"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "平安時代から江戸時代制作された16口を展示します。"
       },
       {
@@ -786,102 +732,102 @@
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "重文 短刀 1口 相州国光 鎌倉時代・13世紀 渡邊誠一郎氏寄贈 F-20113"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "国宝 刀（名物 観世正宗） 1口 相州正宗 鎌倉時代・14世紀 F-19916"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "重文 短刀 1口 青江次直 南北朝時代・延文3年(1358) 渡邊誠一郎氏寄贈 F-20114-1"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "重美 太刀 1口 豊後友行 西条松平家伝来 南北朝時代・正平年間(1346～70) 藤澤昌三氏寄贈 F-20276"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "重美 太刀 1口 伯耆安綱 平安時代・12世紀 F-19994"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "重文 太刀 1口 豊後行平 平安～鎌倉時代・12～13世紀 F-19974-1"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "太刀 1口 山城了戒 鎌倉時代・13～14世紀 F-15"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "重文 太刀 1口 手掻包永 鎌倉時代・13世紀 個人蔵"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "重文 太刀 1口 長船光忠 鎌倉時代・13世紀 F-19968"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "太刀 1口 長船元重 南北朝時代・観応4年(1355) F-169"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "刀 1口 伝筑州左 南北朝時代・14世紀 F-320-1"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "重文 太刀 1口 長船則光 室町時代・長禄3年(1459) F-20269"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "刀 1口 関兼元 室町時代・16世紀 川田龍吉氏寄贈 F-17073"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "脇指 1口 相州綱広 安土桃山時代・元亀4年(1573) F-15824"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "刀 1口 堀川国広 安土桃山時代・17世紀 F-17299"
       },
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
-        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜2027年1月24日）",
-        "retrieved_at": "2026-11-16",
+        "title": "東京国立博物館 本館3室「刀剣」展示作品リスト（2026年10月27日〜12月13日）",
+        "retrieved_at": "2026-12-14",
         "quote": "刀 1口 運寿是一 江戸時代・嘉永6年(1853) F-283"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-14",
     "confidence": "confirmed"
   },
   {
@@ -939,6 +885,130 @@
     "periods": [],
     "exhibits": [
       {
+        "label": "太刀 銘 吉包",
+        "note": "個人蔵"
+      },
+      {
+        "label": "太刀 銘 備前国長船住藤原俊光造／昭和三十年十一月吉祥日",
+        "note": "備前長船刀剣博物館蔵"
+      },
+      {
+        "label": "小太刀 銘 吉房",
+        "note": "備前長船刀剣博物館蔵"
+      },
+      {
+        "label": "刀 無銘（吉岡一文字）",
+        "note": "個人蔵（備前長船刀剣博物館寄託）"
+      },
+      {
+        "label": "太刀 銘 備前国長船住左近（以下切れ）",
+        "note": "個人蔵（備前長船刀剣博物館寄託）"
+      },
+      {
+        "label": "刀 折返銘 景光",
+        "note": "個人蔵"
+      },
+      {
+        "label": "短刀 銘 備州長船住長義／応安五年十二月日",
+        "note": "個人蔵（備前長船刀剣博物館寄託）"
+      },
+      {
+        "label": "刀 無銘（真守）",
+        "note": "個人蔵"
+      },
+      {
+        "label": "太刀 銘 国宗",
+        "note": "個人蔵（備前長船刀剣博物館寄託）"
+      },
+      {
+        "label": "刀 銘 備前国吉井住清則／寛正三年二月日",
+        "note": "備前長船刀剣博物館蔵"
+      },
+      {
+        "label": "脇指 銘 備州長船盛景",
+        "note": "備前長船刀剣博物館蔵"
+      },
+      {
+        "label": "小太刀 銘 雲生",
+        "note": "個人蔵（備前長船刀剣博物館寄託）"
+      },
+      {
+        "label": "短刀 銘 備州住長船勝光 長享二年九月日／於御陣作之",
+        "note": "備前長船刀剣博物館蔵"
+      },
+      {
+        "label": "刀 銘 横山上野大掾藤原祐定／備州長船住人",
+        "note": "個人蔵（備前長船刀剣博物館寄託）"
+      },
+      {
+        "label": "刀 銘 崇神天皇於神前鍛之 慶応二丙寅四月日 ／備陽長船鍛冶正統 横山俊左衛門尉祐包 友成五十八代孫",
+        "note": "個人蔵（備前長船刀剣博物館寄託）"
+      },
+      {
+        "label": "太刀 銘 正恒",
+        "note": "岡山県立博物館蔵"
+      },
+      {
+        "label": "太刀 無銘（包平）",
+        "note": "林原美術館蔵"
+      },
+      {
+        "label": "太刀 銘 近房",
+        "note": "岡山県立博物館蔵"
+      },
+      {
+        "label": "太刀 銘 真（以下切れ）",
+        "note": "名古屋刀剣博物館蔵"
+      },
+      {
+        "label": "太刀 銘 正恒",
+        "note": "個人蔵（林原美術館寄託）"
+      },
+      {
+        "label": "刀 無銘（利恒）",
+        "note": "備前長船刀剣博物館蔵"
+      },
+      {
+        "label": "太刀 銘 正恒",
+        "note": "個人蔵"
+      },
+      {
+        "label": "太刀 朱銘 友成",
+        "note": "名古屋刀剣博物館蔵"
+      },
+      {
+        "label": "太刀 銘 貞光",
+        "note": "個人蔵"
+      },
+      {
+        "label": "太刀 銘 秀近",
+        "note": "個人蔵"
+      },
+      {
+        "label": "脇指 無銘（助真）",
+        "note": "個人蔵"
+      },
+      {
+        "label": "脇指 無銘（長光）",
+        "note": "個人蔵"
+      },
+      {
+        "label": "太刀 銘 信房",
+        "note": "林原美術館蔵"
+      },
+      {
+        "label": "太刀 銘 行秀",
+        "note": "個人蔵（林原美術館寄託）"
+      },
+      {
+        "label": "脇指 銘 則重",
+        "note": "個人蔵（備前長船刀剣博物館寄託）"
+      },
+      {
+        "label": "刀 折返銘 正恒 （附）金梨子地五七桐紋散金蒔絵鞘糸巻太刀拵",
+        "note": "個人蔵"
+      },
+      {
         "label": "重要文化財 太刀 銘 信房作",
         "sword_id": "nobufusa-tachi-2",
         "smith_id": "nobufusa",
@@ -960,24 +1030,216 @@
       },
       {
         "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
-        "title": "備前長船刀剣博物館 【次回展示】冬季特別展「古備前―刀剣王国の黎明―」",
-        "retrieved_at": "2026-11-16",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」",
+        "retrieved_at": "2026-12-14",
         "quote": "本展は貴重な作品の受贈を記念し、ご寄贈いただいた「重要文化財 太刀 銘 信房作」をはじめ、古備前に連なる刀剣の数々を展示いたします。"
       },
       {
         "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
-        "title": "備前長船刀剣博物館 【次回展示】冬季特別展「古備前―刀剣王国の黎明―」",
-        "retrieved_at": "2026-11-16",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」",
+        "retrieved_at": "2026-12-14",
         "quote": "国宝「太刀 銘 信房作」（致道博物館蔵）の展示はございません。"
       },
       {
         "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
-        "title": "備前長船刀剣博物館 【次回展示】冬季特別展「古備前―刀剣王国の黎明―」",
-        "retrieved_at": "2026-11-16",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」",
+        "retrieved_at": "2026-12-14",
         "quote": "期間 令和8年12月5日（土曜日）～ 令和9年2月14日（日曜日）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "1 太刀 銘 吉包 70.8 2.2 平安時代末期（12世紀） 個人蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "2 太刀 銘 備前国長船住藤原俊光造／昭和三十年十一月吉祥日 68.5 2.1 昭和30年（1955年） 当館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "3 小太刀 銘 吉房 55.0 1.4 鎌倉時代中期（13世紀） 当館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "4 刀 無銘 （吉岡一文字） 68.6 1.8 鎌倉時代末期（14世紀） 個人蔵（当館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "5 太刀 銘 備前国長船住左近（以下切れ） 68.0 2.2 鎌倉時代中期（13世紀） 個人蔵（当館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "6 刀 折返銘 景光 67.2 2.1 鎌倉時代末期（14世紀） 個人蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "7 短刀 銘 備州長船住長義／応安五年十二月日 24.1 0.1 南北朝時代（1372年） 個人蔵（当館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "8 刀 無銘 （真守） 69.0 2.0 南北朝時代（14世紀） 個人蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "9 太刀 銘 国宗 65.9 1.7 鎌倉時代中期（13世紀） 個人蔵（当館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "10 刀 銘 備前国吉井住清則／寛正三年二月日 64.2 1.5 室町時代中期（1462年） 当館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "11 脇指 銘 備州長船盛景 34.0 0.7 南北朝時代（14世紀） 当館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "12 小太刀 銘 雲生 54.6 1.6 鎌倉時代末期（13世紀） 個人蔵（当館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "13 短刀 銘 備州住長船勝光 長享二年九月日／於御陣作之 23.4 なし 室町時代後期（1488年） 当館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "14 刀 銘 横山上野大掾藤原祐定／備州長船住人 69.3 1.0 江戸時代中期（17世紀） 個人蔵（当館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "15 刀 銘 崇神天皇於神前鍛之 慶応二丙寅四月日 ／備陽長船鍛冶正統 横山俊左衛門尉祐包 友成五十八代孫 76.4 1.8 江戸時代末期（1866年） 個人蔵（当館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "16 太刀 銘 正恒 76.4 1.8 平安時代後期（12世紀） 岡山県立博物館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "17 太刀 無銘 （包平） 75.1 2.0 平安時代後期（12世紀） 林原美術館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "18 太刀 銘 近房 68.7 1.8 平安時代末期～鎌倉時代初期 （12世紀） 岡山県立博物館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "19 太刀 銘 真（以下切れ） 71.3 2.2 鎌倉時代初期（13世紀） 名古屋刀剣博物館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "20 太刀 銘 正恒 77.7 2.8 平安時代末期（12世紀） 個人蔵（林原美術館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "21 刀 無銘 （利恒） 80.0 2.9 鎌倉時代初期（13世紀） 当館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "22 太刀 銘 正恒 71.6 1.8 平安時代末期（12世紀） 個人蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "23 太刀 朱銘 友成 74.9 2.6 平安時代末期（12世紀） 名古屋刀剣博物館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "24 太刀 銘 貞光 78.8 2.5 平安時代末期（12世紀） 個人蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "25 太刀 銘 秀近 69.5 2.0 鎌倉時代初期（13世紀） 個人蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "26 脇指 無銘 （助真） 56.5 1.3 鎌倉時代中期（13世紀） 個人蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "27 脇指 無銘 （長光） 53.2 1.4 鎌倉時代中期（13世紀） 個人蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "28 太刀 銘 信房 68.0 2.2 鎌倉時代前期（13世紀） 林原美術館蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "29 太刀 銘 行秀 68.9 3.0 鎌倉時代初期（13世紀） 個人蔵（林原美術館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "30 脇指 銘 則重 33.5 内反り 鎌倉時代初期（13世紀） 個人蔵（当館寄託）"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "31 刀 折返銘 正恒 （附）金梨子地五七桐紋散金蒔絵鞘糸巻太刀拵 69.7 2.1 平安時代末期～鎌倉時代初期 （12～13世紀） 個人蔵"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 【現在の展示】冬季特別展「古備前―刀剣王国の黎明―」 展示品一覧",
+        "retrieved_at": "2026-12-14",
+        "quote": "32 太刀 銘 信房作 62.3 1.8 平安時代末期（12世紀） 当館蔵"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-14",
     "confidence": "confirmed"
   },
   {
@@ -1580,23 +1842,103 @@
   },
   {
     "id": "2027-tokugawa-art-museum-meito-no-iroha",
-    "title": "とくび と さのび 名刀のいろは",
+    "title": "とくびとさのび 名刀のいろは",
     "venue_id": "tokugawa-art-museum",
     "start_date": "2027-04-17",
     "end_date": "2027-06-13",
-    "official_url": "https://www.tokugawa-art-museum.jp/news/%E3%81%A8%E3%81%8F%E3%81%B3%E3%81%A8%E3%81%95%E3%81%AE%E3%81%B3%E3%80%80%E6%9D%A5%E6%98%A5%E9%96%8B%E5%82%AC/",
+    "official_url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
     "periods": [],
-    "exhibits": [],
-    "sources": [
+    "exhibits": [
       {
-        "url": "https://www.tokugawa-art-museum.jp/news/%E3%81%A8%E3%81%8F%E3%81%B3%E3%81%A8%E3%81%95%E3%81%AE%E3%81%B3%E3%80%80%E6%9D%A5%E6%98%A5%E9%96%8B%E5%82%AC/",
-        "title": "徳川美術館 お知らせ「とくび と さのび 名刀のいろは」 徳川美術館にて来春開催",
-        "retrieved_at": "2026-11-16",
-        "quote": "展覧会「とくび と さのび 名刀のいろは」について、徳川美術館の開催日程のご案内です。 会期：令和9年（2027） 4月17日（土）～6月13日（日）"
+        "label": "国宝 太刀 銘 正恒"
+      },
+      {
+        "label": "国宝 太刀 銘 来孫太郎作 (花押)正応五年壬辰八月十三日□"
+      },
+      {
+        "label": "国宝 短刀 無銘 正宗 名物 庖丁正宗"
+      },
+      {
+        "label": "重要文化財 太刀 銘 真守造",
+        "note": "高松松平家歴史資料（香川県立ミュージアム保管）"
+      },
+      {
+        "label": "重要文化財 刀 無銘 正宗 名物 石田正宗",
+        "note": "東京国立博物館蔵"
+      },
+      {
+        "label": "重要文化財 刀 金象嵌銘 正宗磨上 本阿弥(花押) 名物 池田正宗"
+      },
+      {
+        "label": "剣 銘 二十五代二十六代兼房 天鉄刀Ⅲ空宙博",
+        "note": "岐阜かかみがはら航空宇宙博物館蔵"
       }
     ],
-    "verified_at": "2026-11-16",
-    "confidence": "confirmed"
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+        "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ",
+        "retrieved_at": "2026-12-15",
+        "quote": "特別展 とくびとさのび 名刀のいろは 2027.04.17 (土)2027.06.13 (日)"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/",
+        "title": "徳川美術館 展覧会一覧（これからの展覧会）",
+        "retrieved_at": "2026-12-14",
+        "quote": "特別展 とくびとさのび 名刀のいろは 2027.04.17 (土)2027.06.13 (日)"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+        "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ",
+        "retrieved_at": "2026-12-15",
+        "quote": "入館料 Admission Fee 個人 一般 2,000 円"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+        "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ 主な展示作品",
+        "retrieved_at": "2026-12-15",
+        "quote": "国宝 太刀 銘 正恒 平安時代 12世紀"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+        "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ 主な展示作品",
+        "retrieved_at": "2026-12-15",
+        "quote": "国宝 太刀 銘 来孫太郎作 (花押)正応五年壬辰八月十三日□ 鎌倉時代 正応5年（1292）"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+        "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ 主な展示作品",
+        "retrieved_at": "2026-12-15",
+        "quote": "国宝 短刀 無銘 正宗 名物 庖丁正宗 鎌倉時代 14世紀"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+        "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ 主な展示作品",
+        "retrieved_at": "2026-12-15",
+        "quote": "重要文化財 太刀 銘 真守造 平安～鎌倉時代 12～13世紀 高松松平家歴史資料（香川県立ミュージアム保管）"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+        "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ 主な展示作品",
+        "retrieved_at": "2026-12-15",
+        "quote": "重要文化財 刀 無銘 正宗 名物 石田正宗 鎌倉時代 14世紀 東京国立博物館蔵"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+        "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ 主な展示作品",
+        "retrieved_at": "2026-12-15",
+        "quote": "重要文化財 刀 金象嵌銘 正宗磨上 本阿弥(花押) 名物 池田正宗 鎌倉時代 14世紀"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+        "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ 主な展示作品",
+        "retrieved_at": "2026-12-15",
+        "quote": "剣 銘 二十五代二十六代兼房 天鉄刀Ⅲ空宙博 令和2年（2020） 岐阜かかみがはら航空宇宙博物館蔵"
+      }
+    ],
+    "verified_at": "2026-12-15",
+    "confidence": "confirmed",
+    "admission": "一般 2,000円"
   },
   {
     "id": "2026-sakaki-kiyomaro-to-yamaura-ichimon",
