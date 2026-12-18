@@ -34,6 +34,26 @@ describe("buildCoverage", () => {
     expect(last).toEqual({ b: "2026-11-16", a: null, e: null });
   });
 
+  it("週1回の巡回のあとに1館だけ取り直しても、ほかの館は確認できた扱いのまま、それぞれの取得日を付ける", () => {
+    const r = buildCoverage(venues, [
+      { venue_id: "a", fetched_at: "2026-12-14" },
+      { venue_id: "b", fetched_at: "2026-12-15" },
+      { venue_id: "e", fetched_at: "2026-12-07" },
+    ]);
+    const last = Object.fromEntries(r.crawled.map((v) => [v.id, v.lastChecked]));
+    expect(last).toEqual({ a: "2026-12-14", b: "2026-12-15", e: null });
+  });
+
+  it("最も新しい取得日の6日前までは直近の巡回とみなし、7日前（前の週の巡回）は含めない", () => {
+    const r = buildCoverage(venues, [
+      { venue_id: "a", fetched_at: "2026-12-08" },
+      { venue_id: "b", fetched_at: "2026-12-14" },
+      { venue_id: "e", fetched_at: "2026-12-07" },
+    ]);
+    const last = Object.fromEntries(r.crawled.map((v) => [v.id, v.lastChecked]));
+    expect(last).toEqual({ a: "2026-12-08", b: "2026-12-14", e: null });
+  });
+
   it("巡回の結果がなければ、日付はすべて null", () => {
     const empty = buildCoverage(venues, []);
     expect(empty.lastCrawlDate).toBeNull();
