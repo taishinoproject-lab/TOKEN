@@ -332,6 +332,34 @@
       "type": "html",
       "expect_text": "年間スケジュール",
       "note": "企画展示（今月・来月・年間スケジュール）。住所も載っている"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/",
+      "type": "html",
+      "expect_text": "展覧会・イベント",
+      "note": "展覧会一覧（名称・会期・前期後期の区分・鑑賞室）。刀剣でない展覧会（屏風・掛軸など）も並ぶため、刀剣が主題のものだけを登録する"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-next/",
+      "type": "html",
+      "expect_text": "展覧会・イベント",
+      "note": "次回の展覧会。2026-12-18 時点では中身が空（見出しのみ）。次回展の情報が載ったら拾う"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+      "type": "pdf",
+      "expect_text": "展示作品目録",
+      "note": "「ウラもオモテも－秋水の美－」（前期 2026-11-01〜12-20、後期 2026-12-25〜2027-02-27）の展示作品目録。展覧会ごとに別のファイルになる見込みのため、会期が終わったら次の展覧会の目録に差し替える"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/visit/",
+      "type": "html",
+      "expect_text": "来館のご案内",
+      "note": "来館のご案内（住所・入館料・開館時間・休館日）。館データの出典"
     }
   ]
 }
