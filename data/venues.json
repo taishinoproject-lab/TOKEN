@@ -679,5 +679,40 @@
       }
     ],
     "confidence": "unverified"
+  },
+  {
+    "id": "shusui-museum-of-art",
+    "name": "秋水美術館",
+    "short_name": "秋水美術館",
+    "prefecture": "富山県",
+    "city": "富山市",
+    "address": "富山県富山市千石町1丁目3番6号",
+    "lat": 36.687355,
+    "lng": 137.211712,
+    "official_url": "https://www.shusui-museum.jp/",
+    "exhibitions_page_url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/",
+    "crawl": {
+      "enabled": true,
+      "notes": "巡回先: 展覧会一覧、次回の展覧会、展示作品目録（PDF）、来館のご案内。旧称は森記念秋水美術館"
+    },
+    "verified_at": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/visit/",
+        "title": "秋水美術館 来館のご案内（住所）",
+        "retrieved_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.navitime.co.jp/poi?spot=02301-4000041",
+        "title": "NAVITIME 秋水美術館（緯度経度）",
+        "retrieved_at": "2026-12-18"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E6%B0%B4%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Wikipedia 秋水美術館（旧称）",
+        "retrieved_at": "2026-12-18"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
