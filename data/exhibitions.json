@@ -1790,54 +1790,99 @@
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
-        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）",
-        "retrieved_at": "2026-11-16",
-        "quote": "【展示室１】 武家のシンボル － 武具･刀剣 －"
-      },
-      {
-        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
-        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）",
-        "retrieved_at": "2026-11-16",
-        "quote": "名品コレクション展示室 令和８年(2026) ９月１５日(火)～１２月１３日(日)"
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）（2026-11-16 に取得。会期の終了後は記載がない）",
+        "retrieved_at": "2026-11-16"
       },
       {
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
         "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）",
         "retrieved_at": "2026-11-16",
         "quote": "凡例：⦿は国宝、◎は重要文化財、〇は重要美術品を示します。"
-      },
-      {
-        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
-        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）",
-        "retrieved_at": "2026-11-16",
-        "quote": "14 〇 太刀 銘 近村 徳川家正(徳川宗家17代)氏寄贈 平安 12"
-      },
-      {
-        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
-        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）",
-        "retrieved_at": "2026-11-16",
-        "quote": "15 ◎ 刀 無銘 助真 徳川慶勝(尾張家14代)･茂徳(同家15代)所持 鎌倉 13"
-      },
-      {
-        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
-        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）",
-        "retrieved_at": "2026-11-16",
-        "quote": "16 脇指 額銘 月山利安 室町 15"
-      },
-      {
-        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
-        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）",
-        "retrieved_at": "2026-11-16",
-        "quote": "17 短刀 無銘 保昌貞吉 鎌倉 13-14"
-      },
-      {
-        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
-        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）",
-        "retrieved_at": "2026-11-16",
-        "quote": "展示期間 Ａ:9/15(火)～10/14(水) Ｂ:10/15(木)～11/13(金) Ｃ:11/14(土)～12/13(日) Ｄ:12/1(火)～12/13(日)"
       }
     ],
     "verified_at": "2026-11-16",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-tokugawa-art-museum-meihin-buke-no-symbol",
+    "title": "名品コレクション展示「武家のシンボル －武具・刀剣－」",
+    "venue_id": "tokugawa-art-museum",
+    "room": "名品コレクション展示室",
+    "start_date": "2027-01-05",
+    "end_date": "2027-03-28",
+    "official_url": "https://www.tokugawa-art-museum.jp/exhibitions/",
+    "list_url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "重要文化財 太刀 銘 国綱",
+        "note": "目録の記号「◎」（重要文化財）による。徳川将軍家伝来。目録の期間の欄（Ａ〜Ｃ）に記号がなく、会期を通して展示"
+      },
+      {
+        "label": "刀 銘 以南蛮鉄於駿州越前康継",
+        "note": "目録の期間の欄（Ａ〜Ｃ）に記号がなく、会期を通して展示"
+      },
+      {
+        "label": "脇指 無銘 伝 一文字",
+        "note": "目録の期間の欄（Ａ〜Ｃ）に記号がなく、会期を通して展示"
+      },
+      {
+        "label": "小脇指 銘 正宗",
+        "smith_id": "masamune",
+        "note": "目録の期間の欄（Ａ〜Ｃ）に記号がなく、会期を通して展示"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/",
+        "title": "徳川美術館 展覧会（名品コレクション展示）",
+        "retrieved_at": "2026-12-18",
+        "quote": "名品コレクション展示は、1年を通してご覧いただけます。"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/exhibitions/",
+        "title": "徳川美術館 展覧会（名品コレクション展示）",
+        "retrieved_at": "2026-12-18",
+        "quote": "武家のシンボル －武具・刀剣－"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日）",
+        "retrieved_at": "2026-12-18",
+        "quote": "名品コレクション展示室 令和９年(2027) １月５日(火)～３月２８日(日) 展示期間 A:1/5(火)～2/2(火) B:2/3(水)～3/2(火) C:3/3(水)～3/28(日)"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日）",
+        "retrieved_at": "2026-12-18",
+        "quote": "凡例：⦿は国宝、◎は重要文化財、〇は重要美術品を示します。"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日）",
+        "retrieved_at": "2026-12-18",
+        "quote": "14 ◎ 太刀 銘 国綱 徳川吉宗(8代将軍)･家治(10代将軍)･家斉(11代将軍)所持 徳川将軍家伝来 鎌倉 13"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日）",
+        "retrieved_at": "2026-12-18",
+        "quote": "15 刀 銘 以南蛮鉄於駿州越前康継 江戸 17"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日）",
+        "retrieved_at": "2026-12-18",
+        "quote": "16 脇指 無銘 伝 一文字 徳川宗春(尾張家7代)所持 南北朝 14"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日）",
+        "retrieved_at": "2026-12-18",
+        "quote": "17 小脇指 銘 正宗 徳川頼宣(紀伊家初代)･徳川義直(尾張家初代)所持 鎌倉 14"
+      }
+    ],
+    "verified_at": "2026-12-18",
     "confidence": "confirmed"
   },
   {
