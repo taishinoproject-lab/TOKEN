@@ -326,6 +326,15 @@
     },
     {
       "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+      "type": "html",
+      "file": "shusui-museum-of-art/www.shusui_museum.jp_schedule_schedule_cat_exhibition_ex_hold-8dcd268f.txt",
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "9f5994f89251d2330c01696ec8ec08fce838bedefd10cbd9f4403dcf713a98dd"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
       "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-next/",
       "type": "html",
       "file": "shusui-museum-of-art/www.shusui_museum.jp_schedule_schedule_cat_exhibition_ex_next-e3c95786.txt",

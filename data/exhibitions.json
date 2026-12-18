@@ -2414,5 +2414,440 @@
     "sources": [],
     "verified_at": "2026-10-07",
     "confidence": "unverified"
+  },
+  {
+    "id": "2026-shusui-museum-of-art-ura-mo-omote-mo",
+    "title": "ウラもオモテも －秋水の美－",
+    "venue_id": "shusui-museum-of-art",
+    "room": "2階 鑑賞室",
+    "start_date": "2026-11-01",
+    "end_date": "2027-02-27",
+    "official_url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+    "list_url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+    "admission": "一般 800円",
+    "periods": [
+      {
+        "id": "前期",
+        "start_date": "2026-11-01",
+        "end_date": "2026-12-20"
+      },
+      {
+        "id": "後期",
+        "start_date": "2026-12-25",
+        "end_date": "2027-02-27"
+      }
+    ],
+    "exhibits": [
+      {
+        "label": "特別重要刀剣 太刀 銘 守利",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は裏、後期は表を展示"
+      },
+      {
+        "label": "特別重要刀剣 太刀 銘 則成",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は裏、後期は表を展示"
+      },
+      {
+        "label": "特別重要刀剣 太刀 銘 延吉",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "犬養毅（木堂）旧蔵。前期は裏、後期は表を展示"
+      },
+      {
+        "label": "特別重要刀剣 太刀 銘 定利",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "日州佐土原島津家伝来。前期は裏、後期は表を展示"
+      },
+      {
+        "label": "重要美術品 太刀 銘 来国末",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "庄内酒井家伝来。前期は裏、後期は表を展示"
+      },
+      {
+        "label": "重要刀剣 太刀 銘 雲生",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "徳川家茂指料。前期は裏、後期は表を展示"
+      },
+      {
+        "label": "重要美術品 太刀 銘 為長",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は裏、後期は表を展示"
+      },
+      {
+        "label": "特別重要刀剣 太刀 銘 嘉元二二年五月日 中原国宗",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "秋田藩佐竹家伝来。前期は裏、後期は表を展示"
+      },
+      {
+        "label": "重要刀剣 短刀 銘 則重",
+        "smith_id": "norishige",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は裏、後期は表を展示"
+      },
+      {
+        "label": "重要刀剣 刀 無銘 則重 （金象嵌）二ツ胴落 中川勘左衛門正宜（花押）",
+        "smith_id": "norishige",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は裏、後期は表を展示"
+      },
+      {
+        "label": "重要文化財 太刀 銘 吉家作",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "島津家伝来。前期は裏、後期は表を展示"
+      },
+      {
+        "label": "重要文化財 太刀 銘 次忠",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は裏、後期は表を展示"
+      },
+      {
+        "label": "重要文化財 脇指 無銘 伝正宗",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は裏、後期は表を展示"
+      },
+      {
+        "label": "重要刀剣 脇指 銘 長谷部国信",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "徳川将軍家伝来。前期は表、後期は裏を展示"
+      },
+      {
+        "label": "重要刀剣 脇指 銘 長谷部国信",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      },
+      {
+        "label": "重要刀剣 短刀 銘 長谷部国重",
+        "smith_id": "hasebe-kunishige",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      },
+      {
+        "label": "特別重要刀剣 刀 金象嵌銘 長谷部国重",
+        "smith_id": "hasebe-kunishige",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "徳川将軍家伝来。前期は表、後期は裏を展示"
+      },
+      {
+        "label": "重要刀剣 刀 無銘 伝江",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "「郷義弘/鍳定本阿弥長識（花押）」と朱銘がある。前期は表、後期は裏を展示"
+      },
+      {
+        "label": "特別重要刀剣 太刀 銘 宇多国光",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      },
+      {
+        "label": "重要美術品 刀 折返し銘 長州住顕国",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      },
+      {
+        "label": "特別重要刀剣 刀 銘 備州長船住盛景 永和元年十月日",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      },
+      {
+        "label": "特別重要刀剣 脇指 銘 備州長船倫光 貞治二年二月日",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      },
+      {
+        "label": "特別重要刀剣 太刀 銘 了戒 （号 武蔵了戒）",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "宮本武蔵所用。前期は表、後期は裏を展示"
+      },
+      {
+        "label": "刀 銘 国正",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      },
+      {
+        "label": "重要刀剣 脇指 銘 武蔵大掾藤原忠廣 寛永六年二月吉日（切付銘）洛陽三条住定恒",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      },
+      {
+        "label": "重要刀剣 刀 銘 越後守包貞",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      },
+      {
+        "label": "重要刀剣 刀 銘 河内守国助",
+        "period_ids": [
+          "前期",
+          "後期"
+        ],
+        "note": "前期は表、後期は裏を展示"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会",
+        "retrieved_at": "2026-12-18",
+        "quote": "ウラもオモテも －秋水の美－ 前期：2026年11月1日（日）～12月20日（日）後期：2026年12月25日（金）～2027年2月27日（土） 2階 鑑賞室"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（入館料）",
+        "retrieved_at": "2026-12-18",
+        "quote": "入館料 一般 800（600）円、大学生以下無料"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（展示の入れ替え）",
+        "retrieved_at": "2026-12-18",
+        "quote": "※ 1作品の表裏をご覧になる場合は、前期・後期両方の展示期間にご来館ください。"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "ウラもオモテも―秋水の美― 展 示 作 品 目 録 前期 2026 年 11 月 1 日（日）～2026 年 12 月 20 日（日） 後期 2026 年 12 月 25 日（金）～2027 年 2 月 27 日（土）"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 太刀 銘 守利 77.2 2.5 鎌倉時代初期 備中国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 太刀 銘 則成 70.6 2.4 鎌倉時代初期 備前国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 太刀 銘 延吉 68.8 2.2 鎌倉時代中期 大和国 犬養毅（木堂）旧蔵 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 太刀 銘 定利 70.1 1.8 鎌倉時代前期 山城国 日州佐土原島津家伝来 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要美術品 太刀 銘 来国末 73.0 1.9 鎌倉時代後期 山城国 庄内酒井家伝来 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 太刀 銘 雲生 64.5 1.7 鎌倉時代後期 備前国 徳川家茂指料 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要美術品 太刀 銘 為長 72.9 2.1 鎌倉時代末期 備前国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 太刀 銘 嘉元二二年五月日 中原国宗 76.1 2.7 鎌倉時代後期 備前国 秋田藩佐竹家伝来 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 短刀 銘 則重 24.5 内反り 鎌倉時代末期 越中国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 刀 無銘 則重 （金象嵌）二ツ胴落 中川勘左衛門 正宜（花押） 64.1 0.8 鎌倉時代末期 越中国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要文化財 太刀 銘 吉家作 75.75 3.0 平安時代後期 山城国 島津家伝来 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要文化財 太刀 銘 次忠 79.0 2.6 鎌倉時代初期 備中国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要文化財 脇指 無銘 伝正宗 53.3 1.4 鎌倉時代末期 相模国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 脇指 銘 長谷部国信 33.5 0.3 南北朝時代 山城国 徳川将軍家伝来 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 脇指 銘 長谷部国信 32.2 0.5 南北朝時代 山城国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 短刀 銘 長谷部国重 27.9 0.3 南北朝時代 山城国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 刀 金象嵌銘 長谷部国重 72.1 1.3 南北朝時代 山城国 徳川将軍家伝来 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 刀 無銘 伝江 郷義弘/鍳定本阿弥長識（花 押）と朱銘がある。 69.3 1.9 南北朝時代 越中国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 太刀 銘 宇多国光 69.0 1.6 鎌倉時代末期 越中国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要美術品 刀 折返し銘 長州住顕国 71.2 1.8 南北朝時代 長門国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 刀 銘 備州長船住盛景 永和元年十月日 63.2 1.4 南北朝時代 備前国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 脇指 銘 備州長船倫光 貞治二年二月日 30.8 0.2 南北朝時代 貞治二年 （1363 年） 備前国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "特別重要刀剣 太刀 銘 了戒 （号 武蔵了戒） 85.4 2.4 鎌倉時代末期 山城国 宮本武蔵所用 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "刀 銘 国正 67.5 2.6 江戸時代初期 山城国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 脇指 銘 武蔵大掾藤原忠廣 寛永六年二月吉日（切付銘）洛陽三 条住定恒 32.45 0.6 江戸時代前期 肥前国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 刀 銘 越後守包貞 76.6 0.9 江戸時代前期 摂津国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
+        "retrieved_at": "2026-12-18",
+        "quote": "重要刀剣 刀 銘 河内守国助 76.0 1.0 江戸時代前期 摂津国 表 裏"
+      }
+    ],
+    "verified_at": "2026-12-18",
+    "confidence": "confirmed"
   }
 ]
