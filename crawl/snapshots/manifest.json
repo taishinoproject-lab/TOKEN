@@ -33,7 +33,7 @@
       "type": "html",
       "file": "bizen-osafune-token-museum/www.city.setouchi.lg.jp_site_token_111308.html-b68ca272.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "f0b5cd23ebf654209529d9368bdecfcdad083d8f28f8c02c5e4f0536faa82b5f"
     },
     {
@@ -42,7 +42,7 @@
       "type": "html",
       "file": "bizen-osafune-token-museum/www.city.setouchi.lg.jp_site_token_1315.html-10a5aa5c.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "c69edd38a40e9396758fb4c3c8454b39201f179775d9225b77ebf746c1acaae2"
     },
     {
@@ -50,9 +50,9 @@
       "url": "https://www.chido.jp/exhibition/",
       "type": "html",
       "file": "chido-museum/www.chido.jp_exhibition-e7e33bd1.txt",
-      "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
-      "sha256": "1353d2ed8c5080df30db017ee444b3fe8246b81ff3b75c549b871e4ba5c5bfaf"
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "f30a78d04a55013b25d02822e36aca44848a3843fd8418cf6f0f564e17f6c8c9"
     },
     {
       "venue_id": "fukuoka-city-museum",
@@ -60,7 +60,7 @@
       "type": "html",
       "file": "fukuoka-city-museum/museum.city.fukuoka.jp_archives_leaflet_081_index.html-650973de.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "06f786ae6b5c833c7ed8588b71617d8f90f72418afbf153401397c8492d38201"
     },
     {
@@ -69,7 +69,7 @@
       "type": "html",
       "file": "fukuoka-city-museum/museum.city.fukuoka.jp_archives_leaflet_081_index02.html-cfc61d12.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "dac0d40605e53bbe3ce6196b31976290640aed7813bfab5e1fdaff0b10a4ad8e"
     },
     {
@@ -78,7 +78,7 @@
       "type": "html",
       "file": "fukuoka-city-museum/museum.city.fukuoka.jp_exhibition-dd49559a.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "c15285f03bdfe98220715438dfe378d1a8a3a5d1d070a8492de3291e9cb2586c"
     },
     {
@@ -87,7 +87,7 @@
       "type": "html",
       "file": "fukuoka-city-museum/museum.city.fukuoka.jp_exhibition_630-5d085b2e.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "b340f7e959cef013e3fa71ff51bbfff64f46c5a2e20a44ef351a9dcf79fb5f42"
     },
     {
@@ -96,7 +96,7 @@
       "type": "html",
       "file": "fukuoka-city-museum/museum.city.fukuoka.jp_topics_kuroda.html-c1a64ec2.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "970f2935563285936e1449f666541158f017a7bdd4c20cc56151c724281ba7cf"
     },
     {
@@ -114,7 +114,7 @@
       "type": "pdf",
       "file": "fukuoka-city-museum/museum.city.fukuoka.jp_topics_pdf_kuroda_list02.pdf-5cab5ed7.txt",
       "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "847d29a85c49cd8e2b075b964f16e47f0dbc6608837c2bea34aad58c32eec8df"
     },
     {
@@ -123,7 +123,7 @@
       "type": "pdf",
       "file": "fukuoka-city-museum/museum.city.fukuoka.jp_topics_pdf_kuroda_list03.pdf-aa838116.txt",
       "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "57bea0bd04cc7a1b282d13283f9c4b445a042d9b8cbc71f0443d3ded2f50748f"
     },
     {
@@ -132,7 +132,7 @@
       "type": "pdf",
       "file": "fukuoka-city-museum/museum.city.fukuoka.jp_topics_pdf_kuroda_list04.pdf-d0982189.txt",
       "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "36125f0f85c65a65e0dd7a625d01471e8f55605513998a01367c52f13126a6b5"
     },
     {
@@ -141,7 +141,7 @@
       "type": "html",
       "file": "fukuyama-museum-of-art/www.city.fukuyama.hiroshima.jp_site_fukuyama_museum_201121.html-cda4f6f1.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "97cd0ef91ac01c47e89e9fb70f630dba1f447733c063c5e00f227c909c176b45"
     },
     {
@@ -150,7 +150,7 @@
       "type": "html",
       "file": "fukuyama-museum-of-art/www.city.fukuyama.hiroshima.jp_site_fukuyama_museum_253394.html-b1ab9909.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "f7248989640cc93b96eb105b177504b6e500509e49ec2db9df0737ae26797fd6"
     },
     {
@@ -158,18 +158,18 @@
       "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/319657.html",
       "type": "html",
       "file": "fukuyama-museum-of-art/www.city.fukuyama.hiroshima.jp_site_fukuyama_museum_319657.html-84d573a9.txt",
-      "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
-      "sha256": "aee376abd7a5609cb70bf40c62b24e79220e965adb9c7e9895e8e6e0eb6bd4f8"
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "08af45a20d8f63efe18bf79fd2feedcf9468a29d59d369692b2af46136ecc109"
     },
     {
       "venue_id": "fukuyama-museum-of-art",
       "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/373411.html",
       "type": "html",
       "file": "fukuyama-museum-of-art/www.city.fukuyama.hiroshima.jp_site_fukuyama_museum_373411.html-b4cb3d76.txt",
-      "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
-      "sha256": "3ca9a03e95dab57adae919d10ebeef8fb15b98c65c3d4477462963a3246fd1b3"
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "973ae40e319f8ac519b5e28ed3e73a2b65ea830f1ccc42dc792415e9bc18f188"
     },
     {
       "venue_id": "hayashibara-museum-of-art",
@@ -177,7 +177,7 @@
       "type": "html",
       "file": "hayashibara-museum-of-art/www.hayashibara_museumofart.jp_data_guide-2496d889.txt",
       "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "b1ee1e632f9ae1158b137a425516c5cec9aa67f3d4ec542f33589fa86015216e"
     },
     {
@@ -186,7 +186,7 @@
       "type": "html",
       "file": "hayashibara-museum-of-art/www.hayashibara_museumofart.jp_list_exhibition-f1d1cffb.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "e5af16fc806e03ba81d82e27b0303d263b864ed4af9f302928ec0a7ab9c2041d"
     },
     {
@@ -195,7 +195,7 @@
       "type": "html",
       "file": "ishikawa-prefectural-museum-of-art/www.ishibi.pref.ishikawa.jp_access-e1ef7d8e.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "a2b021bf29edf77ce7274770c867faf99c46c8ad0a9f729a28e2d3133f47f4d6"
     },
     {
@@ -203,9 +203,9 @@
       "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/",
       "type": "html",
       "file": "ishikawa-prefectural-museum-of-art/www.ishibi.pref.ishikawa.jp_exhibition-10daafaa.txt",
-      "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
-      "sha256": "696f6692bda34bad132068f9614a4de72318b5819750d6d2de79e06e81dba944"
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "ea333741a20ef2f027c1b88329720a03b7b84c20599cd2bbdf7ac90027a0e229"
     },
     {
       "venue_id": "kyoto-national-museum",
@@ -213,7 +213,7 @@
       "type": "html",
       "file": "kyoto-national-museum/www.kyohaku.go.jp_jp_exhibitions-0368d992.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "e302c790e1dc5f99f239e4175eb349d5eef86ce4895c5bd210d7c51cde689d9a"
     },
     {
@@ -222,7 +222,7 @@
       "type": "html",
       "file": "kyoto-national-museum/www.kyohaku.go.jp_jp_visit_access-2446b695.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "3aa77683c6853170fcc6990769ea6d7efaa263c94b4de201ac2a330b010430c1"
     },
     {
@@ -231,7 +231,7 @@
       "type": "html",
       "file": "kyushu-national-museum/www.kyuhaku.jp_exhibition_exhibition_schedule.html-27096797.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "f4ece162bebc59507d5a258be98fb454a19270ff2c3154e0711b6f28a21be980"
     },
     {
@@ -240,7 +240,7 @@
       "type": "html",
       "file": "kyushu-national-museum/www.kyuhaku.jp_visit_visit_top.html-62a2f21b.txt",
       "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "8099db136156a7f917604f3b58361241656e29a012e8cec18547b7bab7280ca3"
     },
     {
@@ -307,12 +307,57 @@
       "sha256": "2c19fa710e57706126d1ee9162800ea2b965fcdfa85c6691c802b38f83cbbad4"
     },
     {
+      "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+      "type": "pdf",
+      "file": "shusui-museum-of-art/www.shusui_museum.jp_cms_wp_content_uploads_2026_10_E5_B1_95_E7_A4_BA_E4_BD_9C_E-f8b382a4.txt",
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "e7baaa9ef99920ab44fd74ae3d7c002787c56a4d9623d174ecf154f36d6e4e61"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/",
+      "type": "html",
+      "file": "shusui-museum-of-art/www.shusui_museum.jp_schedule_schedule_cat_exhibition-f5cf31c4.txt",
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "a736a05964ca1da6ee0d116e0f666113ae5bb004127d413e361c5a75b8981e00"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+      "type": "html",
+      "file": "shusui-museum-of-art/www.shusui_museum.jp_schedule_schedule_cat_exhibition_ex_hold-8dcd268f.txt",
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "9f5994f89251d2330c01696ec8ec08fce838bedefd10cbd9f4403dcf713a98dd"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-next/",
+      "type": "html",
+      "file": "shusui-museum-of-art/www.shusui_museum.jp_schedule_schedule_cat_exhibition_ex_next-e3c95786.txt",
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "999bad9ca3502857a6b26b142276a9c33564adc2d0a0b92fc002778e15584a3e"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/visit/",
+      "type": "html",
+      "file": "shusui-museum-of-art/www.shusui_museum.jp_visit-52cb009d.txt",
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "59980a02c505e5ed170a16efc5531af799e68ff734e414e74c9eb198e3664ea8"
+    },
+    {
       "venue_id": "tnm",
       "url": "https://www.tnm.jp/data/schedule.json",
       "type": "json",
       "file": "tnm/www.tnm.jp_data_schedule.json-8b8bc1bf.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "ff81a58fcfab4b5f58e4024879e423b6d3edd7b88a2a9dc7ac957ac348d6cdcf"
     },
     {
@@ -321,7 +366,7 @@
       "type": "html",
       "file": "tnm/www.tnm.jp_modules_r_exhibition_index.php_controller_change_lang_ja-56dc2b27.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "2f9236c640cd06f513f1551a79a7c197490710fdf051a6a41b6f8dae968abc3a"
     },
     {
@@ -329,9 +374,9 @@
       "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&hid=12&lang=ja",
       "type": "html",
       "file": "tnm/www.tnm.jp_modules_r_exhibition_index.php_controller_hall_hid_12_lang_ja-5a1b5930.txt",
-      "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
-      "sha256": "840fa67a449095fe290c436c38431278528be2ee76344bc741361de1b1b9a887"
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "682ecd4675a3d50b5d2fd9270da618717bce5a0a9b0d3f9c9e4cc1d7193b66c3"
     },
     {
       "venue_id": "tnm",
@@ -348,7 +393,7 @@
       "type": "html",
       "file": "tnm/www.tnm.jp_modules_r_exhibition_index.php_controller_item_id_8467_lang_ja-f1a4147e.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "f68cb66efe62bde9431367b44c83b645ea1803bd55e7c0e799c15dd6c1d7da11"
     },
     {
@@ -356,9 +401,9 @@
       "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja",
       "type": "html",
       "file": "tnm/www.tnm.jp_modules_r_free_page_index.php_id_113_lang_ja-98a036aa.txt",
-      "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
-      "sha256": "8548e8dceacef09e3b66dcb4b0b109cb10c3e3564b2f7cb6589322ff38ea705e"
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "66c771911197c247e26df1be7efa2a4954e26c708b541e7e6f4697ce70aceeb3"
     },
     {
       "venue_id": "tokugawa-art-museum",
@@ -366,7 +411,7 @@
       "type": "html",
       "file": "tokugawa-art-museum/www.tokugawa_art_museum.jp_exhibitions-a1091097.txt",
       "changed_at": "2026-12-14",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "11558ecb5e851abb4d0316cfdfc05aa506908184d14f4f2b829c0fb230d7b707"
     },
     {
@@ -375,7 +420,7 @@
       "type": "html",
       "file": "tokugawa-art-museum/www.tokugawa_art_museum.jp_exhibitions_e5_90_8d_e5_88_80_e3_81_ae_e3_81_84_e3_82-87efef5e.txt",
       "changed_at": "2026-12-15",
-      "fetched_at": "2026-12-15",
+      "fetched_at": "2026-12-18",
       "sha256": "7c12ff5345c69554c178e62aed7ee34033fc9697fe61916eeb2c92f11a7f7bf2"
     },
     {
@@ -392,18 +437,18 @@
       "url": "https://www.tokugawa-art-museum.jp/visitor-information/",
       "type": "html",
       "file": "tokugawa-art-museum/www.tokugawa_art_museum.jp_visitor_information-a3ff2cc0.txt",
-      "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
-      "sha256": "cb31c0d156d5d34772cc53d1509bd2f14f6184effd807e22112c449b316f7f8e"
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "95577075917ec62bf054fe9bf067cb914790cfb6a46455637794d196ab92656b"
     },
     {
       "venue_id": "tokugawa-art-museum",
       "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
       "type": "pdf",
       "file": "tokugawa-art-museum/www.tokugawa_art_museum.jp_wp_content_uploads_2025_09_list_of_works_on_display.p-155dd9b0.txt",
-      "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
-      "sha256": "4b05f360a0917d5e3894700b81e31d34fa6fff039ebd34fac98d936f1153ee4a"
+      "changed_at": "2026-12-18",
+      "fetched_at": "2026-12-18",
+      "sha256": "e56fd6289e1a2e95c8773f54d56f81cfa756a77df73a5e99d9084ac00dadd3e0"
     },
     {
       "venue_id": "touken-museum",
@@ -411,7 +456,7 @@
       "type": "html",
       "file": "touken-museum/www.touken.or.jp_access-9d78902d.txt",
       "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "e8a1c50ec06b35beac2bcecaf85fd3faa8050b3a42294482ba147d624f8d7fbf"
     },
     {
@@ -420,7 +465,7 @@
       "type": "html",
       "file": "touken-museum/www.touken.or.jp_museum_exhibition_exhibition.html-f594ea36.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "88af5e1aaa1316adf094794d098bb24999ef2347ce3b101967c18b7e8f455717"
     },
     {
@@ -429,7 +474,7 @@
       "type": "html",
       "file": "touken-museum/www.touken.or.jp_museum_exhibition_schedule.html-af91ac8f.txt",
       "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "81c623da4d3e1e3dc03184550c1ea6d61611723d995778b3cdb0f7b4c72f2bcc"
     },
     {
@@ -438,7 +483,7 @@
       "type": "html",
       "file": "touken-museum/www.touken.or.jp_museum_exhibition_tabid290.html-531e3983.txt",
       "changed_at": "2026-10-07",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "1f4d3f99294c4e9d462e0a74c249b54bb34a1e4d55c18d6bb7231625d99f540e"
     },
     {
@@ -447,7 +492,7 @@
       "type": "html",
       "file": "touken-museum/www.touken.or.jp_museum_information_admission.html-2233dacb.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "5545eaba2758f17aa3c4b844cc44a57ffe7dfdc8d1ece4464af7f12b2b9cc0f0"
     },
     {
@@ -456,7 +501,7 @@
       "type": "pdf",
       "file": "touken-museum/www.touken.or.jp_Portals_0_pdf_museum_E8_99_8E_E5_BE_B9_E3_81_A8_E5_8A_A9_E5_BA_-498c15a3.txt",
       "changed_at": "2026-11-16",
-      "fetched_at": "2026-12-14",
+      "fetched_at": "2026-12-18",
       "sha256": "8caa42ad752fac21a2c83d439cf4fcdd0e98eaad538beaea9ca28fd3fd767bcf"
     }
   ]

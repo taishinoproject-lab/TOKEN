@@ -342,6 +342,13 @@
     },
     {
       "venue_id": "shusui-museum-of-art",
+      "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+      "type": "html",
+      "expect_text": "展覧会・イベント",
+      "note": "開催中の展覧会の詳細（会期・会場・入館料・休館日・説明の全文）。展覧会一覧では説明が途中で切れ、入館料と展示替えの休館日が載らないため加えた"
+    },
+    {
+      "venue_id": "shusui-museum-of-art",
       "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-next/",
       "type": "html",
       "expect_text": "展覧会・イベント",
