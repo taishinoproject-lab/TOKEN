@@ -473,14 +473,28 @@
     "name": "行光",
     "reading": "ゆきみつ",
     "aliases": [
-      "藤三郎行光"
+      "藤三郎行光",
+      "相州行光"
     ],
     "school": "相州伝",
     "province": "相模国",
     "era": "鎌倉時代",
-    "description": "「行光」銘の刀工は他にもいる。不動行光の作者としての登録で、人物の特定は要確認。",
-    "sources": [],
-    "confidence": "unverified"
+    "description": "相州の刀工。新藤五国光の門人とされる。「行光」銘の刀工は他にもおり、不動行光の作者がこの行光かどうかは要確認。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/582993",
+        "title": "文化遺産オンライン「短刀」（東京国立博物館の行光。作者の表記）",
+        "retrieved_at": "2026-12-20",
+        "quote": "相州行光 鎌倉時代・14世紀"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125847",
+        "title": "文化遺産オンライン「短刀〈銘行光〉」（解説に、新藤五国光の門人とある）",
+        "retrieved_at": "2026-12-20",
+        "quote": "たんとう〈めいゆきみつ〉"
+      }
+    ],
+    "confidence": "confirmed"
   },
   {
     "id": "fujiwara-masazane",
@@ -649,17 +663,33 @@
     "id": "sukezane",
     "name": "助真",
     "reading": "すけざね",
-    "aliases": [],
+    "aliases": [
+      "福岡一文字助真"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
     "era": "鎌倉時代",
-    "description": "徳川美術館の展示作品リストに「刀 無銘 助真」とある刀工。国・流派は出典に記載がないため入れていない。読みは出典になく、一般的な読みを入れた。",
+    "description": "福岡一文字派の刀工。のちに鎌倉へ移ったと伝えられる。",
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
         "title": "徳川美術館 名品コレクション展示 展示作品リスト（2026年9月15日〜12月13日）（2026-11-16 に取得。会期の終了後は記載がない）",
         "retrieved_at": "2026-11-16"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/490315",
+        "title": "文化遺産オンライン「太刀」（東京国立博物館の助真。作者の表記）",
+        "retrieved_at": "2026-12-20",
+        "quote": "福岡一文字助真"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/188826",
+        "title": "文化遺産オンライン「太刀〈銘助真〉」（日光東照宮の助真。解説に、備前国福岡一文字派の刀工とある）",
+        "retrieved_at": "2026-12-20",
+        "quote": "たち〈めいすけざね〉"
       }
     ],
-    "confidence": "unverified"
+    "confidence": "confirmed"
   },
   {
     "id": "chikamura",
@@ -1112,6 +1142,499 @@
         "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ 主な展示作品",
         "retrieved_at": "2026-12-15",
         "quote": "重要文化財 太刀 銘 真守造 平安～鎌倉時代 12～13世紀 高松松平家歴史資料（香川県立ミュージアム保管）"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-hisakuni",
+    "name": "久国",
+    "reading": "ひさくに",
+    "aliases": [
+      "粟田口久国",
+      "藤次郎久国"
+    ],
+    "school": "粟田口派",
+    "province": "山城国",
+    "era": "鎌倉時代",
+    "description": "粟田口派を代表する刀工。後鳥羽院番鍛冶の一人とも伝えられる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/149881",
+        "title": "文化遺産オンライン「太刀〈銘久国〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘久国／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-norikuni",
+    "name": "則国",
+    "reading": "のりくに",
+    "aliases": [
+      "粟田口則国"
+    ],
+    "school": "粟田口派",
+    "province": "山城国",
+    "era": "鎌倉時代",
+    "description": "粟田口派の刀工。有銘の確かな作は少ない。国は、粟田口派を山城国とする久国のページの記載による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/178072",
+        "title": "文化遺産オンライン「太刀〈銘則国〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘則国／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/574106",
+        "title": "文化遺産オンライン「太刀 銘則国」",
+        "retrieved_at": "2026-12-20",
+        "quote": "鎌倉時代・13世紀 刃長74.7cm:反り2.1cm 1口 銘文：佩表「則国」二字銘 国宝 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲204?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/149881",
+        "title": "文化遺産オンライン「太刀〈銘久国〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘久国／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-tomonari",
+    "name": "友成",
+    "reading": "ともなり",
+    "aliases": [
+      "古備前友成",
+      "備前国友成"
+    ],
+    "school": "古備前派",
+    "province": "備前国",
+    "era": "平安時代",
+    "description": "古備前派を代表する刀工。同名の刀工が数名いたといわれる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148418",
+        "title": "文化遺産オンライン「太刀〈銘備前国友成造〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘備前国友成造／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/468166",
+        "title": "文化遺産オンライン「太刀」",
+        "retrieved_at": "2026-12-20",
+        "quote": "平安時代・11～12世紀 刃長79.0 反り2.4 1口 銘文：銘 備前国友成造 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20188?locale=ja"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-sanetsune",
+    "name": "真恒",
+    "reading": "さねつね",
+    "aliases": [
+      "古備前真恒"
+    ],
+    "school": "古備前派",
+    "province": "備前国",
+    "era": "平安時代",
+    "description": "古備前派と伝えられる刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/159235",
+        "title": "文化遺産オンライン「太刀〈銘真恒〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘真恒／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kagemasa",
+    "name": "景政",
+    "reading": "かげまさ",
+    "aliases": [
+      "進士三郎景政"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "景光との合作の太刀がある刀工。出典では、長船景光の一門と「思われる」としている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154821",
+        "title": "文化遺産オンライン「太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-tomomitsu",
+    "name": "倫光",
+    "reading": "ともみつ",
+    "aliases": [
+      "長船倫光",
+      "備州長船倫光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代",
+    "description": "備前長船の刀工。長船兼光の門人と伝える。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125574",
+        "title": "文化遺産オンライン「大太刀〈銘備州長船倫光／貞治五年二月日〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "大太刀〈銘備州長船倫光／貞治五年二月日〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "norifusa",
+    "name": "則房",
+    "reading": "のりふさ",
+    "aliases": [
+      "片山一文字則房"
+    ],
+    "school": "一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "一文字派の刀工。出典によって「片山一文字」とするものと、福岡を拠点にした一文字派とするものがある。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148468",
+        "title": "文化遺産オンライン「太刀〈銘則房〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘則房／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/582833",
+        "title": "文化遺産オンライン「刀 無銘則房」",
+        "retrieved_at": "2026-12-20",
+        "quote": "鎌倉時代 13世紀 鎬造 庵棟 中鋒 全長87.3 刃長69.5 茎長17.9 鋒長3.3 刀身反2.7 1口 国宝 所蔵館のウェブサイト: 九州国立博物館 https://colbase.nich.go.jp/collection_items/kyuhaku/F57?locale=ja"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-yoshifusa",
+    "name": "吉房",
+    "reading": "よしふさ",
+    "aliases": [
+      "福岡一文字吉房"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "福岡一文字派の刀工。華やかな丁子刃で知られる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/539055",
+        "title": "文化遺産オンライン「太刀 銘 吉房」",
+        "retrieved_at": "2026-12-20",
+        "quote": "鎌倉時代・13世紀 1口 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-144?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/587810",
+        "title": "文化遺産オンライン「太刀」",
+        "retrieved_at": "2026-12-20",
+        "quote": "鎌倉時代・13世紀 1口 銘文：銘 吉房 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-144-1?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197500",
+        "title": "文化遺産オンライン「太刀〈銘吉房〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘吉房／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-kunimune",
+    "name": "国宗",
+    "reading": "くにむね",
+    "aliases": [
+      "備前三郎国宗",
+      "備前国宗"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代中期〜末期",
+    "description": "備前三郎と呼ばれる刀工。のちに鎌倉へ移ったと伝えられる。同名が二代または三代あるとされる。",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%9b%bd%e5%ae%97/",
+        "title": "徳川美術館 作品検索「太刀 銘 国宗」",
+        "retrieved_at": "2026-12-20",
+        "quote": "作品名 太刀 銘 国宗"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/52445",
+        "title": "文化遺産オンライン「太刀 銘 国宗」",
+        "retrieved_at": "2026-12-20",
+        "quote": "鎌倉／13世紀 身長80.0 中心長18.8 一口 国宝"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/178062",
+        "title": "文化遺産オンライン「太刀〈銘国宗〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘国宗／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125524",
+        "title": "文化遺産オンライン「太刀〈銘国宗〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘国宗／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "taima-kuniyuki",
+    "name": "国行",
+    "reading": "くにゆき",
+    "aliases": [
+      "当麻国行"
+    ],
+    "school": "当麻派",
+    "era": "鎌倉時代",
+    "description": "当麻派の祖とされる刀工。来派の国行とは別人。国は出典のページに記載がないため入れていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125837",
+        "title": "文化遺産オンライン「太刀〈銘国行〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘国行／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kuniyuki",
+    "name": "国行",
+    "reading": "くにゆき",
+    "aliases": [
+      "来国行"
+    ],
+    "school": "来派",
+    "era": "鎌倉時代",
+    "description": "来派の刀工。当麻派の国行とは別人。国は出典のページに記載がないため入れていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192613",
+        "title": "文化遺産オンライン「太刀〈銘国行〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘国行／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tegai-kanenaga",
+    "name": "包永",
+    "reading": "かねなが",
+    "aliases": [
+      "手掻包永"
+    ],
+    "school": "手掻派",
+    "province": "大和国",
+    "era": "鎌倉時代",
+    "description": "大和の手掻派の祖とされる刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/159285",
+        "title": "文化遺産オンライン「太刀〈銘包永〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘包永／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "senjuin-nobuyoshi",
+    "name": "延吉",
+    "reading": "のぶよし",
+    "aliases": [
+      "千手院延吉"
+    ],
+    "school": "千手院派",
+    "province": "大和国",
+    "era": "鎌倉時代",
+    "description": "大和国吉野の龍門に住んだ、千手院派の刀工と伝えられる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/159305",
+        "title": "文化遺産オンライン「太刀〈銘延吉〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘延吉／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hoki-yasuie",
+    "name": "安家",
+    "reading": "やすいえ",
+    "aliases": [
+      "伯耆安家"
+    ],
+    "province": "伯耆国",
+    "era": "平安時代後期",
+    "description": "伯耆国の刀工。安綱の一類とされる。在銘の確かな作は極めて少ない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/509677",
+        "title": "文化遺産オンライン「太刀 銘安家」",
+        "retrieved_at": "2026-12-20",
+        "quote": "平安時代 後期 ・12世紀 刃長77.3cm:反り3.2cm 1口 国宝 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲208?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/150011",
+        "title": "文化遺産オンライン「太刀〈銘安家〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘安家／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ayanokoji-sadatoshi",
+    "name": "定利",
+    "reading": "さだとし",
+    "aliases": [
+      "綾小路定利"
+    ],
+    "province": "山城国",
+    "era": "鎌倉時代・13世紀",
+    "description": "京都の綾小路に住んだとされる刀工。国は「京都」の記載による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/464725",
+        "title": "文化遺産オンライン「太刀 銘 定利」",
+        "retrieved_at": "2026-12-20",
+        "quote": "鎌倉時代・13世紀 1口 銘文：銘 定利 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-9?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125484",
+        "title": "文化遺産オンライン「太刀〈銘定利〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘定利／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-aoe-masatsune",
+    "name": "正恒",
+    "reading": "まさつね",
+    "aliases": [
+      "古青江正恒"
+    ],
+    "school": "古青江派",
+    "era": "鎌倉時代",
+    "description": "妹尾鍛冶といわれる刀工。古備前派の正恒とは別人。国は出典のページに記載がないため入れていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197380",
+        "title": "文化遺産オンライン「太刀〈銘正恒〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘正恒／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-aoe-tametsugu",
+    "name": "為次",
+    "reading": "ためつぐ",
+    "aliases": [
+      "古青江為次"
+    ],
+    "school": "古青江派",
+    "era": "鎌倉時代",
+    "description": "古青江派の刀工。国は出典のページに記載がないため入れていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/177952",
+        "title": "文化遺産オンライン「太刀〈銘為次（狐ヶ崎）〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘為次（狐ヶ崎）〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shintogo-kunimitsu",
+    "name": "国光",
+    "reading": "くにみつ",
+    "aliases": [
+      "新藤五国光"
+    ],
+    "era": "鎌倉時代",
+    "description": "直刃を得意とした刀工。相州行光の師とされる。登録済みの「相州国光」と同じ刀工かどうかは、出典で確認できていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148378",
+        "title": "文化遺産オンライン「短刀〈銘国光（名物会津新藤五）〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "短刀〈銘国光（名物会津新藤五）／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125847",
+        "title": "文化遺産オンライン「短刀〈銘行光〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "短刀〈銘行光／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "samonji",
+    "name": "左文字",
+    "reading": "さもんじ",
+    "aliases": [
+      "左"
+    ],
+    "school": "左文字派",
+    "province": "筑前国",
+    "era": "南北朝時代",
+    "description": "銘を「左」と切ることから左文字と呼ばれる。筑前の実阿の子で、正宗に学んだと伝えられる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/149891",
+        "title": "文化遺産オンライン「太刀〈銘筑州住左（江雪左文字）〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "太刀〈銘筑州住左（江雪左文字）／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203679",
+        "title": "文化遺産オンライン「短刀〈銘左／筑州住〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "短刀〈銘左／筑州住〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikuzen-yukihiro",
+    "name": "行弘",
+    "reading": "ゆきひろ",
+    "aliases": [
+      "筑州行弘"
+    ],
+    "school": "左文字派",
+    "province": "筑前国",
+    "era": "南北朝時代",
+    "description": "筑前国の左文字派の刀工。有銘の作は極めて少ない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148588",
+        "title": "文化遺産オンライン「短刀〈銘筑州住行弘／観応元年八月日〉」",
+        "retrieved_at": "2026-12-20",
+        "quote": "短刀〈銘筑州住行弘／観応元年八月日〉"
       }
     ],
     "confidence": "confirmed"
