@@ -11,6 +11,9 @@ const root = resolve(import.meta.dirname, "..", "..");
 const dataDir = process.argv[2] ? resolve(process.argv[2]) : resolve(root, "data");
 const snapshotDir = process.argv[3] ? resolve(process.argv[3]) : resolve(root, "crawl", "snapshots");
 
+// 作品ごとの公的なページの、事実の行（D-026）。ファイルの場所は crawl/references/
+const referenceDir = resolve(root, "crawl", "references");
+
 const files = ["exhibitions.json", "venues.json", "smiths.json", "swords.json"].map((file) => ({
   file,
   records: JSON.parse(readFileSync(resolve(dataDir, file), "utf-8")) as unknown,
@@ -19,10 +22,10 @@ const files = ["exhibitions.json", "venues.json", "smiths.json", "swords.json"].
 const config = loadCrawlConfig(resolve(root, "crawl", "targets.json"));
 const result = verifyQuotes(
   files,
-  readManifest(snapshotDir),
+  { entries: [...readManifest(snapshotDir).entries, ...readManifest(referenceDir).entries] },
   (file) => {
-    const path = resolve(snapshotDir, file);
-    return existsSync(path) ? readFileSync(path, "utf-8") : undefined;
+    const path = [resolve(snapshotDir, file), resolve(referenceDir, file)].find((p) => existsSync(p));
+    return path ? readFileSync(path, "utf-8") : undefined;
   },
   { crawledVenueIds: [...new Set(config.targets.map((t) => t.venue_id))] },
 );

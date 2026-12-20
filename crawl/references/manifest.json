@@ -1,0 +1,373 @@
+{
+  "entries": [
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/125504",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_125504-17035bb4.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "8c24259f873f20bfe42fa8a58884b4c44c4edc9825745459e9a43c9863eb592d"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/132007",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_132007-7b6d5c67.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "3d3f7e352e6ec1f5e3daa312f5b76f918b1e7a56c9d192e16df485cab0725784"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/156241",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_156241-75d71b12.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "db1a401ba00246dbdc9e2f35ec843af24b85d4bad168c5563d68074a19802609"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/156251",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_156251-c400d5b7.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "2119d009563b6886b93e0720f92e1065028c313d7e86c9af19e4e646302d7310"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/165425",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_165425-b65c5097.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "1219e2a08fe6014a0624d57d26ed0b008bf7ba574be76d62ae066312c43f8db8"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/178082",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_178082-b91835dc.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "36f0862ccb01365a5b97060dd095dc8383a5d21fd1a75938c6944c16cb7d6d6d"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/192583",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_192583-4b2fa6d2.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "7f0d56fd88c28849917d7480d01f08ffbce17e688e379818eb2fb87bbe9a2fc0"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/195096",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_195096-20e3bd03.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "c7e18eef6a0fb910dcdd977e9307afefc21a46351e9025db172ce4e341c6f9cf"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/203100",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_203100-11a80ef4.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "918ae3e5ebd435f3407aa376c6d3838cca6eb364f9fad4c97c6bd5d169cb2bec"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/203609",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_203609-486826b2.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "8497b5adb60256af1c1a71cf5d6b4381f98c6bdc29d6c66f75e866ec60ca8a95"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/203669",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_203669-172afe55.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "1075f86bcee6f8c5e44333125d3a8ca40a671e4a4b5c9aaf84e89cfe186183f7"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/209789",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_209789-8caae55e.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "0093685ead9f7ae831227de7b06f953856c4488b18b5f4597ad82401aa670913"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/422445",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_422445-e7e5d6d9.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "653e629dc62208d7f080985f6c6c69e57ecaaa0708a46dc13d825d51da552247"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/429681",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_429681-005b9bb9.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "3c5152555acc2ba1608865d5678501b7df6821c323c403a2903eb0e5f683deb5"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/481061",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_481061-a7063848.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "67604cc27a04017c4b6a4ad69376016a8b246e20ef00cc8ddde79a6f58de384f"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/483462",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_483462-254b80d9.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "5526dfe3fe45494b6b6ee5879b541f27118892e70226ca927731d9278f0aeafc"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/490767",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_490767-38ec2ea8.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "be8e0cb00947b0d569291481660dcccf9593bdcfd9edfecac6b4d819ce7ea1d3"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/502776",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_502776-cdc57d4a.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "12e4429d3ca0404a205db7fe3e96b82ab466ca1724bc78e9281fb5a4ae0276fa"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/505304",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_505304-6097ff15.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "ba39c6e17b09226c5ada989bf67ee84621079154a63105af4fbf6b9911d4bd80"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/505517",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_505517-2f077dba.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "417ab808a256c2bade948ca4dcc8a03e99e05adf4f925596bd50553664fd5c3d"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/507507",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_507507-9953e462.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "debfe2aede991d2acf9e4eafaf8cef0e1f655d88e6e64070e958f150e943d348"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/508559",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_508559-c4d95e20.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "5071f10b37ccd1e022a1354c13b454936241ac92a8e9c022436388d40f44d96d"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/545506",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_545506-001bef4a.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "2456987b11e9d946d51bd9e80982e9e3ce006662629cefa33de70b216e1aa14b"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/560192",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_560192-8dbe35ad.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "dbcaa1cd62a640f559091b4611da36d9bd4289f86f130c07a7860c28949c7172"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/570506",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_570506-e437a565.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "59fde0544beabbe558bd74fc2d0984349f35d38df96c810d5c4ecef791ea8806"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/577170",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_577170-7da31d6f.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "d260db086898445beb179a08ee86564265cd34faaa22c3109098510b38dce54e"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/607900",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_607900-d059743f.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "d8eb864521a529f80170b1a9246673aa7bae7539da25b9e0b0733dc5697212ec"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e4%b8%80%e6%96%87%e5%ad%97%e3%80%80%e5%90%8d%e7%89%a9-%e5%8d%97%e6%b3%89%e4%b8%80%e6%96%87%e5%ad%97/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e5_88_80_e3_80_80_e7_84_a1_e9_8a_98_e4_b8-1eaf791d.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "a9988d0fc67fe5b126c0aab12955c1def34a5ff7668dd26c37d81a22a69aa1b2"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e9%83%b7%e7%be%a9%e5%bc%98%e3%80%80%e5%90%8d%e7%89%a9-%e4%ba%94%e6%9c%88%e9%9b%a8%e9%83%b7/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e5_88_80_e3_80_80_e7_84_a1_e9_8a_98_e9_83-537259d4.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "c92d8501d0a7b790f7f8e19cb0bf92f3a86f91b1402cfc09c32097f24028812c"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e9%8a%98-%e6%9c%ac%e4%bd%9c%e9%95%b7%e7%be%a9%e5%a4%a9%e6%ad%a3%e5%8d%81%e5%85%ab%e5%b9%b4%e5%ba%9a%e5%88%81%e4%ba%94%e6%9c%88%e4%b8%89%e6%97%a5%e3%83%8b%e4%b9%9d%e5%b7%9e%e6%97%a5/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e5_88_80_e3_80_80_e9_8a_98_e6_9c_ac_e4_bd-7de75795.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "3cc825b3adbdd9d8a230bf811dbc414ed37c0c81be1024aabfdce2cd19950497"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%85%89%e5%bf%a0-2/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e5_a4_aa_e5_88_80_e3_80_80_e9_8a_98_e5_85-4a82bb36.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "edbb044364d966c655d16670cdd81eabbbf0f1428cabc120ba9a2098a8efb3d7"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%9b%bd%e7%b6%b1/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e5_a4_aa_e5_88_80_e3_80_80_e9_8a_98_e5_9b-69c2184c.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "ec1b0e859e2a10bcb5e31e46ec72fed449ee77a6d999e0497ac4324681532834"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e4%bf%8a-%e6%ad%a3%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%9b%9b%e5%b9%b4%e5%8d%81%e6%9c%88%e5%bb%bf%e4%b8%89%e6%97%a5%e2%96%a1%e2%96%a1-%e6%ad%b3/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e5_a4_aa_e5_88_80_e3_80_80_e9_8a_98_e6_9d-8c8e41c2.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "9cf31ad49f5964232ef3771e49cd04ab6321ca7f92b0b4ee171c20cab63a397b"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e5%85%89/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e5_a4_aa_e5_88_80_e3_80_80_e9_8a_98_e6_9d-b639535c.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "10ff6593b98b29f09d6b4f71d75ff178a73cc8a9629f93bd6ccb337cc4b8473a"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e8%8f%8a%e7%b4%8b%e3%80%80%ef%bc%88%e8%8f%8a%e4%b8%80%e6%96%87%e5%ad%97%ef%bc%89/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e5_a4_aa_e5_88_80_e3_80_80_e9_8a_98_e8_8f-debc88e2.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "a9a44e3c574c83c7fd93d799b3826a21f11ed152b14fcf63ebc6a6bd1ba26649"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e5%ba%96%e4%b8%81%e6%ad%a3%e5%ae%97/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e7_9f_ad_e5_88_80_e3_80_80_e7_84_a1_e9_8a-1271824d.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "0994983a7239599efd71dd315a2d1b1d512373692b3a6813761330b6917491c4"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e5%90%89%e5%85%89%e3%80%80%e5%90%8d%e7%89%a9-%e5%ba%96%e4%b8%81%e8%97%a4%e5%9b%9b%e9%83%8e/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e7_9f_ad_e5_88_80_e3_80_80_e9_8a_98_e5_90-a5d87ac0.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "23810129e74b0cf2528b874f637289030ac11d26c0e2f8772e7e00ecdaa78988"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e5%90%89%e5%85%89%e3%80%80%e5%90%8d%e7%89%a9-%e5%be%8c%e8%97%a4%e8%97%a4%e5%9b%9b%e9%83%8e/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e7_9f_ad_e5_88_80_e3_80_80_e9_8a_98_e5_90-5a8d0ce1.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "5455787e9be1dfd7eafdc1d976dd079258c49d5c937810b2669239277600e53b"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%8d%e5%8b%95%e6%ad%a3%e5%ae%97/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e7_9f_ad_e5_88_80_e3_80_80_e9_8a_98_e6_ad-296ef4fe.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "1b63055fc48125d6a127c2986ba7b22b6295b694a3f5ee99539e27f681750a1c"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/%e8%84%87%e6%8c%87%e3%80%80%e7%84%a1%e9%8a%98-%e8%b2%9e%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e7%89%a9%e5%90%89%e8%b2%9e%e5%ae%97/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_e8_84_87_e6_8c_87_e3_80_80_e7_84_a1_e9_8a-b1ee6745.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "4fa2fc216cff4f94e749d9a0f7316472d806fdd52b3dbf0353d346e2b5050085"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://www.tokugawa-art-museum.jp/collections/tsuda/",
+      "type": "html",
+      "file": "www.tokugawa_art_museum.jp_collections_tsuda-f920f17b.txt",
+      "changed_at": "2026-12-20",
+      "fetched_at": "2026-12-20",
+      "sha256": "147f88d0e8d2ec6e652b8a3d117f54d732dd15e84431fd2cbec8cdb51d825114"
+    }
+  ]
+}
