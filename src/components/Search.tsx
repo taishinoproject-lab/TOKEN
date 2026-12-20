@@ -35,6 +35,10 @@ function SwordAttributions({ hit }: { hit: SwordHit }) {
   );
 }
 
+function SwordHolder({ hit }: { hit: SwordHit }) {
+  return hit.sword.holder ? <span className="search-meta">所蔵：{hit.sword.holder}</span> : null;
+}
+
 export function SwordItem({ hit, featured = false }: { hit: SwordHit; featured?: boolean }) {
   if (featured) {
     return (
@@ -45,6 +49,7 @@ export function SwordItem({ hit, featured = false }: { hit: SwordHit; featured?:
         </a>
         {hit.sword.subtitle && <span className="search-sub">{hit.sword.subtitle}</span>}
         <SwordAttributions hit={hit} />
+        <SwordHolder hit={hit} />
       </li>
     );
   }
@@ -55,6 +60,7 @@ export function SwordItem({ hit, featured = false }: { hit: SwordHit; featured?:
       </a>
       {hit.sword.subtitle && <span className="search-sub">{hit.sword.subtitle}</span>}
       <SwordAttributions hit={hit} />
+      <SwordHolder hit={hit} />
     </li>
   );
 }

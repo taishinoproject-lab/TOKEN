@@ -9,6 +9,7 @@ import Saya from "../../components/ui/Saya.tsx";
 import SwordSpec from "../../components/SwordSpec.tsx";
 import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
+import { holderLine } from "../../lib/og/card";
 import { bladeAndMei, smithNames, swordDisplayName } from "../../lib/display-name";
 import { todayJst } from "../../lib/date";
 import { hasDesignationMark, latestRetrievedAt } from "../../lib/ui-format";
@@ -50,6 +51,8 @@ const exhibitionViews: SwordExhibitionView[] = exhibitions.map((ex) => {
 const name = swordDisplayName(sword, smiths);
 const go = sword.go?.trim() || null;
 const holderVenue = venues.find((v) => v.id === sword.holder_venue_id);
+// 「個人蔵 蔵」「不明 蔵」のようにならないように、シェア用画像と同じ組み立て方を使う
+const holderTag = holderLine(sword.holder_text);
 const holder = { text: sword.holder_text, href: holderVenue ? `/venues/${holderVenue.id}` : undefined };
 const firstSmith = sword.attributions.map((a) => smiths.find((s) => s.id === a.smith_id)).find((s) => s !== undefined);
 
@@ -57,7 +60,7 @@ const tags = [
   hasDesignationMark(sword.designation) ? { text: sword.designation, kind: sword.designation } : null,
   sword.nbthk_rank ? { text: sword.nbthk_rank, kind: "sub", title: "日本美術刀剣保存協会の認定" } : null,
   sword.era ? { text: sword.era, kind: "sub" } : null,
-  { text: `${sword.holder_text} 蔵`, kind: "sub" },
+  holderTag ? { text: holderTag, kind: "sub" } : null,
 ].filter((t) => t !== null);
 
 let officialImageHost: string | null = null;
@@ -74,7 +77,7 @@ const lastChecked = latestRetrievedAt(sword.sources);
 <BaseLayout
   title={name.heading}
   width="full"
-  description={`${name.heading}${name.subtitle ? `（${name.subtitle}）` : ""}の展示情報。いま・どこで・いつまで見られるか。`}
+  description={`${name.heading}（${[name.subtitle, holderTag].filter(Boolean).join("・")}）の展示情報。いま・どこで・いつまで見られるか。`}
 >
   <div class="wrap">
     <nav class="gothic pt-4 text-xs text-usuzumi" aria-label="現在の位置">

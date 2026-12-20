@@ -5,7 +5,7 @@ import { MEI_UNKNOWN, bladeAndMei, smithDisplayName, swordDisplayName } from "./
 import { normalizeForSearch } from "./normalize";
 import type { AttributionBasis, Smith, Sword } from "./schema";
 
-export const SEARCH_INDEX_VERSION = 2;
+export const SEARCH_INDEX_VERSION = 3;
 
 export interface SmithIndexEntry {
   id: string;
@@ -23,6 +23,8 @@ export interface SwordIndexEntry {
   id: string;
   heading: string;
   subtitle: string;
+  /** 所蔵先。号が同じ別の刀（例：2口ある庖丁正宗）を見分けるために表示する。不明なら省略 */
+  holder?: string;
   /** smith_name は表示用の名前（流派なら「（流派）」付き） */
   attributions: { smith_id: string; smith_name: string | null; basis: AttributionBasis }[];
   /** 号・別名の照合用（go、go_reading、aliases を正規化したもの）。強調表示する完全一致の判定に使う（D-013） */
@@ -38,6 +40,9 @@ export interface SearchIndex {
   smiths: SmithIndexEntry[];
   swords: SwordIndexEntry[];
 }
+
+/** 所蔵先が分からないことを表すデータ上の値。画面には出さない。 */
+const HOLDER_UNKNOWN = "不明";
 
 /** 一致の度合い。小さいほど上位。 */
 export const MatchLevel = {
@@ -75,7 +80,7 @@ const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[
 ];
 
 type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
-type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions">;
+type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text">;
 
 export function buildSearchIndex(swords: readonly SwordForIndex[], smiths: readonly SmithForIndex[]): SearchIndex {
   const smithNameById = new Map(smiths.map((s) => [s.id, smithDisplayName(s)]));
@@ -92,10 +97,12 @@ export function buildSearchIndex(swords: readonly SwordForIndex[], smiths: reado
     })),
     swords: swords.map((sw) => {
       const name = swordDisplayName(sw, smiths);
+      const holder = sw.holder_text.trim();
       return {
         id: sw.id,
         heading: name.heading,
         subtitle: name.subtitle,
+        ...(holder && holder !== HOLDER_UNKNOWN ? { holder } : {}),
         attributions: sw.attributions.map((a) => ({
           smith_id: a.smith_id,
           smith_name: smithNameById.get(a.smith_id) ?? null,

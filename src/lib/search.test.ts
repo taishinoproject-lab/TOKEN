@@ -7,7 +7,7 @@ import { MatchLevel, attributionLabels, buildSearchIndex, searchIndex } from "./
 type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
 type SwordFixture = Pick<
   Sword,
-  "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions"
+  "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text"
 >;
 
 const smith = (id: string, name: string, reading: string, extra: Partial<SmithFixture> = {}): SmithFixture => ({
@@ -27,6 +27,7 @@ const sword = (id: string, fields: Partial<SwordFixture>): SwordFixture => ({
   mei: "無銘",
   mei_kind: "銘",
   attributions: [],
+  holder_text: "不明",
   ...fields,
 });
 
@@ -226,5 +227,17 @@ describe("流派単位の刀匠（D-012）", () => {
     const result = searchIndex(schoolIndex, "架空一文字");
     expect(result.smiths.map((h) => h.smith.id)).toEqual(["fx-ichimonji"]);
     expect(result.swords.map((h) => attributionLabels(h.sword))).toEqual([["架空一文字派（流派）（在銘）"]]);
+  });
+
+  it("号が同じ別の刀は、所蔵先で見分けられる。所蔵先が不明なら出さない", () => {
+    const go = { go: "庖丁正宗", go_reading: "ほうちょうまさむね" };
+    const twins = buildSearchIndex(
+      [sword("twin-a", { ...go, holder_text: "架空美術館" }), sword("twin-b", { ...go, holder_text: "架空文庫" }), sword("unknown", {})],
+      [],
+    );
+    const r = searchIndex(twins, "庖丁正宗");
+    expect(r.featured).toBeNull();
+    expect(r.swords.map((h) => h.sword.holder).sort()).toEqual(["架空文庫", "架空美術館"]);
+    expect(twins.swords.find((x) => x.id === "unknown")).not.toHaveProperty("holder");
   });
 });
