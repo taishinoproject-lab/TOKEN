@@ -1,6 +1,7 @@
 // GitHub Actions の週1回の巡回（T-304）で使う、ネットワークに依存しない部分。
 // 変化の有無の判定、ブランチ名、PR の題名・本文、実行ログの一覧を組み立てる。
 import type { ChangesReport, PageResult } from "./crawl.ts";
+import { buildExtractSection, type ExtractOutcome } from "./extract-report.ts";
 
 /** 館ID → 館名。見つからない館は ID をそのまま表示する */
 export type VenueNames = Record<string, string>;
@@ -11,6 +12,8 @@ export interface PrBodyOptions {
   /** GitHub Actions の実行ログの URL */
   runUrl?: string;
   venueNames?: VenueNames;
+  /** 自動抽出（D-027）の結果。省略時は、スナップショットだけの PR の本文にする */
+  extract?: ExtractOutcome;
   /** 1ページあたりに載せる、増えた行・消えた行の上限 */
   maxDiffLines?: number;
 }
@@ -22,6 +25,11 @@ const MAX_LINE_LENGTH = 200;
 /** 本文が新規・変化したページが1つでもあれば true。取得日だけの更新（すべて unchanged）は変化に含めない */
 export function hasChanges(report: ChangesReport): boolean {
   return report.summary.new + report.summary.changed > 0;
+}
+
+/** PR に実際に入っている追加。検証に失敗して取り消したときは空 */
+export function addedItems(extract: ExtractOutcome | undefined) {
+  return extract?.result && !extract.discarded ? extract.result.added : [];
 }
 
 export function changedPages(report: ChangesReport): PageResult[] {
@@ -55,8 +63,9 @@ export function buildPrTitle(report: ChangesReport, names?: VenueNames): string 
   return `巡回 ${report.date}：公式ページの変化（${changedVenueNames(report, names).join("・")}）`;
 }
 
-export function buildCommitMessage(report: ChangesReport, names?: VenueNames): string {
-  return `data: 巡回 ${report.date} のスナップショット（${changedVenueNames(report, names).join("・")}）`;
+export function buildCommitMessage(report: ChangesReport, names?: VenueNames, addedCount = 0): string {
+  const added = addedCount > 0 ? `と、展覧会${addedCount}件の追加案` : "";
+  return `data: 巡回 ${report.date} のスナップショット${added}（${changedVenueNames(report, names).join("・")}）`;
 }
 
 const STATUS_LABEL: Record<PageResult["status"], string> = {
@@ -112,19 +121,25 @@ export function buildProblemList(pages: PageResult[], names?: VenueNames): strin
 
 export function buildPrBody(report: ChangesReport, options: PrBodyOptions): string {
   const body = renderPrBody(report, options, options.maxDiffLines ?? 20);
-  return body.length > MAX_BODY_LENGTH ? renderPrBody(report, options, 0) : body;
+  if (body.length <= MAX_BODY_LENGTH) return body;
+  const short = renderPrBody(report, options, 0);
+  return short.length <= MAX_BODY_LENGTH ? short : `${short.slice(0, MAX_BODY_LENGTH)}\n\n（長すぎるため、ここで省略しました。続きは \`crawl/changes.json\` と実行ログにあります）\n`;
 }
 
 function renderPrBody(report: ChangesReport, options: PrBodyOptions, maxDiffLines: number): string {
   const names = options.venueNames;
   const s = report.summary;
+  const added = addedItems(options.extract).length;
   const lines: string[] = [
     `## 週1回の巡回（${report.date}）`,
     "",
-    "GitHub Actions が公式ページを巡回し、本文の変化を検出しました。**このPRには、スナップショット（`crawl/snapshots/`）と `crawl/changes.json` だけが入っています。展覧会データ（`data/`）はまだ更新されていません。**",
+    added > 0
+      ? `GitHub Actions が公式ページを巡回し、本文の変化を検出しました。**このPRには、スナップショットに加えて、AI が見つけて機械の照合に通った新しい展覧会 ${added}件（\`data/exhibitions.json\`）が入っています。マージすると「要確認」の表示付きで公開されます。**`
+      : "GitHub Actions が公式ページを巡回し、本文の変化を検出しました。**このPRには、スナップショット（`crawl/snapshots/`）と `crawl/changes.json` だけが入っています。展覧会データ（`data/`）はまだ更新されていません。**",
     "",
     `新規 ${s.new} / 変化あり ${s.changed} / 変化なし ${s.unchanged} / 失敗 ${s.error} / 見送り ${s.skipped}`,
     "",
+    ...(options.extract ? buildExtractSection(options.extract, names) : []),
     "### 変化のあった館とページ",
     "",
   ];
@@ -148,6 +163,14 @@ function renderPrBody(report: ChangesReport, options: PrBodyOptions, maxDiffLine
   lines.push(
     "### 次の作業",
     "",
+    "**AI を使わずに確認する場合**（手順は docs/crawler-runbook.md の「11.3」）",
+    "",
+    ...(added > 0 ? ["- [ ] 「自動で追加した展覧会」の題名と会期を、公式ページを開いて見比べる。"] : []),
+    "- [ ] 「会期の変更の候補」と「照合で落ちたもの」があれば、公式ページを見て、必要なものだけをデータに反映する。",
+    "- [ ] 問題がなければマージする。",
+    "",
+    "**AI のセッションに渡す場合**",
+    "",
     `- [ ] 次の作業：docs/crawler-runbook.md に従って抽出し、このブランチ（\`${options.branch}\`）に push する（手順は「8. GitHub Actions が作った PR を起点にする」）。`,
     "- [ ] `crawl/report.md` の内容で、このPRの本文を書き換える（または追記する）。",
     "- [ ] オーナーが内容を確認して、マージする。",
@@ -159,7 +182,7 @@ function renderPrBody(report: ChangesReport, options: PrBodyOptions, maxDiffLine
 }
 
 /** 変化がなかったときの、実行ログ（ジョブの概要）用の文章 */
-export function buildNoChangeSummary(report: ChangesReport, names?: VenueNames): string {
+export function buildNoChangeSummary(report: ChangesReport, names?: VenueNames, extract?: ExtractOutcome): string {
   const s = report.summary;
   const lines = [
     `## 週1回の巡回（${report.date}）：変化なし`,
@@ -168,6 +191,7 @@ export function buildNoChangeSummary(report: ChangesReport, names?: VenueNames):
     "",
     "本文の変化がなかったため、ブランチと PR は作成していません。",
   ];
+  if (extract) lines.push("", ...buildExtractSection(extract, names));
   const failed = failedPages(report);
   if (failed.length > 0) lines.push("", "### 取得に失敗したページ", "", ...buildProblemList(failed, names));
   const skipped = skippedPages(report);
