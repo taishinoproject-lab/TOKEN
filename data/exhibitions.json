@@ -249,38 +249,42 @@
   },
   {
     "id": "2026-uesugi-keishoden-aki-no-yuhin",
-    "title": "秋の優品展 甲冑兜修理記念 －上杉景勝公／直江兼続主従－",
+    "title": "夏～秋の優品展 甲冑・兜修理記念 －上杉景勝公／直江兼続主従－",
     "venue_id": "uesugi-keishoden",
     "start_date": "2026-07-11",
     "end_date": "2026-11-25",
-    "official_url": "https://uesugi-keishoden.jp/exhibition/",
+    "official_url": "https://uesugi-keishoden.jp/2026/07/11/%e7%a8%bd%e7%85%a7%e6%ae%bf-%e5%a4%8f%ef%bd%9e%e7%a7%8b%e3%81%ae%e5%84%aa%e5%93%81%e5%b1%95-%e4%b8%8a%e6%9d%89%e6%99%af%e5%8b%9d%e5%85%ac%e7%9b%b4%e6%b1%9f%e5%85%bc%e7%b6%9a%e4%b8%bb%e5%be%93/",
     "admission": "一般 700円",
-    "periods": [],
+    "periods": [
+      {
+        "id": "第1期",
+        "start_date": "2026-07-11",
+        "end_date": "2026-09-08"
+      }
+    ],
     "exhibits": [
       {
-        "label": "刀剣 有楽来国光",
-        "smith_id": "rai-kunimitsu"
-      },
-      {
-        "label": "刀剣 上部当麻"
-      },
-      {
-        "label": "刀剣 大坂長義",
-        "smith_id": "chogi"
-      },
-      {
-        "label": "重要文化財 鑓 銘 城州埋忠作 文禄二年十二月日"
+        "label": "重要文化財 鑓 銘 城州埋忠作 文禄二年十二月日",
+        "period_ids": [
+          "第1期"
+        ],
+        "note": "10本で1件の指定"
       }
     ],
     "sources": [
       {
-        "url": "https://uesugi-keishoden.jp/exhibition/",
-        "title": "旧データ（src/data）に記載のURL。内容は今回未確認",
-        "retrieved_at": "2026-10-07"
+        "url": "https://uesugi-keishoden.jp/2026/07/11/%e7%a8%bd%e7%85%a7%e6%ae%bf-%e5%a4%8f%ef%bd%9e%e7%a7%8b%e3%81%ae%e5%84%aa%e5%93%81%e5%b1%95-%e4%b8%8a%e6%9d%89%e6%99%af%e5%8b%9d%e5%85%ac%e7%9b%b4%e6%b1%9f%e5%85%bc%e7%b6%9a%e4%b8%bb%e5%be%93/",
+        "title": "上杉神社 稽照殿 夏～秋の優品展（「令8年7月11日（土）～11月25日（水）」「【重要文化財】鑓 城州埋忠作／文禄二年十二月日(7月11日(土)から9月8日(火)まで)」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131144",
+        "title": "文化遺産オンライン「鑓〈銘城州埋忠作文禄二年十二月日〉」（10本、上杉神社）",
+        "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-10-07",
-    "confidence": "unverified"
+    "verified_at": "2026-12-20",
+    "confidence": "confirmed"
   },
   {
     "id": "2026-toyota-city-museum-hosokawa",
@@ -326,35 +330,6 @@
     ],
     "verified_at": "2026-11-16",
     "confidence": "confirmed"
-  },
-  {
-    "id": "2026-okuizumo-tatara-token-kan-token-no-hajimari",
-    "title": "日本遺産認定10周年 刀剣のはじまり～日本刀をつなぐ出雲國たたら風土記～",
-    "venue_id": "okuizumo-tatara-token-kan",
-    "start_date": "2026-03-14",
-    "end_date": "2027-05-24",
-    "official_url": "https://www.touken-tatarafudoki.com/",
-    "admission": "一般 530円（奥出雲たたらと刀剣館）",
-    "periods": [],
-    "exhibits": [
-      {
-        "label": "指定なし 太刀 復元 三日月宗近 影",
-        "note": "復元刀（影打）。東京国立博物館蔵の三日月宗近（実物）とは別の刀"
-      },
-      {
-        "label": "指定なし 刀 銘 金沢住藤原清光 作",
-        "smith_id": "kashu-kiyomitsu"
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://www.touken-tatarafudoki.com/",
-        "title": "旧データ（src/data）に記載のURL。内容は今回未確認",
-        "retrieved_at": "2026-10-07"
-      }
-    ],
-    "verified_at": "2026-10-07",
-    "confidence": "unverified"
   },
   {
     "id": "2026-touken-museum-kotetsu-to-sukehiro",
@@ -2179,12 +2154,12 @@
     "sources": [
       {
         "url": "https://www.tetsu-museum.info/event/",
-        "title": "旧データ（src/data）に記載のURL。内容は今回未確認",
-        "retrieved_at": "2026-10-07"
+        "title": "坂城町 鉄の展示館 年間展示スケジュール（「2026年9月2日(水)～2026年11月15日(日) 源清麿と山浦一門展（仮称）」）",
+        "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-10-07",
-    "confidence": "unverified"
+    "verified_at": "2026-12-20",
+    "confidence": "confirmed"
   },
   {
     "id": "2026-atsuta-jingu-shuki-kikaku",
@@ -2508,17 +2483,26 @@
     "periods": [],
     "exhibits": [
       {
-        "label": "重要文化財 太刀 銘 有成（石切丸）",
+        "label": "重要美術品 太刀 銘 有成（石切丸）",
+        "sword_id": "ishikirimaru",
         "smith_id": "arinari"
       },
       {
-        "label": "刀剣 小狐丸"
+        "label": "太刀 銘 宗近（小狐丸）",
+        "sword_id": "kogitsunemaru-ishikiri",
+        "smith_id": "sanjo-munechika"
       },
       {
-        "label": "刀剣 小烏丸写し"
+        "label": "太刀 小烏丸（写し） 月山貞勝作"
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://www.ishikiri.or.jp/treasure/",
+        "title": "石切劔箭神社 宝物館のページ（石切丸・小狐丸・小烏丸（写し）の名称と作者。会期の記載はない）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
     "verified_at": "2026-10-07",
     "confidence": "unverified"
   },
@@ -2554,34 +2538,28 @@
   },
   {
     "id": "2027-tsuruga-city-museum-tokubetsu",
-    "title": "特別展（名称不明）",
+    "title": "コレクション展「敦博刀剣資料公開展」",
     "venue_id": "tsuruga-city-museum",
     "start_date": "2027-02-03",
     "end_date": "2027-03-14",
-    "official_url": "https://www.museum.or.jp/museum/3443",
+    "official_url": "https://tsuruga-municipal-museum.jp/exhibition/exhb/?y=2026",
     "periods": [],
-    "exhibits": [
+    "exhibits": [],
+    "sources": [
       {
-        "label": "国宝 太刀 銘 備前国長船住景光（名物 小龍景光）",
-        "smith_id": "osafune-kagemitsu"
+        "url": "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2026/03/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E5%B9%B4%E9%96%93%E5%B1%95%E7%A4%BA%E4%BA%88%E5%AE%9A.pdf",
+        "title": "敦賀市立博物館 令和8年度 年間展示予定（「コレクション展 敦博刀剣資料公開展（3階展示室）」「2月3日（水）〜3月14日（日）」）",
+        "retrieved_at": "2026-12-20"
       },
       {
-        "label": "国宝 太刀 銘 長光（名物 大般若長光）",
-        "sword_id": "daihannya-nagamitsu",
-        "smith_id": "osafune-nagamitsu"
-      },
-      {
-        "label": "国宝 刀 無銘 正宗（名物 城和泉正宗）",
-        "smith_id": "masamune"
-      },
-      {
-        "label": "重要文化財 刀 銘 左兵衛尉藤原清光作（名物 鳴狐）",
-        "note": "要確認: 文化遺産オンラインでは鳴狐の銘は「左兵衛尉藤原国吉」（東京国立博物館蔵）。旧データの表記をそのまま残している"
+        "url": "https://tsuruga-municipal-museum.jp/exhibition/exhb/?y=2026",
+        "title": "敦賀市立博物館 展覧会／イベント 2026年度（年間展示予定のPDFへのリンク）",
+        "retrieved_at": "2026-12-20"
       }
     ],
-    "sources": [],
-    "verified_at": "2026-10-07",
-    "confidence": "unverified"
+    "verified_at": "2026-12-20",
+    "confidence": "confirmed",
+    "room": "3階展示室"
   },
   {
     "id": "2027-fukuyama-museum-of-art-kotetsu-to-sukehiro",
@@ -2629,13 +2607,21 @@
     "title": "福山刀剣物語",
     "venue_id": "fukuyama-castle-museum",
     "start_date": "2026-10-03",
-    "end_date": "2027-11-23",
-    "official_url": "https://fukuyamajo.jp/",
+    "end_date": "2026-11-23",
+    "official_url": "https://fukuyamajo.jp/event/4209/",
     "periods": [],
     "exhibits": [],
-    "sources": [],
-    "verified_at": "2026-10-07",
-    "confidence": "unverified"
+    "sources": [
+      {
+        "url": "https://fukuyamajo.jp/event/4209/",
+        "title": "福山城博物館 秋季特別展「福山刀剣物語」（「2026年（令和8年）10月3日（土）～11月23日（月・祝）」「福山城博物館1階・2階企画展示室」「一般700円」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "verified_at": "2026-12-20",
+    "confidence": "confirmed",
+    "room": "1階・2階企画展示室",
+    "admission": "一般 700円"
   },
   {
     "id": "2026-shusui-museum-of-art-ura-mo-omote-mo",
