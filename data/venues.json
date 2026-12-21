@@ -715,5 +715,455 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "nagano-art-museum",
+    "name": "長野県立美術館",
+    "short_name": "長野県美",
+    "prefecture": "長野県",
+    "city": "長野市",
+    "address": "長野県長野市箱清水1-4-4",
+    "lat": 36.661274,
+    "lng": 138.19043,
+    "official_url": "https://nagano.art.museum/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
+        "title": "長野県立美術館 公式ページ（住所、「長野県長野市箱清水1-4-4」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E9%95%B7%E9%87%8E%E5%B8%82%E7%AE%B1%E6%B8%85%E6%B0%B41-4-4",
+        "title": "国土地理院 住所検索（「長野県長野市箱清水一丁目４番４号」の代表点の緯度経度、「138.19043,36.661274」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fujieda-museum",
+    "name": "藤枝市郷土博物館・文学館",
+    "short_name": "藤枝市郷土博物館",
+    "prefecture": "静岡県",
+    "city": "藤枝市",
+    "address": "静岡県藤枝市若王子500",
+    "lat": 34.876205,
+    "lng": 138.256287,
+    "official_url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/index.html",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/1/802/22210.html",
+        "title": "藤枝市郷土博物館・文学館 公式ページ（住所、「静岡県藤枝市若王子500」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%9D%99%E5%B2%A1%E7%9C%8C%E8%97%A4%E6%9E%9D%E5%B8%82%E8%8B%A5%E7%8E%8B%E5%AD%90500",
+        "title": "国土地理院 住所検索（「静岡県藤枝市若王子５００番地」の代表点の緯度経度、「138.256287,34.876205」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shozokan",
+    "name": "皇居三の丸尚蔵館",
+    "short_name": "三の丸尚蔵館",
+    "prefecture": "東京都",
+    "city": "千代田区",
+    "address": "東京都千代田区千代田1-8",
+    "lat": 35.683659,
+    "lng": 139.754089,
+    "official_url": "https://shozokan.nich.go.jp/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://shozokan.nich.go.jp/exhibitions/2027swords",
+        "title": "皇居三の丸尚蔵館 公式ページ（住所、「東京都千代田区千代田1-8 皇居東御苑内」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%8D%83%E4%BB%A3%E7%94%B01-8",
+        "title": "国土地理院 住所検索（「東京都千代田区千代田１番」の代表点の緯度経度、「139.754089,35.683659」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hikaru-museum",
+    "name": "光ミュージアム",
+    "short_name": "光ミュージアム",
+    "prefecture": "岐阜県",
+    "city": "高山市",
+    "address": "岐阜県高山市中山町175",
+    "lat": 36.156174,
+    "lng": 137.234222,
+    "official_url": "https://h-am.jp/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 公式ページ（住所、「岐阜県高山市中山町175」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E4%B8%AD%E5%B1%B1%E7%94%BA175",
+        "title": "国土地理院 住所検索（「岐阜県高山市中山町１７５番地」の代表点の緯度経度、「137.234222,36.156174」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osumi-toshihira-museum",
+    "name": "太田市立大隅俊平美術館",
+    "short_name": "大隅俊平美術館",
+    "prefecture": "群馬県",
+    "city": "太田市",
+    "address": "群馬県太田市由良町3051",
+    "lat": 36.282501,
+    "lng": 139.34053,
+    "official_url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+        "title": "太田市立大隅俊平美術館 公式ページ（住所、「群馬県太田市由良町3051」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%BE%A4%E9%A6%AC%E7%9C%8C%E5%A4%AA%E7%94%B0%E5%B8%82%E7%94%B1%E8%89%AF%E7%94%BA3051",
+        "title": "国土地理院 住所検索（「群馬県太田市由良町３０５１番地」の代表点の緯度経度、「139.34053,36.282501」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tokushima-prefectural-museum",
+    "name": "徳島県立博物館",
+    "short_name": "徳島県博",
+    "prefecture": "徳島県",
+    "city": "徳島市",
+    "address": "徳島県徳島市八万町向寺山",
+    "lat": 34.040089,
+    "lng": 134.522202,
+    "official_url": "https://museum.bunmori.tokushima.jp/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://museum.bunmori.tokushima.jp/",
+        "title": "徳島県立博物館 公式ページ（住所、「徳島市八万町向寺山（徳島県文化の森総合公園）」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BE%B3%E5%B3%B6%E7%9C%8C%E5%BE%B3%E5%B3%B6%E5%B8%82%E5%85%AB%E4%B8%87%E7%94%BA%E5%90%91%E5%AF%BA%E5%B1%B1",
+        "title": "国土地理院 住所検索（「徳島県徳島市八万町向寺山」の代表点の緯度経度、「134.522202,34.040089」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "actland-ryoma-museum",
+    "name": "創造広場アクトランド 龍馬歴史館",
+    "short_name": "アクトランド 龍馬歴史館",
+    "prefecture": "高知県",
+    "city": "香南市",
+    "address": "高知県香南市野市町大谷928-1",
+    "lat": 33.56881,
+    "lng": 133.700623,
+    "official_url": "https://www.actland.jp/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.actland.jp/museum/article/archives/1758",
+        "title": "創造広場アクトランド 龍馬歴史館 公式ページ（住所、「高知県香南市野市町大谷928-1」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%AB%98%E7%9F%A5%E7%9C%8C%E9%A6%99%E5%8D%97%E5%B8%82%E9%87%8E%E5%B8%82%E7%94%BA%E5%A4%A7%E8%B0%B7928-1",
+        "title": "国土地理院 住所検索（「高知県香南市野市町大谷９２８番地」の代表点の緯度経度、「133.700623,33.56881」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukui-history-museum",
+    "name": "福井市立郷土歴史博物館",
+    "short_name": "福井市歴博",
+    "prefecture": "福井県",
+    "city": "福井市",
+    "address": "福井県福井市宝永3-12-1",
+    "lat": 36.068287,
+    "lng": 136.223083,
+    "official_url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564.html",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564.html",
+        "title": "福井市立郷土歴史博物館 公式ページ（住所、「福井市宝永3丁目12-1」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A6%8F%E4%BA%95%E7%9C%8C%E7%A6%8F%E4%BA%95%E5%B8%82%E5%AE%9D%E6%B0%B83-12-1",
+        "title": "国土地理院 住所検索（「福井県福井市宝永三丁目１２番」の代表点の緯度経度、「136.223083,36.068287」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yonezawa-uesugi-museum",
+    "name": "米沢市上杉博物館",
+    "short_name": "上杉博物館",
+    "prefecture": "山形県",
+    "city": "米沢市",
+    "address": "山形県米沢市丸の内1-2-1",
+    "lat": 37.90834,
+    "lng": 140.107941,
+    "official_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/info.htm",
+        "title": "米沢市上杉博物館 公式ページ（住所、「山形県米沢市丸の内一丁目2番1号」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B1%B1%E5%BD%A2%E7%9C%8C%E7%B1%B3%E6%B2%A2%E5%B8%82%E4%B8%B8%E3%81%AE%E5%86%851-2-1",
+        "title": "国土地理院 住所検索（「山形県米沢市丸の内一丁目２番１号」の代表点の緯度経度、「140.107941,37.90834」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sakuragaoka-museum",
+    "name": "豊川市桜ヶ丘ミュージアム",
+    "short_name": "桜ヶ丘ミュージアム",
+    "prefecture": "愛知県",
+    "city": "豊川市",
+    "address": "愛知県豊川市桜ケ丘町79-2",
+    "lat": 34.828568,
+    "lng": 137.388016,
+    "official_url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
+        "title": "豊川市桜ヶ丘ミュージアム 公式ページ（住所、「愛知県豊川市桜ケ丘町79-2」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E8%B1%8A%E5%B7%9D%E5%B8%82%E6%A1%9C%E3%82%B1%E4%B8%98%E7%94%BA79-2",
+        "title": "国土地理院 住所検索（「愛知県豊川市桜ケ丘町７９番地」の代表点の緯度経度、「137.388016,34.828568」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "reimeikan",
+    "name": "鹿児島県歴史・美術センター黎明館",
+    "short_name": "黎明館",
+    "prefecture": "鹿児島県",
+    "city": "鹿児島市",
+    "address": "鹿児島県鹿児島市城山町7-2",
+    "lat": 31.596472,
+    "lng": 130.554489,
+    "official_url": "https://www.pref.kagoshima.jp/reimeikan/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.pref.kagoshima.jp/reimeikan/",
+        "title": "鹿児島県歴史・美術センター黎明館 公式ページ（住所、「鹿児島市城山町7-2」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%E5%9F%8E%E5%B1%B1%E7%94%BA7-2",
+        "title": "国土地理院 住所検索（「鹿児島県鹿児島市城山町７番２号」の代表点の緯度経度、「130.554489,31.596472」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miike-karuta-museum",
+    "name": "大牟田市立三池カルタ・歴史資料館",
+    "short_name": "三池カルタ・歴史資料館",
+    "prefecture": "福岡県",
+    "city": "大牟田市",
+    "address": "福岡県大牟田市宝坂町2-2-3",
+    "lat": 33.0233,
+    "lng": 130.444504,
+    "official_url": "https://karuta-rekishi.com/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "http://karuta-rekishi.com/",
+        "title": "大牟田市立三池カルタ・歴史資料館 公式ページ（住所、「福岡県大牟田市宝坂町2丁目2-3」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%A4%A7%E7%89%9F%E7%94%B0%E5%B8%82%E5%AE%9D%E5%9D%82%E7%94%BA2-2-3",
+        "title": "国土地理院 住所検索（「福岡県大牟田市宝坂町二丁目２番地」の代表点の緯度経度、「130.444504,33.0233」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kasugataisha-museum",
+    "name": "春日大社国宝殿",
+    "short_name": "春日大社国宝殿",
+    "prefecture": "奈良県",
+    "city": "奈良市",
+    "address": "奈良県奈良市春日野町160",
+    "lat": 34.682671,
+    "lng": 135.844284,
+    "official_url": "https://www.kasugataisha.or.jp/museum/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.kasugataisha.or.jp/museum_exhibitions/17043/",
+        "title": "春日大社国宝殿 公式ページ（住所、「奈良県奈良市春日野町160」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A5%88%E8%89%AF%E7%9C%8C%E5%A5%88%E8%89%AF%E5%B8%82%E6%98%A5%E6%97%A5%E9%87%8E%E7%94%BA160",
+        "title": "国土地理院 住所検索（「奈良県奈良市春日野町１６０番地」の代表点の緯度経度、「135.844284,34.682671」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shiogama-shrine-museum",
+    "name": "鹽竈神社博物館",
+    "short_name": "鹽竈神社博物館",
+    "prefecture": "宮城県",
+    "city": "塩竈市",
+    "address": "宮城県塩竈市一森山1-1",
+    "lat": 38.319618,
+    "lng": 141.013718,
+    "official_url": "https://shiogamajinja.jp/shiogama-shrine-museum/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://shiogamajinja.jp/access/",
+        "title": "鹽竈神社博物館 公式ページ（住所、「宮城県塩竈市一森山1-1」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E5%A1%A9%E7%AB%88%E5%B8%82%E4%B8%80%E6%A3%AE%E5%B1%B11-1",
+        "title": "国土地理院 住所検索（「宮城県塩竈市一森山１番」の代表点の緯度経度、「141.013718,38.319618」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yushukan",
+    "name": "靖國神社 遊就館",
+    "short_name": "遊就館",
+    "prefecture": "東京都",
+    "city": "千代田区",
+    "address": "東京都千代田区九段北3-1-1",
+    "lat": 35.694405,
+    "lng": 139.742813,
+    "official_url": "https://www.yasukuni.or.jp/yusyukan/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.yasukuni.or.jp/yusyukan/news_detail.html?id=739",
+        "title": "靖國神社 遊就館 公式ページ（住所、「東京都千代田区九段北3-1-1」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B9%9D%E6%AE%B5%E5%8C%973-1-1",
+        "title": "国土地理院 住所検索（「東京都千代田区九段北三丁目１番」の代表点の緯度経度、「139.742813,35.694405」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kashihara-jingu",
+    "name": "橿原神宮 宝物館",
+    "short_name": "橿原神宮",
+    "prefecture": "奈良県",
+    "city": "橿原市",
+    "address": "奈良県橿原市久米町934",
+    "lat": 34.488487,
+    "lng": 135.786163,
+    "official_url": "https://kashiharajingu.or.jp/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://kashiharajingu.or.jp/news/%e5%ae%9d%e7%89%a9%e9%a4%a8/14744.html",
+        "title": "橿原神宮 宝物館 公式ページ（住所、「奈良県橿原市久米町934」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A5%88%E8%89%AF%E7%9C%8C%E6%A9%BF%E5%8E%9F%E5%B8%82%E4%B9%85%E7%B1%B3%E7%94%BA934",
+        "title": "国土地理院 住所検索（「奈良県橿原市久米町９３４番地」の代表点の緯度経度、「135.786163,34.488487」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osaka-museum-of-history",
+    "name": "大阪歴史博物館",
+    "short_name": "大阪歴博",
+    "prefecture": "大阪府",
+    "city": "大阪市中央区",
+    "address": "大阪府大阪市中央区大手前4-1-32",
+    "lat": 34.683029,
+    "lng": 135.521225,
+    "official_url": "https://www.osakamushis.jp/",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://ocm.osaka/press-release/27357/",
+        "title": "大阪歴史博物館 公式ページ（住所、「大阪市中央区大手前4-1-32」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E6%89%8B%E5%89%8D4-1-32",
+        "title": "国土地理院 住所検索（「大阪府大阪市中央区大手前四丁目１番３２号」の代表点の緯度経度、「135.521225,34.683029」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kuwana-city-museum",
+    "name": "桑名市博物館",
+    "short_name": "桑名市博物館",
+    "prefecture": "三重県",
+    "city": "桑名市",
+    "address": "三重県桑名市京町37-1",
+    "lat": 35.063286,
+    "lng": 136.694321,
+    "official_url": "https://www.city.kuwana.lg.jp/bunka/bunkashisetsu/hakubutsukan/index.html",
+    "verified_at": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.city.kuwana.lg.jp/hakubutukan/bunka/bunkashisetsu/information_kcm.html",
+        "title": "桑名市博物館 公式ページ（住所、「37-1 Kyo-machi, Kuwana-shi, Mie」）",
+        "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E6%A1%91%E5%90%8D%E5%B8%82%E4%BA%AC%E7%94%BA37-1",
+        "title": "国土地理院 住所検索（「三重県桑名市京町３７番地」の代表点の緯度経度、「136.694321,35.063286」）",
+        "retrieved_at": "2026-12-20"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
