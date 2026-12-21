@@ -1,6 +1,7 @@
-# 週1回の巡回（T-304）。AI を使わない部分（取得・差分の検出）だけを自動で実行する。
+# 週1回の巡回（T-304）と、自動抽出（D-027）。
 # 本文に変化があった週だけ、crawl/YYYY-MM-DD ブランチにスナップショットをコミットして、main に向けた PR を作る。
-# 抽出（data/ の更新）は、その PR を起点に docs/crawler-runbook.md の手順で行う。
+# Secrets に GEMINI_API_KEY があれば、変化のあったページから新しい展覧会を見つけ、機械の照合に通ったものだけを PR に加える。
+# キーがない・API が失敗した・検証に通らなかった場合は、スナップショットだけの PR になる。手順は docs/crawler-runbook.md の §8 と §11。
 name: 週1回の巡回
 
 on:
@@ -42,11 +43,45 @@ jobs:
           npm run crawl:fetch
           echo "exit_code=$?" >> "$GITHUB_OUTPUT"
 
+      - name: 展覧会の自動抽出
+        id: extract
+        # 抽出が失敗しても、スナップショットの PR は作る
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          # キーはこの段にだけ渡す。未設定なら空になり、抽出は見送りになる
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # モデルを変えるときだけ、Variables に GEMINI_MODEL を登録する（既定値は scripts/crawl/gemini.ts）
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          # 手動で実行したときは、変化のあるページがなくても、キーが使えるかを1回だけ確かめる
+          CHECK: ${{ github.event_name == 'workflow_dispatch' && '--check-connection' || '' }}
+        run: npm run crawl:extract -- --out "$RUNNER_TEMP/extract.json" $CHECK
+
+      - name: 抽出した結果の検証（通らなければ data/ を元に戻す）
+        id: verify
+        env:
+          EXTRACT_OUTCOME: ${{ steps.extract.outcome }}
+          ASTRO_TELEMETRY_DISABLED: 1
+        # GITHUB_TOKEN で作った PR では CI が自動で始まらないため、CI と同じ検査（テスト・ビルド）もここで通す
+        run: |
+          if [ "$EXTRACT_OUTCOME" = "success" ]; then
+            if git diff --quiet -- data; then
+              exit 0
+            fi
+            if npm run crawl:verify -- --only-changed HEAD && npm run validate && npm test && npm run build; then
+              exit 0
+            fi
+          fi
+          echo "::warning::抽出の段か検証に失敗したため、data/ の変更を取り消しました"
+          git checkout -- data
+          echo "discarded=--extract-discarded" >> "$GITHUB_OUTPUT"
+
       - name: 変化の判定と PR 本文の作成
         id: check
         env:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: npm run crawl:actions -- --body-file "$RUNNER_TEMP/pr-body.md" --run-url "$RUN_URL" --suffix "$GITHUB_RUN_ID"
+          DISCARDED: ${{ steps.verify.outputs.discarded }}
+        run: npm run crawl:actions -- --body-file "$RUNNER_TEMP/pr-body.md" --run-url "$RUN_URL" --suffix "$GITHUB_RUN_ID" --extract-file "$RUNNER_TEMP/extract.json" $DISCARDED
 
       - name: ブランチに push して PR を作る
         if: steps.check.outputs.has_changes == 'true'
@@ -59,7 +94,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git switch -c "$BRANCH"
-          git add crawl/snapshots crawl/changes.json
+          git add crawl/snapshots crawl/changes.json data/exhibitions.json
           git commit -m "$COMMIT_MESSAGE"
           git push origin "$BRANCH"
           if ! gh label list --limit 200 --json name --jq '.[].name' | grep -qx crawl; then

@@ -12,6 +12,7 @@
     "test": "vitest run",
     "crawl:fetch": "tsx scripts/crawl/fetch.ts",
     "crawl:references": "tsx scripts/crawl/references.ts",
+    "crawl:extract": "tsx scripts/crawl/extract.ts",
     "crawl:verify": "tsx scripts/crawl/verify.ts",
     "crawl:report": "tsx scripts/crawl/report.ts",
     "crawl:actions": "tsx scripts/crawl/actions.ts",

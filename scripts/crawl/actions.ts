@@ -1,4 +1,5 @@
 // npm run crawl:actions -- --body-file <パス> [--run-url <URL>] [--suffix <実行ID>]
+//   [--extract-file <抽出の結果のJSON>] [--extract-discarded]
 // GitHub Actions の週1回の巡回（.github/workflows/crawl.yml）から呼ぶ。
 // crawl/changes.json を読み、変化の有無・ブランチ名・PR の題名・コミットメッセージを $GITHUB_OUTPUT に、
 // PR の本文を --body-file に、概要を $GITHUB_STEP_SUMMARY に書き出す。失敗したページは実行ログにも一覧で出す。
@@ -7,6 +8,7 @@ import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs
 import { resolve } from "node:path";
 import { parseArgs } from "node:util";
 import {
+  addedItems,
   buildCommitMessage,
   buildNoChangeSummary,
   buildPrBody,
@@ -19,6 +21,8 @@ import {
   type VenueNames,
 } from "./actions-lib.ts";
 import type { ChangesReport } from "./crawl.ts";
+import type { ExtractResult } from "./extract-lib.ts";
+import type { ExtractOutcome } from "./extract-report.ts";
 
 const root = resolve(import.meta.dirname, "..", "..");
 const { values } = parseArgs({
@@ -26,6 +30,8 @@ const { values } = parseArgs({
     suffix: { type: "string" },
     "body-file": { type: "string" },
     "run-url": { type: "string" },
+    "extract-file": { type: "string" },
+    "extract-discarded": { type: "boolean", default: false },
   },
 });
 const bodyFile = values["body-file"];
@@ -46,6 +52,16 @@ function remoteBranchExists(name: string): boolean {
   return out.trim().length > 0;
 }
 
+/** 抽出の段が途中で止まると、結果のファイルがないか壊れている。その場合も PR は作る */
+function readExtract(path: string): ExtractOutcome {
+  try {
+    return { result: JSON.parse(readFileSync(path, "utf-8")) as ExtractResult, discarded: values["extract-discarded"] };
+  } catch {
+    return { discarded: true };
+  }
+}
+const extract = values["extract-file"] ? readExtract(values["extract-file"]) : undefined;
+
 const changed = hasChanges(report);
 const branch = changed
   ? crawlBranchName(report, remoteBranchExists(`crawl/${report.date}`), values.suffix ?? String(Date.now()))
@@ -56,14 +72,14 @@ const outputs: Record<string, string> = {
 };
 let summary: string;
 if (changed) {
-  const body = buildPrBody(report, { branch, runUrl: values["run-url"], venueNames });
+  const body = buildPrBody(report, { branch, runUrl: values["run-url"], venueNames, extract });
   writeFileSync(bodyFile, body);
   outputs.branch = branch;
   outputs.title = buildPrTitle(report, venueNames);
-  outputs.commit_message = buildCommitMessage(report, venueNames);
+  outputs.commit_message = buildCommitMessage(report, venueNames, addedItems(extract).length);
   summary = body;
 } else {
-  summary = buildNoChangeSummary(report, venueNames);
+  summary = buildNoChangeSummary(report, venueNames, extract);
 }
 
 console.log(changed ? `変化あり: ${report.changed_venues.join(", ")}` : "変化なし");

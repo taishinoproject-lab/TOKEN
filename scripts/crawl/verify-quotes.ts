@@ -106,6 +106,23 @@ export function verifyQuotes(
   return result;
 }
 
+/** 照合できない引用を、before から追加・変更した項目のものと、変わっていない項目のものに分ける */
+export function splitByChanged(
+  errors: QuoteIssue[],
+  before: DataFileInput[],
+  after: DataFileInput[],
+): { changed: QuoteIssue[]; unchanged: QuoteIssue[] } {
+  const index = (files: DataFileInput[]) =>
+    new Map(
+      files.flatMap(({ file, records }) =>
+        Array.isArray(records) ? (records as RecordLike[]).map((r) => [`${file}#${String(r.id)}`, JSON.stringify(r)] as const) : [],
+      ),
+    );
+  const [b, a] = [index(before), index(after)];
+  const same = (e: QuoteIssue) => b.has(`${e.file}#${e.id}`) && b.get(`${e.file}#${e.id}`) === a.get(`${e.file}#${e.id}`);
+  return { changed: errors.filter((e) => !same(e)), unchanged: errors.filter(same) };
+}
+
 export function formatQuoteIssue(issue: QuoteIssue): string {
   const lines = [`  - ${issue.file} ${issue.id}: ${issue.message}`];
   if (issue.url) lines.push(`      URL: ${issue.url}`);
