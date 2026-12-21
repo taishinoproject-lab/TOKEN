@@ -367,6 +367,62 @@
       "type": "html",
       "expect_text": "来館のご案内",
       "note": "来館のご案内（住所・入館料・開館時間・休館日）。館データの出典"
+    },
+    {
+      "venue_id": "kuwana-city-museum",
+      "url": "https://www.city.kuwana.lg.jp/hakubutukan/bunka/bunkashisetsu/2026calendar.html",
+      "type": "html",
+      "expect_text": "令和8年度の展覧会一覧",
+      "note": "令和8年度（2026年度）の展覧会一覧（開始・終了・展覧会名・料金）。特集陳列「刀剣セレクション」が年に数回ある。年度が変わったら 2027calendar.html などに差し替える（D-028）"
+    },
+    {
+      "venue_id": "nagano-art-museum",
+      "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
+      "type": "html",
+      "expect_text": "名刀物語",
+      "note": "「善光寺御開帳記念―祈りの美 国宝、重文が紡ぐ名刀物語」（2027-04-17〜06-15）の展覧会ページ。会期・前期後期・観覧料。出品作品の追加の発表を拾う。会期が終わったら外す（D-028）"
+    },
+    {
+      "venue_id": "shozokan",
+      "url": "https://shozokan.nich.go.jp/exhibitions/2027swords",
+      "type": "html",
+      "expect_text": "皇室と刀剣",
+      "note": "特別展「皇室と刀剣」（2027-07-22〜10-11）の展覧会ページ。主な出品作品と展示期間がある。会期が終わったら外す（D-028）"
+    },
+    {
+      "venue_id": "kitano-tenmangu",
+      "url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+      "type": "html",
+      "expect_text": "宝物殿",
+      "note": "宝物殿の案内。開催中・次回の展示の会期と主な刀剣（髭切など）が載る（D-028）"
+    },
+    {
+      "venue_id": "kasugataisha-museum",
+      "url": "https://www.kasugataisha.or.jp/museum/exhibitions/",
+      "type": "html",
+      "expect_text": "国宝殿の展示",
+      "note": "国宝殿の展示の一覧（展覧会名・前期・後期・休館日）。冬季に刀剣の特別公開が続いている（D-028）"
+    },
+    {
+      "venue_id": "fukuyama-castle-museum",
+      "url": "https://fukuyamajo.jp/event/",
+      "type": "html",
+      "expect_text": "イベント情報",
+      "note": "イベント情報の一覧（お知らせの題名と日付だけ）。秋季特別展「福山刀剣物語」など、刀剣展の告知が出たら個別ページを見る。本文に会期がないため、自動抽出では展覧会を取り出せないことが多い（D-028）。終了した秋季特別展「福山刀剣物語」（2026-10-03〜11-23）の個別ページ（/event/4209/）は、2026-12-21 に1回だけ取得し、引用の照合元として crawl/snapshots/ に残している（巡回はしない）"
+    },
+    {
+      "venue_id": "yushukan",
+      "url": "https://www.yasukuni.or.jp/yusyukan/",
+      "type": "html",
+      "expect_text": "遊就館",
+      "note": "遊就館のトップ（お知らせの題名と日付）。毎年1月の「奉納新春刀剣展」の告知が出る。本文に会期がないため、自動抽出では展覧会を取り出せないことが多い（D-028）"
+    },
+    {
+      "venue_id": "yushukan",
+      "url": "https://www.yasukuni.or.jp/yusyukan/news_detail.html?id=739",
+      "type": "html",
+      "expect_text": "奉納新春刀剣展",
+      "note": "「令和9年 奉納新春刀剣展」（2027-01-01〜01-10）のお知らせ。会期・場所がある。会期が終わったら外し、スナップショットは引用の照合元として残す（§9.5）"
     }
   ]
 }
