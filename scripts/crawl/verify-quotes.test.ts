@@ -121,3 +121,24 @@ describe("scripts/crawl/verify.ts", () => {
     expect(status).toBe(1);
   });
 });
+
+describe("verifyQuotes（館のお知らせ）", () => {
+  const venue = (quote: string) => ({
+    id: "museum",
+    sources: [],
+    notices: [{ end_date: "2027-01-31", sources: [{ url: URL_A, retrieved_at: "2026-10-07", quote }] }],
+  });
+  const run = (quote: string, today: string) =>
+    verifyQuotes([{ file: "venues.json", records: [venue(quote)] }], manifest, read, { today });
+
+  it("お知らせの出典の引用も照合する", () => {
+    expect(run("令和8年度 展覧予定表", "2026-10-07")).toMatchObject({ checked: 1, errors: [] });
+    expect(run("本文にない閉室のお知らせ", "2026-10-07").errors).toHaveLength(1);
+  });
+
+  it("終了日を過ぎたお知らせの引用は、照合できなくても警告にする", () => {
+    const result = run("本文にない閉室のお知らせ", "2027-02-01");
+    expect(result.errors).toEqual([]);
+    expect(result.warnings).toHaveLength(1);
+  });
+});

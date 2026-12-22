@@ -73,6 +73,12 @@ interface Venue {
     enabled: boolean;           // 自動収集の対象にするか
     notes?: string;             // 「出品目録はPDF」「JavaScriptで描画」など、館ごとの注意点
   };
+  notices?: {                   // 閉室・休館のお知らせ（D-033）
+    text: string;               // 短い事実の文
+    start_date: ISODate;
+    end_date: ISODate;          // 必須（消し忘れを防ぐため）
+    sources: Source[];          // 1件以上。先頭の URL を画面の「公式ページ」にする
+  }[];
   verified_at: ISODate;
   sources: Source[];            // 住所・緯度経度などの出典
   confidence: Confidence;
@@ -80,6 +86,8 @@ interface Venue {
 ```
 
 - 同じ館の中の別の展示室（例：東博の平成館と本館13室）は、館としては同じ1件にする。展示室は展覧会側の `room` に書く。
+- `notices` には、刀剣の展示に関わる長期の閉室・休館だけを書く（定休日や開館時間の変更は扱わない）。画面では、今日（日本時間）が終了日を過ぎたら出さず、開始前のものは「○月○日から」と出す。表示する場所は、館ページ、展覧会の一覧、所蔵する刀のページ（展示の予定がないとき）。最終確認日は、そのお知らせの出典の `retrieved_at` のうち新しいもの。
+- お知らせの `sources` も、引用の照合（`crawl:verify`）とリンク切れの確認（`links:check`）の対象にする。終了日を過ぎたお知らせの引用は、照合できなくても警告にする。
 - 現行の `venues.ts` は表示文字列をキーにした座標対応表で、会場名が完全一致しないとピンが出なかった（31件で座標なし）。この方式は廃止する。
 
 ---
@@ -310,6 +318,7 @@ interface Exhibit {
 - `start_date` が `end_date` より後になっている。展示期間が会期の外にはみ出している（`end_date` が null のときは、開始日側だけを確認する）
 - 会期・展示期間に、9000年以降の日付（`9999-12-31` などの代用の値）が入っている（D-012）
 - `dates_unconfirmed` を付けた出品物に `sword_id` がない、または `period_ids` も付いている（D-032）
+- お知らせ（`notices`）の開始日が終了日より後、終了日がない（または代用の値）、出典がない（D-033）
 - 館に `lat` / `lng` がない。展覧会に `official_url` がない
 - `confidence: "confirmed"` なのに `sources` が空になっている
 
@@ -317,5 +326,6 @@ interface Exhibit {
 
 - 開催中・開催予定の展覧会で、`verified_at` が14日より古い（終了日が未定の展覧会も、開始日以降は開催中として対象になる）
 - 会期の終了日が未定（`end_date: null`）の展覧会
+- 終了日を過ぎた館のお知らせ（消してよい）
 - 出品リストのうち、`sword_id` も `smith_id` もない行の割合が高い展覧会
 - `confidence: "unverified"` のデータ

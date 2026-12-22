@@ -625,6 +625,38 @@
   .warn p {
     margin: 0;
   }
+  /* 館の閉室・休館のお知らせ（D-033） */
+  .notice {
+    margin: 16px 0 0;
+    padding: 10px 12px;
+    border-left: 3px solid var(--color-sumi);
+    background: color-mix(in srgb, var(--color-sumi) 5%, var(--color-washi));
+    font-family: var(--font-gothic);
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .notice[data-compact] {
+    font-size: 13px;
+  }
+  .notice p,
+  .notice ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .notice-h {
+    font-weight: 700;
+  }
+  .notice li + li {
+    margin-top: 8px;
+  }
+  .notice-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 14px;
+    font-size: 12px;
+    color: var(--color-usuzumi);
+  }
   .note-line {
     margin: 12px 0 0;
     font-family: var(--font-gothic);

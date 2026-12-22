@@ -29,6 +29,8 @@ interface RecordLike {
   venue_id?: unknown;
   confidence?: unknown;
   sources?: unknown;
+  /** 館のお知らせ（D-033）。出典の引用も照合する */
+  notices?: unknown;
 }
 
 export interface DataFileInput {
@@ -40,6 +42,8 @@ export interface DataFileInput {
 export interface VerifyOptions {
   /** 自動収集の対象館。これらの館の confirmed の展覧会に引用がなければ警告する */
   crawledVenueIds?: string[];
+  /** 今日の日付。渡すと、終了日を過ぎたお知らせの引用は、照合できなくても警告にする */
+  today?: string;
 }
 
 export function verifyQuotes(
@@ -62,10 +66,20 @@ export function verifyQuotes(
     if (!Array.isArray(records)) continue;
     for (const raw of records as RecordLike[]) {
       const id = typeof raw.id === "string" ? raw.id : "(id なし)";
-      const sources = Array.isArray(raw.sources) ? (raw.sources as SourceLike[]) : [];
+      const toSources = (value: unknown) => (Array.isArray(value) ? (value as SourceLike[]) : []);
+      const notices = Array.isArray(raw.notices) ? (raw.notices as { end_date?: unknown; sources?: unknown }[]) : [];
+      const sources = [
+        ...toSources(raw.sources).map((source) => ({ source, expired: false })),
+        ...notices.flatMap((n) => {
+          const expired = options.today !== undefined && typeof n.end_date === "string" && n.end_date < options.today;
+          return toSources(n.sources).map((source) => ({ source, expired }));
+        }),
+      ];
       let quoted = 0;
 
-      for (const source of sources) {
+      for (const { source, expired } of sources) {
+        // 終了したお知らせは画面に出ないので、公式ページから記載が消えても失敗にしない
+        const failures = expired ? result.warnings : result.errors;
         if (typeof source.quote !== "string") continue;
         const url = typeof source.url === "string" ? source.url : "";
         const quote = source.quote;
@@ -74,21 +88,21 @@ export function verifyQuotes(
         quoted++;
 
         if (normalizeForMatch(quote).length < MIN_QUOTE_LENGTH) {
-          result.errors.push({ ...issue, message: `引用が短すぎます（空白を除いて${MIN_QUOTE_LENGTH}文字以上にしてください）` });
+          failures.push({ ...issue, message: `引用が短すぎます（空白を除いて${MIN_QUOTE_LENGTH}文字以上にしてください）` });
           continue;
         }
         const entry = byUrl.get(url);
         if (!entry) {
-          result.errors.push({ ...issue, message: "この URL のスナップショットがありません（crawl/targets.json に登録して crawl:fetch を実行してください）" });
+          failures.push({ ...issue, message: "この URL のスナップショットがありません（crawl/targets.json に登録して crawl:fetch を実行してください）" });
           continue;
         }
         const text = textOf(entry.file);
         if (text === undefined) {
-          result.errors.push({ ...issue, message: `スナップショットのファイルがありません: crawl/snapshots/${entry.file}` });
+          failures.push({ ...issue, message: `スナップショットのファイルがありません: crawl/snapshots/${entry.file}` });
           continue;
         }
         if (!containsQuote(text, quote)) {
-          result.errors.push({ ...issue, message: `引用が本文に見つかりません（crawl/snapshots/${entry.file}）` });
+          failures.push({ ...issue, message: `引用が本文に見つかりません（crawl/snapshots/${entry.file}）` });
         }
       }
 

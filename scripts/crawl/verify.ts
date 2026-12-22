@@ -7,6 +7,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { parseArgs } from "node:util";
+import { todayJst } from "../../src/lib/date.ts";
 import { readManifest } from "./crawl.ts";
 import { loadCrawlConfig } from "./targets.ts";
 import { formatQuoteIssue, splitByChanged, verifyQuotes } from "./verify-quotes.ts";
@@ -32,7 +33,7 @@ const result = verifyQuotes(
     const path = [resolve(snapshotDir, file), resolve(referenceDir, file)].find((p) => existsSync(p));
     return path ? readFileSync(path, "utf-8") : undefined;
   },
-  { crawledVenueIds: [...new Set(config.targets.map((t) => t.venue_id))] },
+  { crawledVenueIds: [...new Set(config.targets.map((t) => t.venue_id))], today: todayJst() },
 );
 
 const baseRef = values["only-changed"];

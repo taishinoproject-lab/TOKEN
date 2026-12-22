@@ -24,6 +24,27 @@
     ],
     "confidence": "confirmed",
     "verified_at": "2026-12-22",
+    "notices": [
+      {
+        "text": "刀剣を展示してきた本館3室を含む本館2〜3室は、展示環境整備のため閉室します。",
+        "start_date": "2026-12-14",
+        "end_date": "2027-04-25",
+        "sources": [
+          {
+            "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja",
+            "title": "東京国立博物館 交通・料金・開館時間",
+            "retrieved_at": "2026-12-22",
+            "quote": "2026年12月14日(月)～2027年4月25日(日)まで、本館2～3室は展示環境整備のため閉室します。"
+          },
+          {
+            "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
+            "title": "東京国立博物館 本館3室「刀剣」展示作品リスト",
+            "retrieved_at": "2026-12-22",
+            "quote": "国宝 刀（名物 観世正宗）（部分） 相州正宗 鎌倉時代・14世紀 本館 3室"
+          }
+        ]
+      }
+    ],
     "exhibitions_page_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&hid=12&lang=ja",
     "crawl": {
       "enabled": true,

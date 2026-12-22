@@ -3,6 +3,7 @@
 // ブラウザで今日の日付（日本時間）を使って分け直す。
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import VenueNotices from "../../components/VenueNotices.tsx";
 import CoverageNote from "../../components/CoverageNote.astro";
 import ExhibitionIndex, { type IndexExhibition } from "../../components/ExhibitionIndex.tsx";
 import { todayJst } from "../../lib/date";
@@ -26,6 +27,9 @@ const exhibitions: IndexExhibition[] = (await getCollection("exhibitions"))
       confidence: ex.confidence,
     };
   });
+const noticeGroups = venues.flatMap((v) =>
+  v.notices ? [{ venue: { name: v.name, href: `/venues/${v.id}` }, notices: v.notices }] : [],
+);
 ---
 
 <BaseLayout title="展覧会" width="full" current="exhibitions" description="刀剣が見られる展覧会の一覧。開催中・開催予定・終了した展覧会。">
@@ -44,6 +48,7 @@ const exhibitions: IndexExhibition[] = (await getCollection("exhibitions"))
       <p class="note-line">
         地方・都道府県ごとの展覧会の会期を、カレンダーアプリで受け取れます。<a href="/calendars">地域ごとのカレンダー</a>
       </p>
+      <VenueNotices client:load groups={noticeGroups} heading="館の閉室・休館のお知らせ" compact buildToday={todayJst()} />
       <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={todayJst()} endedLimit={ENDED_LIMIT} idPrefix="all-ex" />
       <CoverageNote />
     </section>

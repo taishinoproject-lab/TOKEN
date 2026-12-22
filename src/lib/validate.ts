@@ -169,6 +169,19 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
 
   for (const venue of venues.items) {
     checkConfirmedSources("venues.json", venue, errors, warnings);
+
+    (venue.notices ?? []).forEach((notice, i) => {
+      const at = { file: "venues.json" as const, target: `${venue.id} のお知らせ #${i}` };
+      if (notice.start_date > notice.end_date) {
+        errors.push({ ...at, message: `開始日（${notice.start_date}）が終了日（${notice.end_date}）より後です` });
+      }
+      if (isPlaceholderDate(notice.end_date)) {
+        errors.push({ ...at, message: `終了日（${notice.end_date}）は代用の値と思われます。公式ページに書かれた終了日を入れてください` });
+      }
+      if (notice.end_date < today) {
+        warnings.push({ ...at, message: `終了日（${notice.end_date}）を過ぎたお知らせです。画面には出ないので、消してかまいません` });
+      }
+    });
   }
 
   for (const smith of smiths.items) {
