@@ -1,0 +1,58 @@
+---
+// 新しく載せた展示（D-039）。載せた日（added_at）の新しい順に、日付ごとにまとめる。
+// 購読のURLは、公開先（astro.config.mjs の site）が設定されていればビルド時に絶対URLにし、
+// 未設定のときは、ブラウザで開いているページのURLから組み立てる（calendars/index.astro と同じ）。
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CoverageNote from "../components/CoverageNote.astro";
+import NewsList from "../components/news/NewsList.tsx";
+import { todayJst } from "../lib/date";
+import { FEED_PATH } from "../lib/feed";
+import { NEWS_DEFAULTS } from "../lib/news";
+import { loadNews } from "../lib/news-collection";
+import "../components/news/news.css";
+
+const buildToday = todayJst();
+const exhibitions = await loadNews(buildToday);
+const feedUrl = Astro.site ? new URL(FEED_PATH, Astro.site).href : FEED_PATH;
+---
+
+<BaseLayout
+  title="新しく載せた展示"
+  width="full"
+  current="exhibitions"
+  description="このサイトに新しく載せた、刀剣の展覧会の一覧。開催中・開催予定の展覧会を、載せた日の新しい順に並べています。"
+>
+  <div class="wrap">
+    <nav class="gothic pt-4 text-xs text-usuzumi" aria-label="現在の位置">
+      <a href="/">トップ</a>{" ／ "}<span aria-current="page">新しく載せた展示</span>
+    </nav>
+    <section class="sec pt-5!" aria-labelledby="h-news-page">
+      <div class="sec-h">
+        <h1 id="h-news-page" class="m-0 text-[22px] leading-[1.4] font-semibold tracking-[0.12em]">新しく載せた展示</h1>
+        <span class="aside">このサイトに載せた日の新しい順</span>
+      </div>
+      <p class="note-line">
+        直近{NEWS_DEFAULTS.withinDays}日に載せた、開催中・開催予定の展覧会です（最大{NEWS_DEFAULTS.limit}件）。すべての展覧会は<a
+          href="/exhibitions">展覧会の一覧</a
+        >にあります。
+      </p>
+      <NewsList client:load exhibitions={exhibitions} buildToday={buildToday} variant="page" />
+      <section class="news-feed" aria-labelledby="h-feed">
+        <h2 id="h-feed" class="cap">更新を受け取る（RSS）</h2>
+        <p>
+          下のアドレスを「RSSリーダー」（サイトの更新をまとめて受け取るアプリ）に登録すると、新しい展示を載せたときに知らせが届きます。
+        </p>
+        <a href={feedUrl} data-feed-url>{feedUrl}</a>
+      </section>
+      <CoverageNote />
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  // site が未設定でも、コピーして登録できるように、開いているページのURLから絶対URLを組み立てる
+  for (const link of document.querySelectorAll<HTMLAnchorElement>("[data-feed-url]")) {
+    if (!link.getAttribute("href")?.startsWith("/")) continue;
+    link.textContent = link.href;
+  }
+</script>

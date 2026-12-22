@@ -513,6 +513,7 @@ export function judgeCandidate(
     exhibits: [],
     sources: [{ url: ctx.url, title: `${ctx.venueName} 公式ページ（自動抽出）`, retrieved_at: ctx.retrieved_at, quote }],
     verified_at: ctx.retrieved_at,
+    added_at: today,
     confidence: "unverified",
   } satisfies Exhibition);
   if (!parsed.success) return drop("データの形式の検査に通らない");

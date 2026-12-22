@@ -1,0 +1,33 @@
+/* 新しく載せた展示（D-039）。一覧は .ex-list の形のまま使い、押す所を44px以上にする。 */
+.news .ex-list .t > a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+.news .ex-list .v {
+  margin-top: 4px;
+}
+.news-more {
+  margin: 8px 0 0;
+  font-family: var(--font-gothic);
+  font-size: 14px;
+}
+.news-more a,
+.news-feed a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.news-feed {
+  margin-top: 40px;
+}
+.news-feed p {
+  margin: 10px 0 0;
+  font-size: 15px;
+  line-height: 1.9;
+}
+.news-feed a {
+  font-family: var(--font-gothic);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}

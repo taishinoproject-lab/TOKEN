@@ -187,6 +187,7 @@ describe("採用", () => {
         },
       ],
       verified_at: TODAY,
+      added_at: TODAY,
       confidence: "unverified",
     });
   });
