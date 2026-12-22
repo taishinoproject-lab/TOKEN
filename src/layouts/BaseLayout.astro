@@ -11,7 +11,7 @@ interface Props {
   title?: string;
   description?: string;
   /** ナビで現在のページを示す */
-  current?: "search" | "exhibitions" | "map";
+  current?: "search" | "exhibitions" | "plan" | "map" | "guide";
   /**
    * main の組み方。narrow（既定）は本文の幅に収めて余白を付ける。
    * full はページ側で .wrap を使って組む（トップ・刀剣詳細など）。
@@ -35,7 +35,9 @@ const pageDescription =
 const navItems = [
   { key: "search", href: "/swords", label: "刀を探す" },
   { key: "exhibitions", href: "/exhibitions", label: "展覧会" },
+  { key: "plan", href: "/plan", label: "遠征の計画" },
   { key: "map", href: "/map", label: "地図・訪剣帖" },
+  { key: "guide", href: "/guide", label: "鑑賞の手引き" },
 ] as const;
 ---
 
@@ -56,6 +58,7 @@ const navItems = [
     {og.url && <meta property="og:url" content={og.url} />}
     {og.url && <link rel="canonical" href={og.url} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${siteName}　新しく載せた展示`} href={Astro.site ? new URL("/feed.xml", Astro.site).href : "/feed.xml"} />
     <meta property="og:image" content={og.image} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -108,6 +111,8 @@ const navItems = [
       <div class="wrap">
         <p>訪剣 −TOKEN−　展示情報は各館の公式サイトで最終確認してください。</p>
         <ul class="mt-2 flex list-none flex-wrap gap-x-5 p-0">
+          <li><a class="inline-block py-1" href="/news">新しく載せた展示</a></li>
+          <li><a class="inline-block py-1" href="/calendars">地域ごとのカレンダー</a></li>
           <li><a class="inline-block py-1" href="/about">このサイトについて（免責・出典）</a></li>
           <li><a class="inline-block py-1" href="/privacy">プライバシー</a></li>
         </ul>
