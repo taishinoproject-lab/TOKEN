@@ -1,0 +1,48 @@
+import { describe, expect, it } from "vitest";
+import type { Designation } from "./schema";
+import type { ExhibitionForStatus } from "./status";
+import { filterSwords, NO_FILTER, parseSwordFilter, swordFilterSearch } from "./sword-filter";
+
+const sword = (id: string, designation: Designation) => ({ id, designation });
+const ex = (id: string, start: string, end: string, swordIds: string[]): ExhibitionForStatus => ({
+  id,
+  start_date: start,
+  end_date: end,
+  periods: [],
+  exhibits: swordIds.map((sword_id) => ({ sword_id })),
+});
+
+const swords = [sword("none", "国宝"), sword("later", "未指定"), sword("long", "重要文化財"), sword("soon", "不明"), sword("next", "国宝")];
+const exhibitions = [
+  ex("a", "2026-12-01", "2027-02-14", ["long"]),
+  ex("b", "2026-12-01", "2026-12-27", ["soon"]),
+  ex("c", "2027-07-22", "2027-10-11", ["later"]),
+  ex("d", "2027-04-17", "2027-06-15", ["next"]),
+  ex("e", "2026-10-01", "2026-12-21", ["none"]),
+];
+const ids = (filter: Parameters<typeof filterSwords>[2]) =>
+  filterSwords(swords, exhibitions, filter, "2026-12-22").map((r) => r.sword.id);
+
+describe("filterSwords", () => {
+  it("絞り込まなければ、渡された順のまま全件", () => {
+    expect(ids(NO_FILTER)).toEqual(["none", "later", "long", "soon", "next"]);
+  });
+  it("展示中（終わりが近い順）→ 開催予定（始まりが近い順）。終わった展覧会の刀は出さない", () => {
+    expect(ids({ display: true, designated: false })).toEqual(["soon", "long", "next", "later"]);
+  });
+  it("国宝・重要文化財だけ", () => {
+    expect(ids({ display: false, designated: true })).toEqual(["none", "long", "next"]);
+  });
+  it("両方選ぶと、両方に当てはまる刀だけ", () => {
+    expect(ids({ display: true, designated: true })).toEqual(["long", "next"]);
+  });
+});
+
+describe("URL", () => {
+  it("書き出して読み戻せる。ほかの項目は残す", () => {
+    const search = swordFilterSearch({ display: true, designated: false }, "?q=abc&designated=1");
+    expect(search).toBe("?q=abc&display=1");
+    expect(parseSwordFilter(search)).toEqual({ display: true, designated: false });
+    expect(swordFilterSearch(NO_FILTER, "?display=1")).toBe("");
+  });
+});

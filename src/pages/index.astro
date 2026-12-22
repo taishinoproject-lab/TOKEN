@@ -4,10 +4,11 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Search from "../components/Search.tsx";
-import NowOnDisplay, { type NowExhibition, type NowSword } from "../components/NowOnDisplay.tsx";
+import NowOnDisplay, { type NowSword } from "../components/NowOnDisplay.tsx";
 import EndingSoon, { type EndingExhibition } from "../components/EndingSoon.tsx";
 import { catalogSwordName, smithDisplayName } from "../lib/display-name";
 import { todayJst } from "../lib/date";
+import { toNowExhibitions } from "../lib/now-exhibitions";
 import { exhibitionStatus } from "../lib/status";
 import CoverageNote from "../components/CoverageNote.astro";
 
@@ -25,20 +26,7 @@ const exhibitions = (await getCollection("exhibitions"))
   });
 const venueById = new Map(venues.map((v) => [v.id, v]));
 
-const nowExhibitions: NowExhibition[] = exhibitions
-  .filter((ex) => ex.exhibits.some((e) => e.sword_id))
-  .map((ex) => ({
-    id: ex.id,
-    start_date: ex.start_date,
-    end_date: ex.end_date,
-    status: ex.status,
-    periods: ex.periods,
-    exhibits: ex.exhibits.filter((e) => e.sword_id).map((e) => ({ sword_id: e.sword_id, period_ids: e.period_ids })),
-    title: ex.title,
-    venueName: venueById.get(ex.venue_id)?.name ?? ex.venue_id,
-    room: ex.room,
-    confidence: ex.confidence,
-  }));
+const nowExhibitions = toNowExhibitions(exhibitions, venues, buildToday);
 const exhibitedSwordIds = new Set(nowExhibitions.flatMap((ex) => ex.exhibits.map((e) => e.sword_id)));
 const nowSwords: NowSword[] = swords
   .filter((s) => exhibitedSwordIds.has(s.id))

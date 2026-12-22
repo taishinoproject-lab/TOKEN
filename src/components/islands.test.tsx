@@ -4,6 +4,7 @@ import { EndingSoonView, type EndingExhibition } from "./EndingSoon";
 import { ExhibitionIndexView, type IndexExhibition } from "./ExhibitionIndex";
 import { ExhibitionInfoView, type ExhibitionInfoData } from "./ExhibitionInfo";
 import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
+import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
 
 const base = {
@@ -191,5 +192,45 @@ describe("ExhibitionInfoView（展覧会の展示情報）", () => {
     expect(out).toContain(">開催中</span>");
     expect(out).toContain("区分の登録なし");
     expect(out).toContain('class="warn"');
+  });
+});
+
+describe("SwordIndexView", () => {
+  const swords = [
+    { id: "s", heading: "三日月宗近", subtitle: "太刀 銘 三条", designation: "国宝" as const, smiths: [], holderText: "東京国立博物館" },
+    { id: "t", heading: "雷切丸", subtitle: "脇指 無銘", designation: "不明" as const, smiths: [], holderText: "立花家史料館" },
+  ];
+  const exhibitions = [
+    {
+      id: "x",
+      start_date: "2026-12-22",
+      end_date: "2027-01-27",
+      periods: [],
+      exhibits: [{ sword_id: "t" }],
+      title: "名刀展",
+      venueName: "館X",
+      confidence: "confirmed" as const,
+    },
+  ];
+  const render = (filter: { display: boolean; designated: boolean }, today = "2026-12-22") =>
+    renderToStaticMarkup(
+      <SwordIndexView swords={swords} exhibitions={exhibitions} today={today} orderNote="五十音順" filter={filter} />,
+    );
+
+  it("絞り込まなければ全件を出し、展示の列は出さない", () => {
+    const out = render({ display: false, designated: false });
+    expect(out).toContain("三日月宗近");
+    expect(out).toContain("雷切丸");
+    expect(out).not.toContain("名刀展");
+  });
+  it("展示で絞ると、会期と館を出す", () => {
+    const out = render({ display: true, designated: false });
+    expect(out).not.toContain("三日月宗近");
+    expect(out).toContain("1月27日（水）まで");
+    expect(out).toContain("館X");
+    expect(out).toContain("2件のうち1件");
+  });
+  it("当てはまる刀がないとき", () => {
+    expect(render({ display: true, designated: true })).toContain("当てはまる刀はありません");
   });
 });
