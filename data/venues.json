@@ -469,6 +469,16 @@
     "lat": 35.656494,
     "lng": 136.068817,
     "official_url": "https://tsuruga-municipal-museum.jp/",
+    "guide_url": "https://tsuruga-municipal-museum.jp/guide/annai/",
+    "access_url": "https://tsuruga-municipal-museum.jp/guide/access/",
+    "nearest_station": {
+      "text": "JR敦賀駅から徒歩約25分",
+      "source": {
+        "url": "https://tsuruga-municipal-museum.jp/guide/access/",
+        "title": "敦賀市立博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://tsuruga-municipal-museum.jp/",
@@ -505,6 +515,24 @@
     "confidence": "confirmed",
     "verified_at": "2026-10-07",
     "exhibitions_page_url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/319657.html",
+    "guide_url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/2912.html",
+    "access_url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/253394.html",
+    "nearest_station": {
+      "text": "JR福山駅 福山城口（北口）から西へ約400m",
+      "source": {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/253394.html",
+        "title": "ふくやま美術館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展覧会場内での撮影は、控えるように案内しています。",
+      "source": {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/2912.html",
+        "title": "ふくやま美術館 施設利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "福山市の公式サイト内。巡回先: 特別展、所蔵品展、小松安弘コレクション展示情報、アクセス。刀剣（小松安弘コレクション）は所蔵品展の中で展示されることが多い"
@@ -573,6 +601,16 @@
     "lat": 35.03111,
     "lng": 135.73528,
     "official_url": "https://kitanotenmangu.or.jp/",
+    "guide_url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+    "access_url": "https://kitanotenmangu.or.jp/access/",
+    "nearest_station": {
+      "text": "京福電車 北野白梅町駅から徒歩5分",
+      "source": {
+        "url": "https://kitanotenmangu.or.jp/access/",
+        "title": "北野天満宮 参拝時間・アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 宝物殿の案内（会期と主な刀剣）"
@@ -828,6 +866,16 @@
     "lng": 137.211712,
     "official_url": "https://www.shusui-museum.jp/",
     "exhibitions_page_url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/",
+    "guide_url": "https://www.shusui-museum.jp/visit/",
+    "access_url": "https://www.shusui-museum.jp/visit/",
+    "nearest_station": {
+      "text": "富山駅から徒歩20分／市内電車 環状線「大手モール」から徒歩5分",
+      "source": {
+        "url": "https://www.shusui-museum.jp/visit/",
+        "title": "秋水美術館 来館のご案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展覧会一覧、開催中の展覧会、次回の展覧会、展示作品目録（PDF）、来館のご案内。旧称は森記念秋水美術館"
@@ -1304,6 +1352,16 @@
     "lat": 35.063286,
     "lng": 136.694321,
     "official_url": "https://www.city.kuwana.lg.jp/bunka/bunkashisetsu/hakubutsukan/index.html",
+    "guide_url": "https://www.city.kuwana.lg.jp/hakubutukan/bunka/bunkashisetsu/24-11245-235-414.html",
+    "access_url": "https://www.city.kuwana.lg.jp/hakubutukan/bunka/bunkashisetsu/24-11245-235-414.html",
+    "nearest_station": {
+      "text": "JR・近鉄・養老鉄道 桑名駅 東口から徒歩15〜20分",
+      "source": {
+        "url": "https://www.city.kuwana.lg.jp/hakubutukan/bunka/bunkashisetsu/24-11245-235-414.html",
+        "title": "桑名市博物館 ご案内・交通アクセス・お問い合わせ先",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,
