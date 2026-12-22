@@ -72,8 +72,6 @@ export interface CheckOutcome {
   error?: string;
   /** robots.txt で禁止されていた */
   disallowed?: boolean;
-  /** 転送（リダイレクト）後の URL */
-  finalUrl?: string;
 }
 
 export function classify(outcome: CheckOutcome): LinkStatus {
@@ -83,7 +81,7 @@ export function classify(outcome: CheckOutcome): LinkStatus {
     if (outcome.status === 404 || outcome.status === 410) return "broken";
     return "warning";
   }
-  if (outcome.error && /ENOTFOUND|EAI_AGAIN_PERMANENT/.test(outcome.error)) return "broken";
+  if (outcome.error && outcome.error.includes("ENOTFOUND")) return "broken";
   return "warning";
 }
 
@@ -139,7 +137,7 @@ export function buildIssueBody(results: readonly LinkResult[], date: string): st
     lines.push(`  - 書かれている場所: ${describeLocations(r.locations)}`);
   }
   lines.push("");
-  lines.push("**直し方**: 館の公式サイトで、同じ情報が載っている新しいページを探し、`url` を差し替える（`retrieved_at` は見た日にする）。見つからなければ、その出典の情報が今も正しいか確かめられないので、値を `null` にするか、`confidence` を `\"unverified\"` にする。手順は `docs/self-maintenance.md` の「5. 困ったとき」。");
+  lines.push("**直し方**: 館の公式サイトで、同じ情報が載っている新しいページを探し、`url` を差し替える（`retrieved_at` は見た日にする）。見つからないときは、ほかの公式な出典に替えて `confidence` を `\"unverified\"` にする。`url` と `official_url` は必須の項目なので、`null` にしたり空にしたりしない（検査で失敗する）。`list_url`・`flyer_url`・`official_image_url` は、項目ごと消してよい。手順は `docs/self-maintenance.md` の「5. 困ったとき」。");
   lines.push("");
   const warnings = results.filter((r) => r.status === "warning");
   lines.push(`<details><summary>一時的かもしれないもの（${warnings.length}件）— 次の週も出るなら確かめる</summary>`);

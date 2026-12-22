@@ -6,88 +6,30 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { todayJst } from "../../src/lib/date.ts";
-import { isAllowed, policyFromResponse, type RobotsPolicy } from "../crawl/robots.ts";
 import { loadCrawlConfig } from "../crawl/targets.ts";
-import {
-  buildIssueBody,
-  classify,
-  collectLinks,
-  summarize,
-  type CheckOutcome,
-  type CollectedLink,
-  type LinkResult,
-} from "./links-lib.ts";
+import { checkHost } from "./check-host.ts";
+import { buildIssueBody, collectLinks, summarize, type CollectedLink, type LinkResult } from "./links-lib.ts";
 
 const root = resolve(import.meta.dirname, "..", "..");
 const { values } = parseArgs({
   options: { "out-md": { type: "string" }, "out-json": { type: "string" } },
 });
 const { user_agent, request_interval_ms } = loadCrawlConfig(resolve(root, "crawl", "targets.json"));
-const headers = { "User-Agent": user_agent, "Accept-Language": "ja" };
-const TIMEOUT_MS = 30_000;
-const RETRY_DELAY_MS = 10_000;
 /** 同時に確かめるホストの数（1つのホストには、間隔を空けて1件ずつ要求する） */
 const HOST_CONCURRENCY = 6;
 
-const sleep = (ms: number) => new Promise((done) => setTimeout(done, ms));
+const options = {
+  fetch,
+  sleep: (ms: number) => new Promise<void>((done) => setTimeout(done, ms)),
+  userAgent: user_agent,
+  intervalMs: request_interval_ms,
+};
 
 const files: Record<string, unknown> = {};
 for (const file of ["venues.json", "smiths.json", "swords.json", "exhibitions.json"]) {
   files[file] = JSON.parse(readFileSync(resolve(root, "data", file), "utf-8"));
 }
 const links = collectLinks(files);
-
-function errorText(e: unknown): string {
-  const err = e as { name?: string; message?: string; cause?: { code?: string } };
-  if (err?.name === "TimeoutError" || err?.name === "AbortError") return "timeout";
-  return err?.cause?.code ?? err?.message ?? String(e);
-}
-
-async function open(url: string): Promise<CheckOutcome> {
-  try {
-    const res = await fetch(url, { headers, redirect: "follow", signal: AbortSignal.timeout(TIMEOUT_MS) });
-    // 本文は使わないので読み捨てる
-    await res.body?.cancel().catch(() => {});
-    return { status: res.status, finalUrl: res.url };
-  } catch (e) {
-    return { error: errorText(e) };
-  }
-}
-
-async function robotsFor(origin: string): Promise<RobotsPolicy> {
-  try {
-    const res = await fetch(`${origin}/robots.txt`, { headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
-    return policyFromResponse(res.status, await res.text(), user_agent);
-  } catch {
-    return policyFromResponse(undefined, "", user_agent);
-  }
-}
-
-/** 1つのホストの URL を、間隔を空けて順に確かめる */
-async function checkHost(origin: string, group: CollectedLink[]): Promise<LinkResult[]> {
-  const policy = await robotsFor(origin);
-  const interval = Math.max(request_interval_ms, (policy.crawlDelaySeconds ?? 0) * 1000);
-  const out: LinkResult[] = [];
-  let first = true;
-  for (const link of group) {
-    const { pathname, search } = new URL(link.url);
-    let outcome: CheckOutcome;
-    if (!isAllowed(policy, pathname + search)) {
-      outcome = { disallowed: true };
-    } else {
-      if (!first) await sleep(interval);
-      first = false;
-      outcome = await open(link.url);
-      // 一時的な失敗（5xx・429・タイムアウト・通信エラー）は、少し待って1回だけ試し直す
-      if (classify(outcome) === "warning") {
-        await sleep(Math.max(RETRY_DELAY_MS, interval));
-        outcome = await open(link.url);
-      }
-    }
-    out.push({ ...link, outcome, status: classify(outcome) });
-  }
-  return out;
-}
 
 const groups = new Map<string, CollectedLink[]>();
 for (const link of links) {
@@ -104,7 +46,7 @@ await Promise.all(
   Array.from({ length: HOST_CONCURRENCY }, async () => {
     for (let next = queue.shift(); next; next = queue.shift()) {
       const [origin, group] = next;
-      results.push(...(await checkHost(origin, group)));
+      results.push(...(await checkHost(origin, group, options)));
       console.log(`  ${origin}（${group.length}件）`);
     }
   }),
