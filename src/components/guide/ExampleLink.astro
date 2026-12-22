@@ -1,0 +1,17 @@
+---
+// 例に使う刀のページへのリンク（D-038）。刀のIDがデータになければ、ビルドを止める。
+import { getEntry } from "astro:content";
+import { catalogSwordName } from "../../lib/display-name";
+import type { GuideExampleId } from "../../lib/guide";
+
+interface Props {
+  id: GuideExampleId;
+  /** 文字を差し替えるとき。省略すると刀の見出し */
+  text?: string;
+}
+const { id, text } = Astro.props;
+const entry = await getEntry("swords", id);
+if (!entry) throw new Error(`鑑賞の手引きで例に使っている刀が、データにありません: ${id}`);
+---
+
+<a class="g-ex" href={`/swords/${id}`}>{text ?? catalogSwordName(entry.data).heading}</a>

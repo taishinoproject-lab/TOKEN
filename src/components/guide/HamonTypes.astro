@@ -1,0 +1,33 @@
+---
+// 刃文の2つの型の略図（D-038）。架空の形を、波の式だけで描く。
+import { toPath } from "../../lib/blade-figure";
+
+const xs = Array.from({ length: 141 }, (_, i) => i);
+const types = [
+  { name: "直刃", reading: "すぐは", note: "まっすぐ", line: xs.map((x) => ({ x, y: 27 + Math.sin(x / 26) * 0.6 })) },
+  {
+    name: "乱刃",
+    reading: "みだれば",
+    note: "波のように変わる",
+    line: xs.map((x) => ({ x, y: 26 + Math.sin(x / 6.5) * 4 + Math.sin(x / 15 + 1) * 3.5 })),
+  },
+];
+---
+
+<div class="g-hamon">
+  {
+    types.map(({ name, reading, note, line }) => (
+      <figure>
+        <svg viewBox="0 0 140 44" role="img" aria-label={`${name}の略図。黒く見える部分と白く見える部分のさかい目が、${note}`}>
+          <rect class="ji" width="140" height="44" />
+          <path class="ha" d={`${toPath(line)}L140 44L0 44Z`} />
+          <path class="line" d={toPath(line)} />
+          <path class="line edge" d="M0 .6H140M0 43.4H140" />
+        </svg>
+        <figcaption>
+          <b>{name}</b>（{reading}）{note}
+        </figcaption>
+      </figure>
+    ))
+  }
+</div>

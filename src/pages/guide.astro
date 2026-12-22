@@ -1,0 +1,285 @@
+---
+// 鑑賞の手引き（D-038）。はじめて刀を見に行く人が、行く前の夜や電車の中で3〜4分で読めるようにする。
+// 事実は、博物館などの公的なページで確かめたものだけを書く（出典は src/lib/guide.ts）。
+import { getEntry } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import BladeFacing from "../components/guide/BladeFacing.astro";
+import BladeParts from "../components/guide/BladeParts.astro";
+import ExampleLink from "../components/guide/ExampleLink.astro";
+import GuideSources from "../components/guide/GuideSources.astro";
+import HamonTypes from "../components/guide/HamonTypes.astro";
+import { formatFullDate } from "../lib/date";
+import { GUIDE_CHECKED_AT, GUIDE_TERMS } from "../lib/guide";
+import "../styles/doc.css";
+import "../components/guide/guide.css";
+
+const toc = [
+  { id: "parts", label: "刀の部分の名前" },
+  { id: "points", label: "見どころは3つ" },
+  { id: "label", label: "札と目録の読み方" },
+  { id: "before", label: "行く前に確かめること" },
+  { id: "types", label: "刀の種類と時代" },
+];
+
+const parts = [
+  { name: "切先", text: "刀身の先端。" },
+  { name: "棟", text: "刃と反対側の、背の部分。" },
+  { name: "鎬", text: "棟の近くを縦に走る、いちばん高い筋。" },
+  { name: "刃文", text: "焼き入れで、刃に沿って現れる模様。" },
+  { name: "地鉄", text: "刃文より内側の、黒く見える鉄の肌。" },
+  { name: "反り", text: "刀身の曲がりの深さ。" },
+  { name: "刃長", text: "図の点線の長さ。茎は含まない。" },
+  { name: "茎", text: "柄（つか）の中に収まる部分。" },
+  { name: "目釘孔", text: "柄に留める釘を通す穴。" },
+  { name: "銘", text: "茎に刻まれた、作者の名前や年など。" },
+];
+
+// 札の読み方の例は、刀剣のデータからそのまま組み立てる
+const sample = (await getEntry("swords", "mikazuki-munechika"))?.data;
+if (!sample) throw new Error("札の読み方の例に使う刀が、データにありません");
+---
+
+<BaseLayout
+  title="鑑賞の手引き"
+  description="はじめて刀を見に行く人へ。刀の部分の名前、3つの見どころ、札の読み方、行く前に確かめることを、3〜4分で読めるようにまとめました。"
+>
+  <article class="doc guide">
+    <h1>鑑賞の手引き</h1>
+    <p class="lead">
+      はじめて刀を見に行く人のための、3〜4分の予習です。全部おぼえなくて大丈夫。気になるところだけ読んでください。
+    </p>
+
+    <nav class="g-toc" aria-label="この手引きの目次">
+      <ol>
+        {toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}
+      </ol>
+    </nav>
+
+    <section aria-labelledby="parts">
+      <h2 id="parts">刀の部分の名前</h2>
+      <div class="g-parts-wrap">
+        <BladeParts />
+        <dl class="g-dl">
+          {
+            parts.map((p) => (
+              <div>
+                <dt>{p.name}</dt>
+                <dd>{p.text}</dd>
+              </div>
+            ))
+          }
+        </dl>
+      </div>
+      <p class="small">図は説明のための略図で、実在の刀を写したものではありません。</p>
+      <GuideSources keys={["kyohakuPoints", "osafuneParts"]} />
+    </section>
+
+    <section aria-labelledby="points">
+      <h2 id="points">見どころは3つ</h2>
+
+      <h3>1. 姿（すがた）</h3>
+      <p>
+        まず全体の形を見ます。反りの深さ、手元と先の幅の差、切先の大きさに注目を。姿は時代で変わり、平安時代の終わりから鎌倉時代のはじめの太刀は細身で切先が小さく、南北朝時代には幅の広い、とても長い太刀が作られました。
+      </p>
+
+      <h3>2. 刃文（はもん）</h3>
+      <p>白く見える部分と黒く見える部分の、さかい目を見ます。光が当たると輝く模様が刃文です。</p>
+      <HamonTypes />
+
+      <h3>3. 地鉄（じがね）</h3>
+      <p>
+        黒く見える部分をのぞき込むと、木の肌のような細かい模様があります。鉄を折り返して鍛えたあとで、時代や流派で違いが出ます。3つの中では見つけにくいので、最後にゆっくりどうぞ。
+      </p>
+      <GuideSources keys={["toukenCharm", "toukenHistory", "kyohakuGuide", "bunkaIshida", "tetsuMuseum"]} />
+
+      <div class="g-box">
+        <h3>会場では、自分が動く</h3>
+        <ul>
+          <li><b>目の高さを、刀にそろえる。</b>低い位置にあれば、しゃがんで合わせます。</li>
+          <li><b>左右に少しずつ動く。</b>光の当たり方が変わり、見えなかった刃文が浮かびます。</li>
+          <li><b>見えなくても気にしない。</b>ケースや照明によって、刃文が見えにくいこともあります。</li>
+        </ul>
+        <GuideSources keys={["tetsuMuseum"]} />
+      </div>
+    </section>
+
+    <section aria-labelledby="label">
+      <h2 id="label">札と目録の読み方</h2>
+      <p>作品の札（キャプション）には、短い言葉がぎゅっと並んでいます。分けて読めば難しくありません。</p>
+      <div class="g-label">
+        <p class="g-label-t">
+          {sample.designation}　{sample.blade_type}　銘 {sample.mei}<br />（名物 {sample.go}）
+        </p>
+        <dl class="g-dl">
+          <div><dt>{sample.designation}</dt><dd>国の指定。</dd></div>
+          <div><dt>{sample.blade_type}</dt><dd>刀の種類。</dd></div>
+          <div><dt>銘 {sample.mei}</dt><dd>茎に「{sample.mei}」と刻まれている。</dd></div>
+          <div><dt>{sample.go}</dt><dd>この刀の呼び名。</dd></div>
+        </dl>
+      </div>
+      <p class="g-exs">例の刀 <ExampleLink id="mikazuki-munechika" /></p>
+      <p class="small">書き方や順番は、館によって違います。</p>
+      <GuideSources keys={["bunkaKyoKatana", "tnmHistory"]} />
+
+      <h3 id={GUIDE_TERMS.tachi}>太刀と刀</h3>
+      <p>
+        身につけたときの向きに合わせて展示されます。腰に吊るす<b>太刀</b>は刃が下、帯に差す<b>刀</b>・脇指・短刀は刃が上です。
+      </p>
+      <BladeFacing />
+      <GuideSources keys={["kyohakuPoints", "osafuneTypes"]} />
+
+      <h3 id={GUIDE_TERMS.mei}>銘・無銘</h3>
+      <p>
+        <b>銘</b>は、茎に刻まれた作者の名前や年など。「備前国長船住景光／元亨二年五月日」なら、土地と名前、作られた年月（1322年）です。銘がないものは<b>無銘</b>（むめい）。無銘でも高く評価されてきた刀は、数多くあります。
+      </p>
+      <p class="g-exs">例の刀 <ExampleLink id="koryu-kagemitsu" text="小龍景光（銘あり）" /><ExampleLink id="ishida-masamune" text="石田正宗（無銘）" /></p>
+      <GuideSources keys={["kyohakuPoints", "tnmHistory", "bunkaKoryu"]} />
+
+      <h3 id={GUIDE_TERMS.attribution}>在銘・極め・伝</h3>
+      <p>このサイトでは、刀匠の名前がどうやって分かったのかを、3つに分けて示しています。</p>
+      <dl class="g-dl">
+        <div><dt>在銘<small>ざいめい</small></dt><dd>本人の銘がある。</dd></div>
+        <div><dt>極め<small>きわめ</small></dt><dd>本人の銘はないが、作風などの鑑定で、その人の作とされている。</dd></div>
+        <div><dt>伝<small>でん</small></dt><dd>その人の作と伝えられている。確かさは極めより低い。</dd></div>
+      </dl>
+      <p>城和泉正宗の茎には、作者を正宗と鑑定した本阿弥光徳の署名が、金で入っています（金象嵌銘）。</p>
+      <p class="g-exs">例の刀 <ExampleLink id="jo-izumi-masamune" text="城和泉正宗（極め）" /><ExampleLink id="kii-kanemitsu" text="城井兼光（伝）" /></p>
+      <GuideSources keys={["tnmHistory", "bunkaJoIzumi", "fukuokaKanemitsu"]} />
+
+      <h3 id={GUIDE_TERMS.suriage}>磨上げ（すりあげ）</h3>
+      <p>
+        茎の側から削って、短くすること。太刀を刀に仕立て直すときなどに行われました。銘がなくなるほど短くしたものを、大磨上げ（おおすりあげ）といいます。
+      </p>
+      <GuideSources keys={["kyohakuPoints", "toukenTypes"]} />
+
+      <h3 id={GUIDE_TERMS.go}>号・名物</h3>
+      <p>
+        刀につけられた呼び名です。由来は、持ち主や見た目、逸話などさまざま。石田正宗は、石田三成の持ち物だったことから。小龍景光は、刀を短くしたために、彫られた龍が柄に隠れて小さく見えることからついた名前です。
+      </p>
+      <GuideSources keys={["kyohakuPoints", "bunkaIshida", "bunkaKoryu"]} />
+
+      <h3 id={GUIDE_TERMS.designation}>国宝・重要文化財</h3>
+      <p>
+        国が重要なものを<b>重要文化財</b>に指定し、その中でも特に価値の高いものを<b>国宝</b>に指定しています。
+      </p>
+      <dl class="g-dl">
+        <div><dt>重要美術品</dt><dd>海外への流出を防ぐための古い法律で、昭和24年まで認定されたもの。</dd></div>
+        <div><dt>御物<small>ぎょぶつ</small></dt><dd>皇室に伝えられてきた品。</dd></div>
+        <div><dt>特別重要刀剣など</dt><dd>日本美術刀剣保存協会の審査による区分。国の指定とは別。</dd></div>
+      </dl>
+      <GuideSources keys={["bunkaDesignation", "bunkaJubi", "bunkaGyobutsu", "toukenRanks"]} />
+    </section>
+
+    <section aria-labelledby="before">
+      <h2 id="before">行く前に確かめること</h2>
+      <ol class="g-check">
+        <li>
+          <h3>その刀が、いま出ているか</h3>
+          <p>
+            所蔵する館に行っても、いつも展示されているとは限りません。刀のページの「展示」に「いま会えます」とあるか、いつまでかを確かめてください。
+          </p>
+          <p class="g-exs"><a class="g-ex" href="/swords">刀を探す</a></p>
+        </li>
+        <li>
+          <h3>前期・後期、展示替え</h3>
+          <p>
+            同じ展覧会でも、期間によって出る刀が替わることがあります。刀のページの「この刀の展示」に、前期・後期などの区分と日付を載せています。
+          </p>
+        </li>
+        <li>
+          <h3>休館日</h3>
+          <p>
+            決まった曜日のほかに、展示替えの間も休む館があります。館のページの「館の公式サイト」から、行く日の予定を見ておくと安心です。
+          </p>
+        </li>
+        <li>
+          <h3>写真を撮れるか</h3>
+          <p>
+            館や作品で違います。東京国立博物館の平常展は、禁止の印がある作品を除いて撮影できますが、特別展は原則禁止。京都国立博物館は、展示室での撮影を断っています。
+          </p>
+        </li>
+        <li>
+          <h3>予約がいるか</h3>
+          <p>
+            人気の展覧会では、日付を指定した券を先に買う場合があります。2025年の徳川美術館の刀剣展では、前期の土日祝だけ事前の購入が必要でした。展覧会の公式ページで確かめてください。
+          </p>
+        </li>
+      </ol>
+      <GuideSources keys={["bunkaKyoKatana", "osafuneVisit", "tnmFaq", "tnmRequests", "kyohakuRequests", "tokugawaTicket"]} />
+
+      <div class="g-box">
+        <h3>見逃さないために</h3>
+        <ul>
+          <li>刀のページで<b>「推しの刀に登録」</b>を押すと、トップで展示の状態をまとめて見られます。</li>
+          <li>刀ごと・地域ごとに、展示の予定をスマホのカレンダーで受け取れます。</li>
+        </ul>
+        <p class="g-exs">
+          <a class="g-ex" href="/#h-oshi">推しの刀</a><a class="g-ex" href="/calendars">地域ごとのカレンダー</a>
+        </p>
+      </div>
+
+      <h3>会場での心得</h3>
+      <ul>
+        <li>作品にもケースにも触れない。手の跡がつくと、次の人が見づらくなります。</li>
+        <li>メモは鉛筆で。ペンやシャープペンシルは使えない館があります。</li>
+        <li>フラッシュや懐中電灯は使わない。</li>
+        <li>会話と靴の音は控えめに。大きな荷物はロッカーへ。</li>
+        <li>照明や温度は、作品を守るために調整されています。脱ぎ着しやすい服装で。</li>
+      </ul>
+      <GuideSources keys={["tnmRequests", "kyohakuRequests"]} />
+    </section>
+
+    <section aria-labelledby="types">
+      <h2 id="types">刀の種類と時代</h2>
+      <table class="g-types">
+        <thead>
+          <tr><th scope="col">種類</th><th scope="col">特徴</th><th scope="col">例</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">太刀<small>たち</small></th>
+            <td>刃を下にして腰に吊るす。約60cm以上。平安時代の後期から室町時代のはじめごろ。</td>
+            <td><ExampleLink id="mikazuki-munechika" /></td>
+          </tr>
+          <tr>
+            <th scope="row">刀<small>かたな</small></th>
+            <td>刃を上にして帯に差す。約60cm以上。室町時代から江戸時代の終わりごろ。</td>
+            <td><ExampleLink id="heshikiri-hasebe" /></td>
+          </tr>
+          <tr>
+            <th scope="row">脇指<small>わきざし</small></th>
+            <td>約30〜60cm。桃山・江戸時代には、刀とそろえて差した。</td>
+            <td><ExampleLink id="monoyoshi-sadamune" /></td>
+          </tr>
+          <tr>
+            <th scope="row">短刀<small>たんとう</small></th>
+            <td>約30cmまでの短いもの。</td>
+            <td><ExampleLink id="atsu-toshiro" /></td>
+          </tr>
+          <tr>
+            <th scope="row">剣<small>けん</small></th>
+            <td>両側に刃があり、反りがない。</td>
+            <td><ExampleLink id="mumei-ken-1" text="剣 無銘（国宝）" /></td>
+          </tr>
+          <tr>
+            <th scope="row">槍<small>やり</small></th>
+            <td>長い柄の先につけて突く。戦国時代の中ごろから広まった。</td>
+            <td><ExampleLink id="nihongo" /></td>
+          </tr>
+          <tr>
+            <th scope="row">薙刀<small>なぎなた</small></th>
+            <td>長い柄につける。室町時代までの合戦で多く使われた。</td>
+            <td><ExampleLink id="osafune-nagamitsu-naginata-1" text="薙刀 銘 長光造（国宝）" /></td>
+          </tr>
+        </tbody>
+      </table>
+      <GuideSources keys={["toukenTypes", "osafuneTypes", "fukuokaYari", "bunkaNaginata"]} />
+    </section>
+
+    <div class="actions">
+      <a class="btn" data-primary href="/swords">会いたい刀を探す</a>
+      <a class="btn" href="/exhibitions">展覧会を見る</a>
+    </div>
+    <p class="note-line">出典の最終確認日：{formatFullDate(GUIDE_CHECKED_AT)}</p>
+  </article>
+</BaseLayout>
