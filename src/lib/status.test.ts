@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { exhibitDisplayRanges, exhibitionStatus, mergeRanges, swordStatus, swordStatusText } from "./status";
+import { exhibitDisplayRanges, exhibitionStatus, lastDisplay, mergeRanges, nextDisplay, swordStatus, swordStatusText } from "./status";
 
 const meitoTen = {
   id: "2026-x-meito",
@@ -230,5 +230,28 @@ describe("展示日の分からない出品（D-032）", () => {
     expect(swordStatus("s", [open], "2027-01-18")).toEqual({ kind: "none" });
     expect(swordStatus("s", [{ ...open, status: "cancelled" as const }], "2026-12-22")).toEqual({ kind: "none" });
     expect(swordStatus("s", [{ ...open, status: "postponed" as const }], "2026-12-22")).toEqual({ kind: "none" });
+  });
+});
+
+describe("nextDisplay / lastDisplay（D-045）", () => {
+  const list = [meitoTen, futureTen];
+
+  it("次の展示は、今日より後に始まる最も早いもの。同じ展覧会の後期も含む", () => {
+    expect(nextDisplay("koki-only", list, "2026-10-01")).toEqual({ exhibitionId: meitoTen.id, from: "2026-11-01" });
+    expect(nextDisplay("zenki-only", list, "2026-10-01")).toEqual({ exhibitionId: futureTen.id, from: "2027-01-10" });
+    expect(nextDisplay("all-period", list, "2026-10-01")).toBeNull();
+  });
+
+  it("前回の公開は、その刀の展示が終わった日で選ぶ（展覧会の終了日ではない）", () => {
+    expect(lastDisplay("zenki-only", list, "2026-12-01")).toEqual({ exhibitionId: meitoTen.id, until: "2026-10-31" });
+    expect(lastDisplay("zenki-only", list, "2027-03-02")).toEqual({ exhibitionId: futureTen.id, until: "2027-03-01" });
+    expect(lastDisplay("koki-only", list, "2026-12-20")).toBeNull();
+  });
+
+  it("中止・延期の展覧会と、展示日の分からない行は使わない", () => {
+    expect(nextDisplay("future-only", [{ ...futureTen, status: "cancelled" as const }], "2026-10-01")).toBeNull();
+    const unknown = { ...futureTen, exhibits: [{ sword_id: "u", dates_unconfirmed: true as const }] };
+    expect(nextDisplay("u", [unknown], "2026-10-01")).toBeNull();
+    expect(lastDisplay("u", [unknown], "2027-04-01")).toBeNull();
   });
 });

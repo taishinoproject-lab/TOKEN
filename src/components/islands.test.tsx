@@ -83,10 +83,37 @@ describe("SwordExhibitView（刀剣詳細の展示欄）", () => {
   it("4. どれでもない：所蔵先を出す", () => {
     const out = render("2027-04-01");
     expect(out).toContain('data-status="none"');
+    expect(out).toContain("展示中の情報はありません");
     expect(out).toContain("所蔵先");
     expect(out).toContain('<a href="/venues/tnm">東京国立博物館</a>');
-    expect(out).toContain("登録されている展示の予定はありません。");
-    expect(out).not.toContain("会場");
+    expect(out).toContain("まだ予定が見つかっていません");
+    // 前回の公開：終わった展示のうち、最も新しいもの
+    expect(out).toContain("前回の公開");
+    expect(out).toContain("2027年3月14日まで");
+    expect(out).toContain("特別展");
+  });
+
+  it("いま展示中の刀には、次に会える展示も並べる。次がなければ、まだ見つかっていないと書く", () => {
+    const out = render("2026-10-07");
+    expect(out).toContain("次に会える");
+    expect(out).toContain("2027年2月3日（水）");
+    expect(out).not.toContain("前回の公開");
+    expect(render("2026-10-07", [exhibitions[0]])).toContain("まだ予定が見つかっていません");
+  });
+
+  it("予定がないときは、所蔵館の展示案内へのリンクを出す", () => {
+    const view = (today: string) =>
+      renderToStaticMarkup(
+        <SwordExhibitView
+          swordId="s"
+          holder={{ ...holder, prefecture: "東京都", infoUrl: "https://example.com/list" }}
+          exhibitions={exhibitions}
+          today={today}
+        />,
+      );
+    expect(view("2027-04-01")).toContain("所蔵先の展示案内を見る");
+    expect(view("2027-04-01")).toContain("（東京都）");
+    expect(view("2026-10-07")).not.toContain("所蔵先の展示案内を見る");
   });
 
   it("会期未定（D-012）の展示は「いま会えます・会期未定」", () => {

@@ -139,6 +139,43 @@ export function swordStatus(
   return onDisplay ?? coming ?? upcoming ?? announced ?? { kind: "none" };
 }
 
+/** 中止・延期でない展覧会での、この刀の展示期間（展示日の分からない行は除く） */
+function datedRanges(swordId: string, exhibitions: readonly ExhibitionForStatus[]): (DateRange & { exhibitionId: string })[] {
+  return exhibitions
+    .filter((ex) => !ex.status)
+    .flatMap((ex) =>
+      mergeRanges(
+        ex.exhibits.filter((e) => e.sword_id === swordId && !e.dates_unconfirmed).flatMap((e) => exhibitDisplayRanges(ex, e)),
+      ).map((r) => ({ ...r, exhibitionId: ex.id })),
+    );
+}
+
+/** 今日より後に始まる展示のうち、最も早いもの（D-045）。いま展示されている刀の「次」に使う。 */
+export function nextDisplay(
+  swordId: string,
+  exhibitions: readonly ExhibitionForStatus[],
+  today: IsoDate,
+): { exhibitionId: string; from: IsoDate } | null {
+  let next: { exhibitionId: string; from: IsoDate } | null = null;
+  for (const r of datedRanges(swordId, exhibitions)) {
+    if (r.start > today && (!next || r.start < next.from)) next = { exhibitionId: r.exhibitionId, from: r.start };
+  }
+  return next;
+}
+
+/** 終わった展示のうち、最も新しいもの（D-045）。予定のない刀の「前回の公開」に使う。 */
+export function lastDisplay(
+  swordId: string,
+  exhibitions: readonly ExhibitionForStatus[],
+  today: IsoDate,
+): { exhibitionId: string; until: IsoDate } | null {
+  let last: { exhibitionId: string; until: IsoDate } | null = null;
+  for (const r of datedRanges(swordId, exhibitions)) {
+    if (r.end !== null && r.end < today && (!last || r.end > last.until)) last = { exhibitionId: r.exhibitionId, until: r.end };
+  }
+  return last;
+}
+
 /** 刀剣の状態を、画面に出す一文にする。 */
 export function swordStatusText(status: SwordStatus, holderText: string): string {
   switch (status.kind) {
