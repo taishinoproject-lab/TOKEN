@@ -8,11 +8,13 @@ import SwordExhibit, { type SwordExhibitionView } from "../../components/SwordEx
 import Saya from "../../components/ui/Saya.tsx";
 import SwordSpec from "../../components/SwordSpec.tsx";
 import OshiButton from "../../components/oshi/OshiButton.tsx";
+import { SwordShare } from "../../components/share/PageShare.tsx";
 import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
 import { holderLine } from "../../lib/og/card";
-import { bladeAndMei, smithNames, swordDisplayName } from "../../lib/display-name";
+import { bladeAndMei, catalogSwordName, smithNames, swordDisplayName } from "../../lib/display-name";
 import { todayJst } from "../../lib/date";
+import type { SwordShareInput } from "../../lib/share-text";
 import { hasDesignationMark, latestRetrievedAt } from "../../lib/ui-format";
 
 export const getStaticPaths = (async () => {
@@ -58,6 +60,16 @@ const go = sword.go?.trim() || null;
 const holderVenue = venues.find((v) => v.id === sword.holder_venue_id);
 // 「個人蔵 蔵」「不明 蔵」のようにならないように、シェア用画像と同じ組み立て方を使う
 const holderTag = holderLine(sword.holder_text);
+// 共有の本文に使う項目。長い銘は目録と同じ短い見出しにし、未確認の所蔵先は出さない
+const share: SwordShareInput = {
+  swordId: sword.id,
+  name: catalogSwordName(sword).heading,
+  holder: sword.confidence === "unverified" ? null : holderTag,
+  exhibitions: exhibitionViews.map(({ id, title, start_date, end_date, status, periods, exhibits, venue, confidence }) => ({
+    id, title, start_date, end_date, status, periods, exhibits, confidence, venueName: venue?.name ?? "",
+  })),
+};
+const sharePath = `/swords/${sword.id}`;
 const holder = { text: sword.holder_text, href: holderVenue ? `/venues/${holderVenue.id}` : undefined };
 const firstSmith = sword.attributions.map((a) => smiths.find((s) => s.id === a.smith_id)).find((s) => s !== undefined);
 
@@ -142,6 +154,8 @@ const lastChecked = latestRetrievedAt(sword.sources);
             )
           }
         </CalendarLinks>
+
+        <SwordShare client:load sword={share} url={Astro.site ? new URL(sharePath, Astro.site).href : sharePath} buildToday={todayJst()} />
 
         <section class="mt-8" aria-labelledby="h-spec">
           <h2 id="h-spec" class="cap">作品データ</h2>

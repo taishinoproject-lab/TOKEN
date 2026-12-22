@@ -42,6 +42,10 @@ const options: VisitExhibitionOption[] = [
     venueName: "東京国立博物館",
     start_date: "2026-08-04",
     end_date: "2026-10-25",
+    swords: [
+      { id: "mikazuki-munechika", heading: "三日月宗近", isGo: true, sub: "太刀 銘 三条" },
+      { id: "tachi-kuniyuki", heading: "太刀 銘 国行", isGo: false, sub: "来国行" },
+    ],
   },
   {
     id: "2026-touken-museum-kotetsu-to-sukehiro",
@@ -50,6 +54,7 @@ const options: VisitExhibitionOption[] = [
     venueName: "刀剣博物館",
     start_date: "2026-09-13",
     end_date: null,
+    swords: [],
   },
 ];
 
@@ -95,6 +100,22 @@ describe("toVisit / parseVisits（壊れた値への備え）", () => {
 
   it("長すぎるひとことは切り詰める", () => {
     expect(toVisit(visit({ note: "あ".repeat(NOTE_MAX_LENGTH + 50) }))?.note).toHaveLength(NOTE_MAX_LENGTH);
+  });
+
+  it("会えた刀の項目がない記録（これまでの記録）も、そのまま読める", () => {
+    const parsed = parseVisits(JSON.stringify([visit()]));
+    expect(parsed).toEqual({ visits: [visit()], hadInvalid: false });
+    expect(parsed.visits[0]).not.toHaveProperty("swords");
+  });
+
+  it("会えた刀が壊れていても記録は残し、読める刀だけを重複なしで読む", () => {
+    const sword = { id: "mikazuki-munechika", heading: "三日月宗近", isGo: true };
+    expect(toVisit({ ...visit(), swords: [sword, null, { id: "x" }, sword, { id: "y", heading: "太刀 無銘" }] })?.swords).toEqual([
+      sword,
+      { id: "y", heading: "太刀 無銘", isGo: false },
+    ]);
+    expect(toVisit({ ...visit(), swords: "三日月宗近" })).toEqual(visit());
+    expect(toVisit({ ...visit(), swords: [] })).toEqual(visit());
   });
 
   it("値がない・空なら、記録なし", () => {
@@ -210,6 +231,18 @@ describe("validateVisitInput / createVisit", () => {
       note: "虎徹",
       createdAt: "2026-09-20T03:00:00.000Z",
     });
+  });
+
+  it("会えた刀は、出品リストにあるものだけを、その時点の見出しと一緒に残す（リストの順）", () => {
+    const input = { exhibitionId: options[0].id, date: "2026-09-20", note: "" };
+    const swords = (swordIds?: string[]) => createVisit({ ...input, swordIds }, options[0], new Date(), "id-2").swords;
+    expect(swords(["tachi-kuniyuki", "nai", "mikazuki-munechika"])).toEqual([
+      { id: "mikazuki-munechika", heading: "三日月宗近", isGo: true },
+      { id: "tachi-kuniyuki", heading: "太刀 銘 国行", isGo: false },
+    ]);
+    // 選んでいなければ、項目を付けない（これまでの記録と同じ形）
+    expect(createVisit({ ...input, swordIds: [] }, options[0], new Date(), "id-3")).not.toHaveProperty("swords");
+    expect(swords()).toBeUndefined();
   });
 
   it("IDは毎回ちがう", () => {
