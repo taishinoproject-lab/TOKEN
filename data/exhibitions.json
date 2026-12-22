@@ -939,6 +939,7 @@
       },
       {
         "label": "小太刀 銘 雲生",
+        "smith_id": "unsho",
         "note": "個人蔵（備前長船刀剣博物館寄託）"
       },
       {
@@ -2722,6 +2723,7 @@
       },
       {
         "label": "重要刀剣 太刀 銘 雲生",
+        "smith_id": "unsho",
         "period_ids": [
           "前期",
           "後期"
@@ -3559,19 +3561,24 @@
     "periods": [],
     "exhibits": [
       {
-        "label": "打刀 銘 陸奥守吉行"
+        "label": "打刀 銘 陸奥守吉行",
+        "smith_id": "mutsunokami-yoshiyuki"
       },
       {
-        "label": "槍 銘 吉行"
+        "label": "槍 銘 吉行",
+        "smith_id": "mutsunokami-yoshiyuki"
       },
       {
-        "label": "槍 銘 陸奥守吉行"
+        "label": "槍 銘 陸奥守吉行",
+        "smith_id": "mutsunokami-yoshiyuki"
       },
       {
-        "label": "十字槍 銘 吉行"
+        "label": "十字槍 銘 吉行",
+        "smith_id": "mutsunokami-yoshiyuki"
       },
       {
-        "label": "脇差 銘 陸奥守吉行"
+        "label": "脇差 銘 陸奥守吉行",
+        "smith_id": "mutsunokami-yoshiyuki"
       },
       {
         "label": "銘 備州長船康光（脇差）"
@@ -3597,6 +3604,11 @@
         "url": "https://www.actland.jp/museum/article/archives/1758",
         "title": "創造広場アクトランド（アクトミュージアム）イベント情報（会期「2026年11月14日（土）～2027年4月4日（日）」、会場「龍馬歴史館 2階・龍馬有縁資料館」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.actland.jp/museum/article/archives/1758",
+        "title": "創造広場アクトランド 同ページの「主な展示作品」（「陸奥守吉行の刀剣」の見出しの下に「打刀 銘 陸奥守吉行」「槍 銘 吉行」「槍 銘 陸奥守吉行」「十字槍 銘 吉行」「脇差 銘 陸奥守吉行」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "verified_at": "2026-12-20",
@@ -3728,6 +3740,7 @@
       },
       {
         "label": "刀 銘 荘司筑前大掾大慶藤直胤（花押） 文政四年五月日",
+        "smith_id": "taikei-naotane",
         "note": "日本美術刀剣保存協会・刀剣博物館蔵"
       },
       {
@@ -3958,6 +3971,8 @@
       },
       {
         "label": "重要文化財 太刀 雲生（拵共）",
+        "sword_id": "unsho-tachi-5",
+        "smith_id": "unsho",
         "note": "鎌倉時代・14世紀"
       }
     ],
