@@ -1,11 +1,12 @@
 ---
-// 刀剣の一覧（ヘッダーの「刀を探す」の行き先）。検索窓と、刀剣の目録（号の読みの五十音順、絞り込み付き・D-030）。
+// 刀剣の一覧（ヘッダーの「刀を探す」の行き先）。検索窓と、刀剣の目録（絞り込み付き・D-030、並び替え付き・D-031）。
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Search from "../../components/Search.tsx";
 import SwordIndex, { type IndexSword } from "../../components/SwordIndex.tsx";
 import { ATTRIBUTION_LEGEND } from "../../components/ui/AttributionMark.tsx";
 import { catalogSwordName, smithDisplayName } from "../../lib/display-name";
+import famous from "../../../data/famous-swords.json";
 import { todayJst } from "../../lib/date";
 import { compareSwordsForIndex } from "../../lib/listing";
 import { toNowExhibitions } from "../../lib/now-exhibitions";
@@ -66,7 +67,14 @@ const orderNote =
       <div class="sec-h">
         <h2 id="h-index">刀剣の目録</h2>
       </div>
-      <SwordIndex client:load swords={rows} exhibitions={exhibitions} buildToday={buildToday} orderNote={orderNote} />
+      <SwordIndex
+        client:load
+        swords={rows}
+        exhibitions={exhibitions}
+        buildToday={buildToday}
+        famousIds={famous.sword_ids}
+        orderNote={orderNote}
+      />
       <p class="legend">〔帰属〕{ATTRIBUTION_LEGEND}</p>
     </section>
   </div>

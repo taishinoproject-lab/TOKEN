@@ -28,9 +28,10 @@ data/
   smiths.json        刀匠
   swords.json        刀剣（実物1振り＝1件）
   exhibitions.json   展覧会（出品リストと展示期間を内包）
+  famous-swords.json 目録の「有名な刀から」の並び（刀の ID の順。D-031）
 ```
 
-- 各ファイルは、オブジェクトの配列とする。
+- 各ファイルは、オブジェクトの配列とする。`famous-swords.json` だけは `{ "$comment": "…", "sword_ids": [ … ] }` の形にする。
 - 型の定義と検証は `src/content.config.ts`（Astro の content collections ＋ zod）で行う。Astro へ移行するまでは `scripts/validate-data.ts` で行う。
 
 ---
@@ -297,6 +298,7 @@ interface Exhibit {
 
 - IDの重複、IDの書式違反（英小文字・数字・ハイフン以外）
 - 存在しないIDへの参照（`venue_id`、`smith_id`、`sword_id`、`period_ids`、`teacher_ids`）
+- `famous-swords.json` の `sword_ids` に、存在しないIDや重複がある
 - `start_date` が `end_date` より後になっている。展示期間が会期の外にはみ出している（`end_date` が null のときは、開始日側だけを確認する）
 - 会期・展示期間に、9000年以降の日付（`9999-12-31` などの代用の値）が入っている（D-012）
 - 館に `lat` / `lng` がない。展覧会に `official_url` がない

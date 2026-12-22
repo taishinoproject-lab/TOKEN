@@ -158,6 +158,12 @@ export const exhibitionSchema = z.strictObject({
   ...sampleFlag,
 });
 
+/** 目録の「有名な刀から」の並び（data/famous-swords.json、D-031） */
+export const famousSwordsSchema = z.strictObject({
+  $comment: z.string().optional(),
+  sword_ids: z.array(idSchema),
+});
+
 export type Source = z.infer<typeof sourceSchema>;
 export type Confidence = z.infer<typeof confidenceSchema>;
 export type Venue = z.infer<typeof venueSchema>;

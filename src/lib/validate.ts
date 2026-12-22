@@ -3,6 +3,7 @@ import type { z } from "zod";
 import { daysBetween, type IsoDate } from "./date";
 import {
   exhibitionSchema,
+  famousSwordsSchema,
   smithSchema,
   swordSchema,
   venueSchema,
@@ -13,7 +14,7 @@ import {
 } from "./schema";
 import { exhibitionStatus } from "./status";
 
-export type DataFile = "venues.json" | "smiths.json" | "swords.json" | "exhibitions.json";
+export type DataFile = "venues.json" | "smiths.json" | "swords.json" | "exhibitions.json" | "famous-swords.json";
 
 export interface Issue {
   file: DataFile | "data/*.json";
@@ -32,6 +33,8 @@ export interface RawData {
   smiths: unknown;
   swords: unknown;
   exhibitions: unknown;
+  /** data/famous-swords.json。省略すると確認しない（自動抽出の検証では扱わないため） */
+  famousSwords?: unknown;
 }
 
 export const ID_PATTERN = /^[a-z0-9-]+$/;
@@ -123,6 +126,25 @@ function checkConfirmedSources(
   }
 }
 
+function checkFamousSwords(raw: unknown, swordIds: ReadonlySet<string>, errors: Issue[]): void {
+  const file = "famous-swords.json" as const;
+  const result = famousSwordsSchema.safeParse(raw);
+  if (!result.success) {
+    for (const issue of result.error.issues) {
+      const path = issue.path.length > 0 ? `${issue.path.join(".")}: ` : "";
+      errors.push({ file, target: "(ファイル全体)", message: `${path}${issue.message}` });
+    }
+    return;
+  }
+  const seen = new Set<string>();
+  for (const id of result.data.sword_ids) {
+    const at = { file, target: id };
+    checkRef(swordIds, id, at, "sword_ids の刀剣", errors);
+    if (seen.has(id)) errors.push({ ...at, message: "sword_ids に同じIDが重複しています" });
+    seen.add(id);
+  }
+}
+
 export function validateData(raw: RawData, today: IsoDate): ValidationResult {
   const errors: Issue[] = [];
   const warnings: Issue[] = [];
@@ -142,6 +164,8 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
   const venueIds = idSet(venues.rawItems);
   const smithIds = idSet(smiths.rawItems);
   const swordIds = idSet(swords.rawItems);
+
+  if (raw.famousSwords !== undefined) checkFamousSwords(raw.famousSwords, swordIds, errors);
 
   for (const venue of venues.items) {
     checkConfirmedSources("venues.json", venue, errors, warnings);

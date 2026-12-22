@@ -1,4 +1,4 @@
-// 刀剣の目録（/swords）の絞り込み（D-030）。
+// 刀剣の目録（/swords）の絞り込み（D-030）と並び替え（D-031）。
 import type { IsoDate } from "./date";
 import type { Designation } from "./schema";
 import { compareEndDates, swordStatus, type ExhibitionForStatus, type SwordStatus } from "./status";
@@ -28,6 +28,30 @@ export function swordFilterSearch(filter: SwordFilter, currentSearch: string): s
   return text ? `?${text}` : "";
 }
 
+/** 目録の並び。初期は「有名な刀から」 */
+export type SwordSort = "famous" | "kana";
+
+export function parseSwordSort(search: string): SwordSort {
+  return new URLSearchParams(search).get("sort") === "kana" ? "kana" : "famous";
+}
+
+/** 初期の並びは URL に書かない。ほかの項目は変えない */
+export function swordSortSearch(sort: SwordSort, currentSearch: string): string {
+  const params = new URLSearchParams(currentSearch);
+  if (sort === "kana") params.set("sort", sort);
+  else params.delete("sort");
+  const text = params.toString();
+  return text ? `?${text}` : "";
+}
+
+/** famousIds の順に並べ、載っていない刀は渡された順（五十音順）のまま後ろに続ける */
+export function sortByFame<S extends { id: string }>(swords: readonly S[], famousIds: readonly string[]): S[] {
+  const rank = new Map(famousIds.map((id, i) => [id, i]));
+  const rankOf = (s: S) => rank.get(s.id) ?? famousIds.length;
+  // Array.prototype.sort は安定
+  return [...swords].sort((a, b) => rankOf(a) - rankOf(b));
+}
+
 const STATUS_ORDER: Record<SwordStatus["kind"], number> = {
   on_display: 0,
   coming_in_ongoing: 1,
@@ -47,7 +71,7 @@ export interface FilteredSword<S> {
   status: SwordStatus;
 }
 
-/** 絞り込む。展示で絞ったときだけ会期の順に並べ替え、それ以外は渡された順（五十音順）のまま */
+/** 絞り込む。展示で絞ったときだけ会期の順に並べ替え、それ以外は渡された順のまま */
 export function filterSwords<S extends { id: string; designation: Designation }>(
   swords: readonly S[],
   exhibitions: readonly ExhibitionForStatus[],

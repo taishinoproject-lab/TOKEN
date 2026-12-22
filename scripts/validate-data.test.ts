@@ -47,6 +47,14 @@ describe("scripts/validate-data.ts", () => {
     expect(output).toContain('venue_id の館 "no-such-venue" が存在しません');
   });
 
+  it("famous-swords.json に存在しないIDがあると失敗する", () => {
+    const dir = copyData();
+    writeFileSync(join(dir, "famous-swords.json"), JSON.stringify({ sword_ids: ["no-such-sword"] }));
+    const { status, output } = runScript(dir);
+    expect(status).toBe(1);
+    expect(output).toContain('sword_ids の刀剣 "no-such-sword" が存在しません');
+  });
+
   it("JSON として読めないファイルがあると失敗する", () => {
     const dir = copyData();
     writeFileSync(join(dir, "swords.json"), "[{");

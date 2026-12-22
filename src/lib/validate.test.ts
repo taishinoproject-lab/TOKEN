@@ -120,6 +120,19 @@ describe("validateData（data-model.md §12）", () => {
       expect(errors).toHaveLength(7);
     });
 
+    it("famous-swords.json の存在しないIDと重複", () => {
+      const { errors } = run((d) => Object.assign(d, { famousSwords: { sword_ids: ["sword-a", "no-sword", "sword-a"] } }));
+      expect(errors).toEqual([
+        { file: "famous-swords.json", target: "no-sword", message: 'sword_ids の刀剣 "no-sword" が存在しません' },
+        { file: "famous-swords.json", target: "sword-a", message: "sword_ids に同じIDが重複しています" },
+      ]);
+    });
+
+    it("famous-swords.json の形の誤り", () => {
+      const { errors } = run((d) => Object.assign(d, { famousSwords: ["sword-a"] }));
+      expect(errors).toEqual([expect.objectContaining({ file: "famous-swords.json" })]);
+    });
+
     it("会期の日付の逆転", () => {
       const { errors } = run((d) => {
         d.exhibitions[0].start_date = "2026-12-21";

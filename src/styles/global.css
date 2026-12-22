@@ -357,6 +357,41 @@
   .filters button[aria-pressed="true"]::before {
     content: "✓ ";
   }
+  /* 並び順の切り替え。絞り込みのボタンと見分けがつくように、枠のないラジオボタンにする */
+  .sorts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 20px;
+    min-width: 0;
+    margin: 6px 0 0;
+    padding: 0;
+    border: 0;
+    font-family: var(--font-gothic);
+    font-size: 14px;
+  }
+  .sorts legend {
+    float: left; /* legend を flex の行に並べる */
+    padding: 0;
+    font-size: 12px;
+    color: var(--color-usuzumi);
+  }
+  .sorts label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    cursor: pointer;
+  }
+  .sorts input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-kokuen);
+  }
+  .sorts:disabled label {
+    opacity: 0.45;
+    cursor: default;
+  }
   .filters-note {
     margin: 10px 0 12px;
     font-family: var(--font-gothic);
