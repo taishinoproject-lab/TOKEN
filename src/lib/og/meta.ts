@@ -17,15 +17,18 @@ export function ogImagePath(pathname: string): string | null {
   return page ? `/og/${page.kind}/${page.id}.png` : null;
 }
 
+/** 個別の画像がないページ（トップ、一覧など）に付ける、サイト共通の画像 */
+export const SITE_OG_IMAGE = "/og/site.png";
+
 /**
- * OGP に入れる URL。OGP の URL は絶対 URL である必要があるため、公開先（SITE_URL、astro.config.mjs の site）から組み立てる。
- * 公開先が未設定のとき（手元でのビルドなど）は、og:url は入れず、画像はサイト内のパスのままにする。
+ * OGP に入れる URL。OGP の URL は絶対 URL である必要があるため、公開先（astro.config.mjs の site）から組み立てる。
+ * 公開先がないときは、og:url は入れず、画像はサイト内のパスのままにする。
  */
-export function ogUrls(pathname: string, site: URL | undefined): { url: string | null; image: string | null } {
-  const imagePath = ogImagePath(pathname);
+export function ogUrls(pathname: string, site: URL | undefined): { url: string | null; image: string } {
+  const imagePath = ogImagePath(pathname) ?? SITE_OG_IMAGE;
   if (!site) return { url: null, image: imagePath };
   return {
     url: new URL(pathname, site).href,
-    image: imagePath ? new URL(imagePath, site).href : null,
+    image: new URL(imagePath, site).href,
   };
 }
