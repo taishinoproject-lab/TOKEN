@@ -1,10 +1,10 @@
 // 刀剣詳細の「展示」欄（data-model.md §9、docs/design/system.md §4.1）。
-// 展示情報の表（状態・会場・展覧会・この刀の展示・観覧料）と、要確認の注意欄。
+// 展示情報の表（いま・次に会える・前回の公開・展覧会・この刀の展示・観覧料）と、要確認の注意欄。
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { useEffect, useState } from "react";
-import { formatFullDate, todayJst } from "../lib/date";
+import { formatFullDate, formatMonthDayWeek, todayJst, type IsoDate } from "../lib/date";
 import type { Confidence } from "../lib/schema";
-import { exhibitionStatus, swordStatus, type ExhibitionForStatus } from "../lib/status";
+import { exhibitionStatus, lastDisplay, nextDisplay, swordStatus, type ExhibitionForStatus } from "../lib/status";
 import { exhibitPeriodText, exhibitionStatusView, formatSession, swordStatusView } from "../lib/status-view";
 import ExhibitTable, { type InfoRow } from "./ui/ExhibitTable";
 import HoursLink from "./venue-guide/HoursLink";
@@ -14,7 +14,7 @@ import { VenueNoticesView, type VenueNoticeGroup } from "./VenueNotices";
 
 export interface SwordExhibitionView extends ExhibitionForStatus {
   title: string;
-  venue: { name: string; href?: string; guide_url?: string } | null;
+  venue: { name: string; href?: string; prefecture?: string; guide_url?: string } | null;
   room?: string;
   admission?: string;
   official_url: string;
@@ -24,7 +24,8 @@ export interface SwordExhibitionView extends ExhibitionForStatus {
 
 interface Props {
   swordId: string;
-  holder: { text: string; href?: string };
+  /** 所蔵先。infoUrl は、所蔵館の展示案内のページ（なければ公式サイト） */
+  holder: { text: string; href?: string; prefecture?: string; infoUrl?: string };
   /** 所蔵館の閉室・休館のお知らせ（D-033）。展示の予定がないときに出す */
   holderNotices?: VenueNoticeGroup;
   /** この刀が出品される展覧会（exhibits はこの刀の行だけ） */
@@ -39,41 +40,108 @@ function LinkOrText({ text, href }: { text: string; href?: string }) {
   return href ? <a href={href}>{text}</a> : <>{text}</>;
 }
 
+/** 会場。館名（館のページへのリンク）・都道府県・展示室 */
+function Place({ exhibition }: { exhibition: SwordExhibitionView }) {
+  const { venue, room } = exhibition;
+  if (!venue && !room) return null;
+  return (
+    <span className="place">
+      {venue && <LinkOrText text={venue.name} href={venue.href} />}
+      {venue?.prefecture && `（${venue.prefecture}）`}
+      {room && <span className="sub">{room}</span>}
+    </span>
+  );
+}
+
+/** 「1月8日（金）」。今年でなければ年を付ける */
+const dateWithYear = (date: IsoDate, today: IsoDate) =>
+  `${date.slice(0, 4) === today.slice(0, 4) ? "" : `${date.slice(0, 4)}年`}${formatMonthDayWeek(date)}`;
+
 export function SwordExhibitView({ swordId, holder, holderNotices, exhibitions, today }: Omit<Props, "buildToday"> & { today: string }) {
   const status = swordStatus(swordId, exhibitions, today);
   const view = swordStatusView(status);
-  const exhibition = status.kind === "none" ? undefined : exhibitions.find((e) => e.id === status.exhibitionId);
+  const byId = (id: string) => exhibitions.find((e) => e.id === id);
+  const exhibition = status.kind === "none" ? undefined : byId(status.exhibitionId);
+  const onDisplay = status.kind === "on_display";
+  // いま展示中なら、その次の展示。そうでなければ、状態の判定で選んだ展示が「次」になる
+  const following = onDisplay ? nextDisplay(swordId, exhibitions, today) : null;
+  const last = status.kind === "none" ? lastDisplay(swordId, exhibitions, today) : null;
 
+  // 最初の2行（いま・次に会える）だけで、どこへ行けば会えるかが分かるようにする（D-045）
   const rows: InfoRow[] = [
     {
-      label: "状態",
+      label: "いま",
+      value:
+        onDisplay && exhibition ? (
+          <>
+            <StatusBadge tone={view.tone}>{view.badge}</StatusBadge>
+            <span className="until">{view.detail}</span>
+            <Place exhibition={exhibition} />
+          </>
+        ) : (
+          <>
+            展示中の情報はありません
+            <span className="sub">
+              所蔵先：
+              <LinkOrText text={holder.text} href={holder.href} />
+              {holder.prefecture && `（${holder.prefecture}）`}
+            </span>
+          </>
+        ),
+    },
+  ];
+  if (!onDisplay && exhibition) {
+    rows.push({
+      label: "次に会える",
       value: (
         <>
           <StatusBadge tone={view.tone}>{view.badge}</StatusBadge>
           {view.detail && <span className={status.kind === "announced" ? "sub" : "until"}>{view.detail}</span>}
-          {status.kind === "none" && (
-            <span className="until">
-              <LinkOrText text={holder.text} href={holder.href} />
-            </span>
-          )}
-          {status.kind === "none" && <span className="sub">登録されている展示の予定はありません。</span>}
+          <Place exhibition={exhibition} />
         </>
       ),
-    },
-  ];
+    });
+  } else if (following) {
+    const ex = byId(following.exhibitionId);
+    rows.push({
+      label: "次に会える",
+      value: (
+        <>
+          <span className="until lead">{dateWithYear(following.from, today)}から</span>
+          {ex && <Place exhibition={ex} />}
+        </>
+      ),
+    });
+  } else if (!(status.kind === "on_display" && status.permanent)) {
+    rows.push({
+      label: "次に会える",
+      value: (
+        <>
+          まだ予定が見つかっていません
+          <span className="sub">公式サイトで発表が確認できたら載せます。</span>
+        </>
+      ),
+    });
+  }
+  if (last) {
+    const ex = byId(last.exhibitionId);
+    rows.push({
+      label: "前回の公開",
+      value: (
+        <>
+          {formatFullDate(last.until)}まで
+          {ex && <Place exhibition={ex} />}
+          {ex && (
+            <span className="sub">
+              <a href={exhibitionHref(ex.id)}>{ex.title}</a>
+            </span>
+          )}
+        </>
+      ),
+    });
+  }
   if (exhibition) {
     rows.push(
-      {
-        label: "会場",
-        value: exhibition.venue ? (
-          <>
-            <LinkOrText text={exhibition.venue.name} href={exhibition.venue.href} />
-            {exhibition.room && `　${exhibition.room}`}
-          </>
-        ) : (
-          (exhibition.room ?? "—")
-        ),
-      },
       {
         label: "展覧会",
         value: (
@@ -105,6 +173,13 @@ export function SwordExhibitView({ swordId, holder, holderNotices, exhibitions, 
     <div data-status={status.kind}>
       <ExhibitTable rows={rows} caption="この刀の展示情報" />
       {exhibition?.venue?.guide_url && <HoursLink href={exhibition.venue.guide_url} />}
+      {status.kind === "none" && holder.infoUrl && (
+        <div className="actions">
+          <a className="btn" href={holder.infoUrl} rel="noopener noreferrer" target="_blank">
+            所蔵先の展示案内を見る ↗<small>{new URL(holder.infoUrl).hostname}（外部サイト）</small>
+          </a>
+        </div>
+      )}
       {status.kind === "none" && holderNotices && (
         <VenueNoticesView groups={[holderNotices]} heading="所蔵館のお知らせ" today={today} />
       )}

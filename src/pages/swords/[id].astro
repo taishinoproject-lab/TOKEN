@@ -48,7 +48,7 @@ const exhibitionViews: SwordExhibitionView[] = exhibitions.map((ex) => {
         period_ids: exhibit.period_ids,
         dates_unconfirmed: exhibit.dates_unconfirmed,
       })),
-    venue: venue ? { name: venue.name, href: `/venues/${venue.id}`, guide_url: venue.guide_url } : null,
+    venue: venue ? { name: venue.name, href: `/venues/${venue.id}`, prefecture: venue.prefecture, guide_url: venue.guide_url } : null,
     room: ex.room,
     admission: ex.admission,
     official_url: ex.official_url,
@@ -80,7 +80,12 @@ const calendarEvents = swordCalendarEvents({
   swordPageUrl: new URL(`/swords/${sword.id}`, Astro.site).href,
 });
 const sharePath = `/swords/${sword.id}`;
-const holder = { text: sword.holder_text, href: holderVenue ? `/venues/${holderVenue.id}` : undefined };
+const holder = {
+  text: sword.holder_text,
+  href: holderVenue ? `/venues/${holderVenue.id}` : undefined,
+  prefecture: holderVenue?.prefecture,
+  infoUrl: holderVenue && (holderVenue.exhibitions_page_url ?? holderVenue.official_url),
+};
 const firstSmith = sword.attributions.map((a) => smiths.find((s) => s.id === a.smith_id)).find((s) => s !== undefined);
 
 const tags = [
@@ -120,7 +125,7 @@ const lastChecked = latestRetrievedAt(sword.sources);
       {" ／ "}<span aria-current="page">{name.heading}</span>
     </nav>
 
-    <article class="grid gap-7 pt-5 pb-4 min-[900px]:grid-cols-[300px_minmax(0,1fr)] min-[900px]:gap-12">
+    <article class="sword-page pt-5 pb-4" data-has-go={go ? "" : undefined}>
       <Saya
         text={name.heading}
         isGo={go !== null}
@@ -128,8 +133,14 @@ const lastChecked = latestRetrievedAt(sword.sources);
         side={go ? bladeAndMei(sword) : smithNames(sword, smiths)}
       />
 
-      <div class="min-w-0">
-        <h1 class="m-0 text-[28px] leading-[1.4] font-extrabold tracking-[0.1em]">{name.heading}</h1>
+      <div class="min-w-0" data-area="head">
+        <h1
+          class:list={[
+            "m-0 leading-[1.4] font-extrabold",
+            // 号のない刀は、見出しが長い銘になる。スマホで何行にもならないように小さくする
+            [...name.heading].length > 16 ? "text-[18px] tracking-[0.04em] min-[900px]:text-[24px]" : "text-[28px] tracking-[0.1em]",
+          ]}
+        >{name.heading}</h1>
         {name.subtitle && <p class="mt-1 text-base text-usuzumi">{name.subtitle}</p>}
         <ul class="tags">
           {
@@ -149,8 +160,10 @@ const lastChecked = latestRetrievedAt(sword.sources);
         </ul>
 
         <OshiButton client:load swordId={sword.id} />
+      </div>
 
-        <section class="mt-6" aria-labelledby="h-exhibit">
+      <div class="min-w-0" data-area="body">
+        <section aria-labelledby="h-exhibit">
           <h2 id="h-exhibit" class="cap rule-double pt-3">展示<span>この刀に会える場所と期間</span></h2>
           <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} exhibitions={exhibitionViews} buildToday={todayJst()} />
         </section>
