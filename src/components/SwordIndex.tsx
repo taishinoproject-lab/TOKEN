@@ -1,10 +1,20 @@
-// 刀剣の目録（/swords）と、その絞り込み（D-030）。
+// 刀剣の目録（/swords）と、その絞り込み（D-030）・並び替え（D-031）。
 // ビルド時は全件を描画し、ブラウザで今日の日付（日本時間）と URL の指定を使って描画し直す。
 import { useEffect, useState } from "react";
 import { formatMonthDayWeek, OPEN_END_LABEL, todayJst } from "../lib/date";
 import { quoteTitle } from "../lib/quote-title";
 import type { SwordStatus } from "../lib/status";
-import { filterSwords, NO_FILTER, parseSwordFilter, swordFilterSearch, type SwordFilter } from "../lib/sword-filter";
+import {
+  filterSwords,
+  NO_FILTER,
+  parseSwordFilter,
+  parseSwordSort,
+  sortByFame,
+  swordFilterSearch,
+  swordSortSearch,
+  type SwordFilter,
+  type SwordSort,
+} from "../lib/sword-filter";
 import type { NowExhibition, NowSword } from "./NowOnDisplay";
 import Catalog, { type CatalogRow } from "./ui/Catalog";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
@@ -18,7 +28,9 @@ interface Props {
   swords: IndexSword[];
   exhibitions: NowExhibition[];
   buildToday: string;
-  /** 絞り込んでいないときの並び順の説明 */
+  /** 「有名な刀から」の並び（刀の ID） */
+  famousIds: string[];
+  /** 五十音順の説明 */
   orderNote: string;
 }
 
@@ -46,16 +58,31 @@ const BUTTONS: { key: keyof SwordFilter; label: string }[] = [
   { key: "designated", label: "国宝・重要文化財だけ" },
 ];
 
+const SORTS: { key: SwordSort; label: string }[] = [
+  { key: "famous", label: "有名な刀から" },
+  { key: "kana", label: "五十音順" },
+];
+
 export function SwordIndexView({
   swords,
   exhibitions,
   today,
+  famousIds,
   orderNote,
   filter,
+  sort,
   onToggle,
-}: Omit<Props, "buildToday"> & { today: string; filter: SwordFilter; onToggle?: (key: keyof SwordFilter) => void }) {
+  onSort,
+}: Omit<Props, "buildToday"> & {
+  today: string;
+  filter: SwordFilter;
+  sort: SwordSort;
+  onToggle?: (key: keyof SwordFilter) => void;
+  onSort?: (sort: SwordSort) => void;
+}) {
   const exhibitionById = new Map(exhibitions.map((e) => [e.id, e]));
-  const items = filterSwords(swords, exhibitions, filter, today);
+  const sorted = sort === "famous" ? sortByFame(swords, famousIds) : swords;
+  const items = filterSwords(sorted, exhibitions, filter, today);
   const rows: CatalogRow[] = items.map(({ sword, status }) => ({
     key: sword.id,
     heading: sword.heading,
@@ -72,7 +99,11 @@ export function SwordIndexView({
       />
     ),
   }));
-  const order = filter.display ? "展示中（終わりが近い順）→ 開催予定（始まりが近い順）" : orderNote;
+  const order = filter.display
+    ? "展示中（終わりが近い順）→ 開催予定（始まりが近い順）"
+    : sort === "famous"
+      ? "有名な刀から（運営者の選定。ほかの刀は後ろに五十音順）"
+      : orderNote;
 
   return (
     <>
@@ -83,6 +114,16 @@ export function SwordIndexView({
           </button>
         ))}
       </div>
+      {/* 展示で絞っている間は会期の順になるので、並び順は選べない */}
+      <fieldset className="sorts" disabled={filter.display}>
+        <legend>並び順</legend>
+        {SORTS.map(({ key, label }) => (
+          <label key={key}>
+            <input type="radio" name="sword-sort" value={key} checked={sort === key} onChange={() => onSort?.(key)} />
+            {label}
+          </label>
+        ))}
+      </fieldset>
       <p className="filters-note" aria-live="polite">
         {items.length === swords.length ? `${swords.length}件` : `${swords.length}件のうち${items.length}件`} ／ {order}
       </p>
@@ -102,17 +143,26 @@ export function SwordIndexView({
 export default function SwordIndex({ buildToday, ...props }: Props) {
   const [today, setToday] = useState(buildToday);
   const [filter, setFilter] = useState(NO_FILTER);
+  const [sort, setSort] = useState<SwordSort>("famous");
   useEffect(() => {
     setToday(todayJst());
+    setSort(parseSwordSort(window.location.search));
     setFilter(parseSwordFilter(window.location.search));
   }, []);
 
+  const replaceSearch = (toSearch: (current: string) => string) => {
+    const { pathname, search, hash } = window.location;
+    window.history.replaceState(window.history.state, "", pathname + toSearch(search) + hash);
+  };
   const onToggle = (key: keyof SwordFilter) => {
     const next = { ...filter, [key]: !filter[key] };
     setFilter(next);
-    const { pathname, search, hash } = window.location;
-    window.history.replaceState(window.history.state, "", pathname + swordFilterSearch(next, search) + hash);
+    replaceSearch((search) => swordFilterSearch(next, search));
+  };
+  const onSort = (next: SwordSort) => {
+    setSort(next);
+    replaceSearch((search) => swordSortSearch(next, search));
   };
 
-  return <SwordIndexView {...props} today={today} filter={filter} onToggle={onToggle} />;
+  return <SwordIndexView {...props} today={today} filter={filter} sort={sort} onToggle={onToggle} onSort={onSort} />;
 }

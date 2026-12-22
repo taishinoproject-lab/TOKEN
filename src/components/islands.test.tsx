@@ -212,10 +212,28 @@ describe("SwordIndexView", () => {
       confidence: "confirmed" as const,
     },
   ];
-  const render = (filter: { display: boolean; designated: boolean }, today = "2026-12-22") =>
+  const render = (filter: { display: boolean; designated: boolean }, today = "2026-12-22", sort: "famous" | "kana" = "famous") =>
     renderToStaticMarkup(
-      <SwordIndexView swords={swords} exhibitions={exhibitions} today={today} orderNote="五十音順" filter={filter} />,
+      <SwordIndexView
+        swords={swords}
+        exhibitions={exhibitions}
+        today={today}
+        famousIds={["t"]}
+        orderNote="号の読みの五十音順"
+        filter={filter}
+        sort={sort}
+      />,
     );
+
+  it("「有名な刀から」は指定の順、「五十音順」は渡された順", () => {
+    const none = { display: false, designated: false };
+    const famous = render(none);
+    expect(famous.indexOf("雷切丸")).toBeLessThan(famous.indexOf("三日月宗近"));
+    expect(famous).toContain("有名な刀から（運営者の選定");
+    const kana = render(none, "2026-12-22", "kana");
+    expect(kana.indexOf("三日月宗近")).toBeLessThan(kana.indexOf("雷切丸"));
+    expect(kana).toContain("号の読みの五十音順");
+  });
 
   it("絞り込まなければ全件を出し、展示の列は出さない", () => {
     const out = render({ display: false, designated: false });

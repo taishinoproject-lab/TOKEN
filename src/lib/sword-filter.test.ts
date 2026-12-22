@@ -1,7 +1,15 @@
 import { describe, expect, it } from "vitest";
 import type { Designation } from "./schema";
 import type { ExhibitionForStatus } from "./status";
-import { filterSwords, NO_FILTER, parseSwordFilter, swordFilterSearch } from "./sword-filter";
+import {
+  filterSwords,
+  NO_FILTER,
+  parseSwordFilter,
+  parseSwordSort,
+  sortByFame,
+  swordFilterSearch,
+  swordSortSearch,
+} from "./sword-filter";
 
 const sword = (id: string, designation: Designation) => ({ id, designation });
 const ex = (id: string, start: string, end: string, swordIds: string[]): ExhibitionForStatus => ({
@@ -44,5 +52,17 @@ describe("URL", () => {
     expect(search).toBe("?q=abc&display=1");
     expect(parseSwordFilter(search)).toEqual({ display: true, designated: false });
     expect(swordFilterSearch(NO_FILTER, "?display=1")).toBe("");
+  });
+});
+
+describe("並び替え", () => {
+  it("指定した順に並べ、載っていない刀は元の順で後ろに続ける", () => {
+    expect(sortByFame(swords, ["soon", "none"]).map((s) => s.id)).toEqual(["soon", "none", "later", "long", "next"]);
+  });
+  it("初期は有名な刀から。五十音順だけを URL に残す", () => {
+    expect(parseSwordSort("")).toBe("famous");
+    expect(swordSortSearch("kana", "?display=1")).toBe("?display=1&sort=kana");
+    expect(parseSwordSort("?display=1&sort=kana")).toBe("kana");
+    expect(swordSortSearch("famous", "?sort=kana")).toBe("");
   });
 });
