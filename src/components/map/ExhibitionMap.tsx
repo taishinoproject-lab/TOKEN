@@ -2,7 +2,7 @@
 // ビルド時に埋め込んだデータを、ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { useEffect, useMemo, useRef, useState } from "react";
 import L from "leaflet";
-import { formatDateRange, todayJst, type IsoDate } from "../../lib/date";
+import { formatDateRange, PERMANENT_LABEL, todayJst, type IsoDate } from "../../lib/date";
 import { mapPins, type MapData, type MapPin } from "../../lib/map-data";
 import { exhibitionStatusLabel } from "../../lib/status";
 import { exhibitionStatusView, formatSession } from "../../lib/status-view";
@@ -17,7 +17,8 @@ interface Props {
   buildToday: IsoDate;
 }
 
-const period = (ex: { start_date: IsoDate; end_date: IsoDate | null }) => formatDateRange(ex.start_date, ex.end_date);
+const period = (ex: { start_date: IsoDate; end_date: IsoDate | null; permanent?: true }) =>
+  ex.permanent ? PERMANENT_LABEL : formatDateRange(ex.start_date, ex.end_date);
 
 function popupContent(pin: MapPin, visited: boolean): HTMLElement {
   return el(
@@ -144,7 +145,7 @@ export default function ExhibitionMap({ data, buildToday }: Props) {
                         {exhibitionStatusLabel[ex.status]}
                       </StatusBadge>{" "}
                       <a href={`/exhibitions/${ex.id}`}>{ex.title}</a>
-                      <span className="map-session">{formatSession(ex.start_date, ex.end_date)}</span>
+                      <span className="map-session">{formatSession(ex.start_date, ex.end_date, ex.permanent)}</span>
                     </li>
                   ))}
                 </ul>

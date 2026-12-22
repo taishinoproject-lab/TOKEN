@@ -52,6 +52,8 @@ export interface VisitExhibitionOption {
   venueName: string;
   start_date: IsoDate;
   end_date: IsoDate | null;
+  /** 常設展示（D-041） */
+  permanent?: true;
   /** 出品リストのうち、刀のページがあるもの。sub は同じ見出しの刀を見分けるための補足 */
   swords: (VisitSword & { sub: string })[];
 }

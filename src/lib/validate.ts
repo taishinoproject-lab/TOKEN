@@ -39,6 +39,9 @@ export interface RawData {
 
 export const ID_PATTERN = /^[a-z0-9-]+$/;
 
+/** 再開未定のお知らせ（D-042）で、最後に確かめた日がこの日数より古いと警告する。 */
+export const OPEN_NOTICE_MAX_AGE_DAYS = 90;
+
 /** 開催中・開催予定の展覧会で、最終確認日がこの日数より古いと警告する。 */
 export const VERIFIED_AT_MAX_AGE_DAYS = 14;
 
@@ -190,6 +193,14 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
 
     (venue.notices ?? []).forEach((notice, i) => {
       const at = { file: "venues.json" as const, target: `${venue.id} のお知らせ #${i}` };
+      if (notice.end_date === null) {
+        // 終了日がないと自動では消えないので、最後に確かめた日から時間がたったら知らせる（D-042）
+        const checked = notice.sources.map((s) => s.retrieved_at).sort().at(-1);
+        if (checked && daysBetween(checked, today) > OPEN_NOTICE_MAX_AGE_DAYS) {
+          warnings.push({ ...at, message: `再開未定のお知らせです。最後に確かめた日（${checked}）から${OPEN_NOTICE_MAX_AGE_DAYS}日を過ぎました。公式ページで確かめてください` });
+        }
+        return;
+      }
       if (notice.start_date > notice.end_date) {
         errors.push({ ...at, message: `開始日（${notice.start_date}）が終了日（${notice.end_date}）より後です` });
       }
@@ -245,7 +256,11 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
         });
       }
     }
-    if (ex.end_date === null) {
+    if (ex.permanent) {
+      if (ex.end_date !== null) errors.push({ ...at, message: "常設展示（permanent）では、end_date を null にしてください（D-041）" });
+      if (ex.periods.length > 0) errors.push({ ...at, message: "常設展示（permanent）には、展示期間の区分（periods）を付けられません（D-041）" });
+      if (ex.start_date > today) errors.push({ ...at, message: "常設展示（permanent）の start_date は、常設と確かめた日（今日以前）にしてください（D-041）" });
+    } else if (ex.end_date === null) {
       warnings.push({ ...at, message: "会期の終了日が未定です（end_date: null）。公式サイトで確認してください" });
     }
 

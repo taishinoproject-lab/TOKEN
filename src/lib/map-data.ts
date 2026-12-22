@@ -15,7 +15,7 @@ export interface MapVenue {
 }
 
 /** 地図に埋め込む展覧会の項目。 */
-export type MapExhibition = Pick<Exhibition, "id" | "title" | "venue_id" | "start_date" | "end_date" | "status">;
+export type MapExhibition = Pick<Exhibition, "id" | "title" | "venue_id" | "start_date" | "end_date" | "permanent" | "status">;
 
 export interface MapData {
   venues: MapVenue[];
@@ -65,6 +65,7 @@ export function toMapData(
       venue_id: ex.venue_id,
       start_date: ex.start_date,
       end_date: ex.end_date,
+      permanent: ex.permanent,
       ...(ex.status ? { status: ex.status } : {}),
     }));
   const usedVenueIds = new Set(mapExhibitions.map((ex) => ex.venue_id));

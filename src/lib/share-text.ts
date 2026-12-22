@@ -42,7 +42,9 @@ export function swordShareText({ swordId, name, holder, exhibitions }: SwordShar
   switch (status.kind) {
     case "on_display":
       return withCheck(
-        status.until === null
+        status.permanent
+          ? `${name}は、${ex.venueName}で常設展示。見られない日もあるので、${CHECK_OFFICIAL}`
+          : status.until === null
           ? `${name}は、${ex.venueName}で展示中。終了日は未定です。${CHECK_OFFICIAL}`
           : `${name}は、${ex.venueName}で${shareDate(status.until, today)}まで展示。`,
         ex.confidence,
@@ -55,7 +57,7 @@ export function swordShareText({ swordId, name, holder, exhibitions }: SwordShar
   }
 }
 
-export interface ExhibitionShareInput extends Pick<Exhibition, "title" | "start_date" | "end_date" | "status" | "confidence"> {
+export interface ExhibitionShareInput extends Pick<Exhibition, "title" | "start_date" | "end_date" | "permanent" | "status" | "confidence"> {
   venueName: string;
 }
 
@@ -66,7 +68,9 @@ export function exhibitionShareText(ex: ExhibitionShareInput, today: IsoDate): s
   switch (exhibitionStatus(ex, today)) {
     case "ongoing":
       return withCheck(
-        ex.end_date === null
+        ex.permanent
+          ? `${head}${at}常設展示。見られない日もあるので、${CHECK_OFFICIAL}`
+          : ex.end_date === null
           ? `${head}${at}開催中。終了日は未定です。${CHECK_OFFICIAL}`
           : `${head}${at}${shareDate(ex.end_date, today)}まで開催中。`,
         ex.confidence,

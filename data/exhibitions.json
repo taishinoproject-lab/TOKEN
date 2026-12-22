@@ -4024,7 +4024,6 @@
     "id": "2027-kashihara-jingu-hono-to",
     "title": "宝物館特別展「橿原神宮の奉納刀」",
     "venue_id": "kashihara-jingu",
-    "room": "宝物館",
     "start_date": "2027-01-01",
     "end_date": "2027-07-11",
     "official_url": "https://kashiharajingu.or.jp/news/%e5%ae%9d%e7%89%a9%e9%a4%a8/14744.html",
@@ -4160,6 +4159,45 @@
     ],
     "verified_at": "2026-12-20",
     "added_at": "2026-12-21",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "atsuta-jingu-permanent-otachi",
+    "title": "剣の宝庫 草薙館 常設展示の大太刀",
+    "venue_id": "atsuta-jingu",
+    "room": "剣の宝庫 草薙館",
+    "start_date": "2026-12-22",
+    "end_date": null,
+    "permanent": true,
+    "official_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "大太刀 銘 末之青江",
+        "sword_id": "tarotachi"
+      },
+      {
+        "label": "大太刀 銘 千代鶴國安",
+        "sword_id": "jirotachi",
+        "smith_id": "chiyozuru-kuniyasu"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館（「真柄太刀」と呼ばれる大太刀2口の常設展示）",
+        "retrieved_at": "2026-12-22",
+        "quote": "大太刀二口を同館内に常設展示致しております。"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館（大太刀の銘・刃長）",
+        "retrieved_at": "2026-12-22",
+        "quote": "大太刀 銘末之青江 刃長221.5cm 反り3.4cm 全長303cm"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
     "confidence": "confirmed"
   }
 ]

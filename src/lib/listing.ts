@@ -72,7 +72,7 @@ export function exhibitRowPeriod(
   return periods.map((p) => `${p.id}（${formatMonthDayJa(p.start_date)}〜${formatMonthDayJa(p.end_date)}）`).join("・");
 }
 
-export type ExhibitionGroupKey = "ongoing" | "upcoming" | "ended";
+export type ExhibitionGroupKey = "ongoing" | "permanent" | "upcoming" | "ended";
 
 export interface GroupedExhibition<E> {
   exhibition: E;
@@ -84,23 +84,25 @@ export type ExhibitionGroups<E> = Record<ExhibitionGroupKey, GroupedExhibition<E
 /**
  * 展覧会を、開催中・開催予定・終了に分ける。延期は開催予定に、中止は終了に入れる（札で区別する）。
  * - 開催中：終了日の近い順（終了日が未定のものは最後）
+ * - 常設展示（D-041）：ID の順
  * - 開催予定：開始日の早い順
  * - 終了：終了日の新しい順。endedLimit を指定すると、その件数までにする
  */
-export function groupExhibitions<E extends Pick<Exhibition, "id" | "start_date" | "end_date" | "status">>(
+export function groupExhibitions<E extends Pick<Exhibition, "id" | "start_date" | "end_date" | "permanent" | "status">>(
   exhibitions: readonly E[],
   today: IsoDate,
   options: { endedLimit?: number } = {},
 ): ExhibitionGroups<E> {
-  const groups: ExhibitionGroups<E> = { ongoing: [], upcoming: [], ended: [] };
+  const groups: ExhibitionGroups<E> = { ongoing: [], permanent: [], upcoming: [], ended: [] };
   for (const exhibition of exhibitions) {
     const status = exhibitionStatus(exhibition, today);
     const key: ExhibitionGroupKey =
-      status === "ongoing" ? "ongoing" : status === "upcoming" || status === "postponed" ? "upcoming" : "ended";
+      status === "ongoing" ? (exhibition.permanent ? "permanent" : "ongoing") : status === "upcoming" || status === "postponed" ? "upcoming" : "ended";
     groups[key].push({ exhibition, status });
   }
   const byId = (a: GroupedExhibition<E>, b: GroupedExhibition<E>) => compareText(a.exhibition.id, b.exhibition.id);
   groups.ongoing.sort((a, b) => compareEndDates(a.exhibition.end_date, b.exhibition.end_date) || byId(a, b));
+  groups.permanent.sort(byId);
   groups.upcoming.sort((a, b) => compareText(a.exhibition.start_date, b.exhibition.start_date) || byId(a, b));
   groups.ended.sort(
     (a, b) => compareEndDates(b.exhibition.end_date ?? b.exhibition.start_date, a.exhibition.end_date ?? a.exhibition.start_date) || byId(a, b),

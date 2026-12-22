@@ -86,7 +86,7 @@ interface Venue {
   notices?: {                   // 閉室・休館のお知らせ（D-033）
     text: string;               // 短い事実の文
     start_date: ISODate;
-    end_date: ISODate;          // 必須（消し忘れを防ぐため）
+    end_date: ISODate | null;   // 再開の時期が決まっていなければ null（D-042。「再開の時期は未定」と表示する）
     sources: Source[];          // 1件以上。先頭の URL を画面の「公式ページ」にする
   }[];
   verified_at: ISODate;
@@ -208,6 +208,7 @@ interface Exhibition {
   room?: string;                // "本館13室", "平成館"
   start_date: ISODate;
   end_date: ISODate | null;     // 終了日が分からなければ null（D-012）。"9999-12-31" などの代用の値は使わない
+  permanent?: true;             // 期限のない常設展示（D-041）。end_date は null、start_date は常設と確かめた日（画面には出さない）
   status?: "cancelled" | "postponed";  // 中止・延期。通常は省略し、日付から判定する
   official_url: string;         // 必須。展覧会の公式ページ
   flyer_url?: string;           // チラシのPDFやページへのリンク（画像は埋め込まない）
@@ -259,6 +260,7 @@ interface Exhibit {
 
 - 判定には**実際の今日の日付（日本時間）**を使う。デモ用の固定日付 `DEMO_TODAY` は廃止する。
 - 静的サイトはビルドした時点のHTMLのまま配信されるため、ページを開いたときにブラウザ側でも判定し直す。日付が変わったのに表示が古いまま、という状態を防ぐ。
+- 常設展示（`permanent: true`、D-041）は、いつも「開催中」とし、「常設展示」と表示する。「会期終了が近い展覧会」とカレンダー（.ics）には出さない。
 - 終了日が未定（`end_date: null`）の展覧会は、開始日より前なら「開催予定」、開始日以降は「開催中」とする（終了の判定ができないため、自動では「終了」にならない）。終わったことが分かったら、データの `end_date` を入れる。
 - 刀剣ページでの判定順:
   1. その刀が、今日展示されている期間に該当する → 「いま会えます」（終了日を表示）
@@ -359,6 +361,7 @@ interface Exhibit {
 - IDの重複、IDの書式違反（英小文字・数字・ハイフン以外）
 - 存在しないIDへの参照（`venue_id`、`smith_id`、`sword_id`、`period_ids`、`teacher_ids`）
 - `famous-swords.json` の `sword_ids` に、存在しないIDや重複がある
+- 常設展示（`permanent`）なのに、`end_date` や `periods` がある（D-041）
 - `start_date` が `end_date` より後になっている。展示期間が会期の外にはみ出している（`end_date` が null のときは、開始日側だけを確認する）
 - 会期・展示期間に、9000年以降の日付（`9999-12-31` などの代用の値）が入っている（D-012）
 - `dates_unconfirmed` を付けた出品物に `sword_id` がない、または `period_ids` も付いている（D-032）
@@ -371,7 +374,8 @@ interface Exhibit {
 
 - 開催中・開催予定の展覧会で、`verified_at` が14日より古い（終了日が未定の展覧会も、開始日以降は開催中として対象になる）
 - 開催中・開催予定の展覧会に `added_at` がない（D-039。新着に出ない）
-- 会期の終了日が未定（`end_date: null`）の展覧会
+- 会期の終了日が未定（`end_date: null`）の展覧会（常設展示を除く）
+- 再開未定のお知らせ（`end_date: null`）で、最後に確かめた日から90日を過ぎたもの（D-042）
 - 終了日を過ぎた館のお知らせ（消してよい）
 - 出品リストのうち、`sword_id` も `smith_id` もない行の割合が高い展覧会
 - `confidence: "unverified"` のデータ

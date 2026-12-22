@@ -266,7 +266,26 @@
       }
     ],
     "confidence": "confirmed",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-22",
+    "notices": [
+      {
+        "text": "リニューアル工事のため休館しています（終了日は予定で、変わることがあります）。",
+        "start_date": "2026-12-01",
+        "end_date": "2028-03-31",
+        "sources": [
+          {
+            "url": "https://okuizumo.org/jp/guide/detail/208/",
+            "title": "奥出雲町公式観光ガイド 奥出雲たたらと刀剣館（「リニューアル工事のため、令和8年12月1日（火）より当面の間、休館いたします」）",
+            "retrieved_at": "2026-12-22"
+          },
+          {
+            "url": "https://okuizumo.org/jp/zeus/wp-content/uploads/2026/11/5a83c281f296a9f1aed219b405c88119.pdf",
+            "title": "奥出雲町「「奥出雲たたらと刀剣館」リニューアルに伴う休館についてのご案内」（休館期間(予定)「令和8年12月1日～令和10年3月31日」。工事の進捗で変わる場合がある）",
+            "retrieved_at": "2026-12-22"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bizen-osafune-token-museum",
@@ -1839,5 +1858,44 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "naha-city-museum-of-history",
+    "name": "那覇市歴史博物館",
+    "short_name": "那覇市歴博",
+    "prefecture": "沖縄県",
+    "city": "那覇市",
+    "address": "沖縄県那覇市久茂地1-1-1 パレットくもじ4階",
+    "lat": 26.213209,
+    "lng": 127.678604,
+    "official_url": "https://www.rekishi-archive.city.naha.okinawa.jp/",
+    "notices": [
+      {
+        "text": "展示を終了しています。所蔵品は、中城御殿跡地（首里城公園内）に整備される施設で展示される予定です。",
+        "start_date": "2025-09-01",
+        "end_date": null,
+        "sources": [
+          {
+            "url": "https://www.rekishi-archive.city.naha.okinawa.jp/news/486",
+            "title": "那覇市歴史博物館 お知らせ（令和7年9月1日より展示活動を終了、中城御殿跡地の施設で収蔵・展示、展示開始の時期は決まり次第知らせる）",
+            "retrieved_at": "2026-12-22"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/news/486",
+        "title": "那覇市歴史博物館 公式サイト（住所「沖縄県那覇市久茂地１丁目１番１号パレットくもじ4階」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E8%8C%82%E5%9C%B01-1-1",
+        "title": "国土地理院 住所検索（久茂地1丁目1番の代表点の緯度経度、「127.678604,26.213209」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
   }
 ]

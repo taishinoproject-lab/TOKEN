@@ -7,7 +7,7 @@ import { exhibitionStatusView } from "../lib/status-view";
 import StatusBadge from "./ui/StatusBadge";
 
 interface Props {
-  exhibition: Pick<Exhibition, "start_date" | "end_date" | "status">;
+  exhibition: Pick<Exhibition, "start_date" | "end_date" | "permanent" | "status">;
   buildToday: string;
 }
 

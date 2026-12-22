@@ -121,7 +121,7 @@ export function buildIcs(calendar: IcsCalendar): string {
 
 type ExhibitionForIcs = Pick<
   Exhibition,
-  "id" | "title" | "venue_id" | "room" | "start_date" | "end_date" | "status" | "official_url" | "periods" | "confidence"
+  "id" | "title" | "venue_id" | "room" | "start_date" | "end_date" | "permanent" | "status" | "official_url" | "periods" | "confidence"
 > & { exhibits: Pick<Exhibit, "sword_id" | "period_ids" | "dates_unconfirmed">[] };
 
 type VenueForIcs = Pick<Venue, "id" | "name" | "short_name" | "address" | "lat" | "lng">;
@@ -165,7 +165,8 @@ export function swordCalendarEvents(input: SwordCalendarInput): IcsEvent[] {
     a.start_date < b.start_date ? -1 : a.start_date > b.start_date ? 1 : a.id < b.id ? -1 : a.id > b.id ? 1 : 0,
   );
   for (const ex of exhibitions) {
-    if (ex.status === "cancelled" || ex.status === "postponed") continue;
+    // 常設展示は始まりも終わりもないので、予定にしない（D-041）
+    if (ex.status === "cancelled" || ex.status === "postponed" || ex.permanent) continue;
     const rows = ex.exhibits.filter((e) => e.sword_id === input.sword.id);
     if (rows.length === 0) continue;
     const dated = rows.filter((e) => !e.dates_unconfirmed);
@@ -247,7 +248,8 @@ export function areaCalendarEvents(input: AreaCalendarInput): IcsEvent[] {
   );
   const events: IcsEvent[] = [];
   for (const ex of exhibitions) {
-    if (ex.status === "cancelled" || ex.status === "postponed") continue;
+    // 常設展示は始まりも終わりもないので、予定にしない（D-041）
+    if (ex.status === "cancelled" || ex.status === "postponed" || ex.permanent) continue;
     const venue = venueById.get(ex.venue_id);
     const openEnded = ex.end_date === null;
     const description = [

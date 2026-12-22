@@ -79,7 +79,7 @@ export function SwordExhibitView({ swordId, holder, holderNotices, exhibitions, 
         value: (
           <>
             <a href={exhibitionHref(exhibition.id)}>{exhibition.title}</a>
-            <span className="sub">{formatSession(exhibition.start_date, exhibition.end_date)}</span>
+            <span className="sub">{formatSession(exhibition.start_date, exhibition.end_date, exhibition.permanent)}</span>
           </>
         ),
       },
@@ -139,7 +139,7 @@ export function SwordExhibitView({ swordId, holder, holderNotices, exhibitions, 
                   </StatusBadge>{" "}
                   <a href={exhibitionHref(ex.id)}>{ex.title}</a>
                   {ex.venue && `（${ex.venue.name}）`}
-                  <span className="gothic block text-xs text-usuzumi">{formatSession(ex.start_date, ex.end_date)}</span>
+                  <span className="gothic block text-xs text-usuzumi">{formatSession(ex.start_date, ex.end_date, ex.permanent)}</span>
                   {ex.exhibits.every((e) => e.dates_unconfirmed) && (
                     <span className="gothic block text-xs text-usuzumi">
                       出品予定（展示日は要確認。公式サイトで確認してください）

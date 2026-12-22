@@ -2,7 +2,7 @@
 // 写真の機能は持たない（D-003）。記録の追加（展覧会を選ぶ→訪問日・会えた刀・ひとこと→保存）、一覧（新しい順）、削除。
 // 年ごとの「会えた刀」の画像は YearCard.tsx（D-037）。
 import { useId, useMemo, useState, type SubmitEvent } from "react";
-import { formatDateRange, formatFullDate, todayJst, type IsoDate } from "../../lib/date";
+import { formatDateRange, formatFullDate, PERMANENT_LABEL, todayJst, type IsoDate } from "../../lib/date";
 import {
   addVisit,
   createVisit,
@@ -136,7 +136,7 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
                 <span>
                   <span className="t">{ex.title}</span>
                   <span className="v">
-                    {ex.venueName}　{formatDateRange(ex.start_date, ex.end_date)}
+                    {ex.venueName}　{ex.permanent ? PERMANENT_LABEL : formatDateRange(ex.start_date, ex.end_date)}
                   </span>
                 </span>
               </label>
