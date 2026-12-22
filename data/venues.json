@@ -426,6 +426,16 @@
     "lng": 138.18364,
     "official_url": "https://www.tetsu-museum.info/",
     "exhibitions_page_url": "https://www.tetsu-museum.info/event/",
+    "guide_url": "https://www.tetsu-museum.info/about/",
+    "access_url": "https://www.tetsu-museum.info/acc/",
+    "nearest_station": {
+      "text": "しなの鉄道 坂城駅",
+      "source": {
+        "url": "https://www.tetsu-museum.info/acc/",
+        "title": "坂城町 鉄の展示館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.tetsu-museum.info/",
@@ -451,6 +461,24 @@
     "lat": 35.696645,
     "lng": 139.795667,
     "official_url": "https://www.edo-tokyo-museum.or.jp/",
+    "guide_url": "https://www.edo-tokyo-museum.or.jp/information/hours/",
+    "access_url": "https://www.edo-tokyo-museum.or.jp/information/access/",
+    "nearest_station": {
+      "text": "JR総武線 両国駅 西口から徒歩3分／都営大江戸線 両国駅 A3・A4出口から徒歩1分",
+      "source": {
+        "url": "https://www.edo-tokyo-museum.or.jp/information/access/",
+        "title": "江戸東京博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "常設展示室は、原則として撮影できます。特別展示室は、展覧会によって制限が違います。",
+      "source": {
+        "url": "https://www.edo-tokyo-museum.or.jp/information/guidelines/",
+        "title": "江戸東京博物館 お客様へのお願い",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://latitude.to/map/jp/japan/cities/yashio-shi/articles/30896/edo-tokyo-museum",
@@ -503,6 +531,15 @@
     "lat": 34.68219,
     "lng": 135.64625,
     "official_url": "https://www.ishikiri.or.jp/",
+    "access_url": "https://www.ishikiri.or.jp/map/",
+    "nearest_station": {
+      "text": "近鉄けいはんな線 新石切駅／近鉄奈良線 石切駅",
+      "source": {
+        "url": "https://www.ishikiri.or.jp/map/",
+        "title": "石切劔箭神社 地図・交通案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://aroundus.com/p/11757121-ishikiri-tsurugiya-shrine",
@@ -523,6 +560,16 @@
     "lat": 37.105,
     "lng": 138.745,
     "official_url": "http://www.hoshi-uta-m.jp/",
+    "guide_url": "http://www.hoshi-uta-m.jp/05-information/index.html",
+    "access_url": "http://www.hoshi-uta-m.jp/05-information/index.html",
+    "nearest_station": {
+      "text": "JR飯山線・ほくほく線 十日町駅から車で10分／バス15分（平日のみ）と徒歩8分",
+      "source": {
+        "url": "http://www.hoshi-uta-m.jp/05-information/index.html",
+        "title": "星と森の詩美術館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "http://www.hoshi-uta-m.jp/",
@@ -622,6 +669,16 @@
     "lat": 34.490913,
     "lng": 133.359985,
     "official_url": "https://fukuyamajo.jp/",
+    "guide_url": "https://fukuyamajo.jp/guide/",
+    "access_url": "https://fukuyamajo.jp/access/",
+    "nearest_station": {
+      "text": "JR福山駅 北口（福山城口）から徒歩5分",
+      "source": {
+        "url": "https://fukuyamajo.jp/access/",
+        "title": "福山城博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: イベント情報の一覧（お知らせの題名だけ。会期は個別ページ）"
@@ -651,6 +708,16 @@
     "lat": 36.563663,
     "lng": 138.196854,
     "official_url": "https://www.sanadahoumotsukan.com/",
+    "guide_url": "https://www.sanadahoumotsukan.com/facility_detail.php?n=1",
+    "access_url": "https://www.sanadahoumotsukan.com/access.php",
+    "nearest_station": {
+      "text": "JR長野駅 善光寺口からバス30分「松代駅」下車、徒歩3分",
+      "source": {
+        "url": "https://www.sanadahoumotsukan.com/",
+        "title": "真田宝物館 公式サイト トップ（松代へのアクセス）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.sanadahoumotsukan.com/",
