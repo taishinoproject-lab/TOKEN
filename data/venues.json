@@ -1301,6 +1301,24 @@
     "lat": 31.596472,
     "lng": 130.554489,
     "official_url": "https://www.pref.kagoshima.jp/reimeikan/",
+    "guide_url": "https://www.pref.kagoshima.jp/ab23/reimeikan/annnai/kaikanjikan/riyouannai.html",
+    "access_url": "https://www.pref.kagoshima.jp/ab23/reimeikan/annnai/parking_lot/akusesu~tyuusyajyou.html",
+    "nearest_station": {
+      "text": "JR鹿児島駅から徒歩15分／市電・バス「市役所前」「水族館口」から徒歩7分",
+      "source": {
+        "url": "https://www.pref.kagoshima.jp/ab23/reimeikan/annnai/parking_lot/akusesu~tyuusyajyou.html",
+        "title": "黎明館 交通アクセス・駐車場",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "常設展示場は、「撮影禁止マーク」のある一部の資料を除いて、写真を撮影できます。動画とフラッシュは使えません。",
+      "source": {
+        "url": "https://www.pref.kagoshima.jp/ab23/reimeikan/sitsumonsyuu/situmon-riyou.html",
+        "title": "黎明館 利用の質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1326,6 +1344,24 @@
     "lat": 33.0233,
     "lng": 130.444504,
     "official_url": "https://karuta-rekishi.com/",
+    "guide_url": "https://karuta-rekishi.com/user_guide/",
+    "access_url": "https://karuta-rekishi.com/user_guide/",
+    "nearest_station": {
+      "text": "JR・西鉄 大牟田駅から徒歩約10分",
+      "source": {
+        "url": "https://karuta-rekishi.com/user_guide/",
+        "title": "三池カルタ・歴史資料館 ご利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "館内での撮影は、控えるように案内しています。展示によっては撮影できることがあり、展示ケースに表示があります。",
+      "source": {
+        "url": "https://karuta-rekishi.com/faq/",
+        "title": "三池カルタ・歴史資料館 よくあるご質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1351,6 +1387,16 @@
     "lat": 34.682671,
     "lng": 135.844284,
     "official_url": "https://www.kasugataisha.or.jp/museum/",
+    "guide_url": "https://www.kasugataisha.or.jp/museum/",
+    "access_url": "https://www.kasugataisha.or.jp/about/basic/",
+    "nearest_station": {
+      "text": "JR・近鉄 奈良駅からバス約11〜15分「春日大社本殿」下車すぐ／近鉄奈良駅から徒歩約25分",
+      "source": {
+        "url": "https://www.kasugataisha.or.jp/about/basic/",
+        "title": "春日大社 基本情報（交通案内）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,
@@ -1380,6 +1426,16 @@
     "lat": 38.319618,
     "lng": 141.013718,
     "official_url": "https://shiogamajinja.jp/shiogama-shrine-museum/",
+    "guide_url": "https://shiogamajinja.jp/shiogama-shrine-museum/",
+    "access_url": "https://shiogamajinja.jp/access/",
+    "nearest_station": {
+      "text": "JR仙石線 本塩釜駅から徒歩約15分／JR東北本線 塩釜駅から徒歩約25分",
+      "source": {
+        "url": "https://shiogamajinja.jp/access/",
+        "title": "志波彦神社・鹽竈神社 アクセスガイド",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1405,6 +1461,24 @@
     "lat": 35.694405,
     "lng": 139.742813,
     "official_url": "https://www.yasukuni.or.jp/yusyukan/",
+    "guide_url": "https://www.yasukuni.or.jp/yusyukan/",
+    "access_url": "https://www.yasukuni.or.jp/access.html",
+    "nearest_station": {
+      "text": "地下鉄 九段下駅 出口1から徒歩約5分／JR 飯田橋駅 西口・市ケ谷駅から徒歩約10分",
+      "source": {
+        "url": "https://www.yasukuni.or.jp/access.html",
+        "title": "靖國神社 交通案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示室での撮影は、玄関ホールや大展示室など、許可された場所だけでできます。",
+      "source": {
+        "url": "https://www.yasukuni.or.jp/yusyukan/",
+        "title": "靖國神社 遊就館（ご利用案内）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,
@@ -1434,6 +1508,16 @@
     "lat": 34.488487,
     "lng": 135.786163,
     "official_url": "https://kashiharajingu.or.jp/",
+    "guide_url": "https://kashiharajingu.or.jp/point/8289.html",
+    "access_url": "https://kashiharajingu.or.jp/access",
+    "nearest_station": {
+      "text": "橿原神宮前駅 中央口から徒歩約10分",
+      "source": {
+        "url": "https://kashiharajingu.or.jp/access",
+        "title": "橿原神宮 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1459,6 +1543,24 @@
     "lat": 34.683029,
     "lng": 135.521225,
     "official_url": "https://www.osakamushis.jp/",
+    "guide_url": "https://www.osakamushis.jp/visit/fee.html",
+    "access_url": "https://www.osakamushis.jp/visit/access.html",
+    "nearest_station": {
+      "text": "Osaka Metro 谷町線・中央線 谷町四丁目駅 2号・9号出口",
+      "source": {
+        "url": "https://www.osakamushis.jp/visit/access.html",
+        "title": "大阪歴史博物館 交通アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "常設展は、「撮影禁止」の印がある資料を除いて、個人で楽しむための撮影ができます。フラッシュや三脚、自撮り棒は使えません。",
+      "source": {
+        "url": "https://www.osakamushis.jp/about/faq.html",
+        "title": "大阪歴史博物館 よくあるご質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
