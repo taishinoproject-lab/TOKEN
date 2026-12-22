@@ -62,6 +62,16 @@
     "lng": 139.7936333,
     "official_url": "https://www.touken.or.jp/museum/",
     "exhibitions_page_url": "https://www.touken.or.jp/museum/exhibition/schedule.html",
+    "guide_url": "https://www.touken.or.jp/museum/information/admission.html",
+    "access_url": "https://www.touken.or.jp/access/",
+    "nearest_station": {
+      "text": "JR総武線 両国駅 西口から徒歩7分／都営大江戸線 両国駅 A1出口から徒歩5分",
+      "source": {
+        "url": "https://www.touken.or.jp/access/",
+        "title": "刀剣博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.touken.or.jp/access/",
@@ -195,6 +205,24 @@
     "lng": 134.104822,
     "official_url": "https://www.city.setouchi.lg.jp/site/token/",
     "exhibitions_page_url": "https://www.city.setouchi.lg.jp/site/token/111308.html",
+    "guide_url": "https://www.city.setouchi.lg.jp/site/token/107413.html",
+    "access_url": "https://www.city.setouchi.lg.jp/site/token/107413.html",
+    "nearest_station": {
+      "text": "JR赤穂線 香登駅から徒歩約20分／長船駅からタクシー約7分",
+      "source": {
+        "url": "https://www.city.setouchi.lg.jp/site/token/107413.html",
+        "title": "備前長船刀剣博物館 ご利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "「現在の展示」のページに、その展覧会での撮影の案内があります。",
+      "source": {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 現在の展示",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.city.setouchi.lg.jp/site/token/111308.html",
@@ -241,6 +269,24 @@
     "confidence": "confirmed",
     "verified_at": "2026-10-07",
     "exhibitions_page_url": "https://museum.city.fukuoka.jp/exhibition/",
+    "guide_url": "https://museum.city.fukuoka.jp/about/information.html",
+    "access_url": "https://museum.city.fukuoka.jp/about/access.html",
+    "nearest_station": {
+      "text": "福岡市地下鉄 西新駅 1番出口から徒歩15分",
+      "source": {
+        "url": "https://museum.city.fukuoka.jp/about/access.html",
+        "title": "福岡市博物館 アクセスガイド",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示室内では撮影を制限しています。撮影禁止の表示を確かめてください。撮影できる場合も、ストロボは使えません。",
+      "source": {
+        "url": "https://museum.city.fukuoka.jp/about/information.html",
+        "title": "福岡市博物館 ご利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 黒田家名宝展示のページ、各期の出品リスト（PDF 4件）、展示・体験学習室の案内。/pdf/ は robots.txt で禁止されているが、出品リストは /topics/pdf/ にあり対象外。年間スケジュールのPDFは画像のため巡回しない"
@@ -272,6 +318,24 @@
     "confidence": "confirmed",
     "verified_at": "2026-10-07",
     "exhibitions_page_url": "https://www.tokugawa-art-museum.jp/exhibitions/",
+    "guide_url": "https://www.tokugawa-art-museum.jp/visitor-information/",
+    "access_url": "https://www.tokugawa-art-museum.jp/visitor-information/",
+    "nearest_station": {
+      "text": "JR中央線 大曽根駅 南口から徒歩10分",
+      "source": {
+        "url": "https://www.tokugawa-art-museum.jp/visitor-information/",
+        "title": "徳川美術館 来館のご案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示室内は、スマートフォンやコンパクトカメラなどで写真を撮影できます。一部、撮影できない作品があります。",
+      "source": {
+        "url": "https://www.tokugawa-art-museum.jp/faq/",
+        "title": "徳川美術館 よくあるご質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展覧会一覧、名品コレクション展示の展示作品リスト（PDF。展示室1「武家のシンボル －武具・刀剣－」）、「名刀のいろは」のお知らせ、来館のご案内"
@@ -348,6 +412,8 @@
     "confidence": "confirmed",
     "verified_at": "2026-12-22",
     "exhibitions_page_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/schedule/index02.html",
+    "guide_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "access_url": "https://www.atsutajingu.or.jp/jingu/access/",
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 草薙館、草薙館の年間スケジュール、宝物館の年間スケジュール。住所は巡回先の本文になく、公式サイトでは未確認"
