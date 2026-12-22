@@ -30,7 +30,11 @@ const rows: CatalogRow[] = [...swords]
       venue: sword.holder_text,
     };
   });
-const withGo = swords.filter((s) => s.go).length;
+const noGo = swords.filter((s) => !s.go).length;
+// 読みの出典が見つかっていない号は、かなの後ろ（漢字の順）に並ぶ
+const noReading = swords.filter((s) => s.go && !s.go_reading).length;
+const orderNote =
+  noReading > 0 ? `読みが未登録の号${noReading}件と、号のない刀${noGo}件は後ろ` : `号のない刀${noGo}件は後ろ`;
 ---
 
 <BaseLayout title="刀を探す" width="full" current="search" description="号・銘・刀匠の名から刀を探せます。登録されている刀剣の目録。">
@@ -51,7 +55,7 @@ const withGo = swords.filter((s) => s.go).length;
     <section class="sec" aria-labelledby="h-index">
       <div class="sec-h">
         <h2 id="h-index">刀剣の目録</h2>
-        <span class="aside">{swords.length}件 ／ 号の読みの五十音順（号のない刀{swords.length - withGo}件は最後）</span>
+        <span class="aside">{swords.length}件 ／ 号の読みの五十音順（{orderNote}）</span>
       </div>
       <Catalog rows={rows} columns={{ venue: "所蔵", display: false }} caption="刀剣の目録" />
       <p class="legend">〔帰属〕{ATTRIBUTION_LEGEND}</p>

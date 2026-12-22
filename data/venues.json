@@ -6,8 +6,8 @@
     "prefecture": "東京都",
     "city": "台東区",
     "address": "東京都台東区上野公園13-9",
-    "lat": 35.71799,
-    "lng": 139.77216,
+    "lat": 35.717556,
+    "lng": 139.775543,
     "official_url": "https://www.tnm.jp/",
     "sources": [
       {
@@ -17,13 +17,13 @@
         "quote": "住所：〒110-8712 東京都台東区上野公園13-9 東京国立博物館"
       },
       {
-        "url": "https://latitude.to/map/jp/japan/cities/tanashicho/articles/10844/tokyo-national-museum",
-        "title": "latitude.to Tokyo National Museum（緯度経度）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9213-9",
+        "title": "国土地理院 住所検索（「東京都台東区上野公園１３番９号」の代表点の緯度経度、「139.775543,35.717556」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed",
-    "verified_at": "2026-10-07",
+    "verified_at": "2026-12-22",
     "exhibitions_page_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&hid=12&lang=ja",
     "crawl": {
       "enabled": true,

@@ -1,0 +1,17 @@
+---
+// ページが見つからないとき。Vercel は dist/404.html を自動で使う
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/doc.css";
+---
+
+<BaseLayout title="ページが見つかりません" description="お探しのページは見つかりませんでした。">
+  <article class="doc">
+    <h1>ページが見つかりません</h1>
+    <p class="lead">URL が変わったか、掲載を終えた可能性があります。</p>
+    <ul>
+      <li><a href="/swords">刀を探す</a>（号・銘・刀匠の名から）</li>
+      <li><a href="/exhibitions">展覧会の一覧</a></li>
+      <li><a href="/">トップへ戻る</a></li>
+    </ul>
+  </article>
+</BaseLayout>

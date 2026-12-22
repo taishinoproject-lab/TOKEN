@@ -316,13 +316,8 @@
     "sources": [
       {
         "url": "https://hakubutsukan.city.toyota.aichi.jp/exhibitions/special/18",
-        "title": "豊田市博物館 企画展「戦国を生きる 細川家と永青文庫の名宝」（会期、主な刀剣の前期・後期の別。2026-11-16 に閲覧。巡回の対象外のため引用の照合はしていない）",
-        "retrieved_at": "2026-11-16"
-      },
-      {
-        "url": "https://hakubutsukan.city.toyota.aichi.jp/news/171",
-        "title": "豊田市博物館 お知らせ「〈速報〉「戦国を生きる 細川家と永青文庫の名宝」展 主要作品決まる!! 名刀「歌仙兼定」来る!!」",
-        "retrieved_at": "2026-11-16"
+        "title": "豊田市博物館 企画展「戦国を生きる 細川家と永青文庫の名宝」（会期、主な刀剣の前期・後期の別。「名刀「歌仙兼定」（前・後期展示）」。巡回の対象外のため引用の照合はしていない）",
+        "retrieved_at": "2026-12-22"
       },
       {
         "url": "https://aichinow.pref.aichi.jp/events/detail/4140/",
@@ -330,7 +325,7 @@
         "retrieved_at": "2026-10-07"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-22",
     "confidence": "confirmed"
   },
   {

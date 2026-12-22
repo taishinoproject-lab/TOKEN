@@ -207,13 +207,24 @@ export function visitedVenueIds(visits: readonly Pick<Visit, "venueId">[]): Set<
   return new Set(visits.map((v) => v.venueId));
 }
 
-/** 展覧会の検索（展覧会名・館名。表記の揺れは検索と同じ正規化でそろえる）。開始日の新しい順 */
+/**
+ * 展覧会の検索（展覧会名・館名。表記の揺れは検索と同じ正規化でそろえる）。
+ * 訪れた記録を付けるための一覧なので、始まっている展覧会を先に（開始日の新しい順）、まだ始まっていないものを後ろに並べる（近い順）。
+ */
 export function searchExhibitionOptions(
   options: readonly VisitExhibitionOption[],
   query: string,
+  today: IsoDate,
 ): VisitExhibitionOption[] {
   const q = normalizeForSearch(query);
-  const sorted = [...options].sort((a, b) => (a.start_date < b.start_date ? 1 : a.start_date > b.start_date ? -1 : 0));
+  const sorted = [...options].sort((a, b) => {
+    const aUpcoming = a.start_date > today;
+    const bUpcoming = b.start_date > today;
+    if (aUpcoming !== bUpcoming) return aUpcoming ? 1 : -1;
+    if (a.start_date === b.start_date) return 0;
+    const earlierFirst = a.start_date < b.start_date ? -1 : 1;
+    return aUpcoming ? earlierFirst : -earlierFirst;
+  });
   if (q === "") return sorted;
   return sorted.filter((o) => normalizeForSearch(`${o.title}${o.venueName}`).includes(q));
 }

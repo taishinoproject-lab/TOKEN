@@ -226,9 +226,15 @@ describe("visitedVenueIds / searchExhibitionOptions", () => {
   });
 
   it("展覧会名・館名で探せる（カタカナ・ひらがな、空白の違いを無視）。空なら全件を開始日の新しい順", () => {
-    expect(searchExhibitionOptions(options, "").map((o) => o.id)).toEqual([options[1].id, options[0].id]);
-    expect(searchExhibitionOptions(options, "東博 これくしょん").map((o) => o.id)).toEqual([options[0].id]);
-    expect(searchExhibitionOptions(options, "刀剣博物館").map((o) => o.id)).toEqual([options[1].id]);
-    expect(searchExhibitionOptions(options, "存在しない")).toEqual([]);
+    expect(searchExhibitionOptions(options, "", "2027-01-01").map((o) => o.id)).toEqual([options[1].id, options[0].id]);
+    expect(searchExhibitionOptions(options, "東博 これくしょん", "2027-01-01").map((o) => o.id)).toEqual([options[0].id]);
+    expect(searchExhibitionOptions(options, "刀剣博物館", "2027-01-01").map((o) => o.id)).toEqual([options[1].id]);
+    expect(searchExhibitionOptions(options, "存在しない", "2027-01-01")).toEqual([]);
+  });
+
+  it("まだ始まっていない展覧会は、始まっているものの後ろに、近い順で並べる", () => {
+    const at = (id: string, start_date: string) => ({ ...options[0], id, start_date });
+    const list = [at("far", "2027-07-22"), at("near", "2027-01-05"), at("old", "2026-03-01"), at("now", "2026-12-05")];
+    expect(searchExhibitionOptions(list, "", "2026-12-22").map((o) => o.id)).toEqual(["now", "old", "near", "far"]);
   });
 });
