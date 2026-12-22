@@ -127,7 +127,7 @@ const lastChecked = latestRetrievedAt(sword.sources);
 
         <section class="mt-6" aria-labelledby="h-exhibit">
           <h2 id="h-exhibit" class="cap rule-double pt-3">展示<span>この刀に会える場所と期間</span></h2>
-          <SwordExhibit client:load swordId={sword.id} holder={holder} exhibitions={exhibitionViews} buildToday={todayJst()} />
+          <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} exhibitions={exhibitionViews} buildToday={todayJst()} />
         </section>
 
         <CalendarLinks swordId={sword.id}>

@@ -9,6 +9,7 @@ import { exhibitPeriodText, exhibitionStatusView, formatSession, swordStatusView
 import ExhibitTable, { type InfoRow } from "./ui/ExhibitTable";
 import StatusBadge from "./ui/StatusBadge";
 import Warn from "./ui/Warn";
+import { VenueNoticesView, type VenueNoticeGroup } from "./VenueNotices";
 
 export interface SwordExhibitionView extends ExhibitionForStatus {
   title: string;
@@ -23,6 +24,8 @@ export interface SwordExhibitionView extends ExhibitionForStatus {
 interface Props {
   swordId: string;
   holder: { text: string; href?: string };
+  /** 所蔵館の閉室・休館のお知らせ（D-033）。展示の予定がないときに出す */
+  holderNotices?: VenueNoticeGroup;
   /** この刀が出品される展覧会（exhibits はこの刀の行だけ） */
   exhibitions: SwordExhibitionView[];
   /** ビルド時の今日の日付（日本時間） */
@@ -35,7 +38,7 @@ function LinkOrText({ text, href }: { text: string; href?: string }) {
   return href ? <a href={href}>{text}</a> : <>{text}</>;
 }
 
-export function SwordExhibitView({ swordId, holder, exhibitions, today }: Omit<Props, "buildToday"> & { today: string }) {
+export function SwordExhibitView({ swordId, holder, holderNotices, exhibitions, today }: Omit<Props, "buildToday"> & { today: string }) {
   const status = swordStatus(swordId, exhibitions, today);
   const view = swordStatusView(status);
   const exhibition = status.kind === "none" ? undefined : exhibitions.find((e) => e.id === status.exhibitionId);
@@ -100,6 +103,9 @@ export function SwordExhibitView({ swordId, holder, exhibitions, today }: Omit<P
   return (
     <div data-status={status.kind}>
       <ExhibitTable rows={rows} caption="この刀の展示情報" />
+      {status.kind === "none" && holderNotices && (
+        <VenueNoticesView groups={[holderNotices]} heading="所蔵館のお知らせ" today={today} />
+      )}
       {exhibition &&
         (exhibition.confidence === "unverified" ? (
           <Warn>

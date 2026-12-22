@@ -343,3 +343,30 @@ describe("validateData（data-model.md §12）", () => {
     });
   });
 });
+
+describe("館のお知らせ（D-033）", () => {
+  const source = { url: "https://example.com/n", retrieved_at: today };
+  const run = (notice: Record<string, unknown>) => {
+    const data = validData();
+    (data.venues[0] as Record<string, unknown>).notices = [
+      { text: "閉室します。", start_date: "2026-10-01", end_date: "2026-12-31", sources: [source], ...notice },
+    ];
+    return validateData(data as RawData, today);
+  };
+  const messages = (issues: { message: string }[]) => issues.map((i) => i.message).join("\n");
+
+  it("正しいお知らせはエラーにも警告にもならない", () => {
+    expect(run({})).toEqual({ errors: [], warnings: [] });
+  });
+
+  it("開始日が終了日より後、出典なし、終了日なしはエラー", () => {
+    expect(messages(run({ start_date: "2027-01-01" }).errors)).toContain("より後です");
+    expect(messages(run({ sources: [] }).errors)).toContain("1件以上");
+    expect(run({ end_date: undefined }).errors.length).toBeGreaterThan(0);
+  });
+
+  it("終了日を過ぎたら、消してよいと警告する（終了日の当日は警告しない）", () => {
+    expect(run({ end_date: today }).warnings).toEqual([]);
+    expect(messages(run({ start_date: "2026-09-01", end_date: "2026-10-06" }).warnings)).toContain("消してかまいません");
+  });
+});

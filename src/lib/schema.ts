@@ -32,6 +32,14 @@ export const sourceSchema = z.strictObject({
 
 export const confidenceSchema = z.enum(["confirmed", "unverified"]);
 
+// 館の閉室・休館のお知らせ（D-033）。消し忘れを防ぐため、終了日は必須。
+export const noticeSchema = z.strictObject({
+  text: z.string().min(1),
+  start_date: isoDateSchema,
+  end_date: isoDateSchema,
+  sources: z.array(sourceSchema).min(1, { error: "お知らせには出典（sources）が1件以上必要です" }),
+});
+
 export const venueSchema = z.strictObject({
   id: idSchema,
   name: z.string().min(1),
@@ -49,6 +57,7 @@ export const venueSchema = z.strictObject({
       notes: z.string().optional(),
     })
     .optional(),
+  notices: z.array(noticeSchema).optional(),
   verified_at: isoDateSchema,
   sources: z.array(sourceSchema),
   confidence: confidenceSchema,
@@ -168,6 +177,7 @@ export const famousSwordsSchema = z.strictObject({
 
 export type Source = z.infer<typeof sourceSchema>;
 export type Confidence = z.infer<typeof confidenceSchema>;
+export type Notice = z.infer<typeof noticeSchema>;
 export type Venue = z.infer<typeof venueSchema>;
 export type SmithKind = z.infer<typeof smithKindSchema>;
 export type Smith = z.infer<typeof smithSchema>;

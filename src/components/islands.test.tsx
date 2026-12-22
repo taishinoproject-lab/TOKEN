@@ -4,6 +4,7 @@ import { EndingSoonView, type EndingExhibition } from "./EndingSoon";
 import { ExhibitionIndexView, type IndexExhibition } from "./ExhibitionIndex";
 import { ExhibitionInfoView, type ExhibitionInfoData } from "./ExhibitionInfo";
 import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
+import { VenueNoticesView } from "./VenueNotices";
 import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
 
@@ -307,5 +308,39 @@ describe("展示日の分からない出品の表示（D-032）", () => {
   it("トップの「いま会える刀」には出さない", () => {
     const out = renderToStaticMarkup(<NowOnDisplayView swords={swords} exhibitions={list} today="2026-12-22" />);
     expect(out).not.toContain("架空丸");
+  });
+});
+
+describe("館のお知らせ（D-033）", () => {
+  const notices = [
+    {
+      text: "本館2〜3室は閉室します。",
+      start_date: "2026-12-14",
+      end_date: "2027-04-25",
+      sources: [{ url: "https://example.com/n", retrieved_at: "2026-12-22" }],
+    },
+  ];
+  const venue = { name: "東京国立博物館", href: "/venues/tnm" };
+
+  it("期間中は公式ページへのリンクと最終確認日を付けて出し、終了後は出さない", () => {
+    const html = renderToStaticMarkup(<VenueNoticesView groups={[{ venue, notices }]} today="2027-04-25" />);
+    expect(html).toContain("https://example.com/n");
+    expect(html).toContain("最終確認日：2026年12月22日");
+    expect(renderToStaticMarkup(<VenueNoticesView groups={[{ venue, notices }]} today="2027-04-26" />)).toBe("");
+  });
+
+  it("刀剣ページでは、展示の予定がないときだけ所蔵館のお知らせを出す", () => {
+    const render = (list: SwordExhibitionView[]) =>
+      renderToStaticMarkup(
+        <SwordExhibitView
+          swordId="s"
+          holder={{ text: "東京国立博物館" }}
+          holderNotices={{ venue, notices }}
+          exhibitions={list}
+          today="2026-12-22"
+        />,
+      );
+    expect(render([])).toContain("所蔵館のお知らせ");
+    expect(render(exhibitions)).not.toContain("所蔵館のお知らせ");
   });
 });

@@ -2,6 +2,13 @@ import { describe, expect, it } from "vitest";
 import { buildIssueBody, classify, collectLinks, summarize, type LinkResult } from "./links-lib.ts";
 
 describe("collectLinks", () => {
+  it("館のお知らせの出典も集める", () => {
+    const links = collectLinks({
+      "venues.json": [{ id: "v", notices: [{ sources: [{ url: "https://example.com/n" }] }] }],
+    });
+    expect(links[0].locations[0].field).toBe("notices[0].sources[0].url");
+  });
+
   it("url と _url で終わる項目を集め、同じ URL はまとめる", () => {
     const links = collectLinks({
       "exhibitions.json": [
