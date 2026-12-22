@@ -169,6 +169,8 @@ export const exhibitionSchema = z.strictObject({
   exhibits: z.array(exhibitSchema),
   sources: z.array(sourceSchema),
   verified_at: isoDateSchema,
+  // このサイトに載せた日（日本時間。D-039）。新着の一覧（/news）と RSS（/feed.xml）に使う。あとから変えない
+  added_at: isoDateSchema.optional(),
   confidence: confidenceSchema,
   ...sampleFlag,
 });
