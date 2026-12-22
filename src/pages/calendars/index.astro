@@ -6,6 +6,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CoverageNote from "../../components/CoverageNote.astro";
 import { buildAreaCalendars, type AreaCalendar } from "../../lib/area-calendars";
+import { googleSubscribeUrl } from "../../lib/google-calendar";
 import "../../styles/doc.css";
 
 const venues = (await getCollection("venues")).map((e) => e.data);
@@ -28,8 +29,11 @@ const venueNames = (area: AreaCalendar) => area.venueIds.map((id) => venueById.g
       地方や都道府県ごとに、その地域の館で開かれる刀剣の展覧会の会期を、カレンダーアプリで受け取れます。展示情報が更新されると、カレンダーにも反映されます。
     </p>
     <ul>
-      <li>「購読する」を押すと、カレンダーアプリが開きます（iPhone・Mac など）。</li>
-      <li>Google カレンダーなどでは、「URL」のリンクのアドレスを、「URLで追加」に貼り付けてください。</li>
+      <li>「iPhone・Mac」を押すと、カレンダーアプリが開きます。</li>
+      <li>
+        「Google」は、<strong>パソコンのブラウザ</strong>で押してください。スマートフォンの Google カレンダーのアプリからは、購読の設定ができません。Android で1件ずつ入れるときは、<a href="/exhibitions">展覧会</a>や刀のページの「Google カレンダーに追加」をお使いください。
+      </li>
+      <li>ほかのカレンダーでは、「URL」のリンクのアドレスを登録してください。</li>
       <li>1つの展覧会が、会期の1件の予定になります。会期の終了日が未定の展覧会は、開始日だけの予定になります。</li>
     </ul>
     <CoverageNote />
@@ -48,8 +52,14 @@ const venueNames = (area: AreaCalendar) => area.venueIds.map((id) => venueById.g
                     <span class="small">{venueNames(area)}</span>
                   </th>
                   <td>
-                    <a href={webcalUrl(area)} data-calendar-webcal>
-                      購読する
+                    <span data-hide-android>
+                      <a href={webcalUrl(area)} data-calendar-webcal>
+                        iPhone・Mac
+                      </a>
+                      {"　"}
+                    </span>
+                    <a href={googleSubscribeUrl(httpsUrl(area))} rel="noopener noreferrer" target="_blank">
+                      Google
                     </a>
                     {"　"}
                     <a class="small" href={httpsUrl(area)} data-calendar-https>
@@ -67,6 +77,9 @@ const venueNames = (area: AreaCalendar) => area.venueIds.map((id) => venueById.g
 </BaseLayout>
 
 <script>
+  import { hideOnAndroid } from "../../lib/platform";
+
+  hideOnAndroid();
   // site が未設定でも、開いているページのURLから絶対URLを組み立てる（ビルド時に相対パスのままのリンクだけを書き換える）
   for (const row of document.querySelectorAll<HTMLElement>("[data-area-calendar]")) {
     const path = row.dataset.icsPath;

@@ -815,6 +815,47 @@
       grid-template-columns: 1fr 1fr;
     }
   }
+  /* ---------- カレンダーに入れる（D-043） ---------- */
+  .gcal {
+    display: grid;
+    gap: 10px;
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cal-sub {
+    margin-top: 14px;
+    font-family: var(--font-gothic);
+    font-size: 13px;
+  }
+  .cap-sub {
+    margin: 0;
+    font-weight: 700;
+  }
+  .cap-sub span {
+    margin-left: 8px;
+    font-weight: 400;
+    font-size: 12px;
+    color: var(--color-usuzumi);
+  }
+  .cal-sub ul {
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cal-sub li {
+    border-bottom: 1px solid var(--color-mokume);
+  }
+  .cal-sub li a {
+    display: block;
+    padding: 11px 0;
+  }
+  .cal-sub .sub {
+    display: block;
+    margin: -8px 0 10px;
+    font-size: 12px;
+    color: var(--color-usuzumi);
+  }
   .btn {
     display: flex;
     flex-direction: column;

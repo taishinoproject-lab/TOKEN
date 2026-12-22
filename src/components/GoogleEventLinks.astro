@@ -1,0 +1,49 @@
+---
+// 展示・会期の予定を、1件ずつ Google カレンダーに追加するリンク（D-043）。
+// 終わった予定は、ビルド時に外し、開いたときにも端末の今日の日付で外す。
+import { formatDateRange, todayJst } from "../lib/date";
+import { googleEventUrl, upcomingEvents } from "../lib/google-calendar";
+import type { IcsEvent } from "../lib/ics";
+
+interface Props {
+  events: IcsEvent[];
+  /** 押された回数を数えるための刀のID（刀のページだけ） */
+  swordId?: string;
+}
+const { events, swordId } = Astro.props;
+const rows = upcomingEvents(events, todayJst());
+---
+
+{
+  rows.length > 0 && (
+    <ul class="gcal" data-google-events data-sword-id={swordId}>
+      {rows.map((ev) => (
+        <li data-end={ev.end}>
+          <a class="btn" href={googleEventUrl(ev)} rel="noopener noreferrer" target="_blank">
+            Google カレンダーに追加
+            <small>
+              {ev.openEnded ? `${formatDateRange(ev.start, null)}` : formatDateRange(ev.start, ev.end)}
+              {ev.place && `　${ev.place}`}
+            </small>
+          </a>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+<script>
+  import { recordCalendarClick } from "../lib/analytics";
+  import { todayJst } from "../lib/date";
+
+  const today = todayJst();
+  for (const list of document.querySelectorAll<HTMLElement>("[data-google-events]")) {
+    for (const item of list.querySelectorAll<HTMLElement>("[data-end]")) {
+      if ((item.dataset.end ?? "") < today) item.remove();
+    }
+    const swordId = list.dataset.swordId;
+    if (swordId) list.addEventListener("click", (e) => {
+      if ((e.target as HTMLElement).closest("a")) recordCalendarClick("google", swordId);
+    });
+  }
+</script>

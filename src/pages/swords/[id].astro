@@ -15,6 +15,7 @@ import { holderLine } from "../../lib/og/card";
 import { bladeAndMei, catalogSwordName, smithNames, swordDisplayName } from "../../lib/display-name";
 import { todayJst } from "../../lib/date";
 import type { SwordShareInput } from "../../lib/share-text";
+import { swordCalendarEvents } from "../../lib/ics";
 import { hasDesignationMark, latestRetrievedAt } from "../../lib/ui-format";
 
 export const getStaticPaths = (async () => {
@@ -70,6 +71,14 @@ const share: SwordShareInput = {
     id, title, start_date, end_date, status, periods, exhibits, confidence, venueName: venue?.name ?? "",
   })),
 };
+// 「Google カレンダーに追加」のリンクに使う予定（.ics と同じ内容）
+const calendarEvents = swordCalendarEvents({
+  sword: { id: sword.id, heading: name.heading },
+  exhibitions,
+  venues,
+  dtstamp: new Date(),
+  swordPageUrl: new URL(`/swords/${sword.id}`, Astro.site).href,
+});
 const sharePath = `/swords/${sword.id}`;
 const holder = { text: sword.holder_text, href: holderVenue ? `/venues/${holderVenue.id}` : undefined };
 const firstSmith = sword.attributions.map((a) => smiths.find((s) => s.id === a.smith_id)).find((s) => s !== undefined);
@@ -146,15 +155,17 @@ const lastChecked = latestRetrievedAt(sword.sources);
           <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} exhibitions={exhibitionViews} buildToday={todayJst()} />
         </section>
 
-        <CalendarLinks swordId={sword.id}>
-          {
-            sword.official_image_url && (
+        <CalendarLinks swordId={sword.id} events={calendarEvents} />
+
+        {
+          sword.official_image_url && (
+            <div class="actions">
               <a class="btn" href={sword.official_image_url} rel="noopener noreferrer" target="_blank">
                 公式の画像ページを見る ↗<small>{officialImageHost}（外部サイト）</small>
               </a>
-            )
-          }
-        </CalendarLinks>
+            </div>
+          )
+        }
 
         <SwordShare client:load sword={share} url={Astro.site ? new URL(sharePath, Astro.site).href : sharePath} buildToday={todayJst()} />
 

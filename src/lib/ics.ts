@@ -72,6 +72,10 @@ export interface IcsEvent {
   location?: string;
   url?: string;
   geo?: { lat: number; lng: number };
+  /** 画面に出す館の短い名前（.ics には出さない） */
+  place?: string;
+  /** 終了日が未定（開始日だけの予定）か（.ics には出さない） */
+  openEnded?: boolean;
 }
 
 export interface IcsCalendar {
@@ -207,6 +211,8 @@ export function swordCalendarEvents(input: SwordCalendarInput): IcsEvent[] {
         location: venue ? [venue.name, venue.address].filter(Boolean).join(" ") : undefined,
         url: ex.official_url,
         geo: venue ? { lat: venue.lat, lng: venue.lng } : undefined,
+        place: venue?.short_name,
+        ...(openEnded ? { openEnded: true } : {}),
       });
     });
   }
@@ -273,6 +279,8 @@ export function areaCalendarEvents(input: AreaCalendarInput): IcsEvent[] {
       location: venue ? [venue.name, venue.address].filter(Boolean).join(" ") : undefined,
       url: ex.official_url,
       geo: venue ? { lat: venue.lat, lng: venue.lng } : undefined,
+      place: venue?.short_name,
+      ...(openEnded ? { openEnded: true } : {}),
     });
   }
   return events;
