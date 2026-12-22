@@ -399,6 +399,108 @@
     color: var(--color-usuzumi);
   }
 
+  /* ---------- 推しの刀（D-034） ---------- */
+  .oshi-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    font-family: var(--font-gothic);
+  }
+  .oshi-toggle button {
+    flex: none;
+    min-width: 15em;
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 1px solid var(--color-sumi);
+    background: var(--color-washi);
+    color: var(--color-sumi);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .oshi-toggle button[aria-pressed="true"] {
+    background: var(--color-kokuen);
+    color: var(--color-washi);
+  }
+  .oshi-toggle button[aria-pressed="true"]::before {
+    content: "✓ ";
+  }
+  .oshi-toggle button:disabled {
+    opacity: 0.55;
+    cursor: default;
+  }
+  .oshi-toggle p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.6;
+    color: var(--color-shu);
+  }
+  .oshi-message {
+    margin: 12px 0 0;
+    font-family: var(--font-gothic);
+    font-size: 13px;
+  }
+  .oshi-message button {
+    display: block;
+    min-height: 44px;
+    margin-top: 8px;
+    padding: 8px 14px;
+    border: 1px solid var(--color-sumi);
+    background: var(--color-washi);
+    font: inherit;
+    cursor: pointer;
+  }
+  .oshi-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-variant-numeric: tabular-nums;
+  }
+  .oshi-list li {
+    padding: 12px 10px;
+    border-bottom: 1px solid var(--color-mokume);
+    background: var(--color-washi);
+  }
+  .oshi-list p {
+    margin: 0;
+    line-height: 1.6;
+  }
+  .oshi-list .state {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 10px;
+  }
+  .oshi-list .detail {
+    font-family: var(--font-gothic);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .oshi-list .name {
+    display: inline-block;
+    padding: 4px 0;
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .oshi-list .sub {
+    display: block;
+    font-size: 13px;
+    color: var(--color-usuzumi);
+  }
+  .oshi-list .place {
+    font-family: var(--font-gothic);
+    font-size: 13px;
+    color: var(--color-usuzumi);
+  }
+  @media (min-width: 900px) {
+    .oshi-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 32px;
+    }
+  }
+
   /* ---------- 目録（案Bの .cat。system.md §4.2） ---------- */
   .cat {
     width: 100%;
