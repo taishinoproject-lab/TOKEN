@@ -4,6 +4,7 @@
 // 未設定のときは、ブラウザで開いているページのURLから組み立てる（CalendarLinks.astro と同じ）。
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import CopyUrlButton from "../../components/CopyUrlButton.astro";
 import CoverageNote from "../../components/CoverageNote.astro";
 import { buildAreaCalendars, type AreaCalendar } from "../../lib/area-calendars";
 import { googleSubscribeUrl } from "../../lib/google-calendar";
@@ -33,7 +34,7 @@ const venueNames = (area: AreaCalendar) => area.venueIds.map((id) => venueById.g
       <li>
         「Google」は、<strong>パソコンのブラウザ</strong>で押してください。スマートフォンの Google カレンダーのアプリからは、購読の設定ができません。Android で1件ずつ入れるときは、<a href="/exhibitions">展覧会</a>や刀のページの「Google カレンダーに追加」をお使いください。
       </li>
-      <li>ほかのカレンダーでは、「URL」のリンクのアドレスを登録してください。</li>
+      <li>ほかのカレンダーでは、「URLをコピー」を押し、カレンダーの「URLで追加」などの画面に貼り付けてください。</li>
       <li>1つの展覧会が、会期の1件の予定になります。会期の終了日が未定の展覧会は、開始日だけの予定になります。</li>
     </ul>
     <CoverageNote />
@@ -62,9 +63,7 @@ const venueNames = (area: AreaCalendar) => area.venueIds.map((id) => venueById.g
                       Google
                     </a>
                     {"　"}
-                    <a class="small" href={httpsUrl(area)} data-calendar-https>
-                      URL
-                    </a>
+                    <CopyUrlButton url={httpsUrl(area)} label="URLをコピー" />
                   </td>
                 </tr>
               ))}
@@ -86,8 +85,6 @@ const venueNames = (area: AreaCalendar) => area.venueIds.map((id) => venueById.g
     if (!path) continue;
     const https = new URL(path, window.location.href).href;
     const webcal = row.querySelector<HTMLAnchorElement>("[data-calendar-webcal]");
-    const httpsLink = row.querySelector<HTMLAnchorElement>("[data-calendar-https]");
-    if (httpsLink?.getAttribute("href")?.startsWith("/")) httpsLink.href = https;
     if (webcal?.getAttribute("href")?.startsWith("/")) webcal.href = https.replace(/^https?:/, "webcal:");
   }
 </script>

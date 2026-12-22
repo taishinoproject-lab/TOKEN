@@ -9,8 +9,9 @@ export function detectPlatform(userAgent: string, maxTouchPoints = 0): Platform 
   return "other";
 }
 
-/** Android では開けないもの（webcal: のリンクなど）を隠す。 */
+/** Android では開けないもの（webcal: のリンクなど）を隠し、代わりの文字を出す。 */
 export function hideOnAndroid(): void {
   if (detectPlatform(navigator.userAgent, navigator.maxTouchPoints) !== "android") return;
   for (const el of document.querySelectorAll<HTMLElement>("[data-hide-android]")) el.hidden = true;
+  for (const el of document.querySelectorAll<HTMLElement>("[data-show-android]")) el.hidden = false;
 }

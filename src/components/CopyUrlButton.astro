@@ -1,0 +1,29 @@
+---
+// URL をコピーするボタン。コピーできない環境では、選んで写せるように URL を表示する。
+interface Props {
+  url: string;
+  label: string;
+}
+const { url, label } = Astro.props;
+---
+
+<span class="copy-url">
+  <button type="button" data-copy-url={url} aria-live="polite">{label}</button>
+  <code hidden>{url}</code>
+</span>
+
+<script>
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-copy-url]")) {
+    const label = button.textContent;
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(button.dataset.copyUrl ?? "");
+        button.textContent = "コピーしました";
+        setTimeout(() => (button.textContent = label), 2500);
+      } catch {
+        const code = button.parentElement?.querySelector("code");
+        if (code) code.hidden = false;
+      }
+    });
+  }
+</script>
