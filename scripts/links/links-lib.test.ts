@@ -9,6 +9,26 @@ describe("collectLinks", () => {
     expect(links[0].locations[0].field).toBe("notices[0].sources[0].url");
   });
 
+  it("館の実用情報（利用案内・アクセス・最寄り駅・撮影の出典）も集める", () => {
+    const links = collectLinks({
+      "venues.json": [
+        {
+          id: "v",
+          guide_url: "https://example.com/1",
+          access_url: "https://example.com/2",
+          nearest_station: { text: "A駅", source: { url: "https://example.com/3" } },
+          photography: { text: "可", source: { url: "https://example.com/4" } },
+        },
+      ],
+    });
+    expect(links.map((l) => l.locations[0].field)).toEqual([
+      "guide_url",
+      "access_url",
+      "nearest_station.source.url",
+      "photography.source.url",
+    ]);
+  });
+
   it("url と _url で終わる項目を集め、同じ URL はまとめる", () => {
     const links = collectLinks({
       "exhibitions.json": [

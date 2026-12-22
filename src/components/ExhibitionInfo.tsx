@@ -7,11 +7,12 @@ import type { Confidence, Exhibition } from "../lib/schema";
 import { exhibitionStatus } from "../lib/status";
 import { exhibitionStatusDetail, exhibitionStatusView, formatSession } from "../lib/status-view";
 import ExhibitTable, { type InfoRow } from "./ui/ExhibitTable";
+import HoursLink from "./venue-guide/HoursLink";
 import StatusBadge from "./ui/StatusBadge";
 import Warn from "./ui/Warn";
 
 export interface ExhibitionInfoData extends Pick<Exhibition, "start_date" | "end_date" | "status" | "periods"> {
-  venue: { name: string; href?: string; address?: string } | null;
+  venue: { name: string; href?: string; address?: string; guide_url?: string } | null;
   room?: string;
   admission?: string;
   official_url: string;
@@ -74,6 +75,7 @@ export function ExhibitionInfoView({ exhibition: ex, today }: { exhibition: Exhi
   return (
     <div data-status={status}>
       <ExhibitTable rows={rows} caption="展示情報" />
+      {ex.venue?.guide_url && (status === "ongoing" || status === "upcoming") && <HoursLink href={ex.venue.guide_url} />}
       {ex.confidence === "unverified" ? (
         <Warn>
           この展覧会の情報は、公式サイトでの確認がまだ済んでいません。お出かけ前に

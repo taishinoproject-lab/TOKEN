@@ -370,3 +370,34 @@ describe("館のお知らせ（D-033）", () => {
     expect(messages(run({ start_date: "2026-09-01", end_date: "2026-10-06" }).warnings)).toContain("消してかまいません");
   });
 });
+
+describe("館の実用情報（D-040）", () => {
+  const source = { url: "https://example.com/access", retrieved_at: today };
+  const run = (fields: Record<string, unknown>) => {
+    const data = validData();
+    Object.assign(data.venues[0], fields);
+    return validateData(data as RawData, today);
+  };
+
+  it("公式ページ・最寄り駅・撮影の案内を持てる", () => {
+    expect(
+      run({
+        guide_url: "https://example.com/guide",
+        access_url: "https://example.com/access",
+        nearest_station: { text: "A駅 1番出口から徒歩5分。バス10分", source },
+        photography: { text: "撮影できない作品があります。", source },
+      }),
+    ).toEqual({ errors: [], warnings: [] });
+  });
+
+  it("最寄り駅・撮影に出典がない、URL が http(s) でないときはエラー", () => {
+    expect(run({ nearest_station: { text: "A駅" } }).errors.length).toBeGreaterThan(0);
+    expect(run({ photography: { text: "", source } }).errors.length).toBeGreaterThan(0);
+    expect(run({ guide_url: "example.com" }).errors.length).toBeGreaterThan(0);
+  });
+
+  it("時刻や料金の数字を写していたら警告する", () => {
+    expect(run({ nearest_station: { text: "A駅から徒歩5分（9時30分開館）", source } }).warnings).toHaveLength(1);
+    expect(run({ photography: { text: "撮影は1点500円です。", source } }).warnings).toHaveLength(1);
+  });
+});

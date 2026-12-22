@@ -126,6 +126,23 @@ function checkConfirmedSources(
   }
 }
 
+/** 開館時間・料金と思われる数字（「9時30分」「10:00」「500円」）。「徒歩5分」は当てはまらない */
+const HOURS_OR_FEE_PATTERN = /[0-9０-９]\s*(?:時(?!間)|[:：][0-9０-９]{2}|円)/;
+
+/** 館の実用情報（D-040）には、変わりやすい開館時間・料金を写さない */
+function checkVenueGuide(venue: Venue, warnings: Issue[]): void {
+  for (const field of ["nearest_station", "photography"] as const) {
+    const text = venue[field]?.text;
+    if (text !== undefined && HOURS_OR_FEE_PATTERN.test(text)) {
+      warnings.push({
+        file: "venues.json",
+        target: venue.id,
+        message: `${field} に、時刻か料金と思われる数字があります。変わりやすいので書かず、guide_url のリンクに任せてください`,
+      });
+    }
+  }
+}
+
 function checkFamousSwords(raw: unknown, swordIds: ReadonlySet<string>, errors: Issue[]): void {
   const file = "famous-swords.json" as const;
   const result = famousSwordsSchema.safeParse(raw);
@@ -169,6 +186,7 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
 
   for (const venue of venues.items) {
     checkConfirmedSources("venues.json", venue, errors, warnings);
+    checkVenueGuide(venue, warnings);
 
     (venue.notices ?? []).forEach((notice, i) => {
       const at = { file: "venues.json" as const, target: `${venue.id} のお知らせ #${i}` };
