@@ -28,7 +28,7 @@ const visitSwords = (exhibits: (typeof exhibitions)[number]["exhibits"]): VisitE
 const visitOptions: VisitExhibitionOption[] = exhibitions.flatMap((ex) => {
   const venue = venues.find((v) => v.id === ex.venue_id);
   return venue
-    ? [{ id: ex.id, title: ex.title, venueId: venue.id, venueName: venue.name, start_date: ex.start_date, end_date: ex.end_date, swords: visitSwords(ex.exhibits) }]
+    ? [{ id: ex.id, title: ex.title, venueId: venue.id, venueName: venue.name, start_date: ex.start_date, end_date: ex.end_date, permanent: ex.permanent, swords: visitSwords(ex.exhibits) }]
     : [];
 });
 ---

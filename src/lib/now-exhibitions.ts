@@ -23,6 +23,7 @@ export function toNowExhibitions(
       id: ex.id,
       start_date: ex.start_date,
       end_date: ex.end_date,
+      permanent: ex.permanent,
       status: ex.status,
       periods: ex.periods,
       exhibits: ex.exhibits

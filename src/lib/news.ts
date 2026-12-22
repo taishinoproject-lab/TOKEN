@@ -18,7 +18,7 @@ export const NEWS_TOP_OPTIONS: NewsOptions = { ...NEWS_DEFAULTS, limit: 3 };
 
 /** 一覧に出す展覧会。ブラウザに渡すので、必要な項目だけを持つ */
 export interface NewsExhibition
-  extends Pick<Exhibition, "id" | "title" | "start_date" | "end_date" | "status" | "periods" | "confidence"> {
+  extends Pick<Exhibition, "id" | "title" | "start_date" | "end_date" | "permanent" | "status" | "periods" | "confidence"> {
   added_at: IsoDate;
   venueName: string;
   /** 都道府県と市区町村 */
@@ -61,6 +61,7 @@ export function toNewsExhibitions(
         title: ex.title,
         start_date: ex.start_date,
         end_date: ex.end_date,
+        permanent: ex.permanent,
         status: ex.status,
         periods: ex.periods,
         confidence: ex.confidence,
@@ -77,7 +78,7 @@ export function toNewsExhibitions(
 }
 
 function isListed(
-  ex: Pick<Exhibition, "start_date" | "end_date" | "status">,
+  ex: Pick<Exhibition, "start_date" | "end_date" | "permanent" | "status">,
   addedAt: IsoDate,
   today: IsoDate,
   withinDays: number,

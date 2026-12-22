@@ -1,12 +1,12 @@
 // 状態の判定（data-model.md §9）。今日の日付（日本時間）を引数で受け取る。
 // ビルド時とブラウザ側の両方で同じ関数を使う。
-import { addDays, formatMonthDay, OPEN_END_LABEL, type IsoDate } from "./date";
+import { addDays, formatMonthDay, openEndLabel, type IsoDate } from "./date";
 import type { Exhibit, Exhibition } from "./schema";
 
 export type ExhibitionStatus = "upcoming" | "ongoing" | "ended" | "cancelled" | "postponed";
 
-type ExhibitionDates = Pick<Exhibition, "start_date" | "end_date" | "status">;
-export type ExhibitionForStatus = Pick<Exhibition, "id" | "start_date" | "end_date" | "status" | "periods"> & {
+type ExhibitionDates = Pick<Exhibition, "start_date" | "end_date" | "permanent" | "status">;
+export type ExhibitionForStatus = Pick<Exhibition, "id" | "start_date" | "end_date" | "permanent" | "status" | "periods"> & {
   exhibits: Pick<Exhibit, "sword_id" | "period_ids" | "dates_unconfirmed">[];
 };
 
@@ -14,6 +14,8 @@ export interface DateRange {
   start: IsoDate;
   /** 最終日（この日を含む）。null は終了日が未定（D-012） */
   end: IsoDate | null;
+  /** 常設展示（D-041）。end は null */
+  permanent?: true;
 }
 
 /** 終了日を比べる。null（未定）はどの日付よりも後として扱う。 */
@@ -60,11 +62,11 @@ export function mergeRanges(ranges: readonly DateRange[]): DateRange[] {
  * 存在しない period_id は無視する（検証スクリプトでエラーになる）。
  */
 export function exhibitDisplayRanges(
-  exhibition: Pick<Exhibition, "start_date" | "end_date" | "periods">,
+  exhibition: Pick<Exhibition, "start_date" | "end_date" | "permanent" | "periods">,
   exhibit: Pick<Exhibit, "period_ids">,
 ): DateRange[] {
   if (!exhibit.period_ids || exhibit.period_ids.length === 0) {
-    return [{ start: exhibition.start_date, end: exhibition.end_date }];
+    return [{ start: exhibition.start_date, end: exhibition.end_date, ...(exhibition.permanent ? { permanent: true as const } : {}) }];
   }
   const ranges = exhibit.period_ids
     .map((pid) => exhibition.periods.find((p) => p.id === pid))
@@ -75,7 +77,7 @@ export function exhibitDisplayRanges(
 
 export type SwordStatus =
   /** 1. 今日、展示されている。until が null なら終了日は未定 */
-  | { kind: "on_display"; exhibitionId: string; until: IsoDate | null }
+  | { kind: "on_display"; exhibitionId: string; until: IsoDate | null; permanent?: true }
   /** 2. 展覧会は開催中だが、この刀の展示はこれから */
   | { kind: "coming_in_ongoing"; exhibitionId: string; from: IsoDate }
   /** 3. 開催予定の展覧会に出品される */
@@ -120,7 +122,7 @@ export function swordStatus(
     for (const r of ranges) {
       if (r.start <= today && (r.end === null || today <= r.end)) {
         if (!onDisplay || compareEndDates(r.end, onDisplay.until) > 0) {
-          onDisplay = { kind: "on_display", exhibitionId: ex.id, until: r.end };
+          onDisplay = { kind: "on_display", exhibitionId: ex.id, until: r.end, ...(r.permanent ? { permanent: true as const } : {}) };
         }
       } else if (r.start > today) {
         if (exStatus === "ongoing") {
@@ -142,7 +144,7 @@ export function swordStatusText(status: SwordStatus, holderText: string): string
   switch (status.kind) {
     case "on_display":
       return status.until === null
-        ? `いま会えます・${OPEN_END_LABEL}`
+        ? `いま会えます・${openEndLabel(status.permanent)}`
         : `いま会えます（${formatMonthDay(status.until)}まで）`;
     case "coming_in_ongoing":
       return `${formatMonthDay(status.from)}から展示`;

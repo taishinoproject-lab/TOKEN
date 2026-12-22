@@ -266,7 +266,21 @@
       }
     ],
     "confidence": "confirmed",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-22",
+    "notices": [
+      {
+        "text": "リニューアル工事のため、当面の間、休館しています。",
+        "start_date": "2026-12-01",
+        "end_date": null,
+        "sources": [
+          {
+            "url": "https://okuizumo.org/jp/guide/detail/208/",
+            "title": "奥出雲町公式観光ガイド 奥出雲たたらと刀剣館（「リニューアル工事のため、令和8年12月1日（火）より当面の間、休館いたします」）",
+            "retrieved_at": "2026-12-22"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bizen-osafune-token-museum",

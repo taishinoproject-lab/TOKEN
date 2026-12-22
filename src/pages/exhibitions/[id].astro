@@ -32,6 +32,7 @@ const buildToday = todayJst();
 const info: ExhibitionInfoData = {
   start_date: ex.start_date,
   end_date: ex.end_date,
+  permanent: ex.permanent,
   status: ex.status,
   periods: ex.periods,
   venue: venue
@@ -85,6 +86,7 @@ const share = {
   title: ex.title,
   start_date: ex.start_date,
   end_date: ex.end_date,
+  permanent: ex.permanent,
   status: ex.status,
   confidence: ex.confidence,
   venueName: venue?.name ?? "",
@@ -104,7 +106,7 @@ const hostOf = (url: string) => new URL(url).hostname;
         <h1 class="m-0 text-[26px] leading-[1.45] font-extrabold tracking-[0.08em] min-[900px]:text-[30px]">{ex.title}</h1>
         <p class="gothic tnum mt-2 text-sm">
           <ExhibitionStatusLabel client:load exhibition={ex} buildToday={buildToday} />
-          {formatSession(ex.start_date, ex.end_date)}
+          {formatSession(ex.start_date, ex.end_date, ex.permanent)}
           {ex.confidence === "unverified" && <UnverifiedBadge title="この展覧会の情報は、公式サイトでの確認がまだ済んでいません" />}
         </p>
         {venue && <p class="mt-1 text-base text-usuzumi">{venue.name}{ex.room && `　${ex.room}`}</p>}

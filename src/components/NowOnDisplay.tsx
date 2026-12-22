@@ -1,7 +1,7 @@
 // トップの「いま会える刀」（T-207）。目録の形式（docs/design/system.md §4.2）で、今日展示されている刀を並べる。
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { useEffect, useState } from "react";
-import { formatMonthDayJa, formatMonthDayWeek, OPEN_END_LABEL, todayJst } from "../lib/date";
+import { formatMonthDayJa, formatMonthDayWeek, openEndLabel, todayJst } from "../lib/date";
 import type { Confidence, Designation, NbthkRank } from "../lib/schema";
 import type { ExhibitionForStatus } from "../lib/status";
 import { nowOnDisplay } from "../lib/top-page";
@@ -64,7 +64,7 @@ export function NowOnDisplayView({ swords, exhibitions, today }: Omit<Props, "bu
         ),
         display: (
           <>
-            <span className="until">{item.until === null ? OPEN_END_LABEL : `${formatMonthDayWeek(item.until)}まで`}</span>{" "}
+            <span className="until">{item.until === null ? openEndLabel(ex.permanent) : `${formatMonthDayWeek(item.until)}まで`}</span>{" "}
             {ex.confidence === "unverified" && <UnverifiedBadge title="この展示情報は、公式サイトでの確認がまだ済んでいません" />}
           </>
         ),

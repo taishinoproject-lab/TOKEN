@@ -38,7 +38,7 @@ function ExhibitionBlock({ result, trip }: { result: PlanExhibitionResult; trip:
   const { exhibition: ex, swords, announced, off, betweenPeriods } = result;
   const single = trip.from === trip.to;
   const day = single ? "この日" : "この期間";
-  const session = periodView([{ start: ex.start_date, end: ex.end_date }], trip);
+  const session = periodView([{ start: ex.start_date, end: ex.end_date, permanent: ex.permanent }], trip);
   return (
     <article className="plan-ex">
       <h4>
@@ -46,7 +46,7 @@ function ExhibitionBlock({ result, trip }: { result: PlanExhibitionResult; trip:
         {ex.unverified && <UnverifiedBadge title="この展示情報は、公式サイトでの確認がまだ済んでいません" />}
       </h4>
       <p className="session">
-        会期：{formatSession(ex.start_date, ex.end_date)}
+        会期：{formatSession(ex.start_date, ex.end_date, ex.permanent)}
         {ex.room && ` ／ ${ex.room}`}
       </p>
       {!single && (

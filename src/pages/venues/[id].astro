@@ -27,6 +27,7 @@ const exhibitions: IndexExhibition[] = (await getCollection("exhibitions"))
     title: ex.title,
     start_date: ex.start_date,
     end_date: ex.end_date,
+    permanent: ex.permanent,
     status: ex.status,
     venueText: ex.room ?? venue.name,
     confidence: ex.confidence,

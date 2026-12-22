@@ -1,6 +1,6 @@
 // 状態の表示（札の文言と色の種類）。判定そのものは status.ts で行い、ここでは画面に出す形にするだけ。
 // 状態は色だけで示さず、必ず文字でも示す（docs/design/system.md §1）。
-import { formatFullDate, formatMonthDayJa, formatMonthDayWeek, OPEN_END_LABEL, weekdayJa, type IsoDate } from "./date";
+import { formatFullDate, formatMonthDayJa, formatMonthDayWeek, OPEN_END_LABEL, openEndLabel, PERMANENT_SESSION_LABEL, weekdayJa, type IsoDate } from "./date";
 import type { Exhibit, Exhibition } from "./schema";
 import { exhibitionStatusLabel, type ExhibitionStatus, type SwordStatus } from "./status";
 
@@ -22,7 +22,7 @@ export function swordStatusView(status: SwordStatus): SwordStatusView {
       return {
         tone: "ok",
         badge: "いま会えます",
-        detail: status.until === null ? OPEN_END_LABEL : `${formatMonthDayWeek(status.until)}まで`,
+        detail: status.until === null ? openEndLabel(status.permanent) : `${formatMonthDayWeek(status.until)}まで`,
       };
     case "coming_in_ongoing":
       return { tone: "soon", badge: `${formatMonthDayJa(status.from)}から展示`, detail: "展覧会は開催中です" };
@@ -56,7 +56,7 @@ export function exhibitionStatusView(status: ExhibitionStatus): { tone: StatusTo
  * 区分の指定がなければ全期間。展示日の分からない行だけのときは、その旨を書く（D-032）。
  */
 export function exhibitPeriodText(
-  exhibition: Pick<Exhibition, "periods">,
+  exhibition: Pick<Exhibition, "periods" | "permanent">,
   exhibits: readonly Pick<Exhibit, "period_ids" | "dates_unconfirmed">[],
 ): string {
   const dated = exhibits.filter((e) => !e.dates_unconfirmed);
@@ -66,6 +66,7 @@ export function exhibitPeriodText(
   const periodIds = dated.some((e) => !e.period_ids || e.period_ids.length === 0)
     ? []
     : [...new Set(dated.flatMap((e) => e.period_ids ?? []))];
+  if (periodIds.length === 0 && exhibition.permanent) return PERMANENT_SESSION_LABEL;
   if (periodIds.length === 0) {
     return exhibition.periods.length === 0 ? "全期間（展示期間の区分なし）" : "全期間";
   }
@@ -75,8 +76,9 @@ export function exhibitPeriodText(
     .join("・");
 }
 
-/** 「2026年8月4日（火）〜10月25日（日）」のような会期。同じ年なら終了日の年を省く。終了日が未定なら D-012 の表示。 */
-export function formatSession(start: IsoDate, end: IsoDate | null): string {
+/** 「2026年8月4日（火）〜10月25日（日）」のような会期。同じ年なら終了日の年を省く。終了日が未定なら D-012、常設展示なら D-041 の表示。 */
+export function formatSession(start: IsoDate, end: IsoDate | null, permanent?: boolean): string {
+  if (permanent) return PERMANENT_SESSION_LABEL;
   const startText = `${formatFullDate(start)}（${weekdayJa(start)}）`;
   if (end === null) return `${startText}〜 ${OPEN_END_LABEL}`;
   const endText = start.slice(0, 4) === end.slice(0, 4) ? formatMonthDayWeek(end) : `${end.slice(0, 4)}年${formatMonthDayWeek(end)}`;
@@ -84,10 +86,10 @@ export function formatSession(start: IsoDate, end: IsoDate | null): string {
 }
 
 /** 展覧会ページの「状態」の行で、札の横に添える文言 */
-export function exhibitionStatusDetail(ex: Pick<Exhibition, "start_date" | "end_date">, status: ExhibitionStatus): string {
+export function exhibitionStatusDetail(ex: Pick<Exhibition, "start_date" | "end_date" | "permanent">, status: ExhibitionStatus): string {
   switch (status) {
     case "ongoing":
-      return ex.end_date === null ? OPEN_END_LABEL : `${formatMonthDayWeek(ex.end_date)}まで`;
+      return ex.end_date === null ? openEndLabel(ex.permanent) : `${formatMonthDayWeek(ex.end_date)}まで`;
     case "upcoming":
       return `${formatMonthDayWeek(ex.start_date)}から`;
     case "ended":

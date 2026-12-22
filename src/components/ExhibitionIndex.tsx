@@ -12,7 +12,7 @@ import type { ExhibitionStatus } from "../lib/status";
 import ExList, { type ExListItem } from "./ui/ExList";
 import StatusBadge from "./ui/StatusBadge";
 
-export interface IndexExhibition extends Pick<Exhibition, "id" | "start_date" | "end_date" | "status"> {
+export interface IndexExhibition extends Pick<Exhibition, "id" | "start_date" | "end_date" | "permanent" | "status"> {
   title: string;
   /** 「刀剣博物館　東京都墨田区」のような会場の表示 */
   venueText: string;
@@ -24,7 +24,7 @@ export interface IndexExhibition extends Pick<Exhibition, "id" | "start_date" | 
 interface Props {
   exhibitions: IndexExhibition[];
   buildToday: string;
-  /** 出す区分。既定は3つすべて */
+  /** 出す区分。既定は4つすべて。常設展示は、あるときだけ見出しごと出す */
   groups?: ExhibitionGroupKey[];
   /** 終了した展覧会を何件まで出すか（終了日の新しい順）。省略時はすべて */
   endedLimit?: number;
@@ -34,12 +34,13 @@ interface Props {
 
 const GROUP_LABELS: Record<ExhibitionGroupKey, string> = {
   ongoing: "開催中",
+  permanent: "常設展示",
   upcoming: "開催予定",
   ended: "終了",
 };
 
 function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: ExhibitionGroupKey, today: string): ExListItem {
-  const notes = [formatSession(ex.start_date, ex.end_date), ...(ex.notes ?? [])];
+  const notes = [formatSession(ex.start_date, ex.end_date, ex.permanent), ...(ex.notes ?? [])];
   const badge =
     status === "postponed" || status === "cancelled" ? (
       <StatusBadge tone={exhibitionStatusView(status).tone} size="sm">
@@ -55,6 +56,7 @@ function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: Exhibition
     badge,
     unverified: ex.confidence === "unverified",
   };
+  if (group === "permanent") return { ...base, end: ex.start_date, dateLabel: "常設" };
   if (group === "ongoing") {
     // 終了日が未定（D-012）なら開始日を出す。会期の行に「会期未定（公式サイトで確認）」が入る
     if (ex.end_date === null) return { ...base, end: ex.start_date, dateSuffix: "から" };
@@ -67,7 +69,7 @@ function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: Exhibition
 export function ExhibitionIndexView({
   exhibitions,
   today,
-  groups = ["ongoing", "upcoming", "ended"],
+  groups = ["ongoing", "permanent", "upcoming", "ended"],
   endedLimit,
   idPrefix = "ex",
 }: Omit<Props, "buildToday"> & { today: string }) {
@@ -76,6 +78,7 @@ export function ExhibitionIndexView({
     <>
       {groups.map((key) => {
         const list = grouped[key];
+        if (key === "permanent" && list.length === 0) return null;
         const headingId = `${idPrefix}-${key}`;
         return (
           <section key={key} className="mt-6" aria-labelledby={headingId} data-group={key}>

@@ -9,6 +9,8 @@ export interface ExListItem {
   key: string;
   /** 左に大きく出す日付（既定では終了日） */
   end: string;
+  /** 日付の代わりに大きく出す言葉（常設展示の「常設」。D-041）。あるときは日付を出さない */
+  dateLabel?: string;
   /** 日付の下の曜日に続ける言葉。既定は「まで」 */
   dateSuffix?: string;
   emphasis?: boolean;
@@ -31,10 +33,16 @@ export default function ExList({ items }: { items: ExListItem[] }) {
       {items.map((item) => (
         <li key={item.key}>
           <div className="date" data-soon={item.emphasis ? "" : undefined}>
-            <b>{formatDotDate(item.end)}</b>
-            <small>
-              （{weekdayJa(item.end)}）{item.dateSuffix ?? "まで"}
-            </small>
+            {item.dateLabel ? (
+              <b>{item.dateLabel}</b>
+            ) : (
+              <>
+                <b>{formatDotDate(item.end)}</b>
+                <small>
+                  （{weekdayJa(item.end)}）{item.dateSuffix ?? "まで"}
+                </small>
+              </>
+            )}
             {item.remaining && <small className="remaining">{item.remaining}</small>}
           </div>
           <div className="t">

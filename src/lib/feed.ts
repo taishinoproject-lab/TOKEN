@@ -40,7 +40,7 @@ function itemDescription({ exhibition: ex, status, swords }: NewsItem): string {
   const names = swordNamesText(swords);
   return [
     `会場：${ex.venueName}${ex.area ? `（${ex.area}）` : ""}`,
-    `会期：${formatSession(ex.start_date, ex.end_date)}${status === "postponed" ? "　※延期" : ""}`,
+    `会期：${formatSession(ex.start_date, ex.end_date, ex.permanent)}${status === "postponed" ? "　※延期" : ""}`,
     ...(names ? [`主な刀：${names}`] : []),
     ...(ex.confidence === "unverified" ? ["要確認：会期などは、館の公式サイトで確かめてください"] : []),
   ]

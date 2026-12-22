@@ -443,3 +443,30 @@ describe("館の実用情報（D-040）", () => {
     expect(run({ photography: { text: "撮影は1点500円です。", source } }).warnings).toHaveLength(1);
   });
 });
+
+describe("常設展示（D-041）と再開未定のお知らせ（D-042）", () => {
+  it("常設展示に終了日や未来の開始日があるとエラー。会期未定の警告は出さない", () => {
+    const run = (extra: Record<string, unknown>) => {
+      const data = validData();
+      Object.assign(data.exhibitions[0], { permanent: true, end_date: null, periods: [], start_date: today }, extra);
+      data.exhibitions[0].exhibits = [];
+      return validateData(data as RawData, today);
+    };
+    expect(run({}).errors).toEqual([]);
+    expect(run({}).warnings.map((w) => w.message).join()).not.toContain("未定");
+    expect(run({ end_date: "2099-01-01" }).errors.map((e) => e.message).join()).toContain("null");
+    expect(run({ start_date: "2099-01-01" }).errors.map((e) => e.message).join()).toContain("今日以前");
+  });
+
+  it("再開未定のお知らせは、最後に確かめた日から90日を過ぎたら警告する", () => {
+    const run = (retrieved_at: string) => {
+      const data = validData();
+      (data.venues[0] as Record<string, unknown>).notices = [
+        { text: "休館しています。", start_date: "2026-01-01", end_date: null, sources: [{ url: "https://example.com/n", retrieved_at }] },
+      ];
+      return validateData(data as RawData, today);
+    };
+    expect(run(today)).toEqual({ errors: [], warnings: [] });
+    expect(run("2026-01-01").warnings.map((w) => w.message).join()).toContain("90日");
+  });
+});

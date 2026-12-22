@@ -43,6 +43,13 @@ export function formatFullDate(date: IsoDate): string {
 /** 終了日が分からない会期の表示（D-012）。 */
 export const OPEN_END_LABEL = "会期未定（公式サイトで確認）";
 
+/** 常設展示の表示（D-041）。展示替えや貸し出しで見られない日もあることを添える */
+export const PERMANENT_LABEL = "常設展示";
+export const PERMANENT_SESSION_LABEL = "常設展示（見られない日もあります。公式サイトで確認）";
+
+/** 終了日のない展示の表示。常設展示か、会期未定か */
+export const openEndLabel = (permanent?: boolean): string => (permanent ? PERMANENT_LABEL : OPEN_END_LABEL);
+
 /**
  * 期間の表示。終了日が null（未定）なら「開始日〜 会期未定（公式サイトで確認）」にする。
  * 日付の書式は format で変えられる（既定は「2026年10月7日」）。

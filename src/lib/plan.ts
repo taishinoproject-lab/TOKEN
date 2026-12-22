@@ -1,6 +1,6 @@
 // 遠征の計画（/plan、D-036）：行く日（または期間）と地域から、会える刀と開催中の展覧会を館ごとにまとめる。
 // 日付はすべて日本時間の "YYYY-MM-DD"。今日の日付は引数で受け取り、ブラウザで判定する。
-import { addDays, formatMonthDayWeek, OPEN_END_LABEL, type IsoDate } from "./date";
+import { addDays, formatMonthDayWeek, openEndLabel, type IsoDate } from "./date";
 import { findPrefecture, findRegion, PREFECTURES, prefectureOrder, REGIONS } from "./regions";
 import type { Exhibit, Exhibition, Notice, Venue } from "./schema";
 import { exhibitDisplayRanges, exhibitionStatus, mergeRanges, type DateRange } from "./status";
@@ -21,7 +21,7 @@ export interface PlanVenue {
 }
 
 export interface PlanExhibition
-  extends Pick<Exhibition, "id" | "title" | "venue_id" | "room" | "start_date" | "end_date" | "status" | "periods"> {
+  extends Pick<Exhibition, "id" | "title" | "venue_id" | "room" | "start_date" | "end_date" | "permanent" | "status" | "periods"> {
   official_url: string;
   verified_at: IsoDate;
   /** 公式の情報源で確認していない（confidence: "unverified"） */
@@ -69,6 +69,7 @@ export function toPlanIndex(
       room: ex.room,
       start_date: ex.start_date,
       end_date: ex.end_date,
+      permanent: ex.permanent,
       periods: ex.periods,
       exhibits: ex.exhibits
         .filter((e) => e.sword_id)
@@ -81,7 +82,7 @@ export function toPlanIndex(
   const swordIds = new Set(exhibitions.flatMap((ex) => ex.exhibits.map((e) => e.sword_id)));
   const venues = data.venues.flatMap((v): PlanVenue[] => {
     const notices = (v.notices ?? [])
-      .filter((n) => buildToday <= n.end_date)
+      .filter((n) => n.end_date === null || buildToday <= n.end_date)
       .map((n) => ({ ...n, sources: n.sources.map((s) => ({ url: s.url, retrieved_at: s.retrieved_at })) }));
     if (!venueIds.has(v.id) && notices.length === 0) return [];
     return [
@@ -410,7 +411,7 @@ export interface PeriodView {
 export function periodView(ranges: readonly DateRange[], trip: Trip): PeriodView {
   const whole = ranges.find((r) => r.start <= trip.from && (r.end === null || trip.to <= r.end));
   if (whole) {
-    const until = whole.end === null ? OPEN_END_LABEL : `${formatMonthDayWeek(whole.end)}まで`;
+    const until = whole.end === null ? openEndLabel(whole.permanent) : `${formatMonthDayWeek(whole.end)}まで`;
     return trip.from === trip.to
       ? { partial: false, text: until, detail: whole.end === trip.to ? "この日が最終日" : null }
       : { partial: false, text: "期間中ずっと", detail: until };
@@ -425,6 +426,6 @@ export function periodView(ranges: readonly DateRange[], trip: Trip): PeriodView
     .join("、");
   // 「○日から」で終わるときは、いつまでかを添える
   const last = ranges[ranges.length - 1];
-  const detail = last.end === null ? OPEN_END_LABEL : last.end >= trip.to ? `${formatMonthDayWeek(last.end)}まで` : null;
+  const detail = last.end === null ? openEndLabel(last.permanent) : last.end >= trip.to ? `${formatMonthDayWeek(last.end)}まで` : null;
   return { partial: true, text, detail };
 }

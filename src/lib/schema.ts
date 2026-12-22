@@ -32,11 +32,11 @@ export const sourceSchema = z.strictObject({
 
 export const confidenceSchema = z.enum(["confirmed", "unverified"]);
 
-// 館の閉室・休館のお知らせ（D-033）。消し忘れを防ぐため、終了日は必須。
+// 館の閉室・休館のお知らせ（D-033）。再開の時期が決まっていなければ、end_date は null（D-042）。
 export const noticeSchema = z.strictObject({
   text: z.string().min(1),
   start_date: isoDateSchema,
-  end_date: isoDateSchema,
+  end_date: isoDateSchema.nullable(),
   sources: z.array(sourceSchema).min(1, { error: "お知らせには出典（sources）が1件以上必要です" }),
 });
 
@@ -171,6 +171,8 @@ export const exhibitionSchema = z.strictObject({
   start_date: isoDateSchema,
   // 終了日が分からない展示は null（D-012）。"9999-12-31" のような代用の値は使わない
   end_date: isoDateSchema.nullable(),
+  // 期限のない常設展示（D-041）。end_date は null、start_date は公式ページで常設と確かめた日（画面には出さない）
+  permanent: z.literal(true).optional(),
   status: z.enum(["cancelled", "postponed"]).optional(),
   official_url: httpUrl,
   flyer_url: httpUrl.optional(),

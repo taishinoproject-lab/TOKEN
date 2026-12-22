@@ -1,7 +1,7 @@
 // 刀剣の目録（/swords）と、その絞り込み（D-030）・並び替え（D-031）。
 // ビルド時は全件を描画し、ブラウザで今日の日付（日本時間）と URL の指定を使って描画し直す。
 import { useEffect, useState } from "react";
-import { formatMonthDayWeek, OPEN_END_LABEL, todayJst } from "../lib/date";
+import { formatMonthDayWeek, OPEN_END_LABEL, openEndLabel, todayJst } from "../lib/date";
 import { quoteTitle } from "../lib/quote-title";
 import type { SwordStatus } from "../lib/status";
 import {
@@ -49,7 +49,7 @@ function DisplayCell({ status, exhibition }: { status: SwordStatus; exhibition?:
           展示日は要確認<span className="note">会期は{announcedSession(status)}</span>
         </>
       ) : status.kind === "on_display" ? (
-        <span className="until">{status.until === null ? OPEN_END_LABEL : `${formatMonthDayWeek(status.until)}まで`}</span>
+        <span className="until">{status.until === null ? openEndLabel(status.permanent) : `${formatMonthDayWeek(status.until)}まで`}</span>
       ) : (
         `${formatMonthDayWeek(status.from)}から`
       )}{" "}

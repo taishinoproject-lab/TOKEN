@@ -11,7 +11,7 @@ import HoursLink from "./venue-guide/HoursLink";
 import StatusBadge from "./ui/StatusBadge";
 import Warn from "./ui/Warn";
 
-export interface ExhibitionInfoData extends Pick<Exhibition, "start_date" | "end_date" | "status" | "periods"> {
+export interface ExhibitionInfoData extends Pick<Exhibition, "start_date" | "end_date" | "permanent" | "status" | "periods"> {
   venue: { name: string; href?: string; address?: string; guide_url?: string } | null;
   room?: string;
   admission?: string;
@@ -50,7 +50,7 @@ export function ExhibitionInfoView({ exhibition: ex, today }: { exhibition: Exhi
         (ex.room ?? "—")
       ),
     },
-    { label: "会期", value: formatSession(ex.start_date, ex.end_date) },
+    { label: "会期", value: formatSession(ex.start_date, ex.end_date, ex.permanent) },
     {
       label: "展示期間の区分",
       value:
