@@ -15,6 +15,18 @@ export const NOTE_MAX_LENGTH = 200;
 /** 記録の最大件数（localStorage の容量を使い切らないため） */
 export const VISITS_MAX = 500;
 
+/** 1つの記録に付けられる刀の最大数 */
+export const VISIT_SWORDS_MAX = 100;
+
+/** 記録に残す刀（D-037）。見出しは記録した時点のもの。データから刀が消えても、記録は読めるように残す */
+export interface VisitSword {
+  id: string;
+  /** 目録の見出し（号。号がなければ種別＋銘の先頭） */
+  heading: string;
+  /** 見出しが号か（画像の書体を決めるため） */
+  isGo: boolean;
+}
+
 export interface Visit {
   id: string;
   exhibitionId: string;
@@ -26,6 +38,8 @@ export interface Visit {
   date: IsoDate;
   /** ひとこと（空でもよい） */
   note: string;
+  /** この展覧会で会えた刀（任意）。選んでいない記録と、この項目ができる前の記録には、項目がない */
+  swords?: VisitSword[];
   /** 記録した日時（ISO 8601）。同じ訪問日の記録の並び順に使う */
   createdAt: string;
 }
@@ -38,6 +52,8 @@ export interface VisitExhibitionOption {
   venueName: string;
   start_date: IsoDate;
   end_date: IsoDate | null;
+  /** 出品リストのうち、刀のページがあるもの。sub は同じ見出しの刀を見分けるための補足 */
+  swords: (VisitSword & { sub: string })[];
 }
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -49,6 +65,19 @@ export function isIsoDate(value: unknown): value is IsoDate {
 }
 
 const isNonEmptyString = (v: unknown): v is string => typeof v === "string" && v.trim() !== "";
+
+/** 会えた刀の一覧を読む。壊れた項目と重複だけを飛ばし、記録そのものは残す。1口もなければ undefined */
+function toVisitSwords(value: unknown): VisitSword[] | undefined {
+  if (!Array.isArray(value)) return undefined;
+  const swords = new Map<string, VisitSword>();
+  for (const item of value) {
+    if (typeof item !== "object" || item === null) continue;
+    const { id, heading, isGo } = item as Record<string, unknown>;
+    if (!isNonEmptyString(id) || !isNonEmptyString(heading) || swords.has(id)) continue;
+    swords.set(id, { id, heading, isGo: isGo === true });
+  }
+  return swords.size > 0 ? [...swords.values()].slice(0, VISIT_SWORDS_MAX) : undefined;
+}
 
 /** 1件の記録として正しい形か。正しくなければ null */
 export function toVisit(value: unknown): Visit | null {
@@ -66,6 +95,7 @@ export function toVisit(value: unknown): Visit | null {
   ) {
     return null;
   }
+  const swords = toVisitSwords(v.swords);
   return {
     id: v.id,
     exhibitionId: v.exhibitionId,
@@ -74,6 +104,7 @@ export function toVisit(value: unknown): Visit | null {
     venueName: v.venueName,
     date: v.date,
     note: v.note.slice(0, NOTE_MAX_LENGTH),
+    ...(swords && { swords }),
     createdAt: v.createdAt,
   };
 }
@@ -163,6 +194,8 @@ export interface VisitInput {
   exhibitionId: string;
   date: string;
   note: string;
+  /** 会えた刀のID（任意） */
+  swordIds?: readonly string[];
 }
 
 /** 入力の誤り。誤りがなければ空の配列 */
@@ -181,6 +214,10 @@ export function validateVisitInput(
 
 /** 新しい記録を作る（入力は validateVisitInput で確認済みのもの） */
 export function createVisit(input: VisitInput, option: VisitExhibitionOption, now: Date, id: string): Visit {
+  // 出品リストにある刀だけを、出品リストの順に、見出しと一緒に残す
+  const swords = option.swords
+    .filter((s) => input.swordIds?.includes(s.id))
+    .map(({ id: swordId, heading, isGo }) => ({ id: swordId, heading, isGo }));
   return {
     id,
     exhibitionId: option.id,
@@ -189,6 +226,7 @@ export function createVisit(input: VisitInput, option: VisitExhibitionOption, no
     venueName: option.venueName,
     date: input.date,
     note: input.note.trim(),
+    ...(swords.length > 0 && { swords }),
     createdAt: now.toISOString(),
   };
 }

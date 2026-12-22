@@ -5,6 +5,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ExhibitionInfo, { type ExhibitionInfoData } from "../../components/ExhibitionInfo.tsx";
 import ExhibitionStatusLabel from "../../components/ExhibitionStatusLabel.tsx";
+import { ExhibitionShare } from "../../components/share/PageShare.tsx";
 import VenueMap from "../../components/map/VenueMap.tsx";
 import Catalog, { type CatalogRow, type CatalogSmith } from "../../components/ui/Catalog.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
@@ -80,6 +81,15 @@ const externalLinks = [
   ex.flyer_url ? { href: ex.flyer_url, label: "チラシ（公式）" } : null,
   ex.list_url ? { href: ex.list_url, label: "出品目録（公式）" } : null,
 ].filter((l) => l !== null);
+const share = {
+  title: ex.title,
+  start_date: ex.start_date,
+  end_date: ex.end_date,
+  status: ex.status,
+  confidence: ex.confidence,
+  venueName: venue?.name ?? "",
+};
+const sharePath = `/exhibitions/${ex.id}`;
 const hostOf = (url: string) => new URL(url).hostname;
 ---
 
@@ -114,6 +124,8 @@ const hostOf = (url: string) => new URL(url).hostname;
           ))
         }
       </div>
+
+      <ExhibitionShare client:load exhibition={share} url={Astro.site ? new URL(sharePath, Astro.site).href : sharePath} buildToday={buildToday} />
 
       <section class="sec" aria-labelledby="h-list">
         <div class="sec-h">
