@@ -25,7 +25,7 @@ export function venueGuideView(venue: VenueForGuide): VenueGuideView | null {
   if (guide_url && guide_url === access_url) {
     links.push({ href: guide_url, label: "利用案内・アクセス" });
   } else {
-    if (guide_url) links.push({ href: guide_url, label: "利用案内（開館時間・休館日・料金）" });
+    if (guide_url) links.push({ href: guide_url, label: "利用案内（開館時間・休館日など）" });
     if (access_url) links.push({ href: access_url, label: "アクセス" });
   }
   const sources = uniqueSources([nearest_station, photography].flatMap((v) => (v ? [v.source] : [])));
