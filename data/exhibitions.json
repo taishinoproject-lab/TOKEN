@@ -3501,10 +3501,15 @@
         "url": "https://museum.bunmori.tokushima.jp/",
         "title": "徳島県立博物館 トップページ 常設展の欄（会期、「9月29日（火）～2月7日（日）」、終了日の年、「「徳島ゆかりの刀剣と刀装具」が始まりました。2027年2月7日（日）までです」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://museum.bunmori.tokushima.jp/",
+        "title": "徳島県立博物館 トップページ ニュースとお知らせ（2026/9/29「常設展示室、歴史・文化コレクションで「徳島ゆかりの刀剣と刀装具」が始まりました。2027年2月7日（日）までです。」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-20",
-    "confidence": "unverified"
+    "verified_at": "2026-12-22",
+    "confidence": "confirmed"
   },
   {
     "id": "2026-actland-mutsunokami-yoshiyuki",
