@@ -1932,5 +1932,270 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "mitsui-memorial-museum",
+    "name": "三井記念美術館",
+    "short_name": "三井記念美術館",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区日本橋室町2-1-1 三井本館7階",
+    "lat": 35.686001,
+    "lng": 139.772644,
+    "official_url": "https://www.mitsui-museum.jp/",
+    "exhibitions_page_url": "https://www.mitsui-museum.jp/exhibition/schedule.html",
+    "guide_url": "https://www.mitsui-museum.jp/guide/index.html",
+    "access_url": "https://www.mitsui-museum.jp/guide/access.html",
+    "nearest_station": {
+      "text": "東京メトロ銀座線・半蔵門線 三越前駅 A7出口から徒歩1分／JR東京駅 日本橋口から徒歩7分",
+      "source": {
+        "url": "https://www.mitsui-museum.jp/guide/access.html",
+        "title": "三井記念美術館 交通アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示室内での写真・動画の撮影は禁止です。展覧会により、一部の作品や展示室で撮影できる場合があります。",
+      "source": {
+        "url": "https://www.mitsui-museum.jp/faq.html",
+        "title": "三井記念美術館 Q&A（展示作品の写真・動画撮影）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "verified_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.mitsui-museum.jp/guide/access.html",
+        "title": "三井記念美術館 交通アクセス（住所、「東京都中央区日本橋室町二丁目１番１号 三井本館７階」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%AE%A4%E7%94%BA2-1-1",
+        "title": "国土地理院 住所検索（「東京都中央区日本橋室町二丁目１番１号」の代表点の緯度経度、「139.772644,35.686001」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "futarasan-jinja-chugushi",
+    "name": "日光二荒山神社 中宮祠宝物館",
+    "short_name": "二荒山神社宝物館",
+    "prefecture": "栃木県",
+    "city": "日光市",
+    "address": "栃木県日光市中宮祠2484",
+    "lat": 36.741398,
+    "lng": 139.494354,
+    "official_url": "http://www.futarasan.jp/houmotsukan/",
+    "guide_url": "http://www.futarasan.jp/houmotsukan/",
+    "access_url": "http://www.futarasan.jp/houmotsukan/",
+    "nearest_station": {
+      "text": "JR・東武日光駅から東武バス「湯元温泉行き」約50分、「二荒山神社中宮祠」下車",
+      "source": {
+        "url": "http://www.futarasan.jp/houmotsukan/",
+        "title": "日光二荒山神社 宝物館（アクセス）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "verified_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "http://www.futarasan.jp/houmotsukan/",
+        "title": "日光二荒山神社 宝物館 公式ページ（住所、「栃木県日光市中宮祠2484」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%A0%83%E6%9C%A8%E7%9C%8C%E6%97%A5%E5%85%89%E5%B8%82%E4%B8%AD%E5%AE%AE%E7%A5%A02484",
+        "title": "国土地理院 住所検索（「栃木県日光市中宮祠２４８４番地」の代表点の緯度経度、「139.494354,36.741398」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "saitama-rekimin",
+    "name": "埼玉県立歴史と民俗の博物館",
+    "short_name": "埼玉歴民",
+    "prefecture": "埼玉県",
+    "city": "さいたま市",
+    "address": "埼玉県さいたま市大宮区高鼻町4-219",
+    "lat": 35.921021,
+    "lng": 139.630447,
+    "official_url": "https://saitama-rekimin.spec.ed.jp/",
+    "exhibitions_page_url": "https://saitama-rekimin.spec.ed.jp/tenjiannai/josetsuten",
+    "guide_url": "https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou",
+    "access_url": "https://saitama-rekimin.spec.ed.jp/access",
+    "nearest_station": {
+      "text": "東武アーバンパークライン（野田線） 大宮公園駅から徒歩5分",
+      "source": {
+        "url": "https://saitama-rekimin.spec.ed.jp/access",
+        "title": "埼玉県立歴史と民俗の博物館 交通案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "常設展示室は、撮影禁止の資料やエリアを除き、撮影できます。",
+      "source": {
+        "url": "https://saitama-rekimin.spec.ed.jp/tenjiannai/josetsuten",
+        "title": "埼玉県立歴史と民俗の博物館 常設展",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "verified_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://saitama-rekimin.spec.ed.jp/",
+        "title": "埼玉県立歴史と民俗の博物館 公式サイト（住所、「埼玉県さいたま市大宮区高鼻町4-219」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E5%8C%BA%E9%AB%98%E9%BC%BB%E7%94%BA4-219",
+        "title": "国土地理院 住所検索（「埼玉県さいたま市大宮区高鼻町四丁目２１９番地」の代表点の緯度経度、「139.630447,35.921021」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tsuchiura-city-museum",
+    "name": "土浦市立博物館",
+    "short_name": "土浦市博",
+    "prefecture": "茨城県",
+    "city": "土浦市",
+    "address": "茨城県土浦市中央1-15-18",
+    "lat": 36.085438,
+    "lng": 140.197128,
+    "official_url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/index.html",
+    "exhibitions_page_url": "https://www.city.tsuchiura.lg.jp/museum_exh.php",
+    "guide_url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/index.html",
+    "access_url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/page000876.html",
+    "nearest_station": {
+      "text": "JR土浦駅 西口から徒歩15分",
+      "source": {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/page000876.html",
+        "title": "土浦市立博物館 交通のご案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "verified_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/index.html",
+        "title": "土浦市立博物館 公式ページ（住所、「茨城県土浦市中央一丁目15-18」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%8C%A8%E5%9F%8E%E7%9C%8C%E5%9C%9F%E6%B5%A6%E5%B8%82%E4%B8%AD%E5%A4%AE1-15-18",
+        "title": "国土地理院 住所検索（「茨城県土浦市中央一丁目１５番１８号」の代表点の緯度経度、「140.197128,36.085438」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ashikaga-museum-of-art",
+    "name": "足利市立美術館",
+    "short_name": "足利市美",
+    "prefecture": "栃木県",
+    "city": "足利市",
+    "address": "栃木県足利市通2-14-7",
+    "lat": 36.334152,
+    "lng": 139.450394,
+    "official_url": "https://www.watv.ne.jp/ashi-bi/",
+    "guide_url": "https://www.watv.ne.jp/ashi-bi/schedule.html",
+    "access_url": "https://www.watv.ne.jp/ashi-bi/schedule.html",
+    "nearest_station": {
+      "text": "JR足利駅から徒歩10分／東武足利市駅から徒歩10分",
+      "source": {
+        "url": "https://www.watv.ne.jp/ashi-bi/schedule.html",
+        "title": "足利市立美術館 来館のご案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "verified_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.watv.ne.jp/ashi-bi/schedule.html",
+        "title": "足利市立美術館 公式ページ（住所、「栃木県足利市通2-14-7」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%A0%83%E6%9C%A8%E7%9C%8C%E8%B6%B3%E5%88%A9%E5%B8%82%E9%80%9A2-14-7",
+        "title": "国土地理院 住所検索（「栃木県足利市通二丁目１４番」の代表点の緯度経度、「139.450394,36.334152」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ishikawa-history-museum",
+    "name": "石川県立歴史博物館",
+    "short_name": "石川県立歴史博物館",
+    "prefecture": "石川県",
+    "city": "金沢市",
+    "address": "石川県金沢市出羽町3-1",
+    "lat": 36.559898,
+    "lng": 136.662491,
+    "official_url": "https://ishikawa-rekihaku.jp/",
+    "exhibitions_page_url": "https://ishikawa-rekihaku.jp/exhibition/schedule.html",
+    "guide_url": "https://ishikawa-rekihaku.jp/info/index.html",
+    "access_url": "https://ishikawa-rekihaku.jp/info/index.html",
+    "nearest_station": {
+      "text": "JR金沢駅 兼六園口（東口）からバス「出羽町」下車、徒歩約5分",
+      "source": {
+        "url": "https://ishikawa-rekihaku.jp/info/index.html",
+        "title": "石川県立歴史博物館 開館時間・料金・アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://ishikawa-rekihaku.jp/",
+        "title": "石川県立歴史博物館 公式サイト（各ページの下の住所、「〒920-0963」「石川県金沢市出羽町3-1」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E5%87%BA%E7%BE%BD%E7%94%BA3-1",
+        "title": "国土地理院 住所検索（「石川県金沢市出羽町３番１号」の代表点の緯度経度、「136.662491,36.559898」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
+  },
+  {
+    "id": "nagoya-touken-museum",
+    "name": "名古屋刀剣博物館／名古屋刀剣ワールド",
+    "short_name": "名古屋刀剣博物館",
+    "prefecture": "愛知県",
+    "city": "名古屋市中区",
+    "address": "愛知県名古屋市中区栄三丁目35番43号",
+    "lat": 35.163246,
+    "lng": 136.902374,
+    "official_url": "https://www.meihaku.jp/",
+    "guide_url": "https://www.meihaku.jp/information/",
+    "access_url": "https://www.meihaku.jp/access/",
+    "nearest_station": {
+      "text": "地下鉄鶴舞線 大須観音駅 2番出口から徒歩9分",
+      "source": {
+        "url": "https://www.meihaku.jp/access/",
+        "title": "名古屋刀剣博物館 交通アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/access/",
+        "title": "名古屋刀剣博物館 交通アクセス（住所、「〒460-0008 愛知県名古屋市中区栄三丁目35番43号」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E6%A0%843-35-43",
+        "title": "国土地理院 住所検索（「愛知県名古屋市中区栄三丁目３５番４３号」の代表点の緯度経度、「136.902374,35.163246」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
   }
 ]

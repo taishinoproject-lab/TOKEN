@@ -3992,16 +3992,19 @@
         "sword_id": "unsho-tachi-5",
         "smith_id": "unsho",
         "note": "鎌倉時代・14世紀"
+      },
+      {
+        "label": "短刀 無銘（左文字） 黒蝋色塗鞘合口拵付属"
       }
     ],
     "sources": [
       {
         "url": "https://shiogamajinja.jp/2026/12/05/%e7%89%b9%e5%88%a5%e5%b1%95%e3%80%8c%e6%96%b0%e6%98%a5%e5%88%80%e5%89%a3%e5%b1%95%e3%80%8d%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%99/",
         "title": "鹽竈神社博物館 お知らせ（会期、「令和９年１月１日㈮ ～ １月２４日㈰」、入館料、「一般６００円」）",
-        "retrieved_at": "2026-12-20"
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-22",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4313,6 +4316,397 @@
       {
         "url": "https://www.kyohaku.go.jp/jp/exhibitions/",
         "title": "京都国立博物館 展示一覧（名品ギャラリーの観覧料、「観覧料700円（一般）」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-mitsui-memorial-museum-suzushige",
+    "title": "美術の遊びとこころⅩ 涼しげな美術―絵画・工芸・茶道具―",
+    "venue_id": "mitsui-memorial-museum",
+    "start_date": "2027-07-10",
+    "end_date": "2027-08-29",
+    "official_url": "https://www.mitsui-museum.jp/exhibition/schedule.html",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "国宝 短刀「日向正宗」",
+        "sword_id": "hyuga-masamune",
+        "smith_id": "masamune",
+        "dates_unconfirmed": true
+      },
+      {
+        "label": "国宝 短刀「徳善院貞宗」",
+        "sword_id": "tokuzenin-sadamune",
+        "smith_id": "sadamune",
+        "dates_unconfirmed": true
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/schedule.html",
+        "title": "三井記念美術館 展覧会スケジュール 2027年度（題名、会期、「2027年7月10日(土)〜8月29日(日)」、出品、「工芸では国宝の短刀「日向正宗」・「徳善院貞宗」」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "futarasan-jinja-chugushi-permanent-nenekirimaru",
+    "title": "中宮祠宝物館 常設展示の祢々切丸",
+    "venue_id": "futarasan-jinja-chugushi",
+    "start_date": "2026-12-22",
+    "end_date": null,
+    "permanent": true,
+    "official_url": "http://www.futarasan.jp/houmotsukan/",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "山金造波文蛭巻 大太刀中身無銘（号 祢々切丸太刀）",
+        "sword_id": "nenekirimaru",
+        "note": "重要文化財"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/",
+        "title": "栃木県「とちぎの文化財」【山金造波文蛭巻 大太刀中身無銘（号 祢々切丸太刀）】（公開状況、「公開（有料）中宮祠宝物館にて常設展示」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "http://www.futarasan.jp/",
+        "title": "日光二荒山神社 公式サイト（宝物館からのお知らせ。11月〜3月も開館、休館日は毎週火曜日・水曜日）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-saitama-rekimin-kokuho-tachi-tanto",
+    "title": "特集展示「国宝太刀・短刀の公開」",
+    "venue_id": "saitama-rekimin",
+    "room": "常設展示室第3室",
+    "start_date": "2027-01-26",
+    "end_date": "2027-02-28",
+    "official_url": "https://saitama-rekimin.spec.ed.jp/tenjiannai/josetsuten",
+    "admission": "一般 300円（常設展）",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "国宝 太刀 銘 景光・景政",
+        "sword_id": "osafune-kagemitsu-tachi-2"
+      },
+      {
+        "label": "国宝 短刀 銘 備州長船住景光（謙信景光）",
+        "sword_id": "osafune-kagemitsu-tanto-1"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://saitama-rekimin.spec.ed.jp/tenjiannai/josetsuten",
+        "title": "埼玉県立歴史と民俗の博物館 常設展「特集展示」（会期、「令和9年1月26日(火)～2月28日(日)」、国宝の太刀と短刀「謙信景光」を同時に公開）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://saitama-rekimin.spec.ed.jp/kyuukanbi_kaikanjikan_kanrannryou",
+        "title": "埼玉県立歴史と民俗の博物館 観覧料（常設展 一般300円）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2026-tsuchiura-city-museum-tsuchiya-token-11",
+    "title": "今月の土屋家刀剣",
+    "venue_id": "tsuchiura-city-museum",
+    "start_date": "2026-11-17",
+    "end_date": "2026-12-27",
+    "official_url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+    "admission": "一般 200円",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "刀 無銘（貞次）",
+        "note": "備中、南北朝時代"
+      },
+      {
+        "label": "刀 無銘（正家）",
+        "note": "備後、南北朝時代"
+      },
+      {
+        "label": "刀 無銘（三原）",
+        "note": "備後、室町時代初期"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/museum_exh.php?mode=detail&code=253",
+        "title": "土浦市立博物館 展覧会のご案内「今月の土屋家刀剣」（会期、「2026/11/17（火）～20261/12/27（日）」。終了日の年は原文の誤記）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+        "title": "土浦市立博物館 今月の土屋家刀剣（展示中の3口、「12月27日（日）まで展示しています」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/index.html",
+        "title": "土浦市立博物館 公式ページ（入館料、「一般200円」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-ashikaga-museum-of-art-bunkazaidan",
+    "title": "令和８年度足利市民文化財団所蔵品展",
+    "venue_id": "ashikaga-museum-of-art",
+    "room": "展示室1",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-31",
+    "official_url": "https://ashikaga-bunkazaidan.com/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e8%b6%b3%e5%88%a9%e5%b8%82%e6%b0%91%e6%96%87%e5%8c%96%e8%b2%a1%e5%9b%a3%e6%89%80%e8%94%b5%e5%93%81%e5%b1%95/",
+    "admission": "無料",
+    "periods": [],
+    "exhibits": [],
+    "sources": [
+      {
+        "url": "https://ashikaga-bunkazaidan.com/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e8%b6%b3%e5%88%a9%e5%b8%82%e6%b0%91%e6%96%87%e5%8c%96%e8%b2%a1%e5%9b%a3%e6%89%80%e8%94%b5%e5%93%81%e5%b1%95/",
+        "title": "足利市民文化財団 お知らせ（会期、「令和９（2027）年１月16日（土）～１月31日（日）」、会場、「足利市立美術館 展示室１」、財団所蔵の甲冑や刀剣を中心に紹介。出品する刀の名前の記載はない）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.watv.ne.jp/ashi-bi/",
+        "title": "足利市立美術館 公式サイト（次回展の会期、「観覧無料」）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-ishikawa-history-museum-shogen-ietsugu",
+    "title": "テーマ展1「刀鍛冶が開いた真宗道場―将監家次と正賢寺―」",
+    "venue_id": "ishikawa-history-museum",
+    "start_date": "2027-01-09",
+    "end_date": "2027-03-07",
+    "official_url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121001",
+    "list_url": "https://ishikawa-rekihaku.jp/pdf/2026/202612_list1.pdf",
+    "admission": "一般 300円（常設展の観覧料）",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "刀 銘[表]家次"
+      },
+      {
+        "label": "刀 銘[表]加州藤原住家次作 [裏]大永弐年八月吉日"
+      },
+      {
+        "label": "脇指 銘[表]加州住家次"
+      },
+      {
+        "label": "脇指 銘[表]加州藤原家次作"
+      },
+      {
+        "label": "短刀 銘[表]家次"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121001",
+        "title": "石川県立歴史博物館 催し物案内（会期「2027年1月9日（土）～2027年3月7日（日）」、将監家次の系統の刀剣を紹介、常設展のチケットで入場、「一般300（240）円」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://ishikawa-rekihaku.jp/pdf/2026/202612_list1.pdf",
+        "title": "石川県立歴史博物館 令和8年度テーマ展1 出品一覧（No.1〜3・15・16が家次作の刀剣。所蔵はすべて同館）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2026-nagoya-touken-museum-toshin-chokoku",
+    "title": "特別展「華麗なる刀身彫刻」",
+    "venue_id": "nagoya-touken-museum",
+    "room": "北館4階特別展示室",
+    "start_date": "2026-10-01",
+    "end_date": "2027-01-17",
+    "official_url": "https://www.meihaku.jp/event-sword-sculpture/",
+    "list_url": "https://www.meihaku.jp/app/themes/wp-templ/event-sword-sculpture/sword-sculpture.pdf",
+    "admission": "一般 1,200円",
+    "periods": [
+      {
+        "id": "前期",
+        "start_date": "2026-10-01",
+        "end_date": "2026-11-15"
+      },
+      {
+        "id": "後期",
+        "start_date": "2026-11-18",
+        "end_date": "2027-01-17"
+      }
+    ],
+    "exhibits": [
+      {
+        "label": "古剣 無銘"
+      },
+      {
+        "label": "刀 銘 帝国日本東京住細田藤原直光造 塚田秀鏡鏨之",
+        "note": "前期と後期で表裏を入れ替えて展示"
+      },
+      {
+        "label": "脇差 銘 粟田口近江守忠綱 彫物大坂住藤田通意",
+        "note": "前期と後期で表裏を入れ替えて展示"
+      },
+      {
+        "label": "太刀 銘 吉用"
+      },
+      {
+        "label": "刀 無銘 左弘安",
+        "period_ids": [
+          "前期"
+        ]
+      },
+      {
+        "label": "刀 無銘 志津",
+        "period_ids": [
+          "後期"
+        ]
+      },
+      {
+        "label": "短刀 銘 日本重要無形文化財龍泉貞次彫同作（花押）"
+      },
+      {
+        "label": "太刀 銘 豊後国行平作",
+        "smith_id": "bungo-yukihira"
+      },
+      {
+        "label": "重要美術品 短刀 銘 信国",
+        "note": "会期中に3度の展示替えの対象。展示日は要確認"
+      },
+      {
+        "label": "重要美術品 短刀 銘 光世作",
+        "note": "会期中に3度の展示替えの対象。展示日は要確認"
+      },
+      {
+        "label": "重要美術品 刀 銘 備前国住長船忠光作 延徳三年二月日（号：走雲忠光）",
+        "note": "会期中に3度の展示替えの対象。展示日は要確認"
+      },
+      {
+        "label": "大身槍 銘 長谷堂住恒平作 令和六年五月五日 宗寿之（日本号写し）"
+      },
+      {
+        "label": "大笹穂槍 銘 学古作長谷堂住恒平彫同人 令和二年六月日（蜻蛉切写し）"
+      },
+      {
+        "label": "脇差 銘 直胤（花押） 天保六年八月",
+        "smith_id": "taikei-naotane"
+      },
+      {
+        "label": "短刀 銘 備州長船祐定作 天正六年二月日"
+      },
+      {
+        "label": "矢の根槍 銘 美濃守藤原政常"
+      },
+      {
+        "label": "重要美術品 短刀 銘 山城国西陣住人埋忠明寿 慶長拾三年三月吉日 所持熊谷清六"
+      },
+      {
+        "label": "刀 銘 肥前国忠吉"
+      },
+      {
+        "label": "太刀 銘 備前国長船住兼光 建武□年□月日",
+        "note": "前期と後期で表裏を入れ替えて展示"
+      },
+      {
+        "label": "素槍 銘 常州高田住英定作 永禄八天乙丑九月日"
+      },
+      {
+        "label": "剣 銘 肥前国住近江大掾藤原忠広作 寛文元年辛巳閏八月吉日",
+        "period_ids": [
+          "前期"
+        ]
+      },
+      {
+        "label": "短刀 銘 （菊紋）越前守源来信吉",
+        "period_ids": [
+          "後期"
+        ]
+      },
+      {
+        "label": "脇差 銘 家助",
+        "period_ids": [
+          "前期"
+        ]
+      },
+      {
+        "label": "短刀 銘 越前康継 於武州江戸",
+        "period_ids": [
+          "後期"
+        ]
+      },
+      {
+        "label": "刀 金象嵌銘 鉄雄（花押）",
+        "note": "前期と後期で表裏を入れ替えて展示"
+      },
+      {
+        "label": "脇差 銘 七十三翁天秀（刻印） 文政五年二月日"
+      },
+      {
+        "label": "刀 銘 於東京 泰龍斎宗寛造之 泰龍子寛次彫之 明治四年五月日"
+      },
+      {
+        "label": "刀 銘 為奉祝聖紀二千六百年 銕火道人勲四等昭秀謹作（刻印）昭和十五年十一月吉日",
+        "note": "前期と後期で表裏を入れ替えて展示"
+      },
+      {
+        "label": "脇差 銘 彫同作 龍泉入道貞次（花押） 水口義誉還暦之秋",
+        "period_ids": [
+          "前期"
+        ]
+      },
+      {
+        "label": "脇差 銘 加賀国住両山子正峯彫同作 応需渡辺昌一君 昭和戊申八月日",
+        "period_ids": [
+          "後期"
+        ]
+      },
+      {
+        "label": "刀 銘 武州瀬戸住酒井一貫斎繁政（花押） 昭和六十二丁卯年二月吉祥日 為誠至八十一翁彫同作",
+        "period_ids": [
+          "前期"
+        ]
+      },
+      {
+        "label": "刀 銘 大和国住月山貞利彫同作（花押） 平成十二二壬午年二月吉祥日",
+        "period_ids": [
+          "後期"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/event-sword-sculpture/",
+        "title": "名古屋刀剣博物館 特別展「華麗なる刀身彫刻」（会期「2026年10月1日（木）~2027年1月17日（日）」、会場、入館料「一般1,200円」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-sword-sculpture/sword-sculpture.pdf",
+        "title": "名古屋刀剣博物館 特別展「華麗なる刀身彫刻」展示作品リスト（文字情報のないPDFを目で読み取り。「★の刀剣：前期（10/1〜11/15）、☆の刀剣：後期（11/18〜1/17）」。刀装具と兜は省いた）",
         "retrieved_at": "2026-12-22"
       }
     ],

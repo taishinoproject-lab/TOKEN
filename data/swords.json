@@ -5134,6 +5134,7 @@
     "era": "鎌倉時代",
     "blade_length_cm": 24.7,
     "sori_cm": 0,
+    "holder_venue_id": "mitsui-memorial-museum",
     "holder_text": "三井記念美術館",
     "story": "水野日向守が所持していたことから、この名で呼ばれる。",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/149941",
@@ -5171,6 +5172,7 @@
     "era": "鎌倉時代",
     "blade_length_cm": 35.5,
     "sori_cm": 0.6,
+    "holder_venue_id": "mitsui-memorial-museum",
     "holder_text": "三井記念美術館",
     "story": "前田徳善院が愛用したことから、この名で呼ばれる。",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/177982",
@@ -5268,6 +5270,7 @@
     "era": "鎌倉時代・嘉暦4年（1329）",
     "blade_length_cm": 82.7,
     "sori_cm": 2.6,
+    "holder_venue_id": "saitama-rekimin",
     "holder_text": "埼玉県立歴史と民俗の博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/154821",
     "sources": [
@@ -5302,6 +5305,7 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・元亨3年（1323）",
+    "holder_venue_id": "saitama-rekimin",
     "holder_text": "埼玉県立歴史と民俗の博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/150061",
     "sources": [
@@ -5347,6 +5351,7 @@
     "designation": "国宝",
     "era": "南北朝時代・観応元年（1350）",
     "blade_length_cm": 23.5,
+    "holder_venue_id": "tsuchiura-city-museum",
     "holder_text": "土浦市立博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/148588",
     "sources": [
@@ -7416,6 +7421,7 @@
     "era": "南北朝時代",
     "blade_length_cm": 216.7,
     "sori_cm": 6.4,
+    "holder_venue_id": "futarasan-jinja-chugushi",
     "holder_text": "二荒山神社",
     "story": "日光山中の「ねねが沢」にすむ化け物「祢々」を、この刀がひとりでに鞘から抜けて切ったという言い伝えによる。祢々切丸・柏太刀・瀬登太刀の3口は神刀とされ、例大祭「弥生祭」で飾られる。",
     "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/",
@@ -8088,6 +8094,7 @@
     ],
     "designation": "未指定",
     "era": "江戸時代前期（17世紀中頃）",
+    "holder_venue_id": "ishikawa-history-museum",
     "holder_text": "石川県立歴史博物館",
     "sources": [
       {
