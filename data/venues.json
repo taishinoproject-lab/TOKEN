@@ -46,6 +46,24 @@
       }
     ],
     "exhibitions_page_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&hid=12&lang=ja",
+    "guide_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja",
+    "access_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja",
+    "nearest_station": {
+      "text": "JR上野駅 公園口・鶯谷駅 南口から徒歩10分",
+      "source": {
+        "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja",
+        "title": "東京国立博物館 交通・料金・開館時間",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "東博コレクション展（平常展）は、撮影禁止マークのある作品を除いて撮影できます。特別展は、原則として撮影できません。",
+      "source": {
+        "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=156",
+        "title": "東京国立博物館 よくある質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 本館の展示室一覧、刀剣の展示作品リスト、今週の東博コレクション展、年間スケジュールのJSON、料金ページ"
@@ -62,6 +80,16 @@
     "lng": 139.7936333,
     "official_url": "https://www.touken.or.jp/museum/",
     "exhibitions_page_url": "https://www.touken.or.jp/museum/exhibition/schedule.html",
+    "guide_url": "https://www.touken.or.jp/museum/information/admission.html",
+    "access_url": "https://www.touken.or.jp/access/",
+    "nearest_station": {
+      "text": "JR総武線 両国駅 西口から徒歩7分／都営大江戸線 両国駅 A1出口から徒歩5分",
+      "source": {
+        "url": "https://www.touken.or.jp/access/",
+        "title": "刀剣博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.touken.or.jp/access/",
@@ -108,6 +136,24 @@
     "confidence": "confirmed",
     "verified_at": "2026-10-07",
     "exhibitions_page_url": "https://sanobi.or.jp/exhibition/",
+    "guide_url": "https://sanobi.or.jp/guidance/",
+    "access_url": "https://sanobi.or.jp/guidance/",
+    "nearest_station": {
+      "text": "伊豆箱根鉄道 三島田町駅から徒歩5分／JR三島駅 南口から徒歩20分",
+      "source": {
+        "url": "https://sanobi.or.jp/guidance/",
+        "title": "佐野美術館 来館案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "原則として撮影できません。展覧会によっては、一部または全部を撮影できることがあります。",
+      "source": {
+        "url": "https://sanobi.or.jp/faq/",
+        "title": "佐野美術館 よくあるご質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 開催中の展覧会、予告、年間スケジュール（?y=年度）、刀剣展の展覧会ページ。出品目録PDFは文字を取り出せないため巡回しない"
@@ -124,6 +170,16 @@
     "lng": 140.106049,
     "official_url": "https://uesugi-keishoden.jp/",
     "exhibitions_page_url": "https://uesugi-keishoden.jp/exhibition/",
+    "guide_url": "https://uesugi-keishoden.jp/info/",
+    "access_url": "https://uesugi-keishoden.jp/access/",
+    "nearest_station": {
+      "text": "JR米沢駅からバス「上杉神社前（上杉城史苑）」下車／タクシー約10分",
+      "source": {
+        "url": "https://uesugi-keishoden.jp/access/",
+        "title": "上杉神社 稽照殿 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://uesugi-keishoden.jp/",
@@ -149,6 +205,24 @@
     "lat": 35.081648,
     "lng": 137.151891,
     "official_url": "https://hakubutsukan.city.toyota.aichi.jp/",
+    "guide_url": "https://hakubutsukan.city.toyota.aichi.jp/information",
+    "access_url": "https://hakubutsukan.city.toyota.aichi.jp/information/access",
+    "nearest_station": {
+      "text": "名鉄 豊田市駅・愛知環状鉄道 新豊田駅から徒歩約15分",
+      "source": {
+        "url": "https://hakubutsukan.city.toyota.aichi.jp/information/access",
+        "title": "豊田市博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "建物と常設展示の中は撮影できます。フラッシュと三脚は、控えるように案内しています。",
+      "source": {
+        "url": "https://hakubutsukan.city.toyota.aichi.jp/information",
+        "title": "豊田市博物館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/Toyota_City_Museum",
@@ -169,6 +243,16 @@
     "lat": 35.17532,
     "lng": 133.091217,
     "official_url": "https://www.touken-tatarafudoki.com/",
+    "guide_url": "https://okuizumo.org/jp/guide/detail/208/",
+    "access_url": "https://okuizumo.org/jp/guide/detail/208/",
+    "nearest_station": {
+      "text": "JR出雲横田駅から車で5分",
+      "source": {
+        "url": "https://okuizumo.org/jp/guide/detail/208/",
+        "title": "奥出雲町公式観光ガイド 奥出雲たたらと刀剣館",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://okuizumo.org/jp/zeus/wp-content/uploads/2023/10/823ea104b2501cffed65d9a00e2a9133.pdf",
@@ -195,6 +279,24 @@
     "lng": 134.104822,
     "official_url": "https://www.city.setouchi.lg.jp/site/token/",
     "exhibitions_page_url": "https://www.city.setouchi.lg.jp/site/token/111308.html",
+    "guide_url": "https://www.city.setouchi.lg.jp/site/token/107413.html",
+    "access_url": "https://www.city.setouchi.lg.jp/site/token/107413.html",
+    "nearest_station": {
+      "text": "JR赤穂線 香登駅から徒歩約20分／長船駅からタクシー約7分",
+      "source": {
+        "url": "https://www.city.setouchi.lg.jp/site/token/107413.html",
+        "title": "備前長船刀剣博物館 ご利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "「現在の展示」のページに、その展覧会での撮影の案内があります。",
+      "source": {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 現在の展示",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.city.setouchi.lg.jp/site/token/111308.html",
@@ -241,6 +343,24 @@
     "confidence": "confirmed",
     "verified_at": "2026-10-07",
     "exhibitions_page_url": "https://museum.city.fukuoka.jp/exhibition/",
+    "guide_url": "https://museum.city.fukuoka.jp/about/information.html",
+    "access_url": "https://museum.city.fukuoka.jp/about/access.html",
+    "nearest_station": {
+      "text": "福岡市地下鉄 西新駅 1番出口から徒歩15分",
+      "source": {
+        "url": "https://museum.city.fukuoka.jp/about/access.html",
+        "title": "福岡市博物館 アクセスガイド",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示室内では撮影を制限しています。撮影禁止の表示を確かめてください。撮影できる場合も、ストロボは使えません。",
+      "source": {
+        "url": "https://museum.city.fukuoka.jp/about/information.html",
+        "title": "福岡市博物館 ご利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 黒田家名宝展示のページ、各期の出品リスト（PDF 4件）、展示・体験学習室の案内。/pdf/ は robots.txt で禁止されているが、出品リストは /topics/pdf/ にあり対象外。年間スケジュールのPDFは画像のため巡回しない"
@@ -272,6 +392,24 @@
     "confidence": "confirmed",
     "verified_at": "2026-10-07",
     "exhibitions_page_url": "https://www.tokugawa-art-museum.jp/exhibitions/",
+    "guide_url": "https://www.tokugawa-art-museum.jp/visitor-information/",
+    "access_url": "https://www.tokugawa-art-museum.jp/visitor-information/",
+    "nearest_station": {
+      "text": "JR中央線 大曽根駅 南口から徒歩10分",
+      "source": {
+        "url": "https://www.tokugawa-art-museum.jp/visitor-information/",
+        "title": "徳川美術館 来館のご案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示室内は、スマートフォンやコンパクトカメラなどで写真を撮影できます。一部、撮影できない作品があります。",
+      "source": {
+        "url": "https://www.tokugawa-art-museum.jp/faq/",
+        "title": "徳川美術館 よくあるご質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展覧会一覧、名品コレクション展示の展示作品リスト（PDF。展示室1「武家のシンボル －武具・刀剣－」）、「名刀のいろは」のお知らせ、来館のご案内"
@@ -288,6 +426,16 @@
     "lng": 138.18364,
     "official_url": "https://www.tetsu-museum.info/",
     "exhibitions_page_url": "https://www.tetsu-museum.info/event/",
+    "guide_url": "https://www.tetsu-museum.info/about/",
+    "access_url": "https://www.tetsu-museum.info/acc/",
+    "nearest_station": {
+      "text": "しなの鉄道 坂城駅",
+      "source": {
+        "url": "https://www.tetsu-museum.info/acc/",
+        "title": "坂城町 鉄の展示館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.tetsu-museum.info/",
@@ -313,6 +461,24 @@
     "lat": 35.696645,
     "lng": 139.795667,
     "official_url": "https://www.edo-tokyo-museum.or.jp/",
+    "guide_url": "https://www.edo-tokyo-museum.or.jp/information/hours/",
+    "access_url": "https://www.edo-tokyo-museum.or.jp/information/access/",
+    "nearest_station": {
+      "text": "JR総武線 両国駅 西口から徒歩3分／都営大江戸線 両国駅 A3・A4出口から徒歩1分",
+      "source": {
+        "url": "https://www.edo-tokyo-museum.or.jp/information/access/",
+        "title": "江戸東京博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "常設展示室は、原則として撮影できます。特別展示室は、展覧会によって制限が違います。",
+      "source": {
+        "url": "https://www.edo-tokyo-museum.or.jp/information/guidelines/",
+        "title": "江戸東京博物館 お客様へのお願い",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://latitude.to/map/jp/japan/cities/yashio-shi/articles/30896/edo-tokyo-museum",
@@ -348,6 +514,8 @@
     "confidence": "confirmed",
     "verified_at": "2026-12-22",
     "exhibitions_page_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/schedule/index02.html",
+    "guide_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "access_url": "https://www.atsutajingu.or.jp/jingu/access/",
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 草薙館、草薙館の年間スケジュール、宝物館の年間スケジュール。住所は巡回先の本文になく、公式サイトでは未確認"
@@ -363,6 +531,15 @@
     "lat": 34.68219,
     "lng": 135.64625,
     "official_url": "https://www.ishikiri.or.jp/",
+    "access_url": "https://www.ishikiri.or.jp/map/",
+    "nearest_station": {
+      "text": "近鉄けいはんな線 新石切駅／近鉄奈良線 石切駅",
+      "source": {
+        "url": "https://www.ishikiri.or.jp/map/",
+        "title": "石切劔箭神社 地図・交通案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://aroundus.com/p/11757121-ishikiri-tsurugiya-shrine",
@@ -383,6 +560,16 @@
     "lat": 37.105,
     "lng": 138.745,
     "official_url": "http://www.hoshi-uta-m.jp/",
+    "guide_url": "http://www.hoshi-uta-m.jp/05-information/index.html",
+    "access_url": "http://www.hoshi-uta-m.jp/05-information/index.html",
+    "nearest_station": {
+      "text": "JR飯山線・ほくほく線 十日町駅から車で10分／バス15分（平日のみ）と徒歩8分",
+      "source": {
+        "url": "http://www.hoshi-uta-m.jp/05-information/index.html",
+        "title": "星と森の詩美術館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "http://www.hoshi-uta-m.jp/",
@@ -403,6 +590,16 @@
     "lat": 35.656494,
     "lng": 136.068817,
     "official_url": "https://tsuruga-municipal-museum.jp/",
+    "guide_url": "https://tsuruga-municipal-museum.jp/guide/annai/",
+    "access_url": "https://tsuruga-municipal-museum.jp/guide/access/",
+    "nearest_station": {
+      "text": "JR敦賀駅から徒歩約25分",
+      "source": {
+        "url": "https://tsuruga-municipal-museum.jp/guide/access/",
+        "title": "敦賀市立博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://tsuruga-municipal-museum.jp/",
@@ -439,6 +636,24 @@
     "confidence": "confirmed",
     "verified_at": "2026-10-07",
     "exhibitions_page_url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/319657.html",
+    "guide_url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/2912.html",
+    "access_url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/253394.html",
+    "nearest_station": {
+      "text": "JR福山駅 福山城口（北口）から西へ約400m",
+      "source": {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/253394.html",
+        "title": "ふくやま美術館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展覧会場内での撮影は、控えるように案内しています。",
+      "source": {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/2912.html",
+        "title": "ふくやま美術館 施設利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "福山市の公式サイト内。巡回先: 特別展、所蔵品展、小松安弘コレクション展示情報、アクセス。刀剣（小松安弘コレクション）は所蔵品展の中で展示されることが多い"
@@ -454,6 +669,16 @@
     "lat": 34.490913,
     "lng": 133.359985,
     "official_url": "https://fukuyamajo.jp/",
+    "guide_url": "https://fukuyamajo.jp/guide/",
+    "access_url": "https://fukuyamajo.jp/access/",
+    "nearest_station": {
+      "text": "JR福山駅 北口（福山城口）から徒歩5分",
+      "source": {
+        "url": "https://fukuyamajo.jp/access/",
+        "title": "福山城博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: イベント情報の一覧（お知らせの題名だけ。会期は個別ページ）"
@@ -483,6 +708,16 @@
     "lat": 36.563663,
     "lng": 138.196854,
     "official_url": "https://www.sanadahoumotsukan.com/",
+    "guide_url": "https://www.sanadahoumotsukan.com/facility_detail.php?n=1",
+    "access_url": "https://www.sanadahoumotsukan.com/access.php",
+    "nearest_station": {
+      "text": "JR長野駅 善光寺口からバス30分「松代駅」下車、徒歩3分",
+      "source": {
+        "url": "https://www.sanadahoumotsukan.com/",
+        "title": "真田宝物館 公式サイト トップ（松代へのアクセス）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.sanadahoumotsukan.com/",
@@ -507,6 +742,16 @@
     "lat": 35.03111,
     "lng": 135.73528,
     "official_url": "https://kitanotenmangu.or.jp/",
+    "guide_url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+    "access_url": "https://kitanotenmangu.or.jp/access/",
+    "nearest_station": {
+      "text": "京福電車 北野白梅町駅から徒歩5分",
+      "source": {
+        "url": "https://kitanotenmangu.or.jp/access/",
+        "title": "北野天満宮 参拝時間・アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 宝物殿の案内（会期と主な刀剣）"
@@ -547,6 +792,16 @@
     "confidence": "confirmed",
     "verified_at": "2026-10-07",
     "exhibitions_page_url": "https://www.chido.jp/exhibition/",
+    "guide_url": "https://www.chido.jp/guide-2/",
+    "access_url": "https://www.chido.jp/access/",
+    "nearest_station": {
+      "text": "鶴岡駅から車で10分",
+      "source": {
+        "url": "https://www.chido.jp/access/",
+        "title": "致道博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 企画展示（今月・来月・年間スケジュール）"
@@ -562,6 +817,15 @@
     "lat": 34.762802,
     "lng": 135.309235,
     "official_url": "https://www.kurokawa-institute.or.jp/",
+    "access_url": "https://www.kurokawa-institute.or.jp/pages/29/",
+    "nearest_station": {
+      "text": "阪急夙川駅・JRさくら夙川駅からバス「柏堂町」下車、急な坂を徒歩15〜20分",
+      "source": {
+        "url": "https://www.kurokawa-institute.or.jp/pages/29/",
+        "title": "黒川古文化研究所 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.kurokawa-institute.or.jp/",
@@ -588,6 +852,15 @@
     "lng": 139.7621353188437,
     "official_url": "https://www.seikado.or.jp/",
     "exhibitions_page_url": "https://www.seikado.or.jp/exhibition/schedule/",
+    "access_url": "https://www.seikado.or.jp/guide/access/",
+    "nearest_station": {
+      "text": "地下鉄千代田線 二重橋前〈丸の内〉駅 3番出口直結／JR東京駅 丸の内南口から徒歩5分",
+      "source": {
+        "url": "https://www.seikado.or.jp/guide/access/",
+        "title": "静嘉堂文庫美術館 交通案内・アクセス",
+        "retrieved_at": "2026-10-07"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 年間スケジュール、開催中の展覧会、交通案内・アクセス。2026年度は刀剣が主題の展覧会がない"
@@ -620,6 +893,24 @@
     "lng": 136.661484,
     "official_url": "https://www.ishibi.pref.ishikawa.jp/",
     "exhibitions_page_url": "https://www.ishibi.pref.ishikawa.jp/exhibition/",
+    "guide_url": "https://www.ishibi.pref.ishikawa.jp/guide/hours/",
+    "access_url": "https://www.ishibi.pref.ishikawa.jp/access/",
+    "nearest_station": {
+      "text": "JR金沢駅 東口からバス「広坂・21世紀美術館（石浦神社前）」か「出羽町」下車、徒歩約5分",
+      "source": {
+        "url": "https://www.ishibi.pref.ishikawa.jp/access/",
+        "title": "石川県立美術館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "コレクション展だけ、写真を撮影できます（前田育徳会尊經閣文庫分館を除く）。館内の表示を確かめてください。",
+      "source": {
+        "url": "https://www.ishibi.pref.ishikawa.jp/contact/faq/",
+        "title": "石川県立美術館 よくあるご質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "前田育徳会尊經閣文庫分館を含む。巡回先: 展覧会一覧（取得日の展覧会）、アクセス。緯度経度は公式サイトに記載がなく、住所から入れた概略の値（要確認）"
@@ -657,6 +948,24 @@
     "lng": 135.77115798728232,
     "official_url": "https://www.kyohaku.go.jp/jp/",
     "exhibitions_page_url": "https://www.kyohaku.go.jp/jp/exhibitions/",
+    "guide_url": "https://www.kyohaku.go.jp/jp/visit/info/",
+    "access_url": "https://www.kyohaku.go.jp/jp/visit/access/",
+    "nearest_station": {
+      "text": "京阪 七条駅から徒歩7分／JR京都駅から徒歩20分",
+      "source": {
+        "url": "https://www.kyohaku.go.jp/jp/visit/access/",
+        "title": "京都国立博物館 交通アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示室内での写真撮影は、特別展などのフォトスポットを除いて、控えるように案内しています。",
+      "source": {
+        "url": "https://www.kyohaku.go.jp/jp/visit/requests/",
+        "title": "京都国立博物館 ご来館の皆様へのお願い",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展示一覧、交通アクセス。2026年10月6日〜11月29日は特別展のため名品ギャラリー（平常展示）を休止"
@@ -689,6 +998,16 @@
     "lng": 133.933314,
     "official_url": "https://www.hayashibara-museumofart.jp/",
     "exhibitions_page_url": "https://www.hayashibara-museumofart.jp/list/exhibition/",
+    "guide_url": "https://www.hayashibara-museumofart.jp/data/guide/",
+    "access_url": "https://www.hayashibara-museumofart.jp/data/guide/",
+    "nearest_station": {
+      "text": "JR岡山駅から徒歩25分／市内電車 東山行「県庁通」から徒歩7分",
+      "source": {
+        "url": "https://www.hayashibara-museumofart.jp/data/guide/",
+        "title": "林原美術館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展覧会一覧、利用案内。robots.txt は https から http のトップページへ転送され、規則なしとして扱われる"
@@ -721,6 +1040,16 @@
     "lng": 130.5354013913958,
     "official_url": "https://www.kyuhaku.jp/",
     "exhibitions_page_url": "https://www.kyuhaku.jp/exhibition/exhibition_schedule.html",
+    "guide_url": "https://www.kyuhaku.jp/visit/visit_top.html",
+    "access_url": "https://www.kyuhaku.jp/visit/visit_map.html",
+    "nearest_station": {
+      "text": "西鉄 太宰府駅から徒歩約10分",
+      "source": {
+        "url": "https://www.kyuhaku.jp/visit/visit_map.html",
+        "title": "九州国立博物館 博物館へのアクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展示室年間スケジュール、ご利用案内。/exhibition/ は 403。公式サイトの本文に博物館の住所が見つからず、住所は省いた（要確認）。robots.txt はエラーページへ転送され、規則なしとして扱われる"
@@ -762,6 +1091,16 @@
     "lng": 137.211712,
     "official_url": "https://www.shusui-museum.jp/",
     "exhibitions_page_url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/",
+    "guide_url": "https://www.shusui-museum.jp/visit/",
+    "access_url": "https://www.shusui-museum.jp/visit/",
+    "nearest_station": {
+      "text": "富山駅から徒歩20分／市内電車 環状線「大手モール」から徒歩5分",
+      "source": {
+        "url": "https://www.shusui-museum.jp/visit/",
+        "title": "秋水美術館 来館のご案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展覧会一覧、開催中の展覧会、次回の展覧会、展示作品目録（PDF）、来館のご案内。旧称は森記念秋水美術館"
@@ -797,6 +1136,16 @@
     "lat": 36.661274,
     "lng": 138.19043,
     "official_url": "https://nagano.art.museum/",
+    "guide_url": "https://nagano.art.museum/info",
+    "access_url": "https://nagano.art.museum/access",
+    "nearest_station": {
+      "text": "長野電鉄 善光寺下駅から徒歩15分／JR長野駅 善光寺口からバス約15分「善光寺北」下車、徒歩3分",
+      "source": {
+        "url": "https://nagano.art.museum/access",
+        "title": "長野県立美術館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,
@@ -826,6 +1175,24 @@
     "lat": 34.876205,
     "lng": 138.256287,
     "official_url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/index.html",
+    "guide_url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/20/1445916338564.html",
+    "access_url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/20/1445916338564.html",
+    "nearest_station": {
+      "text": "JR藤枝駅からバス10分「蓮華寺池公園入り口」下車、徒歩10分",
+      "source": {
+        "url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/20/1445916338564.html",
+        "title": "藤枝市郷土博物館・文学館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "写真撮影は、控えるように案内しています。",
+      "source": {
+        "url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/20/1445916338564.html",
+        "title": "藤枝市郷土博物館・文学館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -851,6 +1218,24 @@
     "lat": 35.683659,
     "lng": 139.754089,
     "official_url": "https://shozokan.nich.go.jp/",
+    "guide_url": "https://shozokan.nich.go.jp/visit/calendar",
+    "access_url": "https://shozokan.nich.go.jp/visit/access",
+    "nearest_station": {
+      "text": "地下鉄 大手町駅 C13a出口から徒歩約5分／JR東京駅 丸の内北口から徒歩約15分（どちらも大手門から入る場合）",
+      "source": {
+        "url": "https://shozokan.nich.go.jp/visit/access",
+        "title": "皇居三の丸尚蔵館 交通アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "撮影できるかどうかは展覧会ごとに違い、館内の掲示などで案内しています。",
+      "source": {
+        "url": "https://shozokan.nich.go.jp/visit/museumguide",
+        "title": "皇居三の丸尚蔵館 館内のご案内・リーフレット",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,
@@ -880,6 +1265,16 @@
     "lat": 36.156174,
     "lng": 137.234222,
     "official_url": "https://h-am.jp/",
+    "guide_url": "https://h-am.jp/info/info.html",
+    "access_url": "https://h-am.jp/access/access.html",
+    "nearest_station": {
+      "text": "JR高山駅から路線バスかタクシー。土・日・祝日は、西口から無料シャトルバス（約10分）",
+      "source": {
+        "url": "https://h-am.jp/access/access.html",
+        "title": "光ミュージアム 交通案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -905,6 +1300,16 @@
     "lat": 36.282501,
     "lng": 139.34053,
     "official_url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+    "guide_url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+    "access_url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+    "nearest_station": {
+      "text": "東武伊勢崎線 細谷駅から徒歩15分／太田駅からタクシー10分",
+      "source": {
+        "url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+        "title": "太田市立大隅俊平美術館 令和8年度企画展のチラシ（PDF）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -930,6 +1335,16 @@
     "lat": 34.040089,
     "lng": 134.522202,
     "official_url": "https://museum.bunmori.tokushima.jp/",
+    "guide_url": "https://museum.bunmori.tokushima.jp/indexnew_kaikan.html",
+    "access_url": "https://museum.bunmori.tokushima.jp/indexnew_trafficguide.html",
+    "nearest_station": {
+      "text": "JR徳島駅からバスで約25分",
+      "source": {
+        "url": "https://museum.bunmori.tokushima.jp/indexnew_trafficguide.html",
+        "title": "徳島県立博物館 交通案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -955,6 +1370,24 @@
     "lat": 33.56881,
     "lng": 133.700623,
     "official_url": "https://www.actland.jp/",
+    "guide_url": "https://www.actland.jp/museum/information/",
+    "access_url": "https://www.actland.jp/museum/access/",
+    "nearest_station": {
+      "text": "ごめん・なはり線 のいち駅から徒歩約10分",
+      "source": {
+        "url": "https://www.actland.jp/museum/article/archives/1758",
+        "title": "創造広場アクトランド アクトミュージアム 最新情報（会場の案内）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示館の中は、フラッシュを使わなければ写真を撮影できます。動画の撮影は、控えるように案内しています。",
+      "source": {
+        "url": "https://www.actland.jp/museum/faq/",
+        "title": "創造広場アクトランド アクトミュージアム よくある質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -980,6 +1413,24 @@
     "lat": 36.068287,
     "lng": 136.223083,
     "official_url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564.html",
+    "guide_url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/rekihakuriyo.html",
+    "access_url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/rekihakuriyo.html",
+    "nearest_station": {
+      "text": "JR福井駅から徒歩約15分",
+      "source": {
+        "url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/rekihakuriyo.html",
+        "title": "福井市立郷土歴史博物館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "ロビーや常設展示室などのうち、「撮影可能」と書かれた場所で写真を撮影できます。",
+      "source": {
+        "url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/rekihakuriyo.html",
+        "title": "福井市立郷土歴史博物館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1005,6 +1456,16 @@
     "lat": 37.90834,
     "lng": 140.107941,
     "official_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/",
+    "guide_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/uesugi.htm",
+    "access_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/info.htm",
+    "nearest_station": {
+      "text": "JR米沢駅から約2km。バスは「上杉神社前（上杉城史苑）」下車",
+      "source": {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/info.htm",
+        "title": "伝国の杜 交通案内・お問合せ",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1030,6 +1491,16 @@
     "lat": 34.828568,
     "lng": 137.388016,
     "official_url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
+    "guide_url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/2/1/1/224.html",
+    "access_url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/2/1/1/6546.html",
+    "nearest_station": {
+      "text": "JR飯田線 豊川駅・名鉄豊川線 豊川稲荷駅から徒歩約15分",
+      "source": {
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/2/1/1/6546.html",
+        "title": "豊川市桜ヶ丘ミュージアム アクセス・お問い合わせ",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1055,6 +1526,24 @@
     "lat": 31.596472,
     "lng": 130.554489,
     "official_url": "https://www.pref.kagoshima.jp/reimeikan/",
+    "guide_url": "https://www.pref.kagoshima.jp/ab23/reimeikan/annnai/kaikanjikan/riyouannai.html",
+    "access_url": "https://www.pref.kagoshima.jp/ab23/reimeikan/annnai/parking_lot/akusesu~tyuusyajyou.html",
+    "nearest_station": {
+      "text": "JR鹿児島駅から徒歩15分／市電・バス「市役所前」「水族館口」から徒歩7分",
+      "source": {
+        "url": "https://www.pref.kagoshima.jp/ab23/reimeikan/annnai/parking_lot/akusesu~tyuusyajyou.html",
+        "title": "黎明館 交通アクセス・駐車場",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "常設展示場は、「撮影禁止マーク」のある一部の資料を除いて、写真を撮影できます。動画とフラッシュは使えません。",
+      "source": {
+        "url": "https://www.pref.kagoshima.jp/ab23/reimeikan/sitsumonsyuu/situmon-riyou.html",
+        "title": "黎明館 利用の質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1080,6 +1569,24 @@
     "lat": 33.0233,
     "lng": 130.444504,
     "official_url": "https://karuta-rekishi.com/",
+    "guide_url": "https://karuta-rekishi.com/user_guide/",
+    "access_url": "https://karuta-rekishi.com/user_guide/",
+    "nearest_station": {
+      "text": "JR・西鉄 大牟田駅から徒歩約10分",
+      "source": {
+        "url": "https://karuta-rekishi.com/user_guide/",
+        "title": "三池カルタ・歴史資料館 ご利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "館内での撮影は、控えるように案内しています。展示によっては撮影できることがあり、展示ケースに表示があります。",
+      "source": {
+        "url": "https://karuta-rekishi.com/faq/",
+        "title": "三池カルタ・歴史資料館 よくあるご質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1105,6 +1612,16 @@
     "lat": 34.682671,
     "lng": 135.844284,
     "official_url": "https://www.kasugataisha.or.jp/museum/",
+    "guide_url": "https://www.kasugataisha.or.jp/museum/",
+    "access_url": "https://www.kasugataisha.or.jp/about/basic/",
+    "nearest_station": {
+      "text": "JR・近鉄 奈良駅からバス約11〜15分「春日大社本殿」下車すぐ／近鉄奈良駅から徒歩約25分",
+      "source": {
+        "url": "https://www.kasugataisha.or.jp/about/basic/",
+        "title": "春日大社 基本情報（交通案内）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,
@@ -1134,6 +1651,16 @@
     "lat": 38.319618,
     "lng": 141.013718,
     "official_url": "https://shiogamajinja.jp/shiogama-shrine-museum/",
+    "guide_url": "https://shiogamajinja.jp/shiogama-shrine-museum/",
+    "access_url": "https://shiogamajinja.jp/access/",
+    "nearest_station": {
+      "text": "JR仙石線 本塩釜駅から徒歩約15分／JR東北本線 塩釜駅から徒歩約25分",
+      "source": {
+        "url": "https://shiogamajinja.jp/access/",
+        "title": "志波彦神社・鹽竈神社 アクセスガイド",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1159,6 +1686,24 @@
     "lat": 35.694405,
     "lng": 139.742813,
     "official_url": "https://www.yasukuni.or.jp/yusyukan/",
+    "guide_url": "https://www.yasukuni.or.jp/yusyukan/",
+    "access_url": "https://www.yasukuni.or.jp/access.html",
+    "nearest_station": {
+      "text": "地下鉄 九段下駅 出口1から徒歩約5分／JR 飯田橋駅 西口・市ケ谷駅から徒歩約10分",
+      "source": {
+        "url": "https://www.yasukuni.or.jp/access.html",
+        "title": "靖國神社 交通案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示室での撮影は、玄関ホールや大展示室など、許可された場所だけでできます。",
+      "source": {
+        "url": "https://www.yasukuni.or.jp/yusyukan/",
+        "title": "靖國神社 遊就館（ご利用案内）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,
@@ -1188,6 +1733,16 @@
     "lat": 34.488487,
     "lng": 135.786163,
     "official_url": "https://kashiharajingu.or.jp/",
+    "guide_url": "https://kashiharajingu.or.jp/point/8289.html",
+    "access_url": "https://kashiharajingu.or.jp/access",
+    "nearest_station": {
+      "text": "橿原神宮前駅 中央口から徒歩約10分",
+      "source": {
+        "url": "https://kashiharajingu.or.jp/access",
+        "title": "橿原神宮 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1213,6 +1768,24 @@
     "lat": 34.683029,
     "lng": 135.521225,
     "official_url": "https://www.osakamushis.jp/",
+    "guide_url": "https://www.osakamushis.jp/visit/fee.html",
+    "access_url": "https://www.osakamushis.jp/visit/access.html",
+    "nearest_station": {
+      "text": "Osaka Metro 谷町線・中央線 谷町四丁目駅 2号・9号出口",
+      "source": {
+        "url": "https://www.osakamushis.jp/visit/access.html",
+        "title": "大阪歴史博物館 交通アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "常設展は、「撮影禁止」の印がある資料を除いて、個人で楽しむための撮影ができます。フラッシュや三脚、自撮り棒は使えません。",
+      "source": {
+        "url": "https://www.osakamushis.jp/about/faq.html",
+        "title": "大阪歴史博物館 よくあるご質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1238,6 +1811,16 @@
     "lat": 35.063286,
     "lng": 136.694321,
     "official_url": "https://www.city.kuwana.lg.jp/bunka/bunkashisetsu/hakubutsukan/index.html",
+    "guide_url": "https://www.city.kuwana.lg.jp/hakubutukan/bunka/bunkashisetsu/24-11245-235-414.html",
+    "access_url": "https://www.city.kuwana.lg.jp/hakubutukan/bunka/bunkashisetsu/24-11245-235-414.html",
+    "nearest_station": {
+      "text": "JR・近鉄・養老鉄道 桑名駅 東口から徒歩15〜20分",
+      "source": {
+        "url": "https://www.city.kuwana.lg.jp/hakubutukan/bunka/bunkashisetsu/24-11245-235-414.html",
+        "title": "桑名市博物館 ご案内・交通アクセス・お問い合わせ先",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,

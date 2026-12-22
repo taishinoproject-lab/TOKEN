@@ -7,13 +7,14 @@ import type { Confidence } from "../lib/schema";
 import { exhibitionStatus, swordStatus, type ExhibitionForStatus } from "../lib/status";
 import { exhibitPeriodText, exhibitionStatusView, formatSession, swordStatusView } from "../lib/status-view";
 import ExhibitTable, { type InfoRow } from "./ui/ExhibitTable";
+import HoursLink from "./venue-guide/HoursLink";
 import StatusBadge from "./ui/StatusBadge";
 import Warn from "./ui/Warn";
 import { VenueNoticesView, type VenueNoticeGroup } from "./VenueNotices";
 
 export interface SwordExhibitionView extends ExhibitionForStatus {
   title: string;
-  venue: { name: string; href?: string } | null;
+  venue: { name: string; href?: string; guide_url?: string } | null;
   room?: string;
   admission?: string;
   official_url: string;
@@ -103,6 +104,7 @@ export function SwordExhibitView({ swordId, holder, holderNotices, exhibitions, 
   return (
     <div data-status={status.kind}>
       <ExhibitTable rows={rows} caption="この刀の展示情報" />
+      {exhibition?.venue?.guide_url && <HoursLink href={exhibition.venue.guide_url} />}
       {status.kind === "none" && holderNotices && (
         <VenueNoticesView groups={[holderNotices]} heading="所蔵館のお知らせ" today={today} />
       )}

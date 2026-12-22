@@ -40,6 +40,12 @@ export const noticeSchema = z.strictObject({
   sources: z.array(sourceSchema).min(1, { error: "お知らせには出典（sources）が1件以上必要です" }),
 });
 
+// 館の実用情報（D-040）の短い文。公式ページの記載に基づくので、出典は必須。
+export const sourcedTextSchema = z.strictObject({
+  text: z.string().trim().min(1),
+  source: sourceSchema,
+});
+
 export const venueSchema = z.strictObject({
   id: idSchema,
   name: z.string().min(1),
@@ -51,6 +57,11 @@ export const venueSchema = z.strictObject({
   lng: z.number({ error: "経度（lng）がありません" }).min(-180).max(180),
   official_url: httpUrl,
   exhibitions_page_url: httpUrl.optional(),
+  // 館の実用情報（D-040）。休館日・開館時間・料金は写さず、公式ページへのリンクにする
+  guide_url: httpUrl.optional(),
+  access_url: httpUrl.optional(),
+  nearest_station: sourcedTextSchema.optional(),
+  photography: sourcedTextSchema.optional(),
   crawl: z
     .strictObject({
       enabled: z.boolean(),
@@ -184,6 +195,7 @@ export const famousSwordsSchema = z.strictObject({
 export type Source = z.infer<typeof sourceSchema>;
 export type Confidence = z.infer<typeof confidenceSchema>;
 export type Notice = z.infer<typeof noticeSchema>;
+export type SourcedText = z.infer<typeof sourcedTextSchema>;
 export type Venue = z.infer<typeof venueSchema>;
 export type SmithKind = z.infer<typeof smithKindSchema>;
 export type Smith = z.infer<typeof smithSchema>;
