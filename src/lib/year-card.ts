@@ -1,6 +1,6 @@
 // 「その年に会えた刀」の画像（D-037）に載せる内容の組み立てと、刀の名の並べ方。
 // 描画（year-card-draw.ts）からは切り離し、ここで単体テストする。画像は文字だけで組み、刀の写真は使わない（D-003）。
-import { columnHeight, splitColumns, verticalChars } from "./og/card";
+import { columnHeight, splitColumns, verticalChars } from "./vertical";
 import type { Visit, VisitSword } from "./visits";
 
 /** 記録のある年（新しい順） */

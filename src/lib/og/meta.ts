@@ -21,11 +21,16 @@ export function ogImagePath(pathname: string): string | null {
 export const SITE_OG_IMAGE = "/og/site.png";
 
 /**
+ * 画像の見た目を変えたら、数字を上げる。SNS は画像を URL ごとに覚えているため、同じ URL のままだと前の画像が出続ける。
+ */
+const OG_VERSION = 2;
+
+/**
  * OGP に入れる URL。OGP の URL は絶対 URL である必要があるため、公開先（astro.config.mjs の site）から組み立てる。
  * 公開先がないときは、og:url は入れず、画像はサイト内のパスのままにする。
  */
 export function ogUrls(pathname: string, site: URL | undefined): { url: string | null; image: string } {
-  const imagePath = ogImagePath(pathname) ?? SITE_OG_IMAGE;
+  const imagePath = `${ogImagePath(pathname) ?? SITE_OG_IMAGE}?v=${OG_VERSION}`;
   if (!site) return { url: null, image: imagePath };
   return {
     url: new URL(pathname, site).href,

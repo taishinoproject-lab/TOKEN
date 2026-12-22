@@ -1,23 +1,12 @@
 // シェア用画像（T-208）を、ビルド時に刀剣・刀匠・展覧会の全ページぶん作るための共通処理。
-// 書体は、全ての画像に出る文字をまとめて1回だけ取得する（画像ごとに取得すると遅いため）。
-import { cardText, OG_FIXED_TEXT, SITE_CARD, type OgCard, type OgKind } from "./card";
+import { getEntry } from "astro:content";
+import { HERO_SWORD_ID } from "../site";
+import { photoOf, siteCard, type OgCard, type OgKind } from "./card";
 import { allOgCards } from "./collection";
 import { loadOgFonts, type LoadedOgFont } from "./fonts";
 import { renderOgPng } from "./render";
 
 let fontsPromise: Promise<LoadedOgFont[]> | null = null;
-
-function ogFonts(): Promise<LoadedOgFont[]> {
-  fontsPromise ??= (async () => {
-    const cards = await allOgCards();
-    const text = Object.values(cards)
-      .flatMap((m) => [...m.values()])
-      .map(cardText)
-      .join("");
-    return loadOgFonts(OG_FIXED_TEXT + cardText(SITE_CARD) + text);
-  })();
-  return fontsPromise;
-}
 
 /** getStaticPaths 用：その種類の全てのID */
 export async function ogPaths(kind: OgKind) {
@@ -32,12 +21,14 @@ export async function ogResponse(kind: OgKind, id: string | undefined): Promise<
   return pngResponse(card);
 }
 
-/** サイト共通の画像（/og/site.png）の応答 */
-export function siteOgResponse(): Promise<Response> {
-  return pngResponse(SITE_CARD);
+/** サイト共通の画像（/og/site.png）の応答。写真はトップページの先頭と同じ刀 */
+export async function siteOgResponse(): Promise<Response> {
+  const hero = await getEntry("swords", HERO_SWORD_ID);
+  return pngResponse(siteCard(photoOf(hero?.data.image)), true);
 }
 
-async function pngResponse(card: OgCard): Promise<Response> {
-  const png = await renderOgPng(card, await ogFonts());
+async function pngResponse(card: OgCard, isSite = false): Promise<Response> {
+  fontsPromise ??= loadOgFonts();
+  const png = await renderOgPng(card, await fontsPromise, isSite);
   return new Response(new Uint8Array(png), { headers: { "Content-Type": "image/png" } });
 }

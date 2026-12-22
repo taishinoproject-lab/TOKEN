@@ -1,6 +1,7 @@
 ---
 // トップ（T-207、D-046）。黒い舞台の導入部（見出し・検索窓・刀の写真）、いま会える刀、まもなく終わる展覧会、新着の展覧会（D-039）。
 // 「いま会える刀」以降の欄は、ブラウザで今日の日付（日本時間）を使って判定し直す。
+import { HERO_SWORD_ID } from "../lib/site";
 import { getCollection, getEntry } from "astro:content";
 import { Picture } from "astro:assets";
 import famous from "../../data/famous-swords.json";
@@ -21,7 +22,6 @@ import { swordImageAsset } from "../lib/sword-images";
 import DesignationMark from "../components/ui/DesignationMark.tsx";
 
 // 導入部に写真を出す刀。写真（image）が登録されていなければ、写真なしで組む
-const HERO_SWORD_ID = "mikazuki-munechika";
 const heroSword = (await getEntry("swords", HERO_SWORD_ID))?.data;
 
 const swords = (await getCollection("swords")).map((e) => e.data);

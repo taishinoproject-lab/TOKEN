@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { columnHeight } from "./og/card";
+import { columnHeight } from "./vertical";
 import type { Visit, VisitSword } from "./visits";
 import { layoutNames, NAME_LINE_HEIGHT, visitYears, yearCardContent, yearSummary } from "./year-card";
 
