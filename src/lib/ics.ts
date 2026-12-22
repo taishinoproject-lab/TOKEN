@@ -122,7 +122,7 @@ export function buildIcs(calendar: IcsCalendar): string {
 type ExhibitionForIcs = Pick<
   Exhibition,
   "id" | "title" | "venue_id" | "room" | "start_date" | "end_date" | "status" | "official_url" | "periods" | "confidence"
-> & { exhibits: Pick<Exhibit, "sword_id" | "period_ids">[] };
+> & { exhibits: Pick<Exhibit, "sword_id" | "period_ids" | "dates_unconfirmed">[] };
 
 type VenueForIcs = Pick<Venue, "id" | "name" | "short_name" | "address" | "lat" | "lng">;
 
@@ -153,6 +153,8 @@ function periodLabel(
  * 刀剣1振りのカレンダーの予定を作る。
  * - 展覧会ごとに、その刀の展示期間（period_ids を反映し、隣り合う期間はつなげる）を1件の終日の予定にする。
  * - 終了日が未定の展示は、開始日だけの終日の予定にする（終わりの分からない予定を、カレンダー上で長く伸ばさないため）。
+ * - 展示日の分からない出品（dates_unconfirmed）は、会期を予定にして、題名に「展示日は要確認」と付ける（D-032）。
+ *   同じ展覧会に日程の分かる行があれば、その行だけを使う。
  * - 中止・延期の展覧会は含めない。
  * - UID は「刀剣ID・展覧会ID・連番」から決まる。
  */
@@ -164,8 +166,12 @@ export function swordCalendarEvents(input: SwordCalendarInput): IcsEvent[] {
   );
   for (const ex of exhibitions) {
     if (ex.status === "cancelled" || ex.status === "postponed") continue;
-    const exhibits = ex.exhibits.filter((e) => e.sword_id === input.sword.id);
-    if (exhibits.length === 0) continue;
+    const rows = ex.exhibits.filter((e) => e.sword_id === input.sword.id);
+    if (rows.length === 0) continue;
+    const dated = rows.filter((e) => !e.dates_unconfirmed);
+    const unconfirmed = dated.length === 0;
+    // 展示日が分からなければ、period_ids のない行として扱い、会期全体を予定にする
+    const exhibits = unconfirmed ? rows : dated;
     const ranges = mergeRanges(exhibits.flatMap((e) => exhibitDisplayRanges(ex, e)));
     const venue = venueById.get(ex.venue_id);
     ranges.forEach((range, i) => {
@@ -175,8 +181,13 @@ export function swordCalendarEvents(input: SwordCalendarInput): IcsEvent[] {
         `展覧会：${ex.title}`,
         venue ? `会場：${venue.name}${ex.room ? `（${ex.room}）` : ""}` : null,
         `会期：${formatDateRange(ex.start_date, ex.end_date)}`,
-        `この刀の展示：${formatDateRange(range.start, range.end)}${label ? `（${label}）` : ""}`,
-        openEnded ? "終了日が未定のため、この予定は展示の開始日だけを示しています。" : null,
+        unconfirmed
+          ? "この刀の展示：展示日は要確認（公式ページに記載がありません）"
+          : `この刀の展示：${formatDateRange(range.start, range.end)}${label ? `（${label}）` : ""}`,
+        unconfirmed && !openEnded ? "この予定は展覧会の会期を示しています。展示日は公式サイトで確認してください。" : null,
+        openEnded
+          ? `終了日が未定のため、この予定は${unconfirmed ? "会期" : "展示"}の開始日だけを示しています。`
+          : null,
         `公式サイト：${ex.official_url}`,
         input.swordPageUrl ? `刀剣のページ：${input.swordPageUrl}` : null,
         ex.confidence === "unverified" ? "この展示情報は要確認です。" : null,
@@ -188,7 +199,9 @@ export function swordCalendarEvents(input: SwordCalendarInput): IcsEvent[] {
         uid: `${uidPart(input.sword.id)}.${uidPart(ex.id)}.${i + 1}@${UID_DOMAIN}`,
         start: range.start,
         end: range.end ?? range.start,
-        summary: `${input.sword.heading} ${openEnded ? "展示開始・会期未定" : "展示"}（${venue?.short_name ?? ex.title}）`,
+        summary: unconfirmed
+          ? `${input.sword.heading} ${openEnded ? "出品予定・会期未定" : "出品予定"}（${venue?.short_name ?? ex.title}）（展示日は要確認）`
+          : `${input.sword.heading} ${openEnded ? "展示開始・会期未定" : "展示"}（${venue?.short_name ?? ex.title}）`,
         description,
         location: venue ? [venue.name, venue.address].filter(Boolean).join(" ") : undefined,
         url: ex.official_url,

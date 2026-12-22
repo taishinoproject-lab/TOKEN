@@ -3713,22 +3713,28 @@
       },
       {
         "label": "重要美術品 太刀 長谷部国信（号 唐柏）",
+        "sword_id": "karakashiwa",
+        "dates_unconfirmed": true,
         "note": "個人蔵。上杉家伝来刀剣。特別出品"
       },
       {
         "label": "刀 無銘（吉廣（号 小唐柏））",
+        "sword_id": "ko-karakashiwa",
+        "dates_unconfirmed": true,
         "note": "当館。上杉家伝来刀剣"
       },
       {
         "label": "刀 大磨り上げ無銘（号 後家兼光）",
+        "sword_id": "goke-kanemitsu",
+        "dates_unconfirmed": true,
         "note": "静嘉堂文庫美術館蔵。上杉家伝来刀剣。特別出品"
       }
     ],
     "sources": [
       {
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
-        "title": "米沢市上杉博物館 企画展ページ（会期、「2026年12月5日(土)～2027年1月17日(日)」、料金、「一般590(470)円」、展示替え、「会期中一部展示替えを行います」）",
-        "retrieved_at": "2026-12-20"
+        "title": "米沢市上杉博物館 企画展ページ（会期、「2026年12月5日(土)～2027年1月17日(日)」、料金、「一般590(470)円」、展示替え、「会期中一部展示替えを行います」。唐柏・小唐柏・後家兼光の出品の記載があり、刀ごとの展示日の記載はない）",
+        "retrieved_at": "2026-12-22"
       },
       {
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
@@ -3736,7 +3742,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-22",
     "confidence": "confirmed"
   },
   {

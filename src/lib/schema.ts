@@ -134,6 +134,8 @@ export const exhibitSchema = z.strictObject({
   sword_id: z.string().optional(),
   smith_id: z.string().optional(),
   period_ids: z.array(z.string()).optional(),
+  // 出品は告知されているが、展示日が分からない（D-032）。sword_id が必要で、period_ids とは併用できない
+  dates_unconfirmed: z.literal(true).optional(),
   note: z.string().optional(),
 });
 

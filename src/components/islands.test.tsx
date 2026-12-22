@@ -252,3 +252,60 @@ describe("SwordIndexView", () => {
     expect(render({ display: true, designated: true })).toContain("当てはまる刀はありません");
   });
 });
+
+describe("展示日の分からない出品の表示（D-032）", () => {
+  const announced: SwordExhibitionView = {
+    ...exhibitions[0],
+    id: "uesugi",
+    title: "郷土刀展",
+    start_date: "2026-12-05",
+    end_date: "2027-01-17",
+    periods: [],
+    exhibits: [{ sword_id: "s", dates_unconfirmed: true }],
+  };
+
+  it("刀のページ：「出品予定」と表示し、「いま会えます」とは出さない", () => {
+    const out = render("2026-12-22", [announced]);
+    expect(out).toContain('data-status="announced"');
+    expect(out).toContain("出品予定");
+    expect(out).toContain("展示日は公式サイトで確認してください");
+    expect(out).toContain("展示替えがあり、この刀の展示日は公式ページに記載がありません");
+    expect(out).toContain("観覧料");
+    expect(out).not.toContain("いま会えます");
+    expect(out).not.toContain("全期間");
+  });
+
+  it("刀のページ：「ほかの展示の予定」でも展示日は要確認と分かる", () => {
+    const out = render("2026-12-22", [announced, { ...exhibitions[1], periods: [], exhibits: [{ sword_id: "s" }] }]);
+    expect(out).toContain('data-status="upcoming_exhibition"');
+    expect(out).toContain("出品予定（展示日は要確認。");
+  });
+
+  const swords: (NowSword & { holderText: string })[] = [
+    { id: "s", heading: "架空丸", subtitle: "刀", designation: "国宝", smiths: [], holderText: "個人蔵" },
+  ];
+  const list: NowExhibition[] = [{ ...announced, venueName: "館X" }];
+
+  it("目録：展示日は要確認と会期の終わり（開催前は始まり）を出す", () => {
+    const view = (today: string) =>
+      renderToStaticMarkup(
+        <SwordIndexView
+          swords={swords}
+          exhibitions={list}
+          today={today}
+          orderNote="五十音順"
+          famousIds={[]}
+          sort="famous"
+          filter={{ display: true, designated: false }}
+        />,
+      );
+    expect(view("2026-12-22")).toContain("展示日は要確認");
+    expect(view("2026-12-22")).toMatch(/会期は(<!-- -->)?1月17日（日）まで/);
+    expect(view("2026-12-01")).toMatch(/会期は(<!-- -->)?12月5日（土）から/);
+  });
+
+  it("トップの「いま会える刀」には出さない", () => {
+    const out = renderToStaticMarkup(<NowOnDisplayView swords={swords} exhibitions={list} today="2026-12-22" />);
+    expect(out).not.toContain("架空丸");
+  });
+});

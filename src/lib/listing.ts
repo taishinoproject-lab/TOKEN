@@ -55,8 +55,12 @@ export function smithStudents<S extends Pick<Smith, "teacher_ids">>(smithId: str
   return smiths.filter((s) => s.teacher_ids?.includes(smithId));
 }
 
-/** 出品リストの1行の「展示」の欄。区分の指定がなければ全期間 */
-export function exhibitRowPeriod(exhibition: Pick<Exhibition, "periods">, exhibit: Pick<Exhibit, "period_ids">): string {
+/** 出品リストの1行の「展示」の欄。区分の指定がなければ全期間。展示日の分からない行は「要確認」（D-032） */
+export function exhibitRowPeriod(
+  exhibition: Pick<Exhibition, "periods">,
+  exhibit: Pick<Exhibit, "period_ids" | "dates_unconfirmed">,
+): string {
+  if (exhibit.dates_unconfirmed) return "展示日は要確認";
   if (!exhibit.period_ids || exhibit.period_ids.length === 0) return "全期間";
   const periods = exhibition.periods.filter((p) => exhibit.period_ids?.includes(p.id));
   if (periods.length === 0) return exhibit.period_ids.join("・");

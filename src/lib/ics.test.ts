@@ -235,3 +235,28 @@ describe("buildSwordIcs", () => {
     expect(unfold(ics)).toContain("URL:https://example.com/%E5%B1%95%E7%A4%BA");
   });
 });
+
+describe("展示日の分からない出品（D-032）", () => {
+  const unconfirmed = { ...exhibition, periods: [], exhibits: [{ sword_id: "fx-sword", dates_unconfirmed: true as const }] };
+
+  it("会期を終日の予定にして、題名に「展示日は要確認」を付ける", () => {
+    const [ev, ...rest] = swordCalendarEvents(input({ exhibitions: [unconfirmed] }));
+    expect(rest).toEqual([]);
+    expect(ev).toMatchObject({ start: "2026-10-01", end: "2026-11-30", summary: "架空丸 出品予定（架空館）（展示日は要確認）" });
+    expect(ev.description).toContain("この刀の展示：展示日は要確認");
+  });
+
+  it("会期未定なら開始日だけの予定", () => {
+    const [ev] = swordCalendarEvents(input({ exhibitions: [{ ...unconfirmed, end_date: null }] }));
+    expect(ev).toMatchObject({ start: "2026-10-01", end: "2026-10-01" });
+    expect(ev.summary).toContain("出品予定・会期未定");
+    expect(ev.summary).toContain("（展示日は要確認）");
+  });
+
+  it("同じ展覧会に日程の分かる行があれば、その行だけを使う", () => {
+    const [ev] = swordCalendarEvents(
+      input({ exhibitions: [{ ...exhibition, exhibits: [...exhibition.exhibits, ...unconfirmed.exhibits] }] }),
+    );
+    expect(ev).toMatchObject({ start: "2026-11-01", summary: "架空丸 展示（架空館）" });
+  });
+});

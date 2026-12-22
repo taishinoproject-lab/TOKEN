@@ -15,7 +15,7 @@ export interface SwordStatusView {
   detail: string | null;
 }
 
-/** 刀剣の状態（data-model.md §9 の4種類）を、札の文言にする。 */
+/** 刀剣の状態（data-model.md §9 の5種類）を、札の文言にする。 */
 export function swordStatusView(status: SwordStatus): SwordStatusView {
   switch (status.kind) {
     case "on_display":
@@ -28,6 +28,12 @@ export function swordStatusView(status: SwordStatus): SwordStatusView {
       return { tone: "soon", badge: `${formatMonthDayJa(status.from)}から展示`, detail: "展覧会は開催中です" };
     case "upcoming_exhibition":
       return { tone: "plan", badge: "開催予定", detail: `${formatMonthDayWeek(status.from)}から展示` };
+    case "announced":
+      return {
+        tone: status.ongoing ? "soon" : "plan",
+        badge: "出品予定",
+        detail: "展示日は公式サイトで確認してください",
+      };
     case "none":
       return { tone: "hold", badge: "所蔵先", detail: null };
   }
@@ -47,15 +53,19 @@ export function exhibitionStatusView(status: ExhibitionStatus): { tone: StatusTo
 
 /**
  * 「この刀の展示」の欄の文言。展示期間の区分（前期・後期など）があれば、区分名と期間を並べる。
- * 区分の指定がなければ全期間。
+ * 区分の指定がなければ全期間。展示日の分からない行だけのときは、その旨を書く（D-032）。
  */
 export function exhibitPeriodText(
   exhibition: Pick<Exhibition, "periods">,
-  exhibits: readonly Pick<Exhibit, "period_ids">[],
+  exhibits: readonly Pick<Exhibit, "period_ids" | "dates_unconfirmed">[],
 ): string {
-  const periodIds = exhibits.some((e) => !e.period_ids || e.period_ids.length === 0)
+  const dated = exhibits.filter((e) => !e.dates_unconfirmed);
+  if (exhibits.length > 0 && dated.length === 0) {
+    return "展示替えがあり、この刀の展示日は公式ページに記載がありません";
+  }
+  const periodIds = dated.some((e) => !e.period_ids || e.period_ids.length === 0)
     ? []
-    : [...new Set(exhibits.flatMap((e) => e.period_ids ?? []))];
+    : [...new Set(dated.flatMap((e) => e.period_ids ?? []))];
   if (periodIds.length === 0) {
     return exhibition.periods.length === 0 ? "全期間（展示期間の区分なし）" : "全期間";
   }
