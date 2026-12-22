@@ -1110,6 +1110,16 @@
     "lat": 34.040089,
     "lng": 134.522202,
     "official_url": "https://museum.bunmori.tokushima.jp/",
+    "guide_url": "https://museum.bunmori.tokushima.jp/indexnew_kaikan.html",
+    "access_url": "https://museum.bunmori.tokushima.jp/indexnew_trafficguide.html",
+    "nearest_station": {
+      "text": "JR徳島駅からバスで約25分",
+      "source": {
+        "url": "https://museum.bunmori.tokushima.jp/indexnew_trafficguide.html",
+        "title": "徳島県立博物館 交通案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1135,6 +1145,24 @@
     "lat": 33.56881,
     "lng": 133.700623,
     "official_url": "https://www.actland.jp/",
+    "guide_url": "https://www.actland.jp/museum/information/",
+    "access_url": "https://www.actland.jp/museum/access/",
+    "nearest_station": {
+      "text": "ごめん・なはり線 のいち駅から徒歩約10分",
+      "source": {
+        "url": "https://www.actland.jp/museum/article/archives/1758",
+        "title": "創造広場アクトランド アクトミュージアム 最新情報（会場の案内）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示館の中は、フラッシュを使わなければ写真を撮影できます。動画の撮影は、控えるように案内しています。",
+      "source": {
+        "url": "https://www.actland.jp/museum/faq/",
+        "title": "創造広場アクトランド アクトミュージアム よくある質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1160,6 +1188,24 @@
     "lat": 36.068287,
     "lng": 136.223083,
     "official_url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564.html",
+    "guide_url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/rekihakuriyo.html",
+    "access_url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/rekihakuriyo.html",
+    "nearest_station": {
+      "text": "JR福井駅から徒歩約15分",
+      "source": {
+        "url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/rekihakuriyo.html",
+        "title": "福井市立郷土歴史博物館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "ロビーや常設展示室などのうち、「撮影可能」と書かれた場所で写真を撮影できます。",
+      "source": {
+        "url": "https://www.city.fukui.lg.jp/kankou/kankou/sisetu/rekihakuriyo.html",
+        "title": "福井市立郷土歴史博物館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1185,6 +1231,16 @@
     "lat": 37.90834,
     "lng": 140.107941,
     "official_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/",
+    "guide_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/uesugi.htm",
+    "access_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/info.htm",
+    "nearest_station": {
+      "text": "JR米沢駅から約2km。バスは「上杉神社前（上杉城史苑）」下車",
+      "source": {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/info.htm",
+        "title": "伝国の杜 交通案内・お問合せ",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1210,6 +1266,16 @@
     "lat": 34.828568,
     "lng": 137.388016,
     "official_url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
+    "guide_url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/2/1/1/224.html",
+    "access_url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/2/1/1/6546.html",
+    "nearest_station": {
+      "text": "JR飯田線 豊川駅・名鉄豊川線 豊川稲荷駅から徒歩約15分",
+      "source": {
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/2/1/1/6546.html",
+        "title": "豊川市桜ヶ丘ミュージアム アクセス・お問い合わせ",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
