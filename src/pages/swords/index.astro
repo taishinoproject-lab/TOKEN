@@ -1,40 +1,50 @@
 ---
-// 刀剣の一覧（ヘッダーの「刀を探す」の行き先）。検索窓と、刀剣の目録（号の読みの五十音順）。
+// 刀剣の一覧（ヘッダーの「刀を探す」の行き先）。検索窓と、刀剣の目録（号の読みの五十音順、絞り込み付き・D-030）。
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Search from "../../components/Search.tsx";
-import Catalog, { type CatalogRow } from "../../components/ui/Catalog.tsx";
+import SwordIndex, { type IndexSword } from "../../components/SwordIndex.tsx";
 import { ATTRIBUTION_LEGEND } from "../../components/ui/AttributionMark.tsx";
 import { catalogSwordName, smithDisplayName } from "../../lib/display-name";
+import { todayJst } from "../../lib/date";
 import { compareSwordsForIndex } from "../../lib/listing";
+import { toNowExhibitions } from "../../lib/now-exhibitions";
 
 const swords = (await getCollection("swords")).map((e) => e.data);
 const smiths = (await getCollection("smiths")).map((e) => e.data);
 const smithById = new Map(smiths.map((s) => [s.id, s]));
 
-const rows: CatalogRow[] = [...swords]
+const buildToday = todayJst();
+const exhibitions = toNowExhibitions(
+  (await getCollection("exhibitions")).map((e) => e.data),
+  (await getCollection("venues")).map((e) => e.data),
+  buildToday,
+);
+
+const rows: IndexSword[] = [...swords]
   .sort((a, b) => compareSwordsForIndex(a, b, (s) => catalogSwordName(s).heading))
   .map((sword) => {
     const name = catalogSwordName(sword);
     return {
-      key: sword.id,
+      id: sword.id,
       heading: name.heading,
       subtitle: name.subtitle,
-      href: `/swords/${sword.id}`,
       designation: sword.designation,
       nbthkRank: sword.nbthk_rank,
       smiths: sword.attributions.flatMap((a) => {
         const smith = smithById.get(a.smith_id);
         return smith ? [{ name: smithDisplayName(smith), href: `/smiths/${smith.id}`, basis: a.basis }] : [];
       }),
-      venue: sword.holder_text,
+      holderText: sword.holder_text,
     };
   });
 const noGo = swords.filter((s) => !s.go).length;
 // 読みの出典が見つかっていない号は、かなの後ろ（漢字の順）に並ぶ
 const noReading = swords.filter((s) => s.go && !s.go_reading).length;
 const orderNote =
-  noReading > 0 ? `読みが未登録の号${noReading}件と、号のない刀${noGo}件は後ろ` : `号のない刀${noGo}件は後ろ`;
+  noReading > 0
+    ? `号の読みの五十音順（読みが未登録の号${noReading}件と、号のない刀${noGo}件は後ろ）`
+    : `号の読みの五十音順（号のない刀${noGo}件は後ろ）`;
 ---
 
 <BaseLayout title="刀を探す" width="full" current="search" description="号・銘・刀匠の名から刀を探せます。登録されている刀剣の目録。">
@@ -55,9 +65,8 @@ const orderNote =
     <section class="sec" aria-labelledby="h-index">
       <div class="sec-h">
         <h2 id="h-index">刀剣の目録</h2>
-        <span class="aside">{swords.length}件 ／ 号の読みの五十音順（{orderNote}）</span>
       </div>
-      <Catalog rows={rows} columns={{ venue: "所蔵", display: false }} caption="刀剣の目録" />
+      <SwordIndex client:load swords={rows} exhibitions={exhibitions} buildToday={buildToday} orderNote={orderNote} />
       <p class="legend">〔帰属〕{ATTRIBUTION_LEGEND}</p>
     </section>
   </div>
