@@ -1,14 +1,6 @@
 /* 訪剣帖（T-210）。色と書体は docs/design/system.md。 */
 .nb-form {
-  margin-top: 16px;
-  padding: 20px;
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
-}
-@media (min-width: 768px) {
-  .nb-form {
-    padding: 28px;
-  }
+  margin-top: 8px;
 }
 .nb-form fieldset {
   border: 0;
@@ -25,12 +17,12 @@
 }
 .nb-label {
   display: block;
-  margin: 18px 0 6px;
+  margin: 28px 0 4px;
   font-size: var(--text-footnote);
-  font-weight: 600;
+  font-weight: 700;
 }
 .nb-label small {
-  margin-left: 4px;
+  margin-left: 6px;
   font-weight: 400;
   color: var(--color-ink-2);
 }
@@ -39,35 +31,28 @@
   font-size: var(--text-caption);
   color: var(--color-ink-2);
 }
-.nb-form .search-box {
-  background: var(--color-bg);
-}
 .nb-options {
   margin-top: 10px;
-  overflow: hidden;
-  border-radius: var(--radius-ctl);
-  background: var(--color-bg);
+  border-top: 1px solid var(--color-line);
 }
 .nb-option {
   display: flex;
-  gap: 10px;
+  gap: 12px;
   align-items: flex-start;
-  padding: 11px 14px;
-  border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-line);
   cursor: pointer;
 }
-.nb-option:last-child {
-  border-bottom: 0;
-}
 .nb-option[data-checked] {
-  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  box-shadow: inset 2px 0 0 var(--color-ink);
+  padding-left: 12px;
 }
 .nb-option input {
   flex: none;
-  width: 18px;
-  height: 18px;
-  margin-top: 4px;
-  accent-color: var(--color-accent-fill);
+  width: 16px;
+  height: 16px;
+  margin-top: 5px;
+  accent-color: var(--color-ink);
 }
 .nb-option .t {
   display: block;
@@ -81,23 +66,22 @@
   color: var(--color-ink-2);
   font-variant-numeric: tabular-nums;
 }
+/* 入力欄は、検索窓と同じく、下に引いた1本の線だけ */
 .nb-input {
   display: block;
   width: 100%;
-  padding: 11px 14px;
+  padding: 10px 0;
   border: 0;
-  border-radius: var(--radius-ctl);
-  background: var(--color-bg);
-  box-shadow: inset 0 0 0 1px var(--color-line);
+  border-bottom: 1px solid var(--color-ink);
+  border-radius: 0;
+  background: none;
   color: var(--color-ink);
   font: inherit;
   font-size: 1rem; /* iPhone で入力時に拡大されないように 16px 以上 */
 }
 .nb-input:focus-visible {
   outline: none;
-  box-shadow:
-    inset 0 0 0 1px var(--color-accent),
-    0 0 0 4px color-mix(in srgb, var(--color-accent) 28%, transparent);
+  box-shadow: 0 1px 0 var(--color-ink);
 }
 .nb-input[type="date"] {
   max-width: 14em;
@@ -107,16 +91,16 @@
   color: var(--color-ink-2);
 }
 .nb-errors {
-  margin: 14px 0 0;
-  padding: 12px 14px 12px 32px;
-  border-radius: var(--radius-ctl);
-  background: color-mix(in srgb, var(--color-alert) 9%, var(--color-surface));
+  margin: 16px 0 0;
+  padding: 12px 0 12px 1.4em;
+  border-top: 1px solid var(--color-alert);
+  border-bottom: 1px solid var(--color-alert);
   font-size: var(--text-footnote);
   color: var(--color-alert);
 }
 .nb-submit {
   width: 100%;
-  margin-top: 20px;
+  margin-top: 28px;
 }
 @media (min-width: 600px) {
   .nb-submit {
@@ -125,37 +109,35 @@
   }
 }
 .nb-message {
-  margin: 10px 4px 0;
+  margin: 10px 0 0;
   min-height: 1.6em;
   font-size: var(--text-footnote);
   color: var(--color-live);
 }
 .nb-list-h {
-  margin-top: 28px;
+  margin-top: 56px;
 }
 .nb-empty {
+  padding: 14px 0;
   font-size: var(--text-callout);
   color: var(--color-ink-2);
 }
 .nb-list {
-  display: grid;
-  gap: 10px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 .nb-list li {
   display: grid;
-  grid-template-columns: 7.5em minmax(0, 1fr) auto;
-  gap: 4px 14px;
+  grid-template-columns: 8.5em minmax(0, 1fr) auto;
+  gap: 4px 16px;
   align-items: start;
-  padding: 16px 20px;
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
+  padding: 18px 0;
+  border-bottom: 1px solid var(--color-line);
 }
 .nb-list .date {
   font-size: var(--text-footnote);
-  line-height: 1.6;
+  line-height: 1.7;
   color: var(--color-ink-2);
 }
 .nb-list .date b {
@@ -167,10 +149,10 @@
 }
 .nb-list .t {
   display: block;
-  color: var(--color-ink);
   font-size: var(--text-headline);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.5;
+  text-decoration: none;
 }
 .nb-list .v {
   display: inline-block;
@@ -192,6 +174,7 @@
   .nb-swords {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
   }
 }
 .nb-list .s {
@@ -214,12 +197,14 @@
 }
 .nb-delete {
   min-height: 36px;
-  padding: 4px 14px;
+  padding: 4px 12px;
+  border-color: var(--color-line);
   font-size: var(--text-caption);
   font-weight: 400;
   color: var(--color-ink-2);
 }
 .nb-delete:hover {
+  border-color: var(--color-alert);
   color: var(--color-alert);
 }
 @media (max-width: 599px) {
@@ -233,10 +218,7 @@
 /* 地図のピンの説明の「訪問済み」（訪剣帖に記録がある館） */
 .token-map .token-visited {
   display: inline-block;
-  padding: 0 6px;
-  border-radius: 6px;
-  background: #e3f1e6;
-  color: #1a7f37;
+  color: #0a7a33;
   font-size: 11px;
   font-weight: 700;
   line-height: 1.6;

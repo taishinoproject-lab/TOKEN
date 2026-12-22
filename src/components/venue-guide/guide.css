@@ -1,9 +1,9 @@
 /* 館の実用情報（D-040）。 */
 .venue-guide-table {
-  margin-top: 16px;
+  margin-top: 20px;
 }
 .hours-link {
-  margin: 6px 4px 0;
+  margin: 6px 0 0;
   font-size: var(--text-callout);
 }
 .hours-link a {

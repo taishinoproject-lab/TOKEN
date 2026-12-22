@@ -87,7 +87,7 @@ export function NewsTopView({ exhibitions, today }: { exhibitions: NewsExhibitio
           <span className="aside">直近の{items.length}件</span>
         </div>
         <ExList items={items.map((item) => toListItem(item, today, true))} />
-        <p className="news-more">
+        <p className="more">
           <a href="/news">新着の展覧会をすべて見る</a>
         </p>
       </div>

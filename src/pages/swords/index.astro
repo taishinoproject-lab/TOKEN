@@ -51,6 +51,7 @@ const rows: IndexSword[] = [...swords]
         return smith ? [{ name: smithDisplayName(smith), href: `/smiths/${smith.id}`, basis: a.basis }] : [];
       }),
       holderText: sword.holder_text,
+      hasPhoto: sword.image !== undefined,
     };
   });
 const noGo = swords.filter((s) => !s.go).length;

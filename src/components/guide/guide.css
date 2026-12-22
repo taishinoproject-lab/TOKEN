@@ -1,15 +1,13 @@
 /* 刀の基礎知識（/guide、D-038）。文章の体裁は styles/doc.css。 */
 .guide {
-  --g-ji: color-mix(in srgb, var(--color-ink-2) 38%, var(--color-surface));
+  --g-ji: color-mix(in srgb, var(--color-ink-2) 38%, var(--color-bg));
 }
 .guide h2,
 .guide h3 {
   scroll-margin-top: 72px;
 }
 .guide h3:target {
-  background: var(--color-fill);
-  box-shadow: 0 0 0 6px var(--color-fill);
-  border-radius: 2px;
+  box-shadow: inset 0 -2px 0 var(--color-ink);
 }
 .guide figure {
   margin: 0;
@@ -17,10 +15,8 @@
 
 /* 目次 */
 .g-toc {
-  margin-top: 24px;
-  padding: 6px 18px;
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
+  margin-top: 40px;
+  border-top: 1px solid var(--color-ink);
 }
 .g-toc ol {
   margin: 0;
@@ -32,17 +28,20 @@
   margin: 0;
   max-width: none;
 }
-.g-toc li + li {
-  border-top: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
+.g-toc li {
+  border-bottom: 1px solid var(--color-line);
 }
 .guide .g-toc a {
   display: flex;
   align-items: center;
   min-height: 48px;
-  color: var(--color-ink);
   font-size: var(--text-callout);
   font-weight: 600;
+  text-decoration: none;
   counter-increment: toc;
+}
+.guide .g-toc a:hover {
+  text-decoration: underline;
 }
 .g-toc a::before {
   content: counter(toc);
@@ -62,7 +61,7 @@
   fill: var(--g-ji);
 }
 .guide svg .ha {
-  fill: var(--color-surface);
+  fill: var(--color-bg);
 }
 .guide svg .nakago {
   fill: var(--color-fill);
@@ -70,7 +69,7 @@
   stroke-width: 1.2;
 }
 .guide svg .hole {
-  fill: var(--color-surface);
+  fill: var(--color-bg);
   stroke: var(--color-ink);
 }
 .guide svg .line {
@@ -91,11 +90,11 @@
 }
 .guide svg .lead {
   fill: none;
-  stroke: var(--color-accent);
+  stroke: var(--color-alert);
   stroke-width: 0.8;
 }
 .guide svg .dot {
-  fill: var(--color-accent);
+  fill: var(--color-alert);
 }
 .guide svg .name {
   font-family: var(--font-sans);
@@ -113,17 +112,14 @@
   margin: 16px auto 0;
 }
 .g-parts-wrap {
-  padding: 12px 16px;
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
+  padding: 8px 0;
 }
 @media (min-width: 720px) {
   .g-parts-wrap {
     display: grid;
     grid-template-columns: 340px minmax(0, 1fr);
-    gap: 28px;
+    gap: 48px;
     align-items: center;
-    padding: 20px 28px;
   }
 }
 .g-hamon {
@@ -157,7 +153,7 @@
   grid-template-columns: 5.6em minmax(0, 1fr);
   gap: 0 12px;
   padding: 9px 0;
-  border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
+  border-bottom: 1px solid var(--color-line);
   font-size: var(--text-callout);
   line-height: 1.7;
 }
@@ -180,16 +176,16 @@
 
 /* 札の例 */
 .g-label {
-  margin-top: 14px;
-  padding: 20px 20px 8px;
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
+  margin-top: 16px;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-ink);
 }
 .guide .g-label-t {
   max-width: none;
   margin: 0;
-  font-size: var(--text-headline);
-  font-weight: 700;
+  font-size: 1.375rem;
+  font-weight: 300;
   line-height: 1.6;
   text-align: center;
 }
@@ -207,16 +203,8 @@
   display: inline-flex;
   align-items: center;
   min-height: 40px;
-  padding: 4px 16px;
-  border-radius: 999px;
-  background: var(--color-fill);
   color: var(--color-ink);
   font-size: var(--text-callout);
-  font-weight: 600;
-}
-.g-exs .g-ex:hover {
-  text-decoration: none;
-  background: color-mix(in srgb, var(--color-ink) 16%, var(--color-fill));
 }
 
 /* 種類の一覧 */
@@ -254,21 +242,21 @@
   .guide .g-types tbody tr {
     display: grid;
     grid-template-columns: 5.4em minmax(0, 1fr);
-    border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
+    border-bottom: 1px solid var(--color-line);
   }
   .guide .g-types tbody th {
     grid-row: 1 / span 2;
     width: auto;
     border: 0;
-    padding: 12px 8px 12px 16px;
+    padding: 12px 8px 12px 0;
   }
   .guide .g-types tbody td {
     width: auto;
     border: 0;
-    padding: 11px 14px 0 6px;
+    padding: 11px 0 0 6px;
   }
   .guide .g-types tbody td:last-child {
-    padding: 0 14px 4px 6px;
+    padding: 0 0 4px 6px;
   }
 }
 
@@ -310,7 +298,4 @@
   align-items: center;
   min-height: 44px;
   line-height: 1.5;
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
 }

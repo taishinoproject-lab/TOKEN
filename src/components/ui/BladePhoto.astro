@@ -20,7 +20,7 @@ interface Props {
 }
 const { image, alt, sizes, eager = false, label, pan = false } = Astro.props;
 const asset = swordImageAsset(image);
-const widths = [640, 960, 1280, 1920, 2560, asset.width].filter((w, i, a) => w <= asset.width && a.indexOf(w) === i);
+const widths = [800, 1280, 1920, asset.width].filter((w, i, a) => w <= asset.width && a.indexOf(w) === i);
 ---
 
 <figure class="blade" data-pan={pan ? "" : undefined}>
@@ -28,7 +28,7 @@ const widths = [640, 960, 1280, 1920, 2560, asset.width].filter((w, i, a) => w <
   <Picture
     src={asset}
     alt={alt}
-    formats={["avif", "webp"]}
+    formats={["webp"]}
     widths={widths}
     sizes={sizes}
     loading={eager ? "eager" : "lazy"}

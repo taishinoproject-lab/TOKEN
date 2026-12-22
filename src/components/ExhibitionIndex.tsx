@@ -60,7 +60,8 @@ function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: Exhibition
   if (group === "ongoing") {
     // 終了日が未定（D-012）なら開始日を出す。会期の行に「会期未定（公式サイトで確認）」が入る
     if (ex.end_date === null) return { ...base, end: ex.start_date, dateSuffix: "から" };
-    return { ...base, end: ex.end_date, emphasis: daysBetween(today, ex.end_date) <= ENDING_SOON_EMPHASIS_DAYS };
+    const daysLeft = daysBetween(today, ex.end_date);
+    return { ...base, end: ex.end_date, emphasis: daysLeft <= ENDING_SOON_EMPHASIS_DAYS, daysLeft };
   }
   if (group === "upcoming") return { ...base, end: ex.start_date, dateSuffix: "から" };
   return { ...base, end: ex.end_date ?? ex.start_date, dateSuffix: ex.end_date ? "まで" : "から" };

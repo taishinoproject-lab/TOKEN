@@ -30,6 +30,7 @@ export function EndingSoonView({ exhibitions, today }: { exhibitions: EndingExhi
         end: item.end,
         emphasis: item.emphasis,
         remaining: remainingDaysLabel(item.daysLeft),
+        daysLeft: item.daysLeft,
         title: ex.title,
         href: `/exhibitions/${ex.id}`,
         venue: ex.venueText,
@@ -42,7 +43,7 @@ export function EndingSoonView({ exhibitions, today }: { exhibitions: EndingExhi
     <>
       <div className="sec-h">
         <h2 id="h-ending">まもなく終わる展覧会</h2>
-        <span className="aside">{ENDING_SOON_DEFAULTS.withinDays}日以内に終わる展覧会 ／ 終了日の近い順</span>
+        <span className="aside">線の長さは残りの日数。{ENDING_SOON_DEFAULTS.withinDays}日で端まで</span>
       </div>
       {items.length === 0 ? (
         <p className="empty">{ENDING_SOON_DEFAULTS.withinDays}日以内に会期が終わる展覧会は、登録されていません。</p>

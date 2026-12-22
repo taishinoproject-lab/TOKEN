@@ -8,6 +8,8 @@ export interface SwordFilter {
   display: boolean;
   /** 国宝・重要文化財の刀だけ */
   designated: boolean;
+  /** 写真（D-047）のある刀だけ */
+  photo?: boolean;
 }
 
 export const NO_FILTER: SwordFilter = { display: false, designated: false };
@@ -15,12 +17,16 @@ export const NO_FILTER: SwordFilter = { display: false, designated: false };
 /** 絞り込みは URL に残す（刀のページから戻ったときに保つため）。ほかの項目は変えない */
 export function parseSwordFilter(search: string): SwordFilter {
   const params = new URLSearchParams(search);
-  return { display: params.get("display") === "1", designated: params.get("designated") === "1" };
+  return {
+    display: params.get("display") === "1",
+    designated: params.get("designated") === "1",
+    ...(params.get("photo") === "1" ? { photo: true } : {}),
+  };
 }
 
 export function swordFilterSearch(filter: SwordFilter, currentSearch: string): string {
   const params = new URLSearchParams(currentSearch);
-  for (const key of ["display", "designated"] as const) {
+  for (const key of ["display", "designated", "photo"] as const) {
     if (filter[key]) params.set(key, "1");
     else params.delete(key);
   }
@@ -81,7 +87,7 @@ export interface FilteredSword<S> {
 }
 
 /** 絞り込む。展示で絞ったときだけ会期の順に並べ替え、それ以外は渡された順のまま */
-export function filterSwords<S extends { id: string; designation: Designation }>(
+export function filterSwords<S extends { id: string; designation: Designation; hasPhoto?: boolean }>(
   swords: readonly S[],
   exhibitions: readonly ExhibitionForStatus[],
   filter: SwordFilter,
@@ -89,6 +95,7 @@ export function filterSwords<S extends { id: string; designation: Designation }>
 ): FilteredSword<S>[] {
   const rows = swords
     .filter((s) => !filter.designated || s.designation === "国宝" || s.designation === "重要文化財")
+    .filter((s) => !filter.photo || s.hasPhoto === true)
     .map((sword) => ({ sword, status: swordStatus(sword.id, exhibitions, today) }));
   if (!filter.display) return rows;
   return rows.filter((r) => r.status.kind !== "none").sort((a, b) => compareStatus(a.status, b.status));

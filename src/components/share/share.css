@@ -1,6 +1,6 @@
 /* 共有のボタン（D-037）。形は global.css の「押せる部品」にそろえている。 */
 .share {
-  margin-top: 16px;
+  margin-top: 12px;
 }
 .share-buttons {
   display: flex;
@@ -8,14 +8,15 @@
   gap: 10px;
 }
 .share-buttons > * {
-  min-width: 9.5em;
+  flex: 1;
+  min-width: 9em;
 }
 .share-buttons > :disabled {
-  opacity: 0.55;
+  opacity: 0.45;
   cursor: default;
 }
 .share p {
-  margin: 6px 4px 0;
+  margin: 6px 0 0;
   min-height: 1.6em;
   font-size: var(--text-caption);
   line-height: 1.6;

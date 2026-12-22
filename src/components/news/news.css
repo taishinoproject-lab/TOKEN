@@ -1,23 +1,24 @@
 /* 新着の展覧会（D-039）。一覧は .ex-list の形のまま使う。 */
 .news-date {
-  margin: 28px 0 10px;
+  margin-top: 48px;
 }
-.news-more a,
+.news > section:first-child .news-date {
+  margin-top: 0;
+}
+.news-feed {
+  margin-top: 72px;
+}
+.news-feed p {
+  max-width: 38em;
+  margin-top: 8px;
+  font-size: var(--text-callout);
+  line-height: 1.85;
+  color: var(--color-ink-2);
+}
 .news-feed a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-}
-.news-feed {
-  margin-top: 48px;
-}
-.news-feed p {
-  max-width: 40em;
-  font-size: var(--text-callout);
-  line-height: 1.8;
-  color: var(--color-ink-2);
-}
-.news-feed a {
   font-size: var(--text-callout);
   overflow-wrap: anywhere;
 }
