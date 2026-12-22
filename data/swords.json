@@ -5453,5 +5453,245 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "inaba-go",
+    "go": "稲葉江",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "天正十三十二月日江本阿彌磨上之（花押）／所持稲葉勘右衛門尉",
+    "mei_kind": "金象嵌銘",
+    "attributions": [
+      {
+        "smith_id": "go-yoshihiro",
+        "basis": "極め"
+      }
+    ],
+    "designation": "国宝",
+    "era": "南北朝時代・14世紀",
+    "holder_text": "柏原美術館",
+    "sources": [
+      {
+        "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
+        "title": "長野県立美術館 プレスリリース 2026-12-01「善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語」の「主な展示作品」の表（「国宝 刀 金象嵌銘 天正十三十二月日江本阿彌磨上之（花押）／所持稲葉勘右衛門尉（名物 稲葉江） 南北朝時代・14世紀 柏原美術館 前期」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kuki-masamune",
+    "go": "九鬼正宗",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "伝"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代・14世紀",
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "sources": [
+      {
+        "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
+        "title": "長野県立美術館 プレスリリース 2026-12-01「善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語」の「主な展示作品」の表（「国宝 短刀 無銘 正宗（名物 九鬼正宗） 鎌倉時代・14世紀 林原美術館 後期」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "asakura-toshiro",
+    "go": "朝倉藤四郎",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "吉光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "awataguchi-yoshimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代・13世紀",
+    "holder_text": "不明",
+    "sources": [
+      {
+        "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
+        "title": "長野県立美術館 プレスリリース 2026-12-01「善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語」の「主な展示作品」の表（「短刀 銘 吉光（名物 朝倉藤四郎） 鎌倉時代・13世紀 通期」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "tenkomaru",
+    "go": "天光丸",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "安綱",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yasutsuna",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "平安時代後期",
+    "holder_text": "壺井八幡宮",
+    "sources": [
+      {
+        "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
+        "title": "長野県立美術館 プレスリリース 2026-12-01「善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語」の「主な展示作品」の表（「重要美術品 太刀 銘 安綱（号 天光丸） 平安時代後期 壺井八幡宮 通期」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasutsugu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "康次",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "国宝",
+    "era": "鎌倉時代（建暦頃）",
+    "holder_venue_id": "hikaru-museum",
+    "holder_text": "光ミュージアム",
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 特別展「刀剣とやまと心」（「数少ない国宝の日本刀『太刀 銘 康次』」、出品目録「17 太刀 銘「康次」 康次 鎌倉時代（建暦頃）」）",
+        "retrieved_at": "2026-12-21"
+      },
+      {
+        "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
+        "title": "長野県立美術館 プレスリリース 2026-12-01「善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語」の「主な展示作品」の表（「国宝 太刀 銘 康次 鎌倉時代・13世紀 光ミュージアム 後期」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "raikirimaru",
+    "go": "雷切丸",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "不明",
+    "holder_text": "立花家史料館",
+    "sources": [
+      {
+        "url": "https://omuta.libweb.jp/oshirase/event/2026/20260929001.html",
+        "title": "大牟田市立図書館「かたなたび 立花兄弟！三池編」（「脇差 無銘 号 「雷切丸」（立花家史料館所蔵）」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "wakasa-masamune",
+    "go": "若狭正宗",
+    "go_reading": "わかさまさむね",
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代（14世紀）",
+    "holder_venue_id": "shozokan",
+    "holder_text": "皇居三の丸尚蔵館",
+    "sources": [
+      {
+        "url": "https://shozokan.nich.go.jp/exhibitions/2027swords",
+        "title": "皇居三の丸尚蔵館 特別展「皇室と刀剣」（主な出品作品「刀 無銘 伝正宗（名物 若狭正宗） 鎌倉時代（14世紀） 展示期間：令和9年（2027）7月22日（木）〜10月11日（月・祝） 皇居三の丸尚蔵館収蔵」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "karakashiwa",
+    "go": "唐柏",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "重要美術品",
+    "holder_text": "個人蔵",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
+        "title": "米沢市上杉博物館 企画展「郷土刀の世界」主な出品作品（「〈特別出品〉 【上杉家伝来刀剣】太刀 長谷部国信（号 唐柏）（個人、重要美術品）」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-karakashiwa",
+    "go": "小唐柏",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "不明",
+    "holder_venue_id": "yonezawa-uesugi-museum",
+    "holder_text": "米沢市上杉博物館",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
+        "title": "米沢市上杉博物館 企画展「郷土刀の世界」主な出品作品（「【上杉家伝来刀剣】刀 無銘（吉廣（号 小唐柏））（当館）」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "goke-kanemitsu",
+    "go": "後家兼光",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "大磨り上げ無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "不明",
+    "holder_venue_id": "seikado-bunko-art-museum",
+    "holder_text": "静嘉堂文庫美術館",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
+        "title": "米沢市上杉博物館 企画展「郷土刀の世界」主な出品作品（「〈特別出品〉 【上杉家伝来刀剣】刀 大磨り上げ無銘（号 後家兼光）（静嘉堂文庫美術館）」）",
+        "retrieved_at": "2026-12-21"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
