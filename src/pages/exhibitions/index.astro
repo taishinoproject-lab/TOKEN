@@ -46,7 +46,7 @@ const noticeGroups = venues.flatMap((v) =>
         開催中は会期の終わりが近い順、開催予定は始まりが近い順です。日付の朱は、会期の終わりが近いことを示します。
       </p>
       <p class="note-line">
-        地方・都道府県ごとの展覧会の会期を、カレンダーアプリで受け取れます。<a href="/calendars">地域ごとのカレンダー</a>
+        地方・都道府県ごとの展覧会の会期を、カレンダーアプリで受け取れます。<a href="/calendars">地域ごとのカレンダー</a> ／ <a href="/news">新しく載せた展示</a>
       </p>
       <VenueNotices client:load groups={noticeGroups} heading="館の閉室・休館のお知らせ" compact buildToday={todayJst()} />
       <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={todayJst()} endedLimit={ENDED_LIMIT} idPrefix="all-ex" />

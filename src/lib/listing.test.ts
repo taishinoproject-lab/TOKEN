@@ -115,3 +115,11 @@ describe("exhibitRowPeriod（D-032）", () => {
     expect(exhibitRowPeriod({ periods: [] }, { dates_unconfirmed: true })).toBe("展示日は要確認");
   });
 });
+
+describe("展示替えの日程が分からない展覧会の出品リスト（D-032）", () => {
+  it("区分の指定がない行も「全期間」と言い切らない", () => {
+    const exhibition = { periods: [], exhibits: [{ dates_unconfirmed: true as const }, {}] };
+    expect(exhibitRowPeriod(exhibition, {})).toBe("展示日は要確認");
+    expect(exhibitRowPeriod({ periods: [], exhibits: [{}] }, {})).toBe("全期間");
+  });
+});
