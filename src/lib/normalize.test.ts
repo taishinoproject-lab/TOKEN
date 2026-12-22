@@ -53,3 +53,12 @@ describe("KANJI_VARIANTS", () => {
     expect(toShinjitai("正宗")).toBe("正宗");
   });
 });
+
+describe("号の送り仮名と「斬」（表記ゆれ）", () => {
+  it("童子切り・童子斬・一期一振り・庖丁を、それぞれ同じ形にそろえる", () => {
+    expect(normalizeForSearch("童子切り安綱")).toBe(normalizeForSearch("童子斬安綱"));
+    expect(normalizeForSearch("へし切り長谷部")).toBe(normalizeForSearch("へし切長谷部"));
+    expect(normalizeForSearch("一期一振り")).toBe("一期一振");
+    expect(normalizeForSearch("庖丁正宗")).toBe(normalizeForSearch("包丁正宗"));
+  });
+});

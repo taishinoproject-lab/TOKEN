@@ -2334,7 +2334,7 @@
   {
     "id": "jo-izumi-masamune",
     "go": "城和泉正宗",
-    "go_reading": null,
+    "go_reading": "じょういずみまさむね",
     "aliases": [],
     "blade_type": "刀",
     "mei": "城和泉守所持／正宗磨上 本阿（花押）",
@@ -2377,6 +2377,11 @@
         "title": "文化遺産オンライン「刀〈金象嵌銘城和泉守所持／正宗磨上本阿（花押）〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "刃長70.8 反り2.2 元幅2.6 先幅1.5 鋒長3.0 （㎝） 1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19360918 国宝指定年月日:19510609 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://www.touken-world.jp/search-noted-sword/tengasansaku/56572/",
+        "title": "刀剣ワールド。「津軽正宗(城和泉正宗)（つがるまさむね（じょういずみまさむね））」と記載",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -2464,7 +2469,14 @@
     "id": "chogi-katana-2",
     "go": null,
     "go_reading": null,
-    "aliases": [],
+    "aliases": [
+      "本作長義"
+    ],
+    "search_terms": [
+      "山姥切長義",
+      "やまんばぎりちょうぎ"
+    ],
+    "name_note": "所蔵する徳川美術館は、この刀を「本作長義」と呼んでいます。「山姥切長義」とも呼ばれますが、同館の論文は、尾張徳川家の蔵帳に「山姥切」の号の記載はないとしています。",
     "blade_type": "刀",
     "mei": "本作長義 天正十八年庚刁五月三日ニ九州日向住国広銘打／長尾新五郎平朝臣顕長所持 天正十四年七月廿一日小田原参府之時従 屋形様被下置也",
     "mei_kind": "銘",
@@ -2500,6 +2512,16 @@
         "title": "佐野美術館 「さのび と とくび 名刀のいろは」展覧会ページ",
         "retrieved_at": "2026-10-07",
         "quote": "重要文化財 刀 銘 本作長義 天正十八年庚刁五月三日ニ九州日向住国広銘打／長尾新五郎平朝臣顕長所持 天正十四年七月廿一日小田原参府之時従 屋形様被下置也 南北朝時代 徳川美術館蔵"
+      },
+      {
+        "url": "https://www.city.ashikaga.tochigi.jp/category/000000/p006371.html",
+        "title": "足利市「伯仲燦然」に込められた想い。徳川美術館所蔵の刀を「本作長義」と記載",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/kinkososho/",
+        "title": "徳川美術館『金鯱叢書』第47輯（2020年）原史彦「「刀 銘 本作長義（以下、五十八字略）」と山姥切伝承の再検討」（「本作長義」と略称すること、尾張徳川家の蔵帳には「山姥切」号の記載が無いこと）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -2679,7 +2701,9 @@
     "id": "hocho-toshiro",
     "go": "庖丁藤四郎",
     "go_reading": "ほうちょうとうしろう",
-    "aliases": [],
+    "aliases": [
+      "包丁藤四郎"
+    ],
     "blade_type": "短刀",
     "mei": "吉光",
     "mei_kind": "銘",
@@ -2713,6 +2737,11 @@
         "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
         "title": "「日本刀の世界」展の出品目録（富山県。「○＝重要美術品」「短刀 銘 吉光 庖丁藤四郎 鎌倉時代 徳川美術館」と読み）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館「京のかたな」出品一覧（2018年）。徳川美術館の短刀を「名物包丁藤四郎」と記載",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -2797,7 +2826,9 @@
     "id": "masamune-katana-1",
     "go": null,
     "go_reading": null,
-    "aliases": [],
+    "aliases": [
+      "疱瘡正宗"
+    ],
     "blade_type": "刀",
     "mei": "無銘",
     "mei_kind": "無銘",
@@ -2832,6 +2863,11 @@
         "title": "文化遺産オンライン「刀〈無銘正宗〉（佐野美術館）」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "長68.0 反2.6 （㎝） 1口 静岡県三島市中田町1-43 重文指定年月日:19610217 国宝指定年月日: 登録年月日: 公益財団法人佐野美術館"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/201/6641",
+        "title": "国指定文化財等データベース。解説に、鞘書から「疱瘡正宗」と称すとの記載",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -3038,7 +3074,9 @@
     "id": "hocho-masamune-eisei",
     "go": "庖丁正宗",
     "go_reading": "ほうちょうまさむね",
-    "aliases": [],
+    "aliases": [
+      "包丁正宗"
+    ],
     "blade_type": "短刀",
     "mei": "無銘",
     "mei_kind": "無銘",
@@ -3065,6 +3103,11 @@
         "title": "文化遺産オンライン「短刀〈無銘正宗（名物庖丁正宗）〉（永青文庫）」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "長21.8 反僅か 元幅4.8 （㎝） 1口 公益財団法人永青文庫 東京都文京区目白台1-1-1 重文指定年月日:19370525 国宝指定年月日:19521122 登録年月日: 公益財団法人永青文庫"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/358",
+        "title": "国指定文化財等データベース（永青文庫の短刀）。解説に「包丁正宗と号し」と記載",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -3072,7 +3115,7 @@
   {
     "id": "kokin-denju-no-tachi",
     "go": "古今伝授の太刀",
-    "go_reading": null,
+    "go_reading": "こきんでんじゅのたち",
     "aliases": [],
     "blade_type": "太刀",
     "mei": "豊後国行平作",
@@ -3106,6 +3149,11 @@
         "url": "https://hakubutsukan.city.toyota.aichi.jp/exhibitions/special/18",
         "title": "豊田市博物館 企画展「戦国を生きる 細川家と永青文庫の名宝」（国宝「古今伝授の太刀」の号の記載）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.eiseibunko.com/english/pdf/2023EarlySpring_list_English.pdf",
+        "title": "永青文庫の英語出品目録。「Known as \"Kokindenju no Tachi\"」と記載（読みの根拠）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -3239,7 +3287,7 @@
   {
     "id": "kogitsunemaru-ishikiri",
     "go": "小狐丸",
-    "go_reading": null,
+    "go_reading": "こぎつねまる",
     "aliases": [],
     "blade_type": "太刀",
     "mei": "宗近",
@@ -3261,6 +3309,11 @@
         "url": "https://www.ishikiri.or.jp/treasure/",
         "title": "石切劔箭神社 宝物館のページ（「太刀 小狐丸 銘 宗近 三條宗近 作／平安時代」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://intojapanwaraku.com/culture/278273/",
+        "title": "和樂web。能『小鍛冶』の紹介で「小狐丸（こぎつねまる）」と記載（読みの根拠。石切劔箭神社の刀を指した記事ではない）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -4302,9 +4355,12 @@
   },
   {
     "id": "samonji-tanto-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
+    "go": "太閤左文字",
+    "go_reading": "たいこうさもんじ",
+    "aliases": [
+      "じゅらく",
+      "聚楽左文字"
+    ],
     "blade_type": "短刀",
     "mei": "左／筑州住",
     "mei_kind": "銘",
@@ -4332,6 +4388,16 @@
         "title": "文化遺産オンライン「短刀〈銘左／筑州住〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "身長23.6 反り僅か 元幅2.3 茎長8.8 （㎝） 1口 ふくやま美術館 広島県福山市西町2-4-3 重文指定年月日:19340130 国宝指定年月日:19521122 登録年月日: 福山市"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149。国宝「短刀 銘左／筑州住（号じゅらく（太閤左文字））」と記載。解説に「聚楽左文字」",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://intojapanwaraku.com/rock/craft-rock/122478/",
+        "title": "和樂web。「太閤左文字（たいこうさもんじ）」と記載（読みの根拠）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -4618,8 +4684,8 @@
   },
   {
     "id": "rai-kuniyuki-tachi-1",
-    "go": null,
-    "go_reading": null,
+    "go": "明石国行",
+    "go_reading": "あかしくにゆき",
     "aliases": [],
     "blade_type": "太刀",
     "mei": "国行",
@@ -4647,6 +4713,16 @@
         "title": "文化遺産オンライン「太刀〈銘国行〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "長二尺五寸二分弱 反一寸五厘 元幅九分八輪 先幅六分八厘 鋒長一寸 茎長六寸八分五厘 1口 刀剣博物館 東京都墨田区横網1-12-9 重文指定年月日:19370525 国宝指定年月日:19530331 登録年月日: 公益財団法人日本美術刀剣保存協会"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館「京のかたな」出品一覧（2018年）。刀剣博物館の国宝「太刀 銘国行（号明石国行）」と記載",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/museum/%E7%BE%8E%E3%81%AE%E8%A1%A8%E7%8F%BE%E3%80%80%E8%8B%B1%E8%AA%9E%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "刀剣博物館の英語目録。「Known as Akashi KUNIYUKI」と記載（読みの根拠）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -5001,8 +5077,8 @@
   },
   {
     "id": "osafune-kagemitsu-tanto-1",
-    "go": null,
-    "go_reading": null,
+    "go": "謙信景光",
+    "go_reading": "けんしんかげみつ",
     "aliases": [],
     "blade_type": "短刀",
     "mei": "備州長船住景光／元亨三年三月日",
@@ -5029,6 +5105,16 @@
         "title": "文化遺産オンライン「短刀〈銘備州長船住景光／元亨三年三月日〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "1口 埼玉県立歴史と民俗の博物館 埼玉県さいたま市大宮区高鼻町4-219 重文指定年月日:19520719 国宝指定年月日:19560628 登録年月日: 埼玉県"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館「京のかたな」出品一覧（2018年）。埼玉県立歴史と民俗の博物館の国宝「短刀 銘備州長船住景光／元亨三年三月日（号謙信景光）」と記載",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ",
+        "title": "Google Arts & Culture（埼玉県立歴史と民俗の博物館の公開資料）。「Kenshin Kagemitsu」と記載（読みの根拠）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -5144,7 +5230,7 @@
   {
     "id": "nikko-sukezane",
     "go": "日光助真",
-    "go_reading": null,
+    "go_reading": "にっこうすけざね",
     "aliases": [],
     "blade_type": "太刀",
     "mei": "助真",
@@ -5173,6 +5259,11 @@
         "title": "文化遺産オンライン「太刀〈銘助真〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "刃長71.2 反り2.8 元幅2.2 先幅2.5 鋒3.8 （㎝） 1口 重文指定年月日:19100420 国宝指定年月日:19510609 登録年月日: 東照宮"
+      },
+      {
+        "url": "https://www.touken-world.jp/search-noted-sword/tokugawake-meito/55383/",
+        "title": "刀剣ワールド。「日光助真（にっこうすけざね）」と記載",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -5507,7 +5598,7 @@
   {
     "id": "kuki-masamune",
     "go": "九鬼正宗",
-    "go_reading": null,
+    "go_reading": "くきまさむね",
     "aliases": [],
     "blade_type": "短刀",
     "mei": "無銘",
@@ -5527,6 +5618,11 @@
         "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
         "title": "長野県立美術館 プレスリリース 2026-12-01「善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語」の「主な展示作品」の表（「国宝 短刀 無銘 正宗（名物 九鬼正宗） 鎌倉時代・14世紀 林原美術館 後期」）",
         "retrieved_at": "2026-12-21"
+      },
+      {
+        "url": "https://www.pref.okayama.jp/uploaded/attachment/260326.pdf",
+        "title": "岡山県の文化財の資料。読みかた「たんとう むめいまさむね（めいぶつくきまさむね）」と記載",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"

@@ -12,6 +12,7 @@ type SwordForSpec = Pick<
   | "go"
   | "go_reading"
   | "aliases"
+  | "name_note"
   | "blade_type"
   | "mei"
   | "mei_kind"
@@ -38,6 +39,7 @@ export default function SwordSpec({ sword, smiths, holderHref }: Props) {
   const rows: InfoRow[] = [];
   if (go) rows.push({ label: "号", value: sword.go_reading ? `${go}（${sword.go_reading}）` : go });
   if (sword.aliases.length > 0) rows.push({ label: "別名", value: sword.aliases.join("、") });
+  if (sword.name_note) rows.push({ label: "呼び名", value: sword.name_note });
   rows.push({ label: "種別", value: sword.blade_type });
   // 銘が分からない刀（mei: "不明"）は、銘の行を出さない
   if (sword.mei.trim() !== MEI_UNKNOWN) rows.push({ label: "銘", value: meiText(sword) });

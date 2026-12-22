@@ -1,11 +1,11 @@
 // 検索（data-model.md §10）。
 // ビルド時に buildSearchIndex で検索用のインデックス（JSON）を作り、ブラウザ側で searchIndex を呼んで検索する。
 // インデックスには、正規化済みの照合用の文字列（keys）と、結果の表示に必要な項目だけを入れる。
-import { MEI_UNKNOWN, bladeAndMei, smithDisplayName, swordDisplayName } from "./display-name";
+import { MEI_UNKNOWN, bladeAndMei, catalogSwordName, smithDisplayName, swordDisplayName } from "./display-name";
 import { normalizeForSearch } from "./normalize";
 import type { AttributionBasis, Smith, Sword } from "./schema";
 
-export const SEARCH_INDEX_VERSION = 3;
+export const SEARCH_INDEX_VERSION = 4;
 
 export interface SmithIndexEntry {
   id: string;
@@ -29,6 +29,9 @@ export interface SwordIndexEntry {
   attributions: { smith_id: string; smith_name: string | null; basis: AttributionBasis }[];
   /** 号・別名の照合用（go、go_reading、aliases を正規化したもの）。強調表示する完全一致の判定に使う（D-013） */
   goKeys: string[];
+  /** 検索でだけ使う呼び名の照合用と、その説明（D-035）。ない刀では省略 */
+  termKeys?: string[];
+  nameNote?: string;
   /** その他の照合用（aliases、mei、組み立てた表示名を正規化したもの） */
   keys: string[];
   /** 同順位での並び替え用 */
@@ -62,6 +65,8 @@ export interface SwordHit {
   level: MatchLevel;
   /** 検索語に一致した刀匠に帰属しているために、この順位になった */
   viaSmith: boolean;
+  /** 検索でだけ使う呼び名（D-035）で見つかった。nameNote を添えて表示する */
+  viaTerm: boolean;
 }
 
 export interface SearchResult {
@@ -80,7 +85,7 @@ const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[
 ];
 
 type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
-type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text">;
+type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note">;
 
 export function buildSearchIndex(swords: readonly SwordForIndex[], smiths: readonly SmithForIndex[]): SearchIndex {
   const smithNameById = new Map(smiths.map((s) => [s.id, smithDisplayName(s)]));
@@ -100,7 +105,8 @@ export function buildSearchIndex(swords: readonly SwordForIndex[], smiths: reado
       const holder = sw.holder_text.trim();
       return {
         id: sw.id,
-        heading: name.heading,
+        // 号のない刀は、目録と同じく銘の先頭だけを見出しにする（銘の全文は照合にだけ使う）
+        heading: catalogSwordName(sw).heading,
         subtitle: name.subtitle,
         ...(holder && holder !== HOLDER_UNKNOWN ? { holder } : {}),
         attributions: sw.attributions.map((a) => ({
@@ -109,6 +115,8 @@ export function buildSearchIndex(swords: readonly SwordForIndex[], smiths: reado
           basis: a.basis,
         })),
         goKeys: uniqueNonEmpty([sw.go, sw.go_reading, ...sw.aliases]),
+        ...(sw.search_terms ? { termKeys: uniqueNonEmpty(sw.search_terms) } : {}),
+        ...(sw.name_note ? { nameNote: sw.name_note } : {}),
         keys: uniqueNonEmpty([...sw.aliases, sw.mei === MEI_UNKNOWN ? "" : sw.mei, name.heading, bladeAndMei(sw)]),
         sortKey: normalizeForSearch(sw.go_reading ?? name.heading),
       };
@@ -139,6 +147,7 @@ const compareStrings = (a: string, b: string): number => (a < b ? -1 : a > b ? 1
  * - 刀匠に一致したときは、その刀匠に帰属する刀剣も、刀匠と同じ順位で結果に入れる。
  *   同じ順位の中では、一致した刀匠に帰属する刀剣を先に、在銘 ＞ 極め ＞ 伝 の順に並べる。
  * - 号または別名の完全一致で刀剣が1件だけのときは、その刀を featured にする（D-013）。
+ *   検索でだけ使う呼び名（D-035）の完全一致も同じ扱いにし、viaTerm で区別する。
  */
 export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult {
   const query = normalizeForSearch(rawQuery);
@@ -160,6 +169,7 @@ export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult 
   const ranked: Ranked[] = [];
   for (const sword of index.swords) {
     const direct = matchLevel([...sword.goKeys, ...sword.keys], query);
+    const term = matchLevel(sword.termKeys ?? [], query);
     let via: MatchLevel | null = null;
     let basis = Number.POSITIVE_INFINITY;
     for (const a of sword.attributions) {
@@ -172,10 +182,20 @@ export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult 
         basis = Math.min(basis, basisRank[a.basis]);
       }
     }
-    if (direct === null && via === null) continue;
-    const level = Math.min(direct ?? Number.POSITIVE_INFINITY, via ?? Number.POSITIVE_INFINITY) as MatchLevel;
+    if (direct === null && via === null && term === null) continue;
+    const others = Math.min(direct ?? Number.POSITIVE_INFINITY, via ?? Number.POSITIVE_INFINITY);
+    const level = Math.min(others, term ?? Number.POSITIVE_INFINITY) as MatchLevel;
+    // 号・銘・刀匠名でも同じ順位で見つかるなら、呼び名の説明は出さない
+    const viaTerm = term !== null && term < others;
     const viaSmith = via !== null && via === level;
-    ranked.push({ sword, level, viaSmith, basis: viaSmith ? basis : Number.POSITIVE_INFINITY, goExact: sword.goKeys.includes(query) });
+    ranked.push({
+      sword,
+      level,
+      viaSmith,
+      viaTerm,
+      basis: viaSmith ? basis : Number.POSITIVE_INFINITY,
+      goExact: sword.goKeys.includes(query) || (sword.termKeys?.includes(query) ?? false),
+    });
   }
   ranked.sort(
     (a, b) =>
@@ -187,7 +207,7 @@ export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult 
 
   const goExact = ranked.filter((r) => r.goExact);
   const featuredRanked = goExact.length === 1 ? goExact[0] : null;
-  const toHit = ({ sword, level, viaSmith }: Ranked): SwordHit => ({ sword, level, viaSmith });
+  const toHit = ({ sword, level, viaSmith, viaTerm }: Ranked): SwordHit => ({ sword, level, viaSmith, viaTerm });
   const featured = featuredRanked ? toHit(featuredRanked) : null;
   const swordHits = ranked.filter((r) => r !== featuredRanked).map(toHit);
 

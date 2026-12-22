@@ -108,6 +108,10 @@ export const swordSchema = z.strictObject({
   go: z.string().min(1).nullable(),
   go_reading: z.string().min(1).nullable(),
   aliases: z.array(z.string()),
+  // 検索でだけ使う呼び名（D-035）。号・別名としては画面に出さない。name_note が必要
+  search_terms: z.array(z.string().min(1)).min(1).optional(),
+  // 呼び名についての短い説明。根拠は sources に入れる
+  name_note: z.string().min(1).optional(),
   blade_type: bladeTypeSchema,
   mei: z.string().min(1),
   mei_kind: z.string().optional(),

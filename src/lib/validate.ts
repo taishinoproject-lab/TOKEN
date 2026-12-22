@@ -198,6 +198,9 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
       checkRef(smithIds, a.smith_id, at, "attributions の刀匠", errors);
     }
     checkRef(venueIds, sword.holder_venue_id, at, "holder_venue_id の館", errors);
+    if (sword.search_terms && !sword.name_note) {
+      errors.push({ ...at, message: "search_terms を付けるには、呼び名の説明（name_note）が必要です（D-035）" });
+    }
     checkConfirmedSources("swords.json", sword, errors, warnings);
   }
 
