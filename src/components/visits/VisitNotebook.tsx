@@ -1,5 +1,6 @@
 // 訪剣帖（T-210）。訪れた展覧会の記録を、この端末のブラウザ（localStorage）にだけ保存する（D-008）。
-// 写真の機能は持たない（D-003）。記録の追加（展覧会を選ぶ→訪問日・ひとこと→保存）、一覧（新しい順）、削除。
+// 写真の機能は持たない（D-003）。記録の追加（展覧会を選ぶ→訪問日・会えた刀・ひとこと→保存）、一覧（新しい順）、削除。
+// 年ごとの「会えた刀」の画像は YearCard.tsx（D-037）。
 import { useId, useMemo, useState, type SubmitEvent } from "react";
 import { formatDateRange, formatFullDate, todayJst, type IsoDate } from "../../lib/date";
 import {
@@ -13,6 +14,7 @@ import {
   type VisitExhibitionOption,
 } from "../../lib/visits";
 import { useVisits } from "./useVisits";
+import YearCard from "./YearCard";
 import "./notebook.css";
 
 interface Props {
@@ -27,6 +29,7 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
   const { visits, ready, available, hadInvalid, save } = useVisits();
   const [query, setQuery] = useState("");
   const [exhibitionId, setExhibitionId] = useState("");
+  const [swordIds, setSwordIds] = useState<string[]>([]);
   const [date, setDate] = useState("");
   const [note, setNote] = useState("");
   const [errors, setErrors] = useState<string[]>([]);
@@ -39,10 +42,16 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
   const shown = matches.slice(0, OPTIONS_SHOWN);
   const selected = exhibitions.find((e) => e.id === exhibitionId);
 
+  /** 展覧会を選び直したら、選んでいた刀は外す（出品リストが変わるため） */
+  const chooseExhibition = (id: string) => {
+    setExhibitionId(id);
+    setSwordIds([]);
+  };
+
   const onSubmit = (e: SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     setMessage("");
-    const input = { exhibitionId, date, note };
+    const input = { exhibitionId, date, note, swordIds };
     const found = validateVisitInput(input, exhibitions, todayJst());
     if (found.length > 0 || !selected) {
       setErrors(found);
@@ -55,7 +64,7 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
     }
     setErrors([]);
     setNote("");
-    setExhibitionId("");
+    chooseExhibition("");
     setQuery("");
     setMessage(`「${selected.title}」の記録を保存しました。`);
   };
@@ -122,7 +131,7 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
                   name={`${ids}-ex`}
                   value={ex.id}
                   checked={ex.id === exhibitionId}
-                  onChange={() => setExhibitionId(ex.id)}
+                  onChange={() => chooseExhibition(ex.id)}
                 />
                 <span>
                   <span className="t">{ex.title}</span>
@@ -154,8 +163,40 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
             </div>
           </div>
 
+          <div role="group" aria-labelledby={`${ids}-swords`}>
+            <p id={`${ids}-swords`} className="nb-label">
+              3. この展覧会で会えた刀<small>（任意・いくつでも）</small>
+            </p>
+            {!selected || selected.swords.length === 0 ? (
+              <p className="nb-hint">
+                {selected
+                  ? "この展覧会の出品リストには、このサイトに刀のページがある刀がありません。"
+                  : "展覧会を選ぶと、出品リストの刀から選べます。"}
+              </p>
+            ) : (
+              <div className="nb-options nb-swords">
+                {selected.swords.map((s) => {
+                  const checked = swordIds.includes(s.id);
+                  return (
+                    <label key={s.id} className="nb-option" data-checked={checked || undefined}>
+                      <input
+                        type="checkbox"
+                        checked={checked}
+                        onChange={() => setSwordIds(checked ? swordIds.filter((id) => id !== s.id) : [...swordIds, s.id])}
+                      />
+                      <span>
+                        <span className="t">{s.heading}</span>
+                        {s.sub && <span className="v">{s.sub}</span>}
+                      </span>
+                    </label>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+
           <label className="nb-label" htmlFor={`${ids}-note`}>
-            3. ひとこと<small>（任意・{NOTE_MAX_LENGTH}文字まで）</small>
+            4. ひとこと<small>（任意・{NOTE_MAX_LENGTH}文字まで）</small>
           </label>
           <textarea
             id={`${ids}-note`}
@@ -201,6 +242,16 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
                 <a className="v" href={`/venues/${v.venueId}`}>
                   {v.venueName}
                 </a>
+                {v.swords && (
+                  <p className="s">
+                    <span>会えた刀</span>
+                    {v.swords.map((s) => (
+                      <a key={s.id} href={`/swords/${s.id}`}>
+                        {s.heading}
+                      </a>
+                    ))}
+                  </p>
+                )}
                 {v.note && <p className="n">{v.note}</p>}
               </div>
               <button type="button" className="nb-delete" onClick={() => onDelete(v.id, v.exhibitionTitle)}>
@@ -210,6 +261,8 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
           ))}
         </ul>
       )}
+
+      {visits.length > 0 && <YearCard visits={visits} />}
     </section>
   );
 }

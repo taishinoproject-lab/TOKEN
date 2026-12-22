@@ -15,6 +15,7 @@ describe("VisitNotebook", () => {
             venueName: "東京国立博物館",
             start_date: "2026-08-04",
             end_date: "2026-10-25",
+            swords: [],
           },
         ]}
       />,
