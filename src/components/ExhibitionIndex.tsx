@@ -81,7 +81,7 @@ export function ExhibitionIndexView({
         if (key === "permanent" && list.length === 0) return null;
         const headingId = `${idPrefix}-${key}`;
         return (
-          <section key={key} className="mt-6" aria-labelledby={headingId} data-group={key}>
+          <section key={key} className="ex-group" aria-labelledby={headingId} data-group={key}>
             <h3 id={headingId} className="cap">
               {GROUP_LABELS[key]}
               <span>
@@ -89,7 +89,7 @@ export function ExhibitionIndexView({
               </span>
             </h3>
             {list.length === 0 ? (
-              <p className="gothic mt-3 text-sm">{GROUP_LABELS[key]}の展覧会は登録されていません。</p>
+              <p className="empty">{GROUP_LABELS[key]}の展覧会は登録されていません。</p>
             ) : (
               <ExList items={list.map(({ exhibition, status }) => toItem(exhibition, status, key, today))} />
             )}

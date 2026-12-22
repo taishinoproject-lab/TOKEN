@@ -1,248 +1,426 @@
 @import "tailwindcss";
 
 /*
-  訪剣 −TOKEN− のデザインの土台（D-016、docs/design/system.md）。
-  色・書体・装飾は案A（鞘書・白鞘）、展示情報と目録の形式は案B（展示目録・図録）を、案Aの色と書体に置き換えて使う。
-  書体は src/layouts/BaseLayout.astro で Google Fonts から読み込む。
+  訪剣 −TOKEN− のデザインの土台（D-046、docs/design/system.md）。
+  色・書体・大きさは、ここの値だけを使う。OS の明るい表示・暗い表示の両方に、light-dark() で対応する。
+  書体のファイルは src/layouts/BaseLayout.astro で読み込む（サイトの中に置き、外部には取りに行かない）。
 */
 @theme {
-  /* §1 色（案A）。文字と地の組み合わせは WCAG AA（4.5:1 以上）を満たす */
-  --color-shiraki: #f3ede1; /* ページの地（白木） */
-  --color-shiraki-2: #eae2d2; /* 帯、区切り、表の見出し列の地 */
-  --color-washi: #fbf8f2; /* カード・表の地（和紙） */
-  --color-sumi: #1e1b18; /* 本文、太罫 */
-  --color-usuzumi: #5c554d; /* 補足の文字、表の項目名 */
-  --color-kokuen: #3a342e; /* 主ボタン */
-  --color-shu: #a23b2a; /* 要確認、会期終了間近、国宝の印 */
-  --color-mokume: #cfc2ab; /* 細罫（装飾専用。文字や入力欄の枠には使わない） */
-  --color-ok: #2f5a3c; /* いま会えます */
-  --color-placeholder: #6f675d; /* 入力欄の例文（和紙の地で 5.25） */
+  /* §1 色。文字と地の組み合わせは WCAG AA（4.5:1 以上）を満たす */
+  --color-bg: light-dark(#f5f5f7, #000000); /* ページの地 */
+  --color-surface: light-dark(#ffffff, #1c1c1e); /* カード・表の地 */
+  --color-fill: light-dark(#e8e8ed, #2c2c2e); /* 押せる部品の地、区切りの帯 */
+  --color-ink: light-dark(#1d1d1f, #f5f5f7); /* 本文、見出し */
+  --color-ink-2: light-dark(#6e6e73, #a1a1a6); /* 補足の文字、項目名 */
+  --color-line: light-dark(#d2d2d7, #38383a); /* 細い罫（装飾専用） */
+  --color-accent: light-dark(#0066cc, #2997ff); /* リンク、選択中 */
+  --color-accent-fill: #0066cc; /* 主ボタンの地（文字は白） */
+  --color-live: light-dark(#1a7f37, #30d158); /* いま会えます */
+  --color-alert: light-dark(#bf2c1b, #ff6961); /* 要確認、会期終了間近 */
 
-  /* 旧トークン（中間発表デモから）。刀匠・展覧会・館・地図の画面を作り直すまでの間、新しい色に寄せて残す */
-  --color-brand-bg: var(--color-shiraki);
-  --color-brand-text: var(--color-sumi);
-  --color-brand-primary: var(--color-kokuen);
-  --color-brand-accent: var(--color-shu);
-  --color-brand-gold: var(--color-mokume);
+  /* §2 書体。Apple の端末では OS の書体（SF Pro・ヒラギノ角ゴ）、ほかの端末では Inter と Noto Sans JP */
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "Inter Variable", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP Variable",
+    "Yu Gothic UI", Meiryo, sans-serif;
 
-  /* §2 書体 */
-  --font-fude: "Yuji Syuku", "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif; /* 号の見出しだけ */
-  --font-mincho: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif; /* 見出し、号・刀名、本文 */
-  --font-gothic: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif; /* 日付、数字、項目名、ボタン、注記 */
-  --font-serif: var(--font-mincho);
-  --font-sans: var(--font-gothic);
+  /* §3 文字の大きさ（見出しは下の .t-* だけを使う） */
+  --text-display: clamp(2.5rem, 1.5rem + 5vw, 5rem);
+  --text-title-1: clamp(1.875rem, 1.45rem + 2.1vw, 3rem);
+  --text-title-2: clamp(1.5rem, 1.32rem + 0.9vw, 2rem);
+  --text-title-3: 1.25rem;
+  --text-headline: 1.0625rem;
+  --text-callout: 0.9375rem;
+  --text-footnote: 0.8125rem;
+  --text-caption: 0.75rem;
+
+  /* §4 角の丸み */
+  --radius-card: 20px;
+  --radius-ctl: 12px;
+  --radius-chip: 6px;
+}
+
+@view-transition {
+  navigation: auto;
 }
 
 @layer base {
+  :root {
+    color-scheme: light dark;
+  }
   html {
     -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 72px;
   }
   body {
-    background-color: var(--color-shiraki);
-    color: var(--color-sumi);
-    font-family: var(--font-mincho);
-    font-size: 16px;
-    line-height: 1.8;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.7;
     overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "palt";
+  }
+  @media (min-width: 768px) {
+    body {
+      font-size: 1.0625rem;
+    }
   }
   a {
-    color: inherit;
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+  a:hover {
     text-decoration: underline;
     text-underline-offset: 0.2em;
   }
   :focus-visible {
-    outline: 2px solid var(--color-sumi);
+    outline: 2px solid var(--color-accent);
     outline-offset: 2px;
+    border-radius: 4px;
+  }
+  h1,
+  h2,
+  h3 {
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p {
+    margin: 0;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--color-accent) 28%, transparent);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation: none !important;
+      transition: none !important;
+    }
   }
 }
 
 @layer components {
   /* ---------- 共通 ---------- */
   .wrap {
-    max-width: 1080px;
+    max-width: 1120px;
     margin: 0 auto;
-    padding: 0 16px;
+    padding: 0 20px;
   }
   @media (min-width: 768px) {
     .wrap {
-      padding: 0 24px;
+      padding: 0 32px;
     }
   }
-  .gothic {
-    font-family: var(--font-gothic);
+  .wrap[data-width="text"] {
+    max-width: 760px;
   }
   .tnum {
     font-variant-numeric: tabular-nums;
   }
 
-  /* ---------- ヘッダー・フッター（案A） ---------- */
+  /* 見出しの大きさ。ページの見出しは t-title-1、欄の見出しは t-title-2、欄の中の小見出しは t-title-3 */
+  .t-display {
+    font-size: var(--text-display);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+  .t-title-1 {
+    font-size: var(--text-title-1);
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+  .t-title-2 {
+    font-size: var(--text-title-2);
+  }
+  .t-title-3 {
+    font-size: var(--text-title-3);
+    line-height: 1.4;
+  }
+
+  /* ---------- ヘッダー（上の帯）とスマホの下のタブ ---------- */
   .site-hdr {
-    position: relative;
-    border-bottom: 1px solid var(--color-mokume);
+    position: sticky;
+    top: 0;
+    z-index: 1100;
+    background: color-mix(in srgb, var(--color-bg) 72%, transparent);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
+  }
+  /* ページの先頭が黒い舞台のときは、帯も黒くしてつなげる */
+  .site-hdr[data-dark] {
+    color-scheme: dark;
+    background: #000;
+    border-bottom-color: transparent;
   }
   .site-hdr .wrap {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    height: 64px;
+    height: 52px;
   }
   .logo {
-    font-weight: 800;
-    font-size: 20px;
-    letter-spacing: 0.12em;
-    text-decoration: none;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    color: var(--color-ink);
+    font-size: 1.1875rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
     white-space: nowrap;
   }
+  .logo:hover {
+    text-decoration: none;
+  }
   .logo small {
-    font-weight: 400;
-    font-size: 12px;
-    letter-spacing: 0.2em;
-    color: var(--color-usuzumi);
-    margin-left: 0.4em;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--color-ink-2);
   }
   .site-nav {
     display: none;
-    gap: 28px;
-    font-size: 14px;
+    gap: 4px;
+    font-size: 0.875rem;
   }
   .site-nav a {
-    text-decoration: none;
-    color: var(--color-usuzumi);
+    padding: 6px 14px;
+    border-radius: 999px;
+    color: var(--color-ink);
+    opacity: 0.8;
   }
-  .site-nav a[aria-current="page"],
   .site-nav a:hover {
-    color: var(--color-sumi);
-    text-decoration: underline;
-  }
-  .site-menu > summary {
-    list-style: none;
-    cursor: pointer;
-    font-family: var(--font-gothic);
-    font-size: 13px;
-    line-height: 1.6;
-    border: 1px solid var(--color-sumi);
-    padding: 6px 12px;
-  }
-  .site-menu > summary::-webkit-details-marker {
-    display: none;
-  }
-  .site-menu[open] > summary {
-    background: var(--color-sumi);
-    color: var(--color-washi);
-  }
-  .site-menu ul {
-    position: absolute;
-    z-index: 1000;
-    left: 0;
-    right: 0;
-    top: 100%;
-    margin: 0;
-    padding: 4px 16px 12px;
-    list-style: none;
-    background: var(--color-shiraki);
-    border-bottom: 1px solid var(--color-sumi);
-  }
-  .site-menu li a {
-    display: block;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--color-mokume);
+    opacity: 1;
     text-decoration: none;
-    font-size: 16px;
-    letter-spacing: 0.08em;
+    background: color-mix(in srgb, var(--color-ink) 7%, transparent);
+  }
+  .site-nav a[aria-current="page"] {
+    opacity: 1;
+    font-weight: 600;
+    background: color-mix(in srgb, var(--color-ink) 9%, transparent);
+  }
+  .tabbar {
+    position: fixed;
+    z-index: 1100;
+    left: 50%;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    translate: -50% 0;
+    display: flex;
+    gap: 2px;
+    padding: 5px;
+    width: min(calc(100% - 24px), 420px);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--color-surface) 70%, transparent);
+    -webkit-backdrop-filter: saturate(180%) blur(24px);
+    backdrop-filter: saturate(180%) blur(24px);
+    border: 1px solid color-mix(in srgb, var(--color-ink) 10%, transparent);
+    box-shadow:
+      0 8px 28px rgb(0 0 0 / 0.16),
+      inset 0 1px 0 color-mix(in srgb, #fff 30%, transparent);
+  }
+  .tabbar a {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    min-height: 50px;
+    border-radius: 999px;
+    color: var(--color-ink-2);
+    font-size: 0.625rem;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0;
+  }
+  .tabbar a:hover {
+    text-decoration: none;
+  }
+  .tabbar a[aria-current="page"] {
+    color: var(--color-accent);
+    background: color-mix(in srgb, var(--color-ink) 8%, transparent);
+  }
+  .tabbar svg {
+    width: 24px;
+    height: 24px;
   }
   @media (min-width: 768px) {
     .site-nav {
       display: flex;
     }
-    .site-menu {
+    .tabbar {
       display: none;
     }
   }
+
+  /* ---------- フッター ---------- */
   .site-ftr {
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
-    padding: 28px 0 36px;
-    border-top: 1px solid var(--color-mokume);
-    margin-top: 48px;
+    margin-top: 96px;
+    padding: 28px 0 calc(96px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--color-line);
+    font-size: var(--text-caption);
+    line-height: 1.7;
+    color: var(--color-ink-2);
   }
-  .site-ftr p {
-    margin: 0;
+  .site-ftr a {
+    color: var(--color-ink);
+  }
+  .site-ftr ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .site-ftr li > * {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+  }
+  @media (min-width: 768px) {
+    .site-ftr {
+      padding-bottom: 40px;
+    }
   }
 
-  /* ---------- 見出し（案A：明朝＋下の太罫） ---------- */
+  /* ---------- ページの見出し（すべてのページで同じ形。src/components/ui/PageHeader.astro） ---------- */
+  .crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 6px;
+    margin: 0;
+    padding: 20px 0 0;
+    list-style: none;
+    font-size: var(--text-caption);
+    color: var(--color-ink-2);
+  }
+  .crumbs li + li::before {
+    content: "›";
+    margin-right: 6px;
+    opacity: 0.7;
+  }
+  .crumbs a {
+    color: inherit;
+  }
+  .crumbs [aria-current] {
+    display: inline-block;
+    max-width: 18em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: bottom;
+  }
+  .page-head {
+    padding: 28px 0 8px;
+  }
+  .page-head .kicker {
+    font-size: var(--text-footnote);
+    font-weight: 600;
+    color: var(--color-ink-2);
+  }
+  .page-head .sub {
+    margin-top: 6px;
+    font-size: var(--text-headline);
+    color: var(--color-ink-2);
+  }
+  .page-head .lead {
+    max-width: 40em;
+    margin-top: 12px;
+    font-size: var(--text-headline);
+    color: var(--color-ink-2);
+  }
+  @media (min-width: 768px) {
+    .page-head {
+      padding: 44px 0 12px;
+    }
+  }
+
+  /* ---------- 欄と欄の見出し ---------- */
   .sec {
-    padding: 40px 0 0;
+    padding: 56px 0 0;
+  }
+  .page-head + .sec,
+  .sec[data-first] {
+    padding-top: 20px;
   }
   .sec-h {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
-    gap: 4px 14px;
-    margin: 0 0 0;
-    border-bottom: 1px solid var(--color-sumi);
-    padding-bottom: 8px;
+    gap: 2px 14px;
+    margin: 0 0 16px;
   }
   .sec-h h2 {
-    font-size: 22px;
-    font-weight: 600;
-    margin: 0;
-    letter-spacing: 0.12em;
-    line-height: 1.4;
+    font-size: var(--text-title-2);
   }
   .sec-h .aside {
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
   }
-  /* 欄の見出し（案Bの .cap） */
+  /* 欄の中の小見出し */
   .cap {
-    font-size: 15px;
-    font-weight: 600;
-    letter-spacing: 0.1em;
-    border-bottom: 1px solid var(--color-sumi);
-    padding-bottom: 4px;
-    margin: 0;
-    line-height: 1.6;
+    margin: 0 0 10px;
+    font-size: var(--text-title-3);
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
   }
   .cap span {
-    font-family: var(--font-gothic);
+    margin-left: 10px;
+    font-size: var(--text-footnote);
     font-weight: 400;
-    font-size: 11px;
-    color: var(--color-usuzumi);
-    margin-left: 8px;
     letter-spacing: 0;
+    color: var(--color-ink-2);
   }
-  .rule-double {
-    border-top: 3px double var(--color-sumi);
+  section > .cap:not(:first-child) {
+    margin-top: 28px;
+  }
+  .card {
+    background: var(--color-surface);
+    border-radius: var(--radius-card);
+    padding: 20px;
+  }
+  @media (min-width: 768px) {
+    .card {
+      padding: 28px;
+    }
   }
 
   /* ---------- 札・印 ---------- */
-  /* 要確認（案A：朱の枠） */
-  .kakunin {
-    display: inline-block;
-    font-family: var(--font-gothic);
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--color-shu);
-    border: 1px solid var(--color-shu);
-    padding: 0 5px;
-    line-height: 1.6;
-    letter-spacing: 0.05em;
-    white-space: nowrap;
-    vertical-align: 0.1em;
-  }
-  /* 帰属の区別（案A：在銘は実線、極めは破線、伝は点線） */
-  .attr-box {
-    display: inline-block;
-    font-family: var(--font-gothic);
-    font-size: 11px;
-    border: 1px solid var(--color-usuzumi);
-    color: var(--color-usuzumi);
-    padding: 0 4px;
+  .kakunin,
+  .attr-box,
+  .mark,
+  .tags li,
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    font-size: var(--text-caption);
+    font-weight: 600;
     line-height: 1.5;
+    letter-spacing: 0;
     white-space: nowrap;
-    vertical-align: 0.1em;
+    border-radius: var(--radius-chip);
+    padding: 1px 7px;
+    vertical-align: 0.08em;
+  }
+  /* 要確認 */
+  .kakunin {
+    color: var(--color-alert);
+    background: color-mix(in srgb, var(--color-alert) 12%, transparent);
+  }
+  /* 帰属の区別（在銘は実線、極めは破線、伝は点線） */
+  .attr-box {
+    font-weight: 400;
+    color: var(--color-ink-2);
+    border: 1px solid currentColor;
+    padding: 0 5px;
   }
   .attr-box[data-basis="極め"] {
     border-style: dashed;
@@ -250,131 +428,134 @@
   .attr-box[data-basis="伝"] {
     border-style: dotted;
   }
-  /* 帰属の区別（目録：〔在銘〕の亀甲括弧） */
   .attr-bracket {
-    font-family: var(--font-gothic);
-    font-size: 11px;
-    color: var(--color-usuzumi);
     margin-left: 2px;
+    font-size: var(--text-caption);
+    color: var(--color-ink-2);
     white-space: nowrap;
   }
-  /* 指定・認定の印 */
+  /* 指定・認定の印。国宝だけ塗りつぶす */
   .mark {
-    display: inline-block;
-    font-family: var(--font-gothic);
-    font-size: 11px;
-    line-height: 1.5;
-    padding: 0 5px;
-    border: 1px solid currentColor;
-    white-space: nowrap;
+    color: var(--color-ink-2);
+    background: var(--color-fill);
   }
   .mark[data-kind="国宝"] {
-    color: var(--color-shu);
+    color: var(--color-bg);
+    background: var(--color-ink);
   }
-  /* 状態の札 */
+  /* 状態の札。色だけでなく、必ず文字でも状態を示す */
   .status-badge {
-    display: inline-block;
-    font-family: var(--font-gothic);
-    font-weight: 700;
-    line-height: 1.5;
-    padding: 1px 10px;
-    border: 1px solid currentColor;
-    white-space: nowrap;
+    gap: 6px;
+    border-radius: 999px;
+    padding: 2px 10px;
+    color: var(--color-ink-2);
+    background: var(--color-fill);
   }
   .status-badge[data-tone="ok"] {
-    background: var(--color-ok);
-    border-color: var(--color-ok);
-    color: var(--color-washi);
+    color: var(--color-live);
+    background: color-mix(in srgb, var(--color-live) 14%, transparent);
+  }
+  .status-badge[data-tone="ok"]::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
   }
   .status-badge[data-tone="soon"] {
-    color: var(--color-sumi);
+    color: var(--color-ink);
   }
-  .status-badge[data-tone="plan"] {
-    color: var(--color-usuzumi);
-  }
-  .status-badge[data-tone="hold"] {
-    color: var(--color-usuzumi);
-    border-style: dotted;
-  }
+  .status-badge[data-tone="hold"],
   .status-badge[data-tone="ended"] {
-    color: var(--color-usuzumi);
-    border-style: dashed;
-  }
-  .status-badge[data-size="sm"] {
-    font-size: 11px;
-    padding: 0 6px;
+    background: none;
+    border: 1px dashed var(--color-line);
   }
   .status-badge[data-size="md"] {
-    font-size: 15px;
+    font-size: var(--text-callout);
+    padding: 3px 12px;
   }
-  /* 号などの札（刀剣詳細の見出しの下） */
   .tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 6px;
     margin: 14px 0 0;
     padding: 0;
     list-style: none;
-    font-family: var(--font-gothic);
-    font-size: 12px;
   }
   .tags li {
-    border: 1px solid var(--color-sumi);
-    padding: 1px 8px;
-    line-height: 1.6;
+    color: var(--color-ink);
+    background: var(--color-fill);
+    padding: 2px 9px;
   }
   .tags li[data-kind="国宝"] {
-    background: var(--color-shu);
-    border-color: var(--color-shu);
-    color: var(--color-washi);
+    color: var(--color-bg);
+    background: var(--color-ink);
   }
   .tags li[data-kind="sub"] {
-    border-color: var(--color-usuzumi);
-    color: var(--color-usuzumi);
+    font-weight: 400;
+    color: var(--color-ink-2);
+  }
+  .tags li[data-plain] {
+    padding: 0;
+    background: none;
   }
 
-  /* ---------- 目録の絞り込み（D-030） ---------- */
+  /* ---------- 押せる部品（絞り込み・並び順・ボタン） ---------- */
   .filters {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: 14px;
   }
-  .filters button {
+  .filters button,
+  .share-buttons > *,
+  .copy-url button,
+  .yc-form button,
+  .nb-delete {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     min-height: 44px;
-    padding: 8px 14px;
-    border: 1px solid var(--color-sumi);
-    background: var(--color-washi);
-    color: var(--color-sumi);
-    font-family: var(--font-gothic);
-    font-size: 14px;
+    padding: 8px 18px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-fill);
+    color: var(--color-ink);
+    font: inherit;
+    font-size: var(--text-callout);
+    font-weight: 600;
+    line-height: 1.4;
     cursor: pointer;
   }
+  .filters button:hover,
+  .share-buttons > :hover:not(:disabled),
+  .copy-url button:hover {
+    text-decoration: none;
+    background: color-mix(in srgb, var(--color-ink) 16%, var(--color-fill));
+  }
   .filters button[aria-pressed="true"] {
-    background: var(--color-kokuen);
-    color: var(--color-washi);
+    background: var(--color-ink);
+    color: var(--color-bg);
   }
   .filters button[aria-pressed="true"]::before {
-    content: "✓ ";
+    content: "✓";
+    margin-right: 6px;
   }
-  /* 並び順の切り替え。絞り込みのボタンと見分けがつくように、枠のないラジオボタンにする */
   .sorts {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     column-gap: 20px;
     min-width: 0;
-    margin: 6px 0 0;
+    margin: 8px 0 0;
     padding: 0;
     border: 0;
-    font-family: var(--font-gothic);
-    font-size: 14px;
+    font-size: var(--text-callout);
   }
   .sorts legend {
-    float: left; /* legend を flex の行に並べる */
+    float: left;
     padding: 0;
-    font-size: 12px;
-    color: var(--color-usuzumi);
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
   }
   .sorts label {
     display: inline-flex;
@@ -386,188 +567,143 @@
   .sorts input {
     width: 18px;
     height: 18px;
-    accent-color: var(--color-kokuen);
+    accent-color: var(--color-accent-fill);
   }
   .sorts:disabled label {
     opacity: 0.45;
     cursor: default;
   }
   .filters-note {
-    margin: 10px 0 12px;
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
+    margin: 6px 0 14px;
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
   }
-
-  /* ---------- 推しの刀（D-034） ---------- */
-  .oshi-toggle {
-    display: flex;
-    align-items: center;
+  .actions {
+    display: grid;
     gap: 10px;
-    margin-top: 14px;
-    font-family: var(--font-gothic);
+    margin: 16px 0 0;
   }
-  .oshi-toggle button {
-    flex: none;
-    min-width: 15em;
-    min-height: 44px;
-    padding: 8px 14px;
-    border: 1px solid var(--color-sumi);
-    background: var(--color-washi);
-    color: var(--color-sumi);
-    font-size: 14px;
-    font-weight: 700;
-    cursor: pointer;
-  }
-  .oshi-toggle button[aria-pressed="true"] {
-    background: var(--color-kokuen);
-    color: var(--color-washi);
-  }
-  .oshi-toggle button[aria-pressed="true"]::before {
-    content: "✓ ";
-  }
-  .oshi-toggle button:disabled {
-    opacity: 0.55;
-    cursor: default;
-  }
-  .oshi-toggle p {
-    margin: 0;
-    font-size: 11px;
-    line-height: 1.6;
-    color: var(--color-shu);
-  }
-  .oshi-message {
-    margin: 12px 0 0;
-    font-family: var(--font-gothic);
-    font-size: 13px;
-  }
-  .oshi-message button {
-    display: block;
-    min-height: 44px;
-    margin-top: 8px;
-    padding: 8px 14px;
-    border: 1px solid var(--color-sumi);
-    background: var(--color-washi);
-    font: inherit;
-    cursor: pointer;
-  }
-  .oshi-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    font-variant-numeric: tabular-nums;
-  }
-  .oshi-list li {
-    padding: 12px 10px;
-    border-bottom: 1px solid var(--color-mokume);
-    background: var(--color-washi);
-  }
-  .oshi-list p {
-    margin: 0;
-    line-height: 1.6;
-  }
-  .oshi-list .state {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 2px 10px;
-  }
-  .oshi-list .detail {
-    font-family: var(--font-gothic);
-    font-size: 13px;
-    font-weight: 700;
-  }
-  .oshi-list .name {
-    display: inline-block;
-    padding: 4px 0;
-    font-size: 20px;
-    font-weight: 600;
-  }
-  .oshi-list .sub {
-    display: block;
-    font-size: 13px;
-    color: var(--color-usuzumi);
-  }
-  .oshi-list .place {
-    font-family: var(--font-gothic);
-    font-size: 13px;
-    color: var(--color-usuzumi);
-  }
-  @media (min-width: 900px) {
-    .oshi-list {
-      display: grid;
+  @media (min-width: 600px) {
+    .actions {
       grid-template-columns: 1fr 1fr;
-      column-gap: 32px;
     }
   }
+  .btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    padding: 8px 18px;
+    border: 0;
+    border-radius: var(--radius-ctl);
+    background: var(--color-fill);
+    color: var(--color-ink);
+    font: inherit;
+    font-size: var(--text-callout);
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    cursor: pointer;
+  }
+  .btn:hover {
+    text-decoration: none;
+    background: color-mix(in srgb, var(--color-ink) 16%, var(--color-fill));
+  }
+  .btn small {
+    font-size: var(--text-caption);
+    font-weight: 400;
+    opacity: 0.75;
+  }
+  .btn[data-primary] {
+    background: var(--color-accent-fill);
+    color: #fff;
+  }
+  .btn[data-primary]:hover {
+    background: color-mix(in srgb, #000 12%, var(--color-accent-fill));
+  }
+  .btn[data-primary] small {
+    opacity: 0.85;
+  }
 
-  /* ---------- 目録（案Bの .cat。system.md §4.2） ---------- */
+  /* ---------- 目録（刀の一覧）。広い画面では表、スマホでは1件ずつの段 ---------- */
   .cat {
     width: 100%;
-    border-collapse: collapse;
-    background: var(--color-washi);
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
     font-variant-numeric: tabular-nums;
   }
   .cat th {
-    font-family: var(--font-gothic);
-    font-size: 11px;
+    padding: 14px 12px 10px;
+    border-bottom: 1px solid var(--color-line);
+    font-size: var(--text-caption);
     font-weight: 400;
-    color: var(--color-usuzumi);
+    color: var(--color-ink-2);
     text-align: left;
-    padding: 8px 10px;
-    border-bottom: 1px solid var(--color-sumi);
     white-space: nowrap;
   }
   .cat td {
-    padding: 14px 10px;
-    border-bottom: 1px solid var(--color-mokume);
+    padding: 14px 12px;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
     vertical-align: top;
-    font-size: 14px;
-    line-height: 1.6;
+    font-size: var(--text-callout);
+    line-height: 1.55;
+  }
+  .cat tr:last-child td {
+    border-bottom: 0;
+  }
+  .cat th:first-child,
+  .cat .c-no {
+    width: 3em;
+    padding-left: 20px;
+    color: var(--color-ink-2);
+    font-size: var(--text-caption);
   }
   .cat .c-no {
-    font-size: 13px;
-    color: var(--color-usuzumi);
-    width: 3.2em;
+    padding-top: 18px;
   }
   .cat .c-desig {
-    width: 6em;
+    width: 6.5em;
+    white-space: nowrap;
   }
-  /* 指定の列が空で、展示の列の注記が長い行でも、名称が1文字ずつ折り返さないようにする */
+  .cat .c-desig .mark + .mark {
+    margin-left: 4px;
+  }
   .cat .c-name {
     min-width: 9em;
   }
   .cat .c-name .name {
-    font-size: 21px;
-    font-weight: 600;
-    text-decoration: none;
-    line-height: 1.3;
+    color: var(--color-ink);
+    font-size: var(--text-headline);
+    font-weight: 700;
+    line-height: 1.4;
   }
   .cat .c-name a.name:hover {
-    text-decoration: underline;
+    color: var(--color-accent);
+    text-decoration: none;
   }
   .cat .c-name small {
     display: block;
-    font-size: 13px;
-    color: var(--color-usuzumi);
-    margin-top: 2px;
-  }
-  .cat .c-smith,
-  .cat .c-venue,
-  .cat .c-display {
-    font-family: var(--font-gothic);
+    margin-top: 1px;
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
   }
   .cat .until {
-    font-weight: 700;
-    color: var(--color-ok);
+    font-weight: 600;
+    color: var(--color-live);
     white-space: nowrap;
   }
   .cat .note {
     display: block;
-    font-size: 12px;
-    color: var(--color-usuzumi);
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
   }
-  /* スマホでは表を2段組のカードに組み替える（No. を左、項目名を行頭に付ける） */
+  .cat td:last-child {
+    padding-right: 20px;
+  }
   @media (max-width: 767px) {
     .cat thead {
       display: none;
@@ -580,33 +716,36 @@
       width: 100%;
     }
     .cat tr {
-      display: grid;
-      grid-template-columns: 2.6em minmax(0, 1fr);
-      padding: 14px 4px;
-      border-bottom: 1px solid var(--color-mokume);
+      padding: 14px 18px;
+      border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
     }
-    .cat td {
+    .cat tr:last-child {
+      border-bottom: 0;
+    }
+    .cat td,
+    .cat td:last-child {
       border: 0;
       padding: 0;
-      grid-column: 2;
     }
-    .cat td.c-no {
-      grid-column: 1;
-      grid-row: 1 / span 6;
-      width: auto;
-    }
+    .cat td.c-no,
     .cat td.c-desig:empty {
       display: none;
+    }
+    .cat td.c-desig {
+      width: auto;
+      margin-bottom: 4px;
     }
     .cat td.c-smith,
     .cat td.c-venue,
     .cat td.c-display {
-      font-size: 13px;
-      margin-top: 2px;
+      margin-top: 3px;
+      font-size: var(--text-footnote);
     }
     .cat td[data-label]::before {
-      content: attr(data-label) "　";
-      color: var(--color-usuzumi);
+      content: attr(data-label);
+      display: inline-block;
+      min-width: 3.2em;
+      color: var(--color-ink-2);
       font-weight: 400;
     }
     .cat .note {
@@ -614,9 +753,92 @@
       margin-left: 0.5em;
     }
   }
+  /* タイルの形（トップの「いま会える刀」）。画面の幅にかかわらず、1件を1枚のカードにする */
+  .cat[data-layout="tiles"] {
+    display: block;
+    overflow: visible;
+    border-radius: 0;
+    background: none;
+  }
+  .cat[data-layout="tiles"] thead {
+    display: none;
+  }
+  .cat[data-layout="tiles"] tbody {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+    gap: 12px;
+  }
+  @media (max-width: 767px) {
+    .cat[data-layout="tiles"] tbody {
+      display: flex;
+      overflow-x: auto;
+      margin: 0 -20px;
+      padding: 0 20px 4px;
+      scroll-padding-inline: 20px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+    .cat[data-layout="tiles"] tbody::-webkit-scrollbar {
+      display: none;
+    }
+    .cat[data-layout="tiles"] tr {
+      flex: 0 0 min(78%, 300px);
+      scroll-snap-align: start;
+    }
+  }
+  .cat[data-layout="tiles"] tr {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    min-height: 196px;
+    padding: 20px;
+    border: 0;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+  }
+  .cat[data-layout="tiles"] td,
+  .cat[data-layout="tiles"] td:last-child {
+    display: block;
+    width: auto;
+    border: 0;
+    padding: 0;
+  }
+  .cat[data-layout="tiles"] td.c-no,
+  .cat[data-layout="tiles"] td.c-desig:empty,
+  .cat[data-layout="tiles"] td.c-smith {
+    display: none;
+  }
+  .cat[data-layout="tiles"] td.c-desig {
+    width: auto;
+    margin-bottom: 8px;
+  }
+  .cat[data-layout="tiles"] .c-name .name {
+    font-size: 1.375rem;
+    line-height: 1.3;
+  }
+  .cat[data-layout="tiles"] td.c-venue {
+    margin-top: 12px;
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
+  }
+  .cat[data-layout="tiles"] td.c-venue::before,
+  .cat[data-layout="tiles"] td.c-display::before {
+    content: none;
+  }
+  .cat[data-layout="tiles"] td.c-venue .note {
+    display: block;
+    margin: 0;
+  }
+  .cat[data-layout="tiles"] td.c-display {
+    margin-top: auto;
+    padding-top: 14px;
+    font-size: var(--text-callout);
+  }
 
-  /* 会期終了が近い展覧会（案Bの .ex-list） */
+  /* ---------- 展覧会の一覧（左に日付、右に展覧会名と会場）。1件を1枚のカードにする ---------- */
   .ex-list {
+    display: grid;
+    gap: 10px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -624,135 +846,158 @@
   }
   .ex-list li {
     display: grid;
-    grid-template-columns: 5.2em minmax(0, 1fr);
+    grid-template-columns: 5.4em minmax(0, 1fr);
     gap: 2px 16px;
-    padding: 14px 10px;
-    border-bottom: 1px solid var(--color-mokume);
-    background: var(--color-washi);
+    align-content: start;
+    padding: 18px 20px;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
   }
   .ex-list .date {
     grid-row: span 2;
-    line-height: 1.2;
-    border-right: 1px solid var(--color-mokume);
-    padding-right: 10px;
+    line-height: 1.25;
   }
   .ex-list .date b {
     display: block;
-    font-size: 24px;
-    font-weight: 600;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
   }
   .ex-list .date small {
-    font-family: var(--font-gothic);
-    font-size: 11px;
-    color: var(--color-usuzumi);
+    display: block;
+    font-size: var(--text-caption);
+    color: var(--color-ink-2);
   }
   .ex-list .date .remaining {
-    display: block;
-    margin-top: 2px;
-    font-weight: 700;
-    color: var(--color-sumi);
+    display: inline-block;
+    margin-top: 6px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: var(--color-fill);
+    font-weight: 600;
+    color: var(--color-ink);
   }
-  .ex-list .date[data-soon] b,
+  .ex-list .date[data-soon] b {
+    color: var(--color-alert);
+  }
   .ex-list .date[data-soon] .remaining {
-    color: var(--color-shu);
+    color: var(--color-alert);
+    background: color-mix(in srgb, var(--color-alert) 12%, transparent);
   }
   .ex-list .t {
-    font-size: 16px;
-    font-weight: 600;
-    line-height: 1.5;
+    font-size: var(--text-headline);
+    font-weight: 700;
+    line-height: 1.45;
+  }
+  .ex-list .t a {
+    color: var(--color-ink);
+  }
+  .ex-list .t a:hover {
+    color: var(--color-accent);
+    text-decoration: none;
   }
   .ex-list .v {
-    font-family: var(--font-gothic);
-    font-size: 13px;
-    color: var(--color-usuzumi);
+    margin-top: 2px;
+    font-size: var(--text-footnote);
+    line-height: 1.6;
+    color: var(--color-ink-2);
   }
-  @media (min-width: 900px) {
+  @media (min-width: 860px) {
     .ex-list {
-      display: grid;
       grid-template-columns: 1fr 1fr;
-      column-gap: 32px;
     }
   }
 
-  /* ---------- 展示情報の表（案Bの .exhibit。§4.1） ---------- */
-  .exhibit {
+  /* ---------- 項目名と値の表（展示情報・作品データ・館の情報） ---------- */
+  .exhibit,
+  .spec {
     width: 100%;
-    border-collapse: collapse;
-    font-size: 14px;
-    background: var(--color-washi);
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    font-size: var(--text-callout);
     font-variant-numeric: tabular-nums;
   }
   .exhibit th,
-  .exhibit td {
+  .exhibit td,
+  .spec th,
+  .spec td {
+    padding: 13px 16px;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
     text-align: left;
-    padding: 10px 8px;
-    border-bottom: 1px solid var(--color-mokume);
     vertical-align: top;
-    line-height: 1.7;
+    line-height: 1.6;
   }
-  .exhibit th {
-    width: 7.5em;
-    font-family: var(--font-gothic);
+  .exhibit tr:last-child > *,
+  .spec tr:last-child > * {
+    border-bottom: 0;
+  }
+  .exhibit th,
+  .spec th {
+    width: 7.2em;
+    padding-right: 4px;
+    padding-left: 20px;
+    font-size: var(--text-footnote);
     font-weight: 400;
-    color: var(--color-usuzumi);
-    font-size: 12px;
-    background: var(--color-shiraki-2);
+    color: var(--color-ink-2);
+    white-space: nowrap;
   }
   .exhibit .until {
     display: inline-block;
-    font-family: var(--font-gothic);
-    font-weight: 700;
-    font-size: 16px;
     margin-left: 8px;
-  }
-  .exhibit .sub {
-    display: block;
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
+    font-size: var(--text-headline);
+    font-weight: 700;
   }
   .exhibit .until.lead {
     margin-left: 0;
   }
+  .exhibit .sub,
+  .spec .sub {
+    display: block;
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
+  }
+  .spec .sub {
+    display: inline;
+  }
   .exhibit .place {
     display: block;
-    margin-top: 4px;
-    font-size: 16px;
-    font-weight: 600;
+    margin-top: 6px;
+    font-size: var(--text-headline);
+    font-weight: 700;
   }
   .exhibit .place .sub {
     font-weight: 400;
   }
-  /* 要確認の注意欄（案Bの .warn） */
+  .spec td.num {
+    font-weight: 600;
+  }
+  .legend {
+    margin: 8px 4px 0;
+    font-size: var(--text-caption);
+    color: var(--color-ink-2);
+  }
+
+  /* ---------- 注意・お知らせ・補足 ---------- */
+  .warn,
+  .notice {
+    margin: 12px 0 0;
+    padding: 14px 16px;
+    border-radius: var(--radius-ctl);
+    font-size: var(--text-footnote);
+    line-height: 1.7;
+  }
   .warn {
     display: flex;
     gap: 10px;
     align-items: flex-start;
-    margin: 12px 0 0;
-    padding: 10px 12px;
-    border-left: 3px solid var(--color-shu);
-    background: color-mix(in srgb, var(--color-shu) 7%, var(--color-washi));
-    font-family: var(--font-gothic);
-    font-size: 13px;
-    line-height: 1.7;
+    background: color-mix(in srgb, var(--color-alert) 9%, var(--color-surface));
   }
-  .warn p {
-    margin: 0;
-  }
-  /* 館の閉室・休館のお知らせ（D-033） */
   .notice {
-    margin: 16px 0 0;
-    padding: 10px 12px;
-    border-left: 3px solid var(--color-sumi);
-    background: color-mix(in srgb, var(--color-sumi) 5%, var(--color-washi));
-    font-family: var(--font-gothic);
-    font-size: 14px;
-    line-height: 1.7;
+    background: var(--color-fill);
   }
-  .notice[data-compact] {
-    font-size: 13px;
-  }
-  .notice p,
   .notice ul {
     margin: 0;
     padding: 0;
@@ -762,89 +1007,45 @@
     font-weight: 700;
   }
   .notice li + li {
-    margin-top: 8px;
+    margin-top: 10px;
   }
   .notice-meta {
     display: flex;
     flex-wrap: wrap;
     gap: 0 14px;
-    font-size: 12px;
-    color: var(--color-usuzumi);
+    font-size: var(--text-caption);
+    color: var(--color-ink-2);
   }
   .note-line {
-    margin: 12px 0 0;
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
-  }
-
-  /* ---------- 作品データの表（案Bの .spec。§4.3） ---------- */
-  .spec {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 14px;
-  }
-  .spec th,
-  .spec td {
-    text-align: left;
-    padding: 9px 6px;
-    border-bottom: 1px solid var(--color-mokume);
-    vertical-align: top;
+    margin: 12px 4px 0;
+    font-size: var(--text-footnote);
     line-height: 1.7;
+    color: var(--color-ink-2);
   }
-  .spec th {
-    width: 6.5em;
-    font-family: var(--font-gothic);
-    font-weight: 400;
-    color: var(--color-usuzumi);
-    font-size: 12px;
-    white-space: nowrap;
-  }
-  .spec td.num {
-    font-size: 16px;
-    font-variant-numeric: tabular-nums;
-  }
-  .spec .sub {
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
-  }
-  .legend {
-    font-family: var(--font-gothic);
-    font-size: 11px;
-    color: var(--color-usuzumi);
-    margin: 6px 0 0;
+  .empty {
+    font-size: var(--text-callout);
+    color: var(--color-ink-2);
   }
 
-  /* ---------- ボタン（案A） ---------- */
-  .actions {
-    display: grid;
-    gap: 10px;
-    margin: 20px 0 0;
-  }
-  @media (min-width: 600px) {
-    .actions {
-      grid-template-columns: 1fr 1fr;
-    }
-  }
-  /* ---------- カレンダーに入れる（D-043） ---------- */
+  /* ---------- カレンダーに入れる ---------- */
   .gcal {
     display: grid;
     gap: 10px;
-    margin: 14px 0 0;
+    margin: 10px 0 0;
     padding: 0;
     list-style: none;
   }
   .cal-sub {
-    margin-top: 14px;
-    border-top: 1px solid var(--color-mokume);
-    border-bottom: 1px solid var(--color-mokume);
-    font-family: var(--font-gothic);
-    font-size: 13px;
+    margin-top: 12px;
+    padding: 0 16px;
+    border-radius: var(--radius-ctl);
+    background: var(--color-surface);
+    font-size: var(--text-footnote);
     line-height: 1.8;
   }
   .cal-sub summary {
-    padding: 11px 0;
+    padding: 13px 0;
+    font-weight: 600;
     cursor: pointer;
   }
   .cal-sub p {
@@ -857,359 +1058,346 @@
   }
   .cal-sub .copy-url {
     display: block;
-    margin-bottom: 14px;
-  }
-  .copy-url button {
-    min-height: 40px;
-    padding: 6px 14px;
-    border: 1px solid var(--color-sumi);
-    background: var(--color-washi);
-    color: var(--color-sumi);
-    font-family: var(--font-gothic);
-    font-size: 13px;
-    cursor: pointer;
+    padding-bottom: 16px;
   }
   .copy-url code {
     display: block;
-    margin-top: 6px;
-    font-size: 12px;
+    margin-top: 8px;
+    font-size: var(--text-caption);
     word-break: break-all;
     user-select: all;
   }
-  .btn {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-family: var(--font-gothic);
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-    padding: 10px 14px;
-    border: 1px solid var(--color-kokuen);
-    letter-spacing: 0.06em;
-    min-height: 52px;
-    text-align: center;
+
+  /* ---------- 舞台（黒い地の導入部）。トップと刀のページで使う。中は常に暗い表示の色になる ---------- */
+  .stage {
+    color-scheme: dark;
+    background: #000;
+    color: var(--color-ink);
+  }
+  .stage .crumbs {
+    padding-top: 16px;
+  }
+  /* 刀の写真。地の黒に溶けるように置く */
+  .blade {
+    margin: 0;
+  }
+  .blade img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .blade figcaption,
+  .photo-credit {
+    font-size: 0.6875rem;
     line-height: 1.5;
+    color: var(--color-ink-2);
   }
-  .btn small {
-    font-weight: 400;
-    font-size: 11px;
-    letter-spacing: 0;
-  }
-  .btn[data-primary] {
-    background: var(--color-kokuen);
-    color: var(--color-washi);
-  }
-  .btn:not([data-primary]):hover {
-    background: var(--color-washi);
+  .blade figcaption a,
+  .photo-credit a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
-  /* ---------- 刀剣詳細の組み方（D-045） ----------
-     スマホでは、白鞘を細くして見出しの横に置き、展示の欄が最初の画面に入るようにする。 */
-  .sword-page {
-    display: grid;
-    grid-template-columns: 92px minmax(0, 1fr);
-    gap: 20px 16px;
-  }
-  .sword-page > [data-area="body"] {
-    grid-column: 1 / -1;
-  }
-  @media (min-width: 900px) {
-    .sword-page {
-      grid-template-columns: 300px minmax(0, 1fr);
-      grid-template-rows: auto 1fr;
-      gap: 24px 48px;
-    }
-    .sword-page > .saya {
-      grid-row: 1 / 3;
-    }
-    .sword-page > [data-area="body"] {
-      grid-column: 2;
-    }
-  }
-  @media (max-width: 899px) {
-    /* 号のない刀は、白鞘に入るのが長い銘で見出しと同じなので、スマホでは出さない */
-    .sword-page:not([data-has-go]) {
-      grid-template-columns: minmax(0, 1fr);
-    }
-    .sword-page:not([data-has-go]) > .saya {
-      display: none;
-    }
-    .sword-page > .saya {
-      height: auto;
-      min-height: 236px;
-      padding: 16px 6px 34px;
-      gap: 4px;
-    }
-    .sword-page > .saya::before {
-      left: 8px;
-    }
-    .sword-page > .saya::after {
-      right: 8px;
-    }
-    .sword-page > .saya .meki {
-      bottom: 12px;
-    }
-    .sword-page > .saya .mei {
-      display: none; /* 見出しの下に同じ内容がある */
-    }
-    .sword-page > .saya .yomi {
-      font-size: 10px;
-      letter-spacing: 0.15em;
-    }
-    .sword-page > .saya[data-size="l"] {
-      --saya-go: 32px;
-    }
-    .sword-page > .saya[data-size="m"] {
-      --saya-go: 27px;
-    }
-    .sword-page > .saya[data-size="s"] {
-      --saya-go: 19px;
-    }
-    .sword-page > .saya[data-size="xs"] {
-      --saya-go: 14px;
-    }
-  }
-
-  /* ---------- 白鞘の号表示（案Aの .saya） ---------- */
-  .saya {
-    position: relative;
-    background: var(--color-washi);
-    border: 1px solid var(--color-mokume);
-    display: flex;
-    flex-direction: row-reverse;
-    justify-content: center;
-    gap: 18px;
-    padding: 28px 36px 44px;
-    height: 380px;
+  /* トップの導入部 */
+  .hero {
     overflow: hidden;
+    padding: 56px 0 28px;
+    text-align: center;
   }
-  .saya::before,
-  .saya::after {
+  .hero h1 {
+    margin: 0 auto;
+  }
+  /* 文の切れ目で折り返す */
+  .hero h1 span,
+  .hero .lead span {
+    display: inline-block;
+  }
+  .hero .lead {
+    margin: 16px auto 0;
+    font-size: var(--text-headline);
+    color: var(--color-ink-2);
+  }
+  .hero-search {
+    max-width: 620px;
+    margin: 28px auto 0;
+    text-align: left;
+  }
+  /* スマホでは切先の側を大きく見せ、茎の側は画面の外に流す。広い画面では全体を見せる */
+  .hero .blade {
+    position: relative;
+    width: 230%;
+    margin: 40px 0 0 -134%;
+  }
+  .hero .blade img {
+    filter: brightness(1.18) contrast(1.04);
+  }
+  /* 刃の上を、光が一度だけ走る */
+  .hero .blade::after {
     content: "";
     position: absolute;
-    top: 0;
-    bottom: 0;
-    border-left: 1px solid var(--color-shiraki-2);
+    inset: 0;
+    background: linear-gradient(100deg, transparent 42%, rgb(255 255 255 / 0.55) 50%, transparent 58%);
+    background-size: 300% 100%;
+    background-position: 120% 0;
+    mix-blend-mode: color-dodge;
+    animation: blade-sheen 2.6s cubic-bezier(0.3, 0, 0.2, 1) 0.5s 1 both;
+    pointer-events: none;
   }
-  .saya::before {
-    left: 24px;
+  .hero .blade figcaption {
+    margin: 12px 0 0 58.3%;
+    padding-left: 20px;
+    text-align: right;
   }
-  .saya::after {
-    right: 24px;
-  }
-  .saya .go {
-    writing-mode: vertical-rl;
-    font-family: var(--font-fude);
-    font-size: var(--saya-go, 48px);
-    line-height: 1.1;
-    letter-spacing: 0.12em;
-  }
-  .saya .go[data-font="mincho"] {
-    font-family: var(--font-mincho);
-    font-weight: 600;
-  }
-  .saya .yomi {
-    writing-mode: vertical-rl;
-    font-size: 13px;
-    color: var(--color-usuzumi);
-    letter-spacing: 0.3em;
-  }
-  .saya .mei {
-    writing-mode: vertical-rl;
-    font-size: 17px;
-    letter-spacing: 0.25em;
-    margin-top: 56px;
-  }
-  .saya .meki {
-    position: absolute;
-    bottom: 18px;
-    left: 50%;
-    width: 12px;
-    height: 12px;
-    margin-left: -6px;
-    border: 1px solid var(--color-mokume);
-    border-radius: 50%;
-  }
-  .saya[data-size="l"] {
-    --saya-go: 48px;
-  }
-  .saya[data-size="m"] {
-    --saya-go: 40px;
-  }
-  .saya[data-size="s"] {
-    --saya-go: 32px;
-  }
-  .saya[data-size="xs"] {
-    --saya-go: 24px;
-  }
-  @media (min-width: 900px) {
-    .saya {
-      height: 560px;
+  @keyframes blade-sheen {
+    from {
+      background-position: 120% 0;
     }
-    .saya[data-size="l"] {
-      --saya-go: 76px;
+    to {
+      background-position: -20% 0;
     }
-    .saya[data-size="m"] {
-      --saya-go: 62px;
+  }
+  @media (min-width: 768px) {
+    .hero {
+      padding: 96px 0 36px;
     }
-    .saya[data-size="s"] {
-      --saya-go: 48px;
+    .hero .lead {
+      font-size: 1.3125rem;
     }
-    .saya[data-size="xs"] {
-      --saya-go: 34px;
+    .hero .blade {
+      width: min(1500px, 108%);
+      margin: 64px 0 0 50%;
+      translate: -50% 0;
+    }
+    .hero .blade figcaption {
+      width: min(100vw - 64px, 1056px);
+      margin: 14px auto 0;
+      padding-left: 0;
     }
   }
 
-  /* ---------- 出典と最終確認日（案A） ---------- */
+  /* 刀のページの導入部 */
+  .sword-stage {
+    padding-bottom: 28px;
+  }
+  .sword-stage .head {
+    padding-top: 28px;
+  }
+  .sword-stage h1 {
+    font-size: clamp(2.5rem, 1.2rem + 6.4vw, 5.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  .sword-stage h1[data-long] {
+    font-size: clamp(1.5rem, 1.1rem + 2vw, 2.5rem);
+    line-height: 1.3;
+  }
+  .sword-stage .yomi {
+    margin-top: 10px;
+    font-size: var(--text-footnote);
+    letter-spacing: 0.2em;
+    color: var(--color-ink-2);
+  }
+  .sword-stage .sub {
+    margin-top: 6px;
+    font-size: var(--text-headline);
+    color: var(--color-ink-2);
+  }
+  .sword-stage .blade {
+    margin-top: 28px;
+  }
+  .sword-stage .blade figcaption {
+    margin-top: 10px;
+    text-align: right;
+  }
+  /* スマホでは写真を大きく出し、横になぞれるようにする。はじめは切先の側を見せる */
+  @media (max-width: 767px) {
+    .blade[data-pan] .blade-view {
+      display: flex;
+      flex-direction: row-reverse;
+      overflow-x: auto;
+      margin: 0 -20px;
+      padding: 0 20px;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .blade[data-pan] .blade-view::-webkit-scrollbar {
+      display: none;
+    }
+    .blade[data-pan] picture {
+      flex: none;
+      width: 220%;
+    }
+  }
+  @media (min-width: 768px) {
+    .sword-stage {
+      padding-bottom: 44px;
+    }
+    .sword-stage .head {
+      padding-top: 48px;
+    }
+    .sword-stage .blade {
+      margin-top: 44px;
+    }
+  }
+  .sword-body {
+    display: grid;
+    gap: 40px;
+    padding-top: 28px;
+  }
+  .sword-body > * {
+    min-width: 0;
+  }
+  @media (min-width: 980px) {
+    .sword-body {
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 48px;
+      padding-top: 44px;
+    }
+    .sword-body > aside {
+      position: sticky;
+      top: 76px;
+      align-self: start;
+    }
+  }
+  .stack > * + * {
+    margin-top: 40px;
+  }
+
+  /* ---------- 出典と最終確認日 ---------- */
   .sources {
-    margin: 32px 0 0;
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
-    border-top: 1px solid var(--color-mokume);
-    padding-top: 12px;
+    margin: 48px 0 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-line);
+    font-size: var(--text-caption);
     line-height: 1.7;
+    color: var(--color-ink-2);
   }
   .sources h2 {
-    font-family: var(--font-mincho);
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--color-sumi);
-    margin: 0 0 6px;
-    letter-spacing: 0.12em;
+    margin: 0 0 8px;
+    font-size: var(--text-footnote);
+    font-weight: 700;
+    color: var(--color-ink);
+    letter-spacing: 0;
   }
   .sources ol {
     margin: 0;
-    padding-left: 1.4em;
+    padding-left: 1.6em;
     list-style: decimal;
   }
   .sources li {
-    margin: 0 0 6px;
-    overflow-wrap: anywhere;
+    margin: 0 0 4px;
+  }
+  .sources a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
   .sources .kakunin {
     margin: 0 4px;
   }
   .sources .checked {
-    margin: 8px 0 0;
-    color: var(--color-sumi);
-  }
-
-  /* ---------- トップの導入部（案A：縦書きの見出しと検索窓） ---------- */
-  .hero {
-    padding: 40px 0 8px;
-  }
-  .hero .wrap {
-    display: flex;
-    gap: 32px;
-    align-items: flex-start;
-  }
-  .hero-v {
-    writing-mode: vertical-rl;
-    white-space: nowrap;
-    margin: 0;
-    font-family: var(--font-fude);
-    font-weight: 400;
-    font-size: 30px;
-    line-height: 1.5;
-    letter-spacing: 0.18em;
-    flex: none;
-    border-left: 1px solid var(--color-mokume);
-    padding-left: 16px;
-  }
-  .hero-body {
-    flex: 1;
-    min-width: 0;
-    padding-top: 8px;
-  }
-  .hero-body .lead {
-    font-size: 15px;
-    color: var(--color-usuzumi);
-    margin: 0 0 20px;
-  }
-  @media (max-width: 520px) {
-    .hero .wrap {
-      gap: 16px;
-    }
-    .hero-v {
-      font-size: 22px;
-      padding-left: 10px;
-    }
+    margin: 10px 0 0;
+    color: var(--color-ink);
   }
 
   /* ---------- 検索窓と結果 ---------- */
   .search-box {
     display: flex;
-    border: 1px solid var(--color-sumi);
-    background: var(--color-washi);
+    align-items: center;
+    gap: 6px;
+    padding: 5px 5px 5px 18px;
+    border-radius: 999px;
+    background: var(--color-surface);
+    box-shadow: inset 0 0 0 1px var(--color-line);
+  }
+  .stage .search-box {
+    background: color-mix(in srgb, #fff 12%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, #fff 16%, transparent);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+  }
+  .search-box:focus-within {
+    box-shadow:
+      inset 0 0 0 1px var(--color-accent),
+      0 0 0 4px color-mix(in srgb, var(--color-accent) 28%, transparent);
   }
   .search-box input {
     flex: 1;
     min-width: 0;
+    min-height: 44px;
     border: 0;
     background: none;
+    color: var(--color-ink);
     font: inherit;
-    font-size: 16px;
-    padding: 12px;
-    color: var(--color-sumi);
+    font-size: 1.0625rem;
   }
   .search-box input::placeholder {
-    color: var(--color-placeholder);
+    color: var(--color-ink-2);
   }
   .search-box input:focus-visible {
-    outline-offset: -3px;
+    outline: none;
+  }
+  .search-box input::-webkit-search-cancel-button {
+    display: none;
   }
   .search-box button {
-    border: 0;
-    background: var(--color-sumi);
-    color: var(--color-washi);
-    font-family: var(--font-gothic);
-    font-size: 14px;
-    padding: 0 18px;
-    letter-spacing: 0.1em;
-    cursor: pointer;
     flex: none;
+    min-height: 44px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-accent-fill);
+    color: #fff;
+    font: inherit;
+    font-size: var(--text-callout);
+    font-weight: 600;
+    cursor: pointer;
   }
   .search-hint {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
-    gap: 4px 12px;
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
-    margin: 10px 0 0;
+    align-items: center;
+    gap: 6px 8px;
+    margin: 12px 4px 0;
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
   }
   .search-hint button {
-    font: inherit;
-    color: var(--color-sumi);
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-    background: none;
+    min-height: 32px;
+    padding: 2px 12px;
     border: 0;
-    padding: 4px 0;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--color-ink) 9%, transparent);
+    color: var(--color-ink);
+    font: inherit;
     cursor: pointer;
+  }
+  .search-hint button:hover {
+    background: color-mix(in srgb, var(--color-ink) 16%, transparent);
   }
   .search-hint span {
     flex-basis: 100%;
   }
+  .hero .search-hint {
+    justify-content: center;
+    text-align: center;
+  }
   .search-results {
     margin-top: 16px;
-    border-bottom: 1px solid var(--color-sumi);
-    padding-bottom: 12px;
+    padding: 6px 18px 14px;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
   }
   .search-group {
-    margin-top: 16px;
+    margin-top: 14px;
   }
   .search-group h3 {
-    font-size: 15px;
-    font-weight: 600;
-    letter-spacing: 0.1em;
-    border-bottom: 1px solid var(--color-sumi);
-    padding-bottom: 4px;
     margin: 0;
+    font-size: var(--text-footnote);
+    font-weight: 600;
+    color: var(--color-ink-2);
+    letter-spacing: 0;
   }
   .search-group ul,
   .search-list {
@@ -1219,86 +1407,88 @@
   }
   .search-group li {
     padding: 10px 0;
-    border-bottom: 1px solid var(--color-mokume);
-    line-height: 1.6;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
+    line-height: 1.5;
+  }
+  .search-group li:last-child {
+    border-bottom: 0;
   }
   .search-name {
-    font-size: 18px;
-    font-weight: 600;
-    text-decoration: none;
     margin-right: 0.6em;
-  }
-  .search-name:hover {
-    text-decoration: underline;
+    color: var(--color-ink);
+    font-size: var(--text-headline);
+    font-weight: 700;
   }
   .search-sub {
-    font-size: 13px;
-    color: var(--color-usuzumi);
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
   }
   .search-meta {
     display: block;
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
+    font-size: var(--text-caption);
+    color: var(--color-ink-2);
   }
   .search-note {
-    font-family: var(--font-gothic);
-    font-size: 13px;
-    margin: 12px 0 0;
+    margin: 12px 4px 0;
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
   }
-  /* 号・別名の完全一致（D-013）。二重罫の枠で最上位に強調する */
+  /* 号・別名の完全一致（D-013）。いちばん上に大きく出す */
   .search-featured {
-    margin-top: 16px;
+    margin-top: 10px;
     padding: 14px 16px;
-    border: 3px double var(--color-sumi);
-    background: var(--color-washi);
+    border-radius: var(--radius-ctl);
+    background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+    line-height: 1.5;
   }
   .search-featured-label {
     margin: 0 0 2px;
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
+    font-size: var(--text-caption);
+    font-weight: 600;
+    color: var(--color-accent);
   }
   .search-featured-name {
-    font-size: 26px;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    text-decoration: none;
     margin-right: 0.5em;
-  }
-  .search-featured-name:hover {
-    text-decoration: underline;
+    color: var(--color-ink);
+    font-size: 1.625rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
   }
 
-  /* ---------- 地図ページ（/map）の凡例と館の一覧 ---------- */
+  /* ---------- 地図ページの凡例と館の一覧 ---------- */
+  .map-frame {
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    isolation: isolate;
+  }
   .map-legend {
     display: flex;
     flex-wrap: wrap;
     gap: 4px 20px;
-    margin: 10px 0 0;
+    margin: 12px 4px 0;
     padding: 0;
     list-style: none;
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
   }
   .map-venues {
+    display: grid;
+    gap: 10px;
     margin: 0;
     padding: 0;
     list-style: none;
   }
   .map-venues > li {
-    padding: 14px 10px;
-    border-bottom: 1px solid var(--color-mokume);
-    background: var(--color-washi);
+    padding: 18px 20px;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
   }
   .map-venues h3 {
-    margin: 0;
-    font-size: 17px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
+    font-size: var(--text-headline);
     line-height: 1.5;
+  }
+  .map-venues h3 a {
+    color: var(--color-ink);
   }
   .map-venues h3 .kakunin {
     margin-left: 8px;
@@ -1309,28 +1499,95 @@
     list-style: none;
   }
   .map-venues ul li {
-    padding: 4px 0;
-    font-size: 15px;
-    line-height: 1.6;
+    padding: 5px 0;
+    font-size: var(--text-callout);
+    line-height: 1.5;
   }
   .map-session {
     display: block;
-    font-family: var(--font-gothic);
-    font-size: 12px;
-    color: var(--color-usuzumi);
+    font-size: var(--text-caption);
+    color: var(--color-ink-2);
     font-variant-numeric: tabular-nums;
+  }
+  @media (min-width: 860px) {
+    .map-venues {
+      grid-template-columns: 1fr 1fr;
+    }
   }
 
   /* ---------- 本文 ---------- */
-  .prose h2,
-  .prose h3 {
-    font-size: 17px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    margin: 28px 0 6px;
+  .prose h2 {
+    margin: 0 0 8px;
+    font-size: var(--text-title-3);
+    line-height: 1.4;
+  }
+  .prose p + h2 {
+    margin-top: 32px;
   }
   .prose p {
-    margin: 0;
-    font-size: 15px;
+    max-width: 40em;
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+}
+
+@layer components {
+  .news-more {
+    margin: 12px 4px 0;
+    font-size: var(--text-callout);
+  }
+  .news-more a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .news-more a::after,
+  .more::after {
+    content: "›";
+    margin-left: 4px;
+  }
+}
+
+@layer components {
+  /* 展覧会の中の切り替え（一覧・地図・新着・訪剣帖） */
+  .seg {
+    display: inline-flex;
+    max-width: 100%;
+    margin-top: 16px;
+    padding: 3px;
+    border-radius: 999px;
+    background: var(--color-fill);
+    font-size: var(--text-callout);
+  }
+  .seg a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    padding: 0 18px;
+    border-radius: 999px;
+    color: var(--color-ink);
+    white-space: nowrap;
+  }
+  .seg a:hover {
+    text-decoration: none;
+  }
+  .seg a[aria-current="page"] {
+    background: var(--color-surface);
+    font-weight: 600;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+  }
+  .seg + .sec {
+    padding-top: 24px;
+  }
+}
+
+@layer components {
+  /* 展覧会の一覧の区分（開催中・常設展示・開催予定・終了） */
+  .ex-group + .ex-group {
+    margin-top: 40px;
+  }
+  .notice + .ex-group {
+    margin-top: 28px;
   }
 }

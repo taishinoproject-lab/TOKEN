@@ -203,20 +203,20 @@ export function SwordExhibitView({ swordId, holder, holderNotices, exhibitions, 
         ))}
       {others.length > 0 && (
         <div className="mt-5">
-          <h3 className="gothic text-xs text-usuzumi">ほかの展示の予定</h3>
+          <h3 className="text-xs text-ink-2">ほかの展示の予定</h3>
           <ul className="mt-1 text-sm">
             {others.map(({ ex, exStatus }) => {
               const exView = exhibitionStatusView(exStatus);
               return (
-                <li key={ex.id} className="border-b border-mokume py-2">
+                <li key={ex.id} className="border-b border-line py-2">
                   <StatusBadge tone={exView.tone} size="sm">
                     {exView.badge}
                   </StatusBadge>{" "}
                   <a href={exhibitionHref(ex.id)}>{ex.title}</a>
                   {ex.venue && `（${ex.venue.name}）`}
-                  <span className="gothic block text-xs text-usuzumi">{formatSession(ex.start_date, ex.end_date, ex.permanent)}</span>
+                  <span className="block text-xs text-ink-2">{formatSession(ex.start_date, ex.end_date, ex.permanent)}</span>
                   {ex.exhibits.every((e) => e.dates_unconfirmed) && (
-                    <span className="gothic block text-xs text-usuzumi">
+                    <span className="block text-xs text-ink-2">
                       出品予定（展示日は要確認。公式サイトで確認してください）
                     </span>
                   )}

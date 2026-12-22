@@ -3,6 +3,8 @@
 // 購読のURLは、公開先（astro.config.mjs の site）が設定されていればビルド時に絶対URLにし、
 // 未設定のときは、ブラウザで開いているページのURLから組み立てる（calendars/index.astro と同じ）。
 import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/ui/PageHeader.astro";
+import ExhibitionTabs from "../components/ui/ExhibitionTabs.astro";
 import CoverageNote from "../components/CoverageNote.astro";
 import NewsList from "../components/news/NewsList.tsx";
 import { todayJst } from "../lib/date";
@@ -17,25 +19,20 @@ const feedUrl = Astro.site ? new URL(FEED_PATH, Astro.site).href : FEED_PATH;
 ---
 
 <BaseLayout
-  title="新しく載せた展示"
+  title="新着の展覧会"
   width="full"
   current="exhibitions"
   description="このサイトに新しく載せた、刀剣の展覧会の一覧。開催中・開催予定の展覧会を、載せた日の新しい順に並べています。"
 >
   <div class="wrap">
-    <nav class="gothic pt-4 text-xs text-usuzumi" aria-label="現在の位置">
-      <a href="/">トップ</a>{" ／ "}<span aria-current="page">新しく載せた展示</span>
-    </nav>
-    <section class="sec pt-5!" aria-labelledby="h-news-page">
-      <div class="sec-h">
-        <h1 id="h-news-page" class="m-0 text-[22px] leading-[1.4] font-semibold tracking-[0.12em]">新しく載せた展示</h1>
-        <span class="aside">このサイトに載せた日の新しい順</span>
-      </div>
-      <p class="note-line">
-        直近{NEWS_DEFAULTS.withinDays}日に載せた、開催中・開催予定の展覧会です（最大{NEWS_DEFAULTS.limit}件）。すべての展覧会は<a
-          href="/exhibitions">展覧会の一覧</a
-        >にあります。
-      </p>
+    <PageHeader
+      crumbs={[{ label: "展覧会", href: "/exhibitions" }]}
+      title="新着の展覧会"
+      id="h-news-page"
+      lead={`直近${NEWS_DEFAULTS.withinDays}日にこのサイトに載せた、開催中・開催予定の展覧会です（最大${NEWS_DEFAULTS.limit}件）。載せた日の新しい順に並べています。`}
+    />
+    <ExhibitionTabs current="news" />
+    <section class="sec" data-first aria-labelledby="h-news-page">
       <NewsList client:load exhibitions={exhibitions} buildToday={buildToday} variant="page" />
       <section class="news-feed" aria-labelledby="h-feed">
         <h2 id="h-feed" class="cap">更新を受け取る（RSS）</h2>

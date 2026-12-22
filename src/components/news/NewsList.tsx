@@ -55,16 +55,16 @@ export function NewsPageView({ exhibitions, today }: { exhibitions: NewsExhibiti
   const groups = groupByAddedDate(newsItems(exhibitions, today));
   if (groups.length === 0) {
     return (
-      <p className="gothic mt-6 text-sm">
-        最近、新しく載せた展示はありません。<a href="/exhibitions">展覧会の一覧</a>をご覧ください。
+      <p className="empty">
+        最近、新しく載った展覧会はありません。<a href="/exhibitions">展覧会の一覧</a>をご覧ください。
       </p>
     );
   }
   return (
     <div className="news">
       {groups.map(({ date, items }) => (
-        <section key={date} className="mt-6" aria-labelledby={`news-${date}`} data-added={date}>
-          <h2 id={`news-${date}`} className="cap">
+        <section key={date} aria-labelledby={`news-${date}`} data-added={date}>
+          <h2 id={`news-${date}`} className="cap news-date">
             {formatFullDate(date)}
             <span>{items.length}件</span>
           </h2>
@@ -83,12 +83,12 @@ export function NewsTopView({ exhibitions, today }: { exhibitions: NewsExhibitio
     <section className="sec news" aria-labelledby="h-news">
       <div className="wrap">
         <div className="sec-h">
-          <h2 id="h-news">新しく載せた展示</h2>
+          <h2 id="h-news">新着の展覧会</h2>
           <span className="aside">直近の{items.length}件</span>
         </div>
         <ExList items={items.map((item) => toListItem(item, today, true))} />
         <p className="news-more">
-          <a href="/news">新しく載せた展示をすべて見る</a>
+          <a href="/news">新着の展覧会をすべて見る</a>
         </p>
       </div>
     </section>

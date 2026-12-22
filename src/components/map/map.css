@@ -5,21 +5,17 @@
   border-radius: 9999px;
   box-shadow: 0 1px 4px rgb(0 0 0 / 0.45);
 }
-
 .token-pin--ongoing,
 .token-pin--venue {
-  background-color: var(--color-brand-accent, #c73e3a);
+  background-color: #0066cc;
 }
-
 .token-pin--upcoming {
-  background-color: var(--color-brand-primary, #2b4162);
+  background-color: #6e6e73;
 }
-
 .token-pin:focus-visible {
-  outline: 3px solid var(--color-brand-gold, #b8963e);
+  outline: 3px solid #1d1d1f;
   outline-offset: 2px;
 }
-
 /* 凡例などで使う、ピンと同じ見た目の丸 */
 .token-pin-swatch {
   display: inline-block;
@@ -30,24 +26,31 @@
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.45);
   vertical-align: -2px;
 }
-
-.token-map .leaflet-popup-content {
+/* 地図の中は、地図の絵に合わせて常に明るい表示の色にする */
+.token-map .leaflet-container {
+  color-scheme: light;
   font-family: var(--font-sans);
+  background: #e8e8ed;
+}
+.token-map .leaflet-popup-content-wrapper {
+  border-radius: 14px;
+}
+.token-map .leaflet-popup-content {
   font-size: 0.875rem;
   line-height: 1.6;
-  color: var(--color-brand-text, #1f1d1b);
+  color: #1d1d1f;
 }
-
 .token-map .leaflet-popup-content a {
-  color: var(--color-brand-primary, #2b4162);
-  text-decoration: underline;
+  color: #0066cc;
 }
-
 .token-map .leaflet-control-attribution {
   font-size: 0.6875rem;
 }
-
 .token-map .token-unverified {
   font-weight: 700;
-  color: var(--color-brand-accent, #c73e3a);
+  color: #bf2c1b;
+}
+.token-map .leaflet-container {
+  border: 0;
+  border-radius: var(--radius-card);
 }

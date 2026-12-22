@@ -1,0 +1,42 @@
+---
+// 訪剣帖（T-210、D-048）。訪れた展覧会の記録を、端末のブラウザの中にだけ保存する。展覧会の下の階層に置く。
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/ui/PageHeader.astro";
+import ExhibitionTabs from "../components/ui/ExhibitionTabs.astro";
+import VisitNotebook from "../components/visits/VisitNotebook.tsx";
+import type { VisitExhibitionOption } from "../lib/visits";
+import { bladeAndMei, catalogSwordName, smithNames } from "../lib/display-name";
+import { todayJst } from "../lib/date";
+
+const venues = (await getCollection("venues")).map((e) => e.data);
+const exhibitions = (await getCollection("exhibitions")).map((e) => e.data);
+const swords = new Map((await getCollection("swords")).map((e) => [e.id, e.data]));
+const smiths = (await getCollection("smiths")).map((e) => e.data);
+const buildToday = todayJst();
+// 訪剣帖で選べる刀（D-037）：出品リストのうち、刀のページがあるもの（同じ刀は1回だけ）
+const visitSwords = (exhibits: (typeof exhibitions)[number]["exhibits"]): VisitExhibitionOption["swords"] =>
+  [...new Set(exhibits.map((e) => e.sword_id))].flatMap((id) => {
+    const sword = id ? swords.get(id) : undefined;
+    if (!sword) return [];
+    const isGo = Boolean(sword.go?.trim());
+    return [{ id: sword.id, heading: catalogSwordName(sword).heading, isGo, sub: isGo ? bladeAndMei(sword) : smithNames(sword, smiths) }];
+  });
+// 訪剣帖で選べる展覧会（終了したものも含む）。表示と検索に必要な項目だけを埋め込む
+const visitOptions: VisitExhibitionOption[] = exhibitions.flatMap((ex) => {
+  const venue = venues.find((v) => v.id === ex.venue_id);
+  return venue
+    ? [{ id: ex.id, title: ex.title, venueId: venue.id, venueName: venue.name, start_date: ex.start_date, end_date: ex.end_date, permanent: ex.permanent, swords: visitSwords(ex.exhibits) }]
+    : [];
+});
+---
+
+<BaseLayout title="訪剣帖" current="exhibitions" width="full" description="訪れた刀剣の展覧会を記録できます。記録は、お使いの端末のブラウザの中にだけ保存します。">
+  <div class="wrap">
+    <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title="訪剣帖" lead="訪れた展覧会と、会えた刀を記録できます。記録は、この端末のブラウザの中にだけ保存します。" />
+    <ExhibitionTabs current="visits" />
+    <VisitNotebook client:only="react" exhibitions={visitOptions} buildToday={buildToday}>
+      <p slot="fallback" class="note-line">訪剣帖を読み込んでいます…</p>
+    </VisitNotebook>
+  </div>
+</BaseLayout>

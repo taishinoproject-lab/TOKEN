@@ -6,7 +6,7 @@ import { GUIDE_EXAMPLES, GUIDE_SOURCES, GUIDE_TERMS, guideHref } from "./guide";
 
 const page = readFileSync(new URL("../pages/guide.astro", import.meta.url), "utf8");
 
-describe("鑑賞の手引き（D-038）", () => {
+describe("刀の基礎知識（D-038）", () => {
   it("例に使う刀の内容が、本文の前提と合っている", () => {
     for (const [id, { ...expected }] of Object.entries(GUIDE_EXAMPLES)) {
       const sword = swords.find((s) => s.id === id);

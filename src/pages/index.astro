@@ -1,19 +1,23 @@
 ---
-// トップ（T-207）。案Aの導入部（縦書きの見出し・検索窓）、推しの刀（D-034）、いま会える刀（目録）、会期終了が近い展覧会、新しく載せた展示（D-039）。
+// トップ（T-207、D-046）。黒い舞台の導入部（見出し・検索窓・刀の写真）、いま会える刀、まもなく終わる展覧会、新着の展覧会（D-039）。
 // 「いま会える刀」以降の欄は、ブラウザで今日の日付（日本時間）を使って判定し直す。
-import { getCollection } from "astro:content";
+import { getCollection, getEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Search from "../components/Search.tsx";
 import NowOnDisplay, { type NowSword } from "../components/NowOnDisplay.tsx";
 import EndingSoon, { type EndingExhibition } from "../components/EndingSoon.tsx";
+import BladePhoto from "../components/ui/BladePhoto.astro";
 import { catalogSwordName, smithDisplayName } from "../lib/display-name";
 import { todayJst } from "../lib/date";
 import { toNowExhibitions } from "../lib/now-exhibitions";
 import { exhibitionStatus } from "../lib/status";
 import CoverageNote from "../components/CoverageNote.astro";
-import OshiList from "../components/oshi/OshiList.tsx";
 import NewsList from "../components/news/NewsList.tsx";
 import { loadNews } from "../lib/news-collection";
+
+// 導入部に写真を出す刀。写真（image）が登録されていなければ、写真なしで組む
+const HERO_SWORD_ID = "mikazuki-munechika";
+const heroSword = (await getEntry("swords", HERO_SWORD_ID))?.data;
 
 const swords = (await getCollection("swords")).map((e) => e.data);
 const smiths = (await getCollection("smiths")).map((e) => e.data);
@@ -67,44 +71,49 @@ const endingExhibitions: EndingExhibition[] = exhibitions
 const newsExhibitions = await loadNews(buildToday);
 ---
 
-<BaseLayout width="full" current="search">
-  <section class="hero" id="search" aria-label="刀を探す">
+<BaseLayout width="full" current="home" darkTop>
+  <section class="stage hero" id="search" aria-labelledby="h-hero">
     <div class="wrap">
-      <h1 class="hero-v">推しの刀に、会いにゆく。</h1>
-      <div class="hero-body">
-        <p class="lead">いま・どこで・いつまで見られるか。<br />号、銘、刀匠の名から探せます。</p>
+      <h1 id="h-hero" class="t-display"><span>推しの刀に、</span><span>会いにゆく。</span></h1>
+      <p class="lead"><span>いま、どこで、いつまで。</span><span>号・銘・刀匠の名から探せます。</span></p>
+      <div class="hero-search">
         <Search client:load />
-        <p class="note-line">
-          <a href="/plan">行く日と地域から探す（遠征の計画）</a>{" ／ "}<a href="/guide">はじめての方へ（鑑賞の手引き）</a>
-        </p>
       </div>
     </div>
+    {
+      heroSword?.image && (
+        <BladePhoto
+          image={heroSword.image}
+          alt={`${catalogSwordName(heroSword).heading}の刀身の全体`}
+          sizes="(min-width: 1400px) 1500px, (min-width: 768px) 108vw, 230vw"
+          eager
+          label={`${catalogSwordName(heroSword).heading}（${heroSword.holder_text}蔵）　`}
+        />
+      )
+    }
   </section>
 
-  <section class="sec" aria-labelledby="h-oshi">
-    <div class="wrap">
-      <OshiList client:load />
-    </div>
-  </section>
+    <section class="sec" aria-labelledby="h-now">
+      <div class="wrap">
+        <NowOnDisplay client:load swords={nowSwords} exhibitions={nowExhibitions} buildToday={buildToday} />
+        <p class="news-more"><a href="/swords">すべての刀剣を見る</a></p>
+      </div>
+    </section>
 
-  <section class="sec" aria-labelledby="h-now">
-    <div class="wrap">
-      <NowOnDisplay client:load swords={nowSwords} exhibitions={nowExhibitions} buildToday={buildToday} />
-    </div>
-  </section>
+    <section class="sec" id="exhibitions" aria-labelledby="h-ending">
+      <div class="wrap">
+        <EndingSoon client:load exhibitions={endingExhibitions} buildToday={buildToday} />
+        <p class="news-more"><a href="/exhibitions">すべての展覧会を見る</a></p>
+      </div>
+    </section>
 
-  <section class="sec" id="exhibitions" aria-labelledby="h-ending">
-    <div class="wrap">
-      <EndingSoon client:load exhibitions={endingExhibitions} buildToday={buildToday} />
-    </div>
-  </section>
+    <!-- 新着がないときに欄ごと消せるように、section は部品の中で出す -->
+    <NewsList client:load exhibitions={newsExhibitions} buildToday={buildToday} variant="top" />
 
-  <!-- 新着がないときに欄ごと消せるように、section は部品の中で出す -->
-  <NewsList client:load exhibitions={newsExhibitions} buildToday={buildToday} variant="top" />
-
-  <section class="sec" aria-label="載っている館について">
-    <div class="wrap">
-      <CoverageNote />
-    </div>
-  </section>
+    <section class="sec" aria-label="載っている館について">
+      <div class="wrap">
+        <CoverageNote />
+        <p class="note-line"><a href="/guide">刀の基礎知識（部分の名前・見どころ・札の読み方）</a></p>
+      </div>
+    </section>
 </BaseLayout>

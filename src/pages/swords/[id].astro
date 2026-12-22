@@ -1,18 +1,17 @@
 ---
-// 刀剣詳細（T-202）。案Aの構成（白鞘の号表示＋本文）に、案Bの展示情報の表と作品データの表を組み込む（D-016）。
+// 刀剣詳細（T-202、D-046）。黒い舞台に号と写真（D-047）を大きく出し、その下に展示（いま・次に会える。D-045）、作品データ、由来、出典を並べる。
 import type { GetStaticPaths } from "astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CalendarLinks from "../../components/CalendarLinks.astro";
 import SwordExhibit, { type SwordExhibitionView } from "../../components/SwordExhibit.tsx";
-import Saya from "../../components/ui/Saya.tsx";
+import BladePhoto from "../../components/ui/BladePhoto.astro";
 import SwordSpec from "../../components/SwordSpec.tsx";
-import OshiButton from "../../components/oshi/OshiButton.tsx";
 import { SwordShare } from "../../components/share/PageShare.tsx";
 import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
 import { holderLine } from "../../lib/og/card";
-import { bladeAndMei, catalogSwordName, smithNames, swordDisplayName } from "../../lib/display-name";
+import { catalogSwordName, swordDisplayName } from "../../lib/display-name";
 import { todayJst } from "../../lib/date";
 import type { SwordShareInput } from "../../lib/share-text";
 import { swordCalendarEvents } from "../../lib/ics";
@@ -109,39 +108,31 @@ const lastChecked = latestRetrievedAt(sword.sources);
 <BaseLayout
   title={name.heading}
   width="full"
+  current="search"
+  darkTop
   description={`${name.heading}（${[name.subtitle, holderTag].filter(Boolean).join("・")}）の展示情報。いま・どこで・いつまで見られるか。`}
 >
-  <div class="wrap">
-    <nav class="gothic pt-4 text-xs text-usuzumi" aria-label="現在の位置">
-      <a href="/">トップ</a>
-      {
-        firstSmith && (
-          <>
-            {" ／ "}
-            <a href={`/smiths/${firstSmith.id}`}>{firstSmith.kind === "school" ? "流派" : "刀匠"} {firstSmith.name}</a>
-          </>
-        )
-      }
-      {" ／ "}<span aria-current="page">{name.heading}</span>
-    </nav>
-
-    <article class="sword-page pt-5 pb-4" data-has-go={go ? "" : undefined}>
-      <Saya
-        text={name.heading}
-        isGo={go !== null}
-        reading={go ? sword.go_reading : null}
-        side={go ? bladeAndMei(sword) : smithNames(sword, smiths)}
-      />
-
-      <div class="min-w-0" data-area="head">
-        <h1
-          class:list={[
-            "m-0 leading-[1.4] font-extrabold",
-            // 号のない刀は、見出しが長い銘になる。スマホで何行にもならないように小さくする
-            [...name.heading].length > 16 ? "text-[18px] tracking-[0.04em] min-[900px]:text-[24px]" : "text-[28px] tracking-[0.1em]",
-          ]}
-        >{name.heading}</h1>
-        {name.subtitle && <p class="mt-1 text-base text-usuzumi">{name.subtitle}</p>}
+  <div class="stage sword-stage">
+    <div class="wrap">
+      <nav aria-label="現在の位置">
+        <ol class="crumbs">
+          <li><a href="/">トップ</a></li>
+          <li><a href="/swords">刀剣</a></li>
+          {
+            firstSmith && (
+              <li>
+                <a href={`/smiths/${firstSmith.id}`}>{firstSmith.name}</a>
+              </li>
+            )
+          }
+          <li><span aria-current="page">{name.heading}</span></li>
+        </ol>
+      </nav>
+      <div class="head">
+        {/* 号のない刀は、見出しが長い銘になるので、小さめに組む */}
+        <h1 data-long={[...name.heading].length > 10 ? "" : undefined}>{name.heading}</h1>
+        {go && sword.go_reading && <p class="yomi">{sword.go_reading}</p>}
+        {name.subtitle && <p class="sub">{name.subtitle}</p>}
         <ul class="tags">
           {
             tags.map((t) => (
@@ -152,65 +143,85 @@ const lastChecked = latestRetrievedAt(sword.sources);
           }
           {
             sword.confidence === "unverified" && (
-              <li class="border-0! p-0!">
+              <li data-plain>
                 <UnverifiedBadge title="この刀の情報は、出典での確認がまだ済んでいません" />
               </li>
             )
           }
         </ul>
+      </div>
+      {
+        sword.image && (
+          <BladePhoto
+            image={sword.image}
+            alt={`${name.heading}の刀身の全体`}
+            sizes="(min-width: 1120px) 1056px, (min-width: 768px) calc(100vw - 64px), 220vw"
+            eager
+            pan
+          />
+        )
+      }
+    </div>
+  </div>
 
-        <OshiButton client:load swordId={sword.id} />
+  <div class="wrap">
+    <article>
+      <div class="sword-body">
+        <div class="stack">
+          <section aria-labelledby="h-exhibit">
+            <h2 id="h-exhibit" class="cap">展示<span>この刀に会える場所と期間</span></h2>
+            <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} exhibitions={exhibitionViews} buildToday={todayJst()} />
+          </section>
+
+          <CalendarLinks swordId={sword.id} events={calendarEvents} />
+
+          {
+            (sword.story || sword.provenance) && (
+              <div class="prose">
+                {sword.story && (
+                  <>
+                    <h2>{go ? "号の由来" : "この刀について"}</h2>
+                    <p>{sword.story}</p>
+                  </>
+                )}
+                {sword.provenance && (
+                  <>
+                    <h2>伝来</h2>
+                    <p>{sword.provenance.replace(/\s*→\s*/g, " → ")}</p>
+                  </>
+                )}
+              </div>
+            )
+          }
+        </div>
+
+        <aside class="stack">
+          <section aria-labelledby="h-spec">
+            <h2 id="h-spec" class="cap">作品データ</h2>
+            <SwordSpec sword={sword} smiths={smiths} holderHref={holder.href} />
+          </section>
+
+          <div>
+            {
+              sword.official_image_url && (
+                <a class="btn" href={sword.official_image_url} rel="noopener noreferrer" target="_blank">
+                  公式の画像ページを見る ↗<small>{officialImageHost}（外部サイト）</small>
+                </a>
+              )
+            }
+            <SwordShare client:load sword={share} url={Astro.site ? new URL(sharePath, Astro.site).href : sharePath} buildToday={todayJst()} />
+          </div>
+        </aside>
       </div>
 
-      <div class="min-w-0" data-area="body">
-        <section aria-labelledby="h-exhibit">
-          <h2 id="h-exhibit" class="cap rule-double pt-3">展示<span>この刀に会える場所と期間</span></h2>
-          <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} exhibitions={exhibitionViews} buildToday={todayJst()} />
-        </section>
-
-        <CalendarLinks swordId={sword.id} events={calendarEvents} />
-
-        {
-          sword.official_image_url && (
-            <div class="actions">
-              <a class="btn" href={sword.official_image_url} rel="noopener noreferrer" target="_blank">
-                公式の画像ページを見る ↗<small>{officialImageHost}（外部サイト）</small>
-              </a>
-            </div>
-          )
-        }
-
-        <SwordShare client:load sword={share} url={Astro.site ? new URL(sharePath, Astro.site).href : sharePath} buildToday={todayJst()} />
-
-        <section class="mt-8" aria-labelledby="h-spec">
-          <h2 id="h-spec" class="cap">作品データ</h2>
-          <SwordSpec sword={sword} smiths={smiths} holderHref={holder.href} />
-        </section>
-
-        {
-          (sword.story || sword.provenance) && (
-            <div class="prose">
-              {sword.story && (
-                <>
-                  <h2>{go ? "号の由来" : "この刀について"}</h2>
-                  <p>{sword.story}</p>
-                </>
-              )}
-              {sword.provenance && (
-                <>
-                  <h2>伝来</h2>
-                  <p>{sword.provenance.replace(/\s*→\s*/g, " → ")}</p>
-                </>
-              )}
-            </div>
-          )
-        }
-
-        <SourceList
-          groups={[{ sources: sword.sources, confidence: sword.confidence }, ...exhibitionSourceGroups]}
-          verifiedAt={lastChecked}
-        />
-      </div>
+      <SourceList
+        groups={[
+          { sources: sword.sources, confidence: sword.confidence },
+          ...(sword.image ? [{ label: "写真", sources: [{ url: sword.image.source_url, title: `${sword.image.credit}${sword.image.edited ? `（加工：${sword.image.edited}）` : ""}`, retrieved_at: sword.image.retrieved_at }] }] : []),
+          ...exhibitionSourceGroups,
+        ]}
+        verifiedAt={lastChecked}
+      />
     </article>
   </div>
 </BaseLayout>

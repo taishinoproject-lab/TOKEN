@@ -41,11 +41,11 @@ export function EndingSoonView({ exhibitions, today }: { exhibitions: EndingExhi
   return (
     <>
       <div className="sec-h">
-        <h2 id="h-ending">会期終了が近い展覧会</h2>
+        <h2 id="h-ending">まもなく終わる展覧会</h2>
         <span className="aside">{ENDING_SOON_DEFAULTS.withinDays}日以内に終わる展覧会 ／ 終了日の近い順</span>
       </div>
       {items.length === 0 ? (
-        <p className="gothic mt-4 text-sm">{ENDING_SOON_DEFAULTS.withinDays}日以内に会期が終わる展覧会は、登録されていません。</p>
+        <p className="empty">{ENDING_SOON_DEFAULTS.withinDays}日以内に会期が終わる展覧会は、登録されていません。</p>
       ) : (
         <ExList items={items} />
       )}

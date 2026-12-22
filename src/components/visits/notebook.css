@@ -1,9 +1,14 @@
-/* 訪剣帖（T-210）。色と書体は案A（docs/design/system.md）。一覧は案Bの .ex-list の形（左に日付、右に展覧会名と館）。 */
-.notebook .note-line {
-  margin-top: 10px;
-}
+/* 訪剣帖（T-210）。色と書体は docs/design/system.md。 */
 .nb-form {
-  margin-top: 20px;
+  margin-top: 16px;
+  padding: 20px;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+@media (min-width: 768px) {
+  .nb-form {
+    padding: 28px;
+  }
 }
 .nb-form fieldset {
   border: 0;
@@ -16,96 +21,102 @@
 }
 .nb-form legend {
   width: 100%;
-  margin-bottom: 4px;
+  margin-bottom: 0;
 }
 .nb-label {
   display: block;
   margin: 18px 0 6px;
-  font-family: var(--font-gothic);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  font-size: var(--text-footnote);
+  font-weight: 600;
 }
 .nb-label small {
-  font-weight: 400;
-  color: var(--color-usuzumi);
   margin-left: 4px;
+  font-weight: 400;
+  color: var(--color-ink-2);
 }
 .nb-hint {
-  margin: 6px 0 0;
-  font-family: var(--font-gothic);
-  font-size: 12px;
-  color: var(--color-usuzumi);
+  margin: 8px 0 0;
+  font-size: var(--text-caption);
+  color: var(--color-ink-2);
+}
+.nb-form .search-box {
+  background: var(--color-bg);
 }
 .nb-options {
-  margin-top: 8px;
-  border-top: 1px solid var(--color-mokume);
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: var(--radius-ctl);
+  background: var(--color-bg);
 }
 .nb-option {
   display: flex;
   gap: 10px;
   align-items: flex-start;
-  padding: 10px 8px;
-  border-bottom: 1px solid var(--color-mokume);
-  background: var(--color-washi);
+  padding: 11px 14px;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-line) 60%, transparent);
   cursor: pointer;
 }
+.nb-option:last-child {
+  border-bottom: 0;
+}
 .nb-option[data-checked] {
-  background: var(--color-shiraki-2);
-  box-shadow: inset 3px 0 0 var(--color-sumi);
+  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
 }
 .nb-option input {
-  margin-top: 6px;
   flex: none;
-  accent-color: var(--color-sumi);
   width: 18px;
   height: 18px;
+  margin-top: 4px;
+  accent-color: var(--color-accent-fill);
 }
 .nb-option .t {
   display: block;
-  font-size: 15px;
+  font-size: var(--text-callout);
   font-weight: 600;
   line-height: 1.5;
 }
 .nb-option .v {
   display: block;
-  font-family: var(--font-gothic);
-  font-size: 12px;
-  color: var(--color-usuzumi);
+  font-size: var(--text-caption);
+  color: var(--color-ink-2);
   font-variant-numeric: tabular-nums;
 }
 .nb-input {
   display: block;
   width: 100%;
-  border: 1px solid var(--color-sumi);
-  background: var(--color-washi);
-  color: var(--color-sumi);
+  padding: 11px 14px;
+  border: 0;
+  border-radius: var(--radius-ctl);
+  background: var(--color-bg);
+  box-shadow: inset 0 0 0 1px var(--color-line);
+  color: var(--color-ink);
   font: inherit;
-  font-size: 16px; /* iPhone で入力時に拡大されないように 16px 以上 */
-  padding: 10px 12px;
-  border-radius: 0;
+  font-size: 1rem; /* iPhone で入力時に拡大されないように 16px 以上 */
+}
+.nb-input:focus-visible {
+  outline: none;
+  box-shadow:
+    inset 0 0 0 1px var(--color-accent),
+    0 0 0 4px color-mix(in srgb, var(--color-accent) 28%, transparent);
 }
 .nb-input[type="date"] {
   max-width: 14em;
   min-height: 46px;
-  font-family: var(--font-gothic);
 }
 .nb-input::placeholder {
-  color: var(--color-placeholder);
+  color: var(--color-ink-2);
 }
 .nb-errors {
   margin: 14px 0 0;
-  padding: 10px 12px 10px 28px;
-  border-left: 3px solid var(--color-shu);
-  background: color-mix(in srgb, var(--color-shu) 7%, var(--color-washi));
-  font-family: var(--font-gothic);
-  font-size: 13px;
-  color: var(--color-shu);
+  padding: 12px 14px 12px 32px;
+  border-radius: var(--radius-ctl);
+  background: color-mix(in srgb, var(--color-alert) 9%, var(--color-surface));
+  font-size: var(--text-footnote);
+  color: var(--color-alert);
 }
 .nb-submit {
   width: 100%;
-  margin-top: 18px;
-  cursor: pointer;
+  margin-top: 20px;
 }
 @media (min-width: 600px) {
   .nb-submit {
@@ -114,22 +125,21 @@
   }
 }
 .nb-message {
-  margin: 10px 0 0;
+  margin: 10px 4px 0;
   min-height: 1.6em;
-  font-family: var(--font-gothic);
-  font-size: 13px;
-  color: var(--color-ok);
+  font-size: var(--text-footnote);
+  color: var(--color-live);
 }
 .nb-list-h {
   margin-top: 28px;
 }
 .nb-empty {
-  margin: 12px 0 0;
-  font-family: var(--font-gothic);
-  font-size: 13px;
-  color: var(--color-usuzumi);
+  font-size: var(--text-callout);
+  color: var(--color-ink-2);
 }
 .nb-list {
+  display: grid;
+  gap: 10px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -139,38 +149,37 @@
   grid-template-columns: 7.5em minmax(0, 1fr) auto;
   gap: 4px 14px;
   align-items: start;
-  padding: 14px 10px;
-  border-bottom: 1px solid var(--color-mokume);
-  background: var(--color-washi);
+  padding: 16px 20px;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
 }
 .nb-list .date {
-  font-family: var(--font-gothic);
-  font-size: 13px;
+  font-size: var(--text-footnote);
   line-height: 1.6;
-  border-right: 1px solid var(--color-mokume);
-  padding-right: 10px;
+  color: var(--color-ink-2);
 }
 .nb-list .date b {
   font-weight: 700;
+  color: var(--color-ink);
 }
 .nb-list .body {
   min-width: 0;
 }
 .nb-list .t {
   display: block;
-  font-size: 16px;
-  font-weight: 600;
+  color: var(--color-ink);
+  font-size: var(--text-headline);
+  font-weight: 700;
   line-height: 1.5;
 }
 .nb-list .v {
   display: inline-block;
-  font-family: var(--font-gothic);
-  font-size: 13px;
-  color: var(--color-usuzumi);
+  font-size: var(--text-footnote);
+  color: var(--color-ink-2);
 }
 .nb-list .n {
   margin: 6px 0 0;
-  font-size: 14px;
+  font-size: var(--text-callout);
   line-height: 1.8;
   white-space: pre-wrap;
 }
@@ -178,7 +187,6 @@
 .nb-swords {
   max-height: 340px;
   overflow-y: auto;
-  border-bottom: 1px solid var(--color-mokume);
 }
 @media (min-width: 600px) {
   .nb-swords {
@@ -192,13 +200,12 @@
   align-items: center;
   gap: 0 14px;
   margin: 4px 0 0;
-  font-size: 15px;
+  font-size: var(--text-callout);
   line-height: 1.6;
 }
 .nb-list .s span {
-  font-family: var(--font-gothic);
-  font-size: 12px;
-  color: var(--color-usuzumi);
+  font-size: var(--text-caption);
+  color: var(--color-ink-2);
 }
 .nb-list .s a {
   display: inline-flex;
@@ -206,18 +213,14 @@
   min-height: 44px;
 }
 .nb-delete {
-  font-family: var(--font-gothic);
-  font-size: 12px;
-  border: 1px solid var(--color-usuzumi);
-  color: var(--color-usuzumi);
-  background: none;
-  padding: 6px 10px;
   min-height: 36px;
-  cursor: pointer;
+  padding: 4px 14px;
+  font-size: var(--text-caption);
+  font-weight: 400;
+  color: var(--color-ink-2);
 }
 .nb-delete:hover {
-  color: var(--color-shu);
-  border-color: var(--color-shu);
+  color: var(--color-alert);
 }
 @media (max-width: 599px) {
   .nb-list li {
@@ -225,20 +228,17 @@
   }
   .nb-list .date {
     grid-column: 1 / -1;
-    border-right: 0;
-    padding-right: 0;
   }
 }
-
 /* 地図のピンの説明の「訪問済み」（訪剣帖に記録がある館） */
 .token-map .token-visited {
   display: inline-block;
-  font-family: var(--font-gothic);
+  padding: 0 6px;
+  border-radius: 6px;
+  background: #e3f1e6;
+  color: #1a7f37;
   font-size: 11px;
   font-weight: 700;
-  line-height: 1.5;
-  padding: 0 5px;
-  color: var(--color-ok);
-  border: 1px solid var(--color-ok);
+  line-height: 1.6;
   white-space: nowrap;
 }

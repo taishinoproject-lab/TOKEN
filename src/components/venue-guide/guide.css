@@ -1,18 +1,13 @@
-/* 館の実用情報（D-040）。色と書体は案A（docs/design/system.md）。 */
+/* 館の実用情報（D-040）。 */
 .venue-guide-table {
   margin-top: 16px;
 }
-.venue-guide .note-line {
-  overflow-wrap: anywhere;
-}
 .hours-link {
-  margin: 4px 0 0;
-  font-family: var(--font-gothic);
-  font-size: 14px;
+  margin: 6px 4px 0;
+  font-size: var(--text-callout);
 }
 .hours-link a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 0 8px;
 }

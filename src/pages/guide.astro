@@ -1,8 +1,10 @@
 ---
-// 鑑賞の手引き（D-038）。はじめて刀を見に行く人が、行く前の夜や電車の中で3〜4分で読めるようにする。
+// 刀の基礎知識（D-038、D-048）。刀の部分の名前、見どころ、札の読み方、種類と時代を、短く読めるようにする。
+// 行く前に確かめることや会場での心得は、刀そのものの説明ではないので載せない（D-048）。
 // 事実は、博物館などの公的なページで確かめたものだけを書く（出典は src/lib/guide.ts）。
 import { getEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/ui/PageHeader.astro";
 import BladeFacing from "../components/guide/BladeFacing.astro";
 import BladeParts from "../components/guide/BladeParts.astro";
 import ExampleLink from "../components/guide/ExampleLink.astro";
@@ -17,7 +19,6 @@ const toc = [
   { id: "parts", label: "刀の部分の名前" },
   { id: "points", label: "見どころは3つ" },
   { id: "label", label: "札と目録の読み方" },
-  { id: "before", label: "行く前に確かめること" },
   { id: "types", label: "刀の種類と時代" },
 ];
 
@@ -40,16 +41,13 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
 ---
 
 <BaseLayout current="guide"
-  title="鑑賞の手引き"
-  description="はじめて刀を見に行く人へ。刀の部分の名前、3つの見どころ、札の読み方、行く前に確かめることを、3〜4分で読めるようにまとめました。"
+  title="刀の基礎知識"
+  description="刀の部分の名前、3つの見どころ、札の読み方、種類と時代。展示を見る前に知っておきたい基本を、短くまとめました。"
 >
+  <PageHeader title="刀の基礎知識" lead="部分の名前、見どころ、札の読み方、種類と時代。知っていると展示がもっと面白くなる基本を、短くまとめました。" />
   <article class="doc guide">
-    <h1>鑑賞の手引き</h1>
-    <p class="lead">
-      はじめて刀を見に行く人のための、3〜4分の予習です。全部おぼえなくて大丈夫。気になるところだけ読んでください。
-    </p>
 
-    <nav class="g-toc" aria-label="この手引きの目次">
+    <nav class="g-toc" aria-label="このページの目次">
       <ol>
         {toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}
       </ol>
@@ -92,15 +90,6 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
       </p>
       <GuideSources keys={["toukenCharm", "toukenHistory", "kyohakuGuide", "bunkaIshida", "tetsuMuseum"]} />
 
-      <div class="g-box">
-        <h3>会場では、自分が動く</h3>
-        <ul>
-          <li><b>目の高さを、刀にそろえる。</b>低い位置にあれば、しゃがんで合わせます。</li>
-          <li><b>左右に少しずつ動く。</b>光の当たり方が変わり、見えなかった刃文が浮かびます。</li>
-          <li><b>見えなくても気にしない。</b>ケースや照明によって、刃文が見えにくいこともあります。</li>
-        </ul>
-        <GuideSources keys={["tetsuMuseum"]} />
-      </div>
     </section>
 
     <section aria-labelledby="label">
@@ -168,65 +157,6 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
         <div><dt>特別重要刀剣など</dt><dd>日本美術刀剣保存協会の審査による区分。国の指定とは別。</dd></div>
       </dl>
       <GuideSources keys={["bunkaDesignation", "bunkaJubi", "bunkaGyobutsu", "toukenRanks"]} />
-    </section>
-
-    <section aria-labelledby="before">
-      <h2 id="before">行く前に確かめること</h2>
-      <ol class="g-check">
-        <li>
-          <h3>その刀が、いま出ているか</h3>
-          <p>
-            所蔵する館に行っても、いつも展示されているとは限りません。刀のページの「展示」に「いま会えます」とあるか、いつまでかを確かめてください。
-          </p>
-          <p class="g-exs"><a class="g-ex" href="/swords">刀を探す</a></p>
-        </li>
-        <li>
-          <h3>前期・後期、展示替え</h3>
-          <p>
-            同じ展覧会でも、期間によって出る刀が替わることがあります。刀のページの「この刀の展示」に、前期・後期などの区分と日付を載せています。
-          </p>
-        </li>
-        <li>
-          <h3>休館日</h3>
-          <p>
-            決まった曜日のほかに、展示替えの間も休む館があります。館のページの「館の公式サイト」から、行く日の予定を見ておくと安心です。
-          </p>
-        </li>
-        <li>
-          <h3>写真を撮れるか</h3>
-          <p>
-            館や作品で違います。東京国立博物館の平常展は、禁止の印がある作品を除いて撮影できますが、特別展は原則禁止。京都国立博物館は、展示室での撮影を断っています。
-          </p>
-        </li>
-        <li>
-          <h3>予約がいるか</h3>
-          <p>
-            人気の展覧会では、日付を指定した券を先に買う場合があります。2025年の徳川美術館の刀剣展では、前期の土日祝だけ事前の購入が必要でした。展覧会の公式ページで確かめてください。
-          </p>
-        </li>
-      </ol>
-      <GuideSources keys={["bunkaKyoKatana", "osafuneVisit", "tnmFaq", "tnmRequests", "kyohakuRequests", "tokugawaTicket"]} />
-
-      <div class="g-box">
-        <h3>見逃さないために</h3>
-        <ul>
-          <li>刀のページで<b>「推しの刀に登録」</b>を押すと、トップで展示の状態をまとめて見られます。</li>
-          <li>刀ごと・地域ごとに、展示の予定をスマホのカレンダーで受け取れます。</li>
-        </ul>
-        <p class="g-exs">
-          <a class="g-ex" href="/#h-oshi">推しの刀</a><a class="g-ex" href="/calendars">地域ごとのカレンダー</a>
-        </p>
-      </div>
-
-      <h3>会場での心得</h3>
-      <ul>
-        <li>作品にもケースにも触れない。手の跡がつくと、次の人が見づらくなります。</li>
-        <li>メモは鉛筆で。ペンやシャープペンシルは使えない館があります。</li>
-        <li>フラッシュや懐中電灯は使わない。</li>
-        <li>会話と靴の音は控えめに。大きな荷物はロッカーへ。</li>
-        <li>照明や温度は、作品を守るために調整されています。脱ぎ着しやすい服装で。</li>
-      </ul>
-      <GuideSources keys={["tnmRequests", "kyohakuRequests"]} />
     </section>
 
     <section aria-labelledby="types">

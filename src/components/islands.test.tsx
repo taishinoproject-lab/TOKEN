@@ -134,7 +134,7 @@ describe("NowOnDisplayView（いま会える刀）", () => {
 
   it("今日の日付で、展示中の刀だけを目録に出す", () => {
     const out = renderToStaticMarkup(<NowOnDisplayView swords={swords} exhibitions={nowExhibitions} today="2026-10-07" />);
-    expect(out).toContain("10月7日 現在、展示中 ／ 1件");
+    expect(out).toContain("10月7日現在、1件を展示中");
     expect(out).toContain("三日月宗近");
     expect(out).not.toContain("童子切安綱");
     expect(out).toContain("「名刀展」");

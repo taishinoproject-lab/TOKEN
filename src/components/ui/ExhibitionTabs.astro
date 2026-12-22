@@ -1,0 +1,24 @@
+---
+// 展覧会の中の切り替え（D-048）。一覧・地図・新着・訪剣帖は、どれも展覧会を別の見方で出すページなので、
+// 上の帯のナビには並べず、「展覧会」の下の階層にまとめる。
+interface Props {
+  current: "list" | "map" | "news" | "visits";
+}
+const { current } = Astro.props;
+const items = [
+  { key: "list", href: "/exhibitions", label: "一覧" },
+  { key: "map", href: "/map", label: "地図" },
+  { key: "news", href: "/news", label: "新着" },
+  { key: "visits", href: "/visits", label: "訪剣帖" },
+] as const;
+---
+
+<nav class="seg" aria-label="展覧会の見方">
+  {
+    items.map((item) => (
+      <a href={item.href} aria-current={current === item.key ? "page" : undefined}>
+        {item.label}
+      </a>
+    ))
+  }
+</nav>

@@ -3,6 +3,7 @@
 import type { GetStaticPaths } from "astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHeader from "../../components/ui/PageHeader.astro";
 import ExhibitionInfo, { type ExhibitionInfoData } from "../../components/ExhibitionInfo.tsx";
 import ExhibitionStatusLabel from "../../components/ExhibitionStatusLabel.tsx";
 import { ExhibitionShare } from "../../components/share/PageShare.tsx";
@@ -108,23 +109,17 @@ const hostOf = (url: string) => new URL(url).hostname;
 
 <BaseLayout title={ex.title} width="full" current="exhibitions" description={`${ex.title}（${venue?.name ?? ""}）の会期・展示期間・出品リスト。`}>
   <div class="wrap">
-    <nav class="gothic pt-4 text-xs text-usuzumi" aria-label="現在の位置">
-      <a href="/">トップ</a>{" ／ "}<a href="/exhibitions">展覧会</a>{" ／ "}<span aria-current="page">{ex.title}</span>
-    </nav>
-
-    <article class="max-w-[880px] pt-5 pb-4">
-      <header>
-        <h1 class="m-0 text-[26px] leading-[1.45] font-extrabold tracking-[0.08em] min-[900px]:text-[30px]">{ex.title}</h1>
-        <p class="gothic tnum mt-2 text-sm">
+    <article>
+      <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title={ex.title} sub={venue ? `${venue.name}${ex.room ? `　${ex.room}` : ""}` : undefined}>
+        <p class="tnum mt-3 text-[0.9375rem]">
           <ExhibitionStatusLabel client:load exhibition={ex} buildToday={buildToday} />
           {formatSession(ex.start_date, ex.end_date, ex.permanent)}
           {ex.confidence === "unverified" && <UnverifiedBadge title="この展覧会の情報は、公式サイトでの確認がまだ済んでいません" />}
         </p>
-        {venue && <p class="mt-1 text-base text-usuzumi">{venue.name}{ex.room && `　${ex.room}`}</p>}
-      </header>
+      </PageHeader>
 
-      <section class="mt-6" aria-labelledby="h-info">
-        <h2 id="h-info" class="cap rule-double pt-3">展示情報<span>会場・会期・展示期間・観覧料</span></h2>
+      <section class="sec" data-first aria-labelledby="h-info">
+        <h2 id="h-info" class="cap">展示情報<span>会場・会期・展示期間・観覧料</span></h2>
         <ExhibitionInfo client:load exhibition={info} buildToday={buildToday} />
       </section>
 
@@ -149,7 +144,7 @@ const hostOf = (url: string) => new URL(url).hostname;
         </div>
         {
           rows.length === 0 ? (
-            <p class="gothic mt-4 text-sm">
+            <p class="empty">
               出品リストは登録されていません。{ex.list_url ? "公式の出品目録をご覧ください。" : "出品作品は公式ページでご確認ください。"}
             </p>
           ) : (
@@ -168,9 +163,9 @@ const hostOf = (url: string) => new URL(url).hostname;
               <h2 id="h-map">会場の地図</h2>
               <span class="aside">{venue.address ?? `${venue.prefecture}${venue.city}`}</span>
             </div>
-            <div class="mt-3">
+            <div>
               <VenueMap client:only="react" venue={toMapVenue(venue)}>
-                <p slot="fallback" class="gothic text-sm">地図を読み込んでいます…</p>
+                <p slot="fallback" class="empty">地図を読み込んでいます…</p>
               </VenueMap>
             </div>
           </section>

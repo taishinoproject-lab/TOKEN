@@ -3,6 +3,7 @@
 import type { GetStaticPaths } from "astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHeader from "../../components/ui/PageHeader.astro";
 import ExhibitionIndex, { type IndexExhibition } from "../../components/ExhibitionIndex.tsx";
 import VenueGuide from "../../components/venue-guide/VenueGuide.tsx";
 import VenueNotices from "../../components/VenueNotices.tsx";
@@ -38,24 +39,15 @@ const hostOf = (url: string) => new URL(url).hostname;
 
 <BaseLayout title={venue.name} width="full" description={`${venue.name}（${venue.prefecture}${venue.city}）の刀剣の展覧会と地図。`}>
   <div class="wrap">
-    <nav class="gothic pt-4 text-xs text-usuzumi" aria-label="現在の位置">
-      <a href="/">トップ</a>{" ／ "}<a href="/map">地図</a>{" ／ "}<span aria-current="page">{venue.name}</span>
-    </nav>
-
-    <article class="max-w-[880px] pt-5 pb-4">
-      <header>
-        <p class="gothic m-0 text-xs tracking-[0.2em] text-usuzumi">館</p>
-        <h1 class="m-0 text-[28px] leading-[1.4] font-extrabold tracking-[0.1em]">{venue.name}</h1>
-        <p class="mt-1 text-base text-usuzumi">
-          {venue.prefecture}{venue.city}
-          {venue.confidence === "unverified" && <UnverifiedBadge title="この館の情報は、出典での確認がまだ済んでいません" />}
-        </p>
-      </header>
+    <article>
+      <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }, { label: "地図", href: "/map" }]} kicker="館" title={venue.name} sub={`${venue.prefecture}${venue.city}`}>
+        {venue.confidence === "unverified" && <p class="mt-2"><UnverifiedBadge title="この館の情報は、出典での確認がまだ済んでいません" /></p>}
+      </PageHeader>
 
       {venue.notices && <VenueNotices client:load groups={[{ notices: venue.notices }]} buildToday={buildToday} />}
 
-      <section class="mt-6" aria-labelledby="h-info">
-        <h2 id="h-info" class="cap rule-double pt-3">館の情報</h2>
+      <section class="sec" data-first aria-labelledby="h-info">
+        <h2 id="h-info" class="cap">館の情報</h2>
         <table class="exhibit">
           <caption class="sr-only">館の情報</caption>
           <tbody>
@@ -88,9 +80,9 @@ const hostOf = (url: string) => new URL(url).hostname;
           <h2 id="h-map">地図</h2>
           <span class="aside">{address}</span>
         </div>
-        <div class="mt-3">
+        <div>
           <VenueMap client:only="react" venue={toMapVenue(venue)}>
-            <p slot="fallback" class="gothic text-sm">地図を読み込んでいます…</p>
+            <p slot="fallback" class="empty">地図を読み込んでいます…</p>
           </VenueMap>
         </div>
       </section>
@@ -102,7 +94,7 @@ const hostOf = (url: string) => new URL(url).hostname;
         </div>
         {
           exhibitions.length === 0 ? (
-            <p class="gothic mt-4 text-sm">登録されている展覧会はありません。</p>
+            <p class="empty">登録されている展覧会はありません。</p>
           ) : (
             <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={buildToday} idPrefix="venue-ex" />
           )

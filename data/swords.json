@@ -22,6 +22,15 @@
     "story": "刃文のすぐ上に、三日月のような形の白い線がいくつも輝いて見えることから、この名が付いた。室町時代から「天下五剣」の一つに数えられる。豊臣秀吉の妻・高台院の遺品として、徳川秀忠に贈られた。",
     "provenance": "高台院→徳川秀忠→徳川将軍家→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20103-1?locale=ja",
+    "image": {
+      "file": "mikazuki-munechika.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20103-1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "画面に表示した画像を取り込み、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/search/title:三日月",
