@@ -3098,6 +3098,7 @@
     "exhibits": [
       {
         "label": "国宝 刀 金象嵌銘 天正十三十二月日江本阿彌磨上之（花押）／所持稲葉勘右衛門尉（名物 稲葉江）",
+        "sword_id": "inaba-go",
         "smith_id": "go-yoshihiro",
         "period_ids": [
           "前期"
@@ -3106,6 +3107,7 @@
       },
       {
         "label": "国宝 短刀 無銘 正宗（名物 九鬼正宗）",
+        "sword_id": "kuki-masamune",
         "smith_id": "masamune",
         "period_ids": [
           "後期"
@@ -3114,6 +3116,7 @@
       },
       {
         "label": "短刀 銘 吉光（名物 朝倉藤四郎）",
+        "sword_id": "asakura-toshiro",
         "smith_id": "awataguchi-yoshimitsu",
         "period_ids": [
           "前期",
@@ -3123,6 +3126,7 @@
       },
       {
         "label": "国宝 太刀 銘 則国",
+        "sword_id": "awataguchi-norikuni-tachi-1",
         "period_ids": [
           "後期"
         ],
@@ -3137,6 +3141,7 @@
       },
       {
         "label": "国宝 太刀 銘 康次",
+        "sword_id": "yasutsugu-tachi-1",
         "period_ids": [
           "後期"
         ],
@@ -3144,6 +3149,7 @@
       },
       {
         "label": "重要美術品 太刀 銘 安綱（号 天光丸）",
+        "sword_id": "tenkomaru",
         "smith_id": "yasutsuna",
         "period_ids": [
           "前期",
@@ -3327,7 +3333,9 @@
     "exhibits": [
       {
         "label": "刀 無銘 伝正宗（名物 若狭正宗）",
-        "note": "皇居三の丸尚蔵館収蔵"
+        "sword_id": "wakasa-masamune",
+        "note": "皇居三の丸尚蔵館収蔵",
+        "smith_id": "masamune"
       }
     ],
     "sources": [
@@ -3395,6 +3403,7 @@
       },
       {
         "label": "太刀 銘「康次」",
+        "sword_id": "yasutsugu-tachi-1",
         "note": "本文に「国宝の日本刀『太刀 銘 康次』」とある"
       },
       {
@@ -3802,6 +3811,7 @@
     "exhibits": [
       {
         "label": "脇差 無銘 号 「雷切丸」",
+        "sword_id": "raikirimaru",
         "note": "立花家史料館所蔵"
       },
       {
