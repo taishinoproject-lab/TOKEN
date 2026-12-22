@@ -7,7 +7,7 @@ export type ExhibitionStatus = "upcoming" | "ongoing" | "ended" | "cancelled" | 
 
 type ExhibitionDates = Pick<Exhibition, "start_date" | "end_date" | "status">;
 export type ExhibitionForStatus = Pick<Exhibition, "id" | "start_date" | "end_date" | "status" | "periods"> & {
-  exhibits: Pick<Exhibit, "sword_id" | "period_ids">[];
+  exhibits: Pick<Exhibit, "sword_id" | "period_ids" | "dates_unconfirmed">[];
 };
 
 export interface DateRange {
@@ -80,12 +80,15 @@ export type SwordStatus =
   | { kind: "coming_in_ongoing"; exhibitionId: string; from: IsoDate }
   /** 3. 開催予定の展覧会に出品される */
   | { kind: "upcoming_exhibition"; exhibitionId: string; from: IsoDate }
-  /** 4. どれでもない（所蔵先を表示する） */
+  /** 4. 出品は告知されているが、展示日が分からない（D-032）。start・end は展覧会の会期 */
+  | { kind: "announced"; exhibitionId: string; start: IsoDate; end: IsoDate | null; ongoing: boolean }
+  /** 5. どれでもない（所蔵先を表示する） */
   | { kind: "none" };
 
 /**
  * 刀剣ページでの状態（§9 の判定順）。
  * 同じ順位の候補が複数あるときは、1 は終了日が遅いもの（未定は最も遅いとみなす）、2・3 は開始日が早いものを選ぶ。
+ * 4 は開催中を優先し、同じなら会期の開始日が早いものを選ぶ。展示日の分からない行（dates_unconfirmed）は、1〜3 の判定に使わない。
  */
 export function swordStatus(
   swordId: string,
@@ -95,14 +98,25 @@ export function swordStatus(
   let onDisplay: Extract<SwordStatus, { kind: "on_display" }> | null = null;
   let coming: Extract<SwordStatus, { kind: "coming_in_ongoing" }> | null = null;
   let upcoming: Extract<SwordStatus, { kind: "upcoming_exhibition" }> | null = null;
+  let announced: Extract<SwordStatus, { kind: "announced" }> | null = null;
 
   for (const ex of exhibitions) {
     const exStatus = exhibitionStatus(ex, today);
     if (exStatus !== "ongoing" && exStatus !== "upcoming") continue;
 
-    const ranges = mergeRanges(
-      ex.exhibits.filter((e) => e.sword_id === swordId).flatMap((e) => exhibitDisplayRanges(ex, e)),
-    );
+    const rows = ex.exhibits.filter((e) => e.sword_id === swordId);
+    if (rows.some((e) => e.dates_unconfirmed)) {
+      const ongoing = exStatus === "ongoing";
+      if (
+        !announced ||
+        (ongoing && !announced.ongoing) ||
+        (ongoing === announced.ongoing && ex.start_date < announced.start)
+      ) {
+        announced = { kind: "announced", exhibitionId: ex.id, start: ex.start_date, end: ex.end_date, ongoing };
+      }
+    }
+
+    const ranges = mergeRanges(rows.filter((e) => !e.dates_unconfirmed).flatMap((e) => exhibitDisplayRanges(ex, e)));
     for (const r of ranges) {
       if (r.start <= today && (r.end === null || today <= r.end)) {
         if (!onDisplay || compareEndDates(r.end, onDisplay.until) > 0) {
@@ -120,7 +134,7 @@ export function swordStatus(
     }
   }
 
-  return onDisplay ?? coming ?? upcoming ?? { kind: "none" };
+  return onDisplay ?? coming ?? upcoming ?? announced ?? { kind: "none" };
 }
 
 /** 刀剣の状態を、画面に出す一文にする。 */
@@ -134,6 +148,8 @@ export function swordStatusText(status: SwordStatus, holderText: string): string
       return `${formatMonthDay(status.from)}から展示`;
     case "upcoming_exhibition":
       return `開催予定（${formatMonthDay(status.from)}から展示）`;
+    case "announced":
+      return "出品予定（展示日は要確認）";
     case "none":
       return `所蔵：${holderText}`;
   }

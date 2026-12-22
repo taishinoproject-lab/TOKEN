@@ -25,7 +25,9 @@ export function toNowExhibitions(
       end_date: ex.end_date,
       status: ex.status,
       periods: ex.periods,
-      exhibits: ex.exhibits.filter((e) => e.sword_id).map((e) => ({ sword_id: e.sword_id, period_ids: e.period_ids })),
+      exhibits: ex.exhibits
+        .filter((e) => e.sword_id)
+        .map((e) => ({ sword_id: e.sword_id, period_ids: e.period_ids, dates_unconfirmed: e.dates_unconfirmed })),
       title: ex.title,
       venueName: venueById.get(ex.venue_id)?.name ?? ex.venue_id,
       room: ex.room,

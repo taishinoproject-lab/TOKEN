@@ -310,4 +310,36 @@ describe("validateData（data-model.md §12）", () => {
       expect(warnings).toEqual([{ file: "smiths.json", target: "smith-a", message: '未確認のデータです（confidence: "unverified"）' }]);
     });
   });
+
+  describe("展示日の分からない出品（D-032）", () => {
+    it("sword_id があり period_ids がなければ通る", () => {
+      const { errors } = run((d) => {
+        d.exhibitions[0].exhibits = [{ label: "太刀", sword_id: "sword-a", dates_unconfirmed: true }];
+      });
+      expect(errors).toEqual([]);
+    });
+
+    it("sword_id がない行はエラー", () => {
+      const { errors } = run((d) => {
+        d.exhibitions[0].exhibits = [{ label: "太刀", dates_unconfirmed: true }];
+      });
+      expect(messages(errors)).toEqual(["dates_unconfirmed を付けるには sword_id が必要です"]);
+    });
+
+    it("period_ids と同時に付けた行はエラー", () => {
+      const { errors } = run((d) => {
+        d.exhibitions[0].exhibits = [
+          { label: "太刀", sword_id: "sword-a", period_ids: ["前期"], dates_unconfirmed: true },
+        ];
+      });
+      expect(messages(errors)).toEqual(["dates_unconfirmed と period_ids は同時に付けられません"]);
+    });
+
+    it("true 以外は指定できない", () => {
+      const { errors } = run((d) => {
+        d.exhibitions[0].exhibits = [{ label: "太刀", sword_id: "sword-a", dates_unconfirmed: false } as unknown as Exhibit];
+      });
+      expect(errors).toHaveLength(1);
+    });
+  });
 });

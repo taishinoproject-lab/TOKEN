@@ -109,3 +109,9 @@ describe("compareSwordsForIndex", () => {
     expect([...list].sort((a, b) => compareSwordsForIndex(a, b)).map((s) => s.id)).toEqual(["a", "o", "m", "n1"]);
   });
 });
+
+describe("exhibitRowPeriod（D-032）", () => {
+  it("展示日の分からない行は「展示日は要確認」", () => {
+    expect(exhibitRowPeriod({ periods: [] }, { dates_unconfirmed: true })).toBe("展示日は要確認");
+  });
+});

@@ -179,3 +179,56 @@ describe("終了日が未定の展覧会（D-012）", () => {
     );
   });
 });
+
+describe("展示日の分からない出品（D-032）", () => {
+  const unconfirmed = (id: string, start: string, end: string | null) => ({
+    id,
+    start_date: start,
+    end_date: end,
+    periods: [],
+    exhibits: [{ sword_id: "s", dates_unconfirmed: true as const }],
+  });
+  const dated = (id: string, start: string, end: string) => ({
+    id,
+    start_date: start,
+    end_date: end,
+    periods: [],
+    exhibits: [{ sword_id: "s" }],
+  });
+  const open = unconfirmed("open", "2026-12-05", "2027-01-17");
+
+  it("開催中でも「いま会えます」にせず、announced にする", () => {
+    expect(swordStatus("s", [open], "2026-12-22")).toEqual({
+      kind: "announced",
+      exhibitionId: "open",
+      start: "2026-12-05",
+      end: "2027-01-17",
+      ongoing: true,
+    });
+    expect(swordStatusText(swordStatus("s", [open], "2026-12-22"), "個人蔵")).toBe("出品予定（展示日は要確認）");
+  });
+
+  it("開催前は ongoing: false。開催中の展覧会を優先する", () => {
+    expect(swordStatus("s", [open], "2026-12-01")).toMatchObject({ kind: "announced", ongoing: false });
+    const later = unconfirmed("later", "2026-12-25", "2027-02-01");
+    expect(swordStatus("s", [later, open], "2026-12-22")).toMatchObject({ exhibitionId: "open" });
+  });
+
+  it("日程の分かる展示があれば、そちらを優先する", () => {
+    expect(swordStatus("s", [open, dated("x", "2027-03-01", "2027-03-31")], "2026-12-22")).toMatchObject({
+      kind: "upcoming_exhibition",
+      exhibitionId: "x",
+    });
+  });
+
+  it("同じ展覧会に日程の分かる行があれば、その行で判定する", () => {
+    const both = { ...open, exhibits: [...open.exhibits, { sword_id: "s" }] };
+    expect(swordStatus("s", [both], "2026-12-22")).toMatchObject({ kind: "on_display", until: "2027-01-17" });
+  });
+
+  it("終了・中止・延期の展覧会は出さない", () => {
+    expect(swordStatus("s", [open], "2027-01-18")).toEqual({ kind: "none" });
+    expect(swordStatus("s", [{ ...open, status: "cancelled" as const }], "2026-12-22")).toEqual({ kind: "none" });
+    expect(swordStatus("s", [{ ...open, status: "postponed" as const }], "2026-12-22")).toEqual({ kind: "none" });
+  });
+});

@@ -239,6 +239,14 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
       for (const pid of exhibit.period_ids ?? []) {
         checkRef(periodIds, pid, exhibitAt, "period_ids の展示期間", errors);
       }
+      if (exhibit.dates_unconfirmed) {
+        if (exhibit.sword_id === undefined) {
+          errors.push({ ...exhibitAt, message: "dates_unconfirmed を付けるには sword_id が必要です" });
+        }
+        if (exhibit.period_ids !== undefined) {
+          errors.push({ ...exhibitAt, message: "dates_unconfirmed と period_ids は同時に付けられません" });
+        }
+      }
     });
 
     checkConfirmedSources("exhibitions.json", ex, errors, warnings);

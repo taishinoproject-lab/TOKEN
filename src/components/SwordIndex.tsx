@@ -34,11 +34,21 @@ interface Props {
   orderNote: string;
 }
 
+/** 展示日の分からない刀に添える会期。開催中は終わり、開催前は始まりを出す */
+function announcedSession({ start, end, ongoing }: Extract<SwordStatus, { kind: "announced" }>): string {
+  if (!ongoing) return `${formatMonthDayWeek(start)}から`;
+  return end === null ? OPEN_END_LABEL : `${formatMonthDayWeek(end)}まで`;
+}
+
 function DisplayCell({ status, exhibition }: { status: SwordStatus; exhibition?: NowExhibition }) {
   if (status.kind === "none" || !exhibition) return "—";
   return (
     <>
-      {status.kind === "on_display" ? (
+      {status.kind === "announced" ? (
+        <>
+          展示日は要確認<span className="note">会期は{announcedSession(status)}</span>
+        </>
+      ) : status.kind === "on_display" ? (
         <span className="until">{status.until === null ? OPEN_END_LABEL : `${formatMonthDayWeek(status.until)}まで`}</span>
       ) : (
         `${formatMonthDayWeek(status.from)}から`
@@ -100,7 +110,7 @@ export function SwordIndexView({
     ),
   }));
   const order = filter.display
-    ? "展示中（終わりが近い順）→ 開催予定（始まりが近い順）"
+    ? "展示中（終わりが近い順）→ 開催予定（始まりが近い順）→ 出品予定（展示日は要確認）"
     : sort === "famous"
       ? "有名な刀から（運営者の選定。ほかの刀は後ろに五十音順）"
       : orderNote;

@@ -46,7 +46,7 @@ export function SwordExhibitView({ swordId, holder, exhibitions, today }: Omit<P
       value: (
         <>
           <StatusBadge tone={view.tone}>{view.badge}</StatusBadge>
-          {view.detail && <span className="until">{view.detail}</span>}
+          {view.detail && <span className={status.kind === "announced" ? "sub" : "until"}>{view.detail}</span>}
           {status.kind === "none" && (
             <span className="until">
               <LinkOrText text={holder.text} href={holder.href} />
@@ -79,7 +79,13 @@ export function SwordExhibitView({ swordId, holder, exhibitions, today }: Omit<P
           </>
         ),
       },
-      { label: "この刀の展示", value: exhibitPeriodText(exhibition, exhibition.exhibits) },
+      {
+        label: "この刀の展示",
+        value: exhibitPeriodText(
+          exhibition,
+          status.kind === "announced" ? exhibition.exhibits.filter((e) => e.dates_unconfirmed) : exhibition.exhibits,
+        ),
+      },
     );
     if (exhibition.admission) rows.push({ label: "観覧料", value: exhibition.admission });
   }
@@ -126,6 +132,11 @@ export function SwordExhibitView({ swordId, holder, exhibitions, today }: Omit<P
                   <a href={exhibitionHref(ex.id)}>{ex.title}</a>
                   {ex.venue && `（${ex.venue.name}）`}
                   <span className="gothic block text-xs text-usuzumi">{formatSession(ex.start_date, ex.end_date)}</span>
+                  {ex.exhibits.every((e) => e.dates_unconfirmed) && (
+                    <span className="gothic block text-xs text-usuzumi">
+                      出品予定（展示日は要確認。公式サイトで確認してください）
+                    </span>
+                  )}
                 </li>
               );
             })}

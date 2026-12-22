@@ -44,6 +44,24 @@ describe("filterSwords", () => {
   it("両方選ぶと、両方に当てはまる刀だけ", () => {
     expect(ids({ display: true, designated: true })).toEqual(["long", "next"]);
   });
+  it("展示日の分からない刀は、開催予定の後ろ。開催中（終わりが近い順）→ 開催前（D-032）", () => {
+    const unconfirmed = (id: string, start: string, end: string, swordId: string): ExhibitionForStatus => ({
+      ...ex(id, start, end, []),
+      exhibits: [{ sword_id: swordId, dates_unconfirmed: true }],
+    });
+    const rows = filterSwords(
+      [sword("u-next", "国宝"), sword("u-long", "国宝"), sword("u-short", "国宝"), sword("next", "国宝")],
+      [
+        unconfirmed("f", "2027-01-01", "2027-02-01", "u-next"),
+        unconfirmed("g", "2026-12-01", "2027-03-01", "u-long"),
+        unconfirmed("h", "2026-12-05", "2027-01-17", "u-short"),
+        ex("d", "2027-04-17", "2027-06-15", ["next"]),
+      ],
+      { display: true, designated: false },
+      "2026-12-22",
+    );
+    expect(rows.map((r) => r.sword.id)).toEqual(["next", "u-short", "u-long", "u-next"]);
+  });
 });
 
 describe("URL", () => {
