@@ -27,6 +27,18 @@ export interface OgCard {
   unverified: boolean;
 }
 
+/** 個別の画像がないページに付ける、サイト共通の画像の内容 */
+export const SITE_CARD: OgCard = {
+  main: "推しの刀に、会いにゆく。",
+  isGo: false,
+  mainFont: "mincho",
+  side: null,
+  label: "日本刀の展示情報",
+  title: "いま・どこで・いつまで見られるか",
+  lines: ["号・銘・刀匠の名から、全国の博物館の展示を探せます。"],
+  unverified: false,
+};
+
 type SmithFields = Pick<Smith, "id" | "name" | "kind">;
 
 /** 所蔵の行。「個人蔵」のようにすでに「蔵」を含むものはそのまま、所蔵者が不明なら出さない */

@@ -1,17 +1,18 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
+import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
-// 公開先のURL（例: https://example.com）。公開先が決まるまでは未設定でよい。
-// 設定すると、カレンダー購読のリンクと .ics の中に絶対URLが入る。
-const site = process.env.SITE_URL || undefined;
+// 公開先のURL。カレンダー購読のリンク、.ics、シェア用画像、RSS、サイトマップに絶対URLとして入る。
+// 独自ドメインに変えるときは、ここを直すか、環境変数 SITE_URL を設定する（docs/deploy.md）。
+const site = process.env.SITE_URL || "https://token-eight-coral.vercel.app";
 
 // https://docs.astro.build/en/reference/configuration-reference/
 export default defineConfig({
   site,
   output: "static",
-  integrations: [react()],
+  integrations: [react(), sitemap()],
   vite: {
     plugins: [tailwindcss()],
   },
