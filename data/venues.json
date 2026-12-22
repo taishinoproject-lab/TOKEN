@@ -911,6 +911,16 @@
     "lat": 36.661274,
     "lng": 138.19043,
     "official_url": "https://nagano.art.museum/",
+    "guide_url": "https://nagano.art.museum/info",
+    "access_url": "https://nagano.art.museum/access",
+    "nearest_station": {
+      "text": "長野電鉄 善光寺下駅から徒歩15分／JR長野駅 善光寺口からバス約15分「善光寺北」下車、徒歩3分",
+      "source": {
+        "url": "https://nagano.art.museum/access",
+        "title": "長野県立美術館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,
@@ -940,6 +950,24 @@
     "lat": 34.876205,
     "lng": 138.256287,
     "official_url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/index.html",
+    "guide_url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/20/1445916338564.html",
+    "access_url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/20/1445916338564.html",
+    "nearest_station": {
+      "text": "JR藤枝駅からバス10分「蓮華寺池公園入り口」下車、徒歩10分",
+      "source": {
+        "url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/20/1445916338564.html",
+        "title": "藤枝市郷土博物館・文学館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "写真撮影は、控えるように案内しています。",
+      "source": {
+        "url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/19/20/1445916338564.html",
+        "title": "藤枝市郷土博物館・文学館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -965,6 +993,24 @@
     "lat": 35.683659,
     "lng": 139.754089,
     "official_url": "https://shozokan.nich.go.jp/",
+    "guide_url": "https://shozokan.nich.go.jp/visit/calendar",
+    "access_url": "https://shozokan.nich.go.jp/visit/access",
+    "nearest_station": {
+      "text": "地下鉄 大手町駅 C13a出口から徒歩約5分／JR東京駅 丸の内北口から徒歩約15分（どちらも大手門から入る場合）",
+      "source": {
+        "url": "https://shozokan.nich.go.jp/visit/access",
+        "title": "皇居三の丸尚蔵館 交通アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "撮影できるかどうかは展覧会ごとに違い、館内の掲示などで案内しています。",
+      "source": {
+        "url": "https://shozokan.nich.go.jp/visit/museumguide",
+        "title": "皇居三の丸尚蔵館 館内のご案内・リーフレット",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "crawl": {
       "enabled": true,
@@ -994,6 +1040,16 @@
     "lat": 36.156174,
     "lng": 137.234222,
     "official_url": "https://h-am.jp/",
+    "guide_url": "https://h-am.jp/info/info.html",
+    "access_url": "https://h-am.jp/access/access.html",
+    "nearest_station": {
+      "text": "JR高山駅から路線バスかタクシー。土・日・祝日は、西口から無料シャトルバス（約10分）",
+      "source": {
+        "url": "https://h-am.jp/access/access.html",
+        "title": "光ミュージアム 交通案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
@@ -1019,6 +1075,16 @@
     "lat": 36.282501,
     "lng": 139.34053,
     "official_url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+    "guide_url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+    "access_url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+    "nearest_station": {
+      "text": "東武伊勢崎線 細谷駅から徒歩15分／太田駅からタクシー10分",
+      "source": {
+        "url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+        "title": "太田市立大隅俊平美術館 令和8年度企画展のチラシ（PDF）",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "verified_at": "2026-12-20",
     "sources": [
       {
