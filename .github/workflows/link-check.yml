@@ -1,0 +1,61 @@
+# 週1回、data/*.json に書かれた公式ページ・出典の URL を開いて、リンク切れを探す（D-029）。
+# 切れたリンク（404・410・ドメインが見つからない）があれば、Issue「リンク切れの報告」を作るか、本文を最新にする。
+# なくなったら、その Issue を閉じる。AI は使わない（APIキーは要らない）。
+name: リンク切れの確認
+
+on:
+  schedule:
+    # 毎週水曜 04:27（日本時間）。月曜の巡回と重ならないようにしている。cron は UTC で書く
+    - cron: "27 19 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    # 文化遺産オンラインは10秒に1件のため、全体で20〜30分かかる
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - run: npm ci
+
+      - name: リンクを確かめる
+        id: links
+        run: npm run links:check -- --out-md "$RUNNER_TEMP/links.md" --out-json "$RUNNER_TEMP/links.json"
+
+      - name: 結果を Issue に書く
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BROKEN: ${{ steps.links.outputs.broken }}
+          TITLE: リンク切れの報告
+        run: |
+          existing=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title \
+            --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n 1)
+          if [ "${BROKEN:-0}" -gt 0 ]; then
+            if [ -n "$existing" ]; then
+              gh issue edit "$existing" --body-file "$RUNNER_TEMP/links.md"
+              gh issue comment "$existing" --body "$(date +%F) の確認で、切れているリンクが ${BROKEN}件ありました。本文を最新の結果に更新しました。"
+              echo "Issue #$existing を更新しました"
+            else
+              gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/links.md"
+            fi
+          elif [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$(date +%F) の確認で、切れているリンクはなくなりました。閉じます。"
+            gh issue close "$existing"
+          else
+            echo "切れているリンクはありません"
+          fi
+          cat "$RUNNER_TEMP/links.md" >> "$GITHUB_STEP_SUMMARY"
