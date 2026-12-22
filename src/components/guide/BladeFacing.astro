@@ -1,0 +1,35 @@
+---
+// 太刀と刀の、展示の向きの違い（D-038）。刃が下なら太刀、上なら刀。
+import { bladeFigure } from "../../lib/blade-figure";
+
+const f = bladeFigure({ x: 34, top: 0, length: 220, sori: 12, width: 20, tang: 56 });
+const figures = [
+  { id: "tachi", name: "太刀", note: "刃が下向き", flip: true },
+  { id: "katana", name: "刀・脇指・短刀", note: "刃が上向き", flip: false },
+];
+---
+
+<div class="g-facing">
+  {
+    figures.map(({ id, name, note, flip }) => (
+      <figure>
+        {/* 切先を右に向ける。太刀は上下を裏返す */}
+        <svg viewBox="0 0 300 56" role="img" aria-label={`${name}の展示の向きの略図。${note}`}>
+          <g transform={flip ? "translate(0 56) scale(1 -1)" : undefined}>
+            <g transform="translate(290 4) rotate(90)">
+              <path class="ji" d={f.blade} />
+              <path class="ha" d={f.haArea} />
+              <path class="line" d={f.hamon} />
+              <path class="line edge" d={f.blade} />
+              <path class="nakago" d={f.tang} />
+            </g>
+          </g>
+        </svg>
+        <figcaption>
+          <b>{name}</b>
+          {note}
+        </figcaption>
+      </figure>
+    ))
+  }
+</div>
