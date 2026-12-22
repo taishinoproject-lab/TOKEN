@@ -1322,6 +1322,45 @@
   }
 
   /* ---------- 本文 ---------- */
+  /* ---------- 刀の見どころ（D-046） ---------- */
+  .reputation {
+    margin: 12px 0 0;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .highlights {
+    margin: 4px 0 0;
+  }
+  .highlights > div {
+    display: grid;
+    grid-template-columns: 4.5em minmax(0, 1fr);
+    gap: 0 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--color-mokume);
+  }
+  .highlights dt {
+    font-weight: 600;
+    letter-spacing: 0.1em;
+  }
+  .highlights dd {
+    margin: 0;
+    font-size: 15px;
+  }
+  /* 出典の欄の番号 */
+  .ref {
+    display: inline-block;
+    min-width: 1.6em;
+    margin-left: 2px;
+    font-family: var(--font-gothic);
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
+    vertical-align: super;
+    color: var(--color-usuzumi);
+  }
+  .sources li:target {
+    background: var(--color-washi);
+  }
   .prose h2,
   .prose h3 {
     font-size: 17px;

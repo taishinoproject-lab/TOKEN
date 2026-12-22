@@ -1,0 +1,62 @@
+---
+// 刀の読み物（D-046）：評価と見どころ、または言い伝え。文の終わりに、出典の欄の番号を付ける。
+import { sourceNumbers } from "../lib/ui-format";
+import type { Sword } from "../lib/schema";
+
+interface Props {
+  sword: Pick<Sword, "highlights" | "episodes" | "reputation" | "sources">;
+  part: "highlights" | "episodes";
+}
+const { sword, part } = Astro.props;
+const { highlights = [], episodes = [], reputation } = sword;
+const numbers = (urls: readonly string[]) => sourceNumbers(sword.sources, urls);
+---
+
+{
+  part === "highlights" && (highlights.length > 0 || reputation) && (
+    <section class="mt-8" aria-labelledby="h-highlights">
+      <h2 id="h-highlights" class="cap">
+        見どころ<span>会場で見てほしいところ</span>
+      </h2>
+      {reputation && (
+        <p class="reputation">
+          {reputation.text}
+          {numbers(reputation.source_urls).map((n) => (
+            <a class="ref" href={`#src-${n}`} aria-label={`出典${n}`}>{n}</a>
+          ))}
+        </p>
+      )}
+      <dl class="highlights">
+        {highlights.map((h) => (
+          <div>
+            <dt>{h.part}</dt>
+            <dd>
+              {h.text}
+              {numbers(h.source_urls).map((n) => (
+                <a class="ref" href={`#src-${n}`} aria-label={`出典${n}`}>{n}</a>
+              ))}
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p class="note-line">
+        言葉の意味や見方は、<a href="/guide#points">鑑賞の手引き</a>で図と一緒に説明しています。
+      </p>
+    </section>
+  )
+}
+{
+  part === "episodes" && episodes.length > 0 && (
+    <>
+      <h2>言い伝え</h2>
+      {episodes.map((e) => (
+        <p>
+          {e.text}
+          {numbers(e.source_urls).map((n) => (
+            <a class="ref" href={`#src-${n}`} aria-label={`出典${n}`}>{n}</a>
+          ))}
+        </p>
+      ))}
+    </>
+  )
+}

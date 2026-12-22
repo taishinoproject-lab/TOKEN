@@ -21,6 +21,31 @@
     "holder_text": "東京国立博物館",
     "story": "刃文のすぐ上に、三日月のような形の白い線がいくつも輝いて見えることから、この名が付いた。室町時代から「天下五剣」の一つに数えられる。豊臣秀吉の妻・高台院の遺品として、徳川秀忠に贈られた。",
     "provenance": "高台院→徳川秀忠→徳川将軍家→東京国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "刃のふちに沿って、三日月のように反った白い線がいくつも浮かぶ。名前のもとになった模様。",
+        "source_urls": [
+          "https://www.gov-online.go.jp/hlj/ja/july_2024/july_2024-12.html",
+          "https://online.bunka.go.jp/heritages/detail/125494"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元の近くで強く反り、先へ行くほどまっすぐに近づく。日本刀のなかでも古い時代の形。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100192"
+        ]
+      }
+    ],
+    "reputation": {
+      "kind": "title",
+      "text": "室町時代から「天下五剣」の一つに数えられてきた。",
+      "source_urls": [
+        "https://emuseum.nich.go.jp/detail?content_base_id=100192",
+        "https://online.bunka.go.jp/heritages/detail/125494"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20103-1?locale=ja",
     "sources": [
       {
@@ -44,6 +69,16 @@
         "title": "文化遺産オンライン「太刀〈銘三条（名物三日月宗近）〉」（室町時代以来「天下五剣」の一つに数えられること）",
         "retrieved_at": "2026-12-22",
         "quote": "太刀〈銘三条（名物三日月宗近）／〉"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100192",
+        "title": "e国宝「太刀 銘三条（名物三日月宗近）」（姿の特徴、天下五剣の一つとされたこと）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.gov-online.go.jp/hlj/ja/july_2024/july_2024-12.html",
+        "title": "内閣府 政府広報オンライン「HIGHLIGHTING Japan」日本刀の美「太刀 銘三条（名物三日月宗近）」（刃文の三日月形の白い線）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -70,6 +105,29 @@
     "holder_text": "東京国立博物館",
     "story": "源頼光が、丹波国の大江山で酒呑童子を斬った太刀という伝説から、この名で呼ばれる。江戸時代の刀剣書『享保名物帳』に記された話で、酒呑童子の伝説そのものは室町時代に生まれたと考えられている。「天下五剣」の一つ。",
     "provenance": "源頼光→足利将軍家→豊臣秀吉→徳川家康・秀忠→津山藩松平家→東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "手元に近いところで大きく反る、平安時代の太刀らしい形。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100186"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れた「小乱れ」。一定の形を繰り返さず、見る場所ごとに表情が変わる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100186"
+        ]
+      }
+    ],
+    "reputation": {
+      "kind": "title",
+      "text": "古くから「天下五剣」の一つといわれる。",
+      "source_urls": [
+        "https://emuseum.nich.go.jp/detail?content_base_id=100186"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19931-1?locale=ja",
     "sources": [
       {
@@ -143,6 +201,38 @@
     "holder_text": "東京国立博物館",
     "story": "「大」は、堂々として優れているという意味で、刀工・包平のすばらしい作であることをたたえた名とされる。包平はふつう「包平」と2文字だけ銘を切るが、この太刀には「備前国包平作」と長い銘がある。岡山藩主・池田家の第一の宝で、門外不出とされた。",
     "provenance": "池田輝政→岡山藩池田家→東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さは約89cm。細身の作が多い包平のなかで、際立って大きく、幅も広い。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100187",
+          "https://online.bunka.go.jp/heritages/detail/192523"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏の両方に、幅の広い溝（棒樋）がまっすぐ通る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192523"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "ふだんは2文字の小さな銘を切る包平が、この太刀には「備前国包平作」と長く切っている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100187"
+        ]
+      }
+    ],
+    "reputation": {
+      "kind": "praise",
+      "text": "日本刀の最高傑作の一つと評される。",
+      "source_urls": [
+        "https://emuseum.nich.go.jp/detail?content_base_id=100187",
+        "https://online.bunka.go.jp/heritages/detail/192523"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-133?locale=ja",
     "sources": [
       {
@@ -164,6 +254,16 @@
       {
         "url": "https://intojapanwaraku.com/craft/104143/",
         "title": "和樂web「大包平」（「大」は堂々とした素晴らしいものの意という号の由来、池田家第一の重宝で門外不出とされたとの記載）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100187",
+        "title": "e国宝「太刀 銘備前国包平作（名物大包平）」（姿、銘の切り方、作品の評価）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192523",
+        "title": "文化遺産オンライン「太刀〈銘備前国包平作（名物大包平）〉」（身幅の広い形、棒樋、作品の評価）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -1488,6 +1588,38 @@
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "母里太兵衛が福島正則から手に入れたと伝わる大身鎗。別名「呑み取りの鎗」（福岡市博物館の解説による）。",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "剣に巻きついた龍が、剣先をのみ込もうとする場面が彫られている。",
+        "source_urls": [
+          "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/miryokuhasshin_chuo-ku/miryokudai20kai.html"
+        ]
+      },
+      {
+        "part": "大きさ",
+        "text": "刃だけで約79cm。柄まで入れると約3.2mになる。",
+        "source_urls": [
+          "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/miryokuhasshin_chuo-ku/miryokudai20kai.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "黒田家の家臣・母里太兵衛は、福島正則に酒を勧められ、大杯を飲み干せば望みの物を与えると言われた。見事に飲み干して、この鎗をもらい受けたと伝わる。この話は、のちに民謡「黒田節」になった。",
+        "source_urls": [
+          "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/miryokuhasshin_chuo-ku/miryokudai20kai.html",
+          "https://www.pref.fukuoka.lg.jp/somu/graph-f/2013autumn/walk"
+        ]
+      }
+    ],
+    "reputation": {
+      "kind": "title",
+      "text": "「天下三名槍」の一つに数えられる。",
+      "source_urls": [
+        "https://www.pref.fukuoka.lg.jp/somu/graph-f/2013autumn/walk"
+      ]
+    },
     "sources": [
       {
         "url": "https://museum.city.fukuoka.jp/exhibition/630/",
@@ -1517,6 +1649,16 @@
         "url": "https://intojapanwaraku.com/craft/95321/",
         "title": "和樂web「天下三名槍のひとつ、蜻蛉切。」（号の読み、「日本号（にほんごう）」）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.pref.fukuoka.lg.jp/somu/graph-f/2013autumn/walk",
+        "title": "福岡県「グラフふくおか」2013年秋号（母里太兵衛の話、「天下三名槍」に数えられること）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/miryokuhasshin_chuo-ku/miryokudai20kai.html",
+        "title": "福岡市中央区「魅力発信 中央区」第20回 名鎗「日本号」（大きさ、龍の彫刻、母里太兵衛の話と黒田節）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -1544,6 +1686,29 @@
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "織田信長が膳棚の下に隠れた茶坊主を圧し切ったことに由来。黒田孝高（如水）が信長から拝領した（福岡市博物館の解説による）。",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "刃のふちだけでなく、刀身のあちこちに点が散ったような模様が出る「皆焼（ひたつら）」。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、切先が大きい。もとはもっと長い太刀で、短く仕立て直されている。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎に金で文字が入る。本阿弥光徳の鑑定と、持ち主の黒田筑前守の名を記したもの。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html",
@@ -2448,6 +2613,29 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "刀身の根元に、剣に巻きつく倶利伽羅龍が彫られている。のちに刀を短く詰めたため、柄をつけると龍の一部が隠れて小さく見えることから「小龍」と呼ばれる。楠木正成が帯びたという伝えから「楠公景光」の名もある。",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "根元の溝のなかに、表は剣に巻きつく龍、裏は梵字が浮き彫りになっている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203669"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな線を基本に、片側だけが角ばった半円が交じる。景光とその弟子によく見られる形。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/483462"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "年輪のような模様が、とても細かく詰まっている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/483462"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-130?locale=ja",
     "sources": [
       {
@@ -4541,6 +4729,32 @@
     "holder_text": "ふくやま美術館",
     "story": "北条氏の家臣だった岡部江雪斎が愛用したことから、この名で呼ばれる。",
     "provenance": "岡部江雪斎→徳川家康→徳川頼宣（紀州徳川家）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大きく乱れた刃文に、細かな粒（沸）が深くつき、明るくさえる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/149891"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "左文字は短刀の名手として知られる。銘の入った太刀は、きわめて珍しい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/149891",
+          "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江雪斎から徳川家康へ、さらに子の頼宣へ渡った。頼宣はこの太刀を身に着けて、初陣の大坂冬の陣に臨んだと伝わる。",
+        "source_urls": [
+          "https://nact.jp/artcommons/user/detail/72879",
+          "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/149891",
     "sources": [
       {
@@ -4554,6 +4768,16 @@
         "title": "文化遺産オンライン「太刀〈銘筑州住左（江雪左文字）〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "刃長78.2 反り2.7 元幅3.3 先幅2.1 鋒長4.0 （㎝） 1口 ふくやま美術館 広島県福山市西町2-4-3 重文指定年月日:19330123 国宝指定年月日:19510609 登録年月日: 福山市"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館の資料（福山市公式PDF）（江雪左文字の伝来、左の太刀がこの作品だけとされること）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://nact.jp/artcommons/user/detail/72879",
+        "title": "国立新美術館「アートコモンズ」特別展「名刀 江雪左文字」（2023年、ふくやま美術館）の概要（徳川頼宣の初陣の話）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -5216,6 +5440,30 @@
     "holder_text": "備前長船刀剣博物館",
     "story": "華やかに乱れる刃文が、山鳥の羽毛のように見えることから付いた名だという説がある。ただし、ほかの説もあり、はっきりしない。上杉謙信・景勝の愛刀で、2020年に瀬戸内市が全国から寄付を集めて購入し、生まれた土地の長船に戻った。",
     "provenance": "上杉謙信→上杉景勝→上杉家→個人→瀬戸内市",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丸い山が大小さまざまに連なり、高く低く波打つ「丁子乱れ」。",
+        "source_urls": [
+          "https://www.okayama-kanko.jp/okatabi/detail_1723.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "力強く反った太刀の形。鎌倉時代に作られたころの姿を、よく残している。",
+        "source_urls": [
+          "https://www.city.setouchi.lg.jp/site/token/109319.html",
+          "https://www.okayama-kanko.jp/okatabi/detail_1723.html"
+        ]
+      },
+      {
+        "part": "光",
+        "text": "刃文のまわりの細かな粒（沸）が、見る角度を変えると星のように光る。",
+        "source_urls": [
+          "https://www.okayama-kanko.jp/okatabi/detail_1723.html"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/125727",
     "sources": [
       {
@@ -5307,6 +5555,24 @@
     "era": "鎌倉時代・元亨3年（1323）",
     "holder_venue_id": "saitama-rekimin",
     "holder_text": "埼玉県立歴史と民俗の博物館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "片面に「秩父大菩薩」の5文字、もう片面に梵字が彫られている。",
+        "source_urls": [
+          "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ",
+          "https://www.city.saitama.lg.jp/en/sc/sightseeing-cp-omiya-2.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "注文したのは、いまの埼玉県秩父地方の武士・大河原時基。彫られた文字などから、秩父神社に納めるための刀だったと考えられている。のちに上杉謙信が愛用したと伝わる。",
+        "source_urls": [
+          "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/150061",
     "sources": [
       {
@@ -5329,6 +5595,11 @@
       {
         "url": "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ",
         "title": "Google Arts & Culture（埼玉県立歴史と民俗の博物館の公開資料）。「Kenshin Kagemitsu」と記載（読みの根拠）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.saitama.lg.jp/en/sc/sightseeing-cp-omiya-2.html",
+        "title": "さいたま市の文化財紹介（英文）「Tanto mei bishu osafune no ju kagemitsu」（「秩父大菩薩」の彫刻、上杉謙信の所持）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -6323,6 +6594,29 @@
     "holder_venue_id": "daikakuji",
     "holder_text": "大覚寺",
     "story": "源氏の重宝「膝丸」と伝わる太刀。付属の伝来記は、源満仲が「鬚切」とともに持ち、のちに源義経が「薄緑」と名を改めたと記す。",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "手元で反り、先は少しうつむいて、切先は小さい。髭切（北野天満宮）にも通じる古い形。",
+        "source_urls": [
+          "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな調子のなかに、丁子や互の目の小さな山が交じる。",
+        "source_urls": [
+          "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "1文字目が大きく傷んで読めず、「忠」だけが残る。刀身を留める金具（鎺）の影響とされる。",
+        "source_urls": [
+          "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
+        ]
+      }
+    ],
     "official_image_url": "https://www.daikakuji.or.jp/usumidori-hizamaru-official/",
     "sources": [
       {

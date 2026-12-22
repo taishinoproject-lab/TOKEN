@@ -101,6 +101,18 @@ describe("validateData（data-model.md §12）", () => {
       expect(errors[0].message).toContain("英小文字・数字・ハイフン以外");
     });
 
+    it("読み物（D-046）：根拠は sources にある URL だけ。評価には2つ以上のサイトの出典が必要", () => {
+      const reading = (kind: "title" | "praise", urls: string[]) =>
+        run((d) => {
+          d.swords[0].sources.push({ url: "https://example.com/w2", retrieved_at: today }, { url: "https://example.org/z", retrieved_at: today });
+          Object.assign(d.swords[0], { reputation: { kind, text: "名刀と評される。", source_urls: urls } });
+        });
+      expect(messages(reading("title", ["https://example.net/none"]).errors).join()).toContain("sources にありません");
+      expect(messages(reading("praise", ["https://example.com/w", "https://example.com/w2"]).errors).join()).toContain("2つ以上のサイト");
+      expect(messages(reading("praise", ["https://example.com/w", "https://example.org/z"]).errors)).toEqual([]);
+      expect(messages(reading("title", ["https://example.com/w"]).errors)).toEqual([]);
+    });
+
     it("参照切れ（venue_id・smith_id・sword_id・period_ids・teacher_ids・holder_venue_id）", () => {
       const { errors } = run((d) => {
         d.exhibitions[0].venue_id = "no-venue";

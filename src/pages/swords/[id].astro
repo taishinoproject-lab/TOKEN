@@ -3,6 +3,7 @@
 import type { GetStaticPaths } from "astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import SwordReading from "../../components/SwordReading.astro";
 import CalendarLinks from "../../components/CalendarLinks.astro";
 import SwordExhibit, { type SwordExhibitionView } from "../../components/SwordExhibit.tsx";
 import Saya from "../../components/ui/Saya.tsx";
@@ -182,13 +183,15 @@ const lastChecked = latestRetrievedAt(sword.sources);
 
         <SwordShare client:load sword={share} url={Astro.site ? new URL(sharePath, Astro.site).href : sharePath} buildToday={todayJst()} />
 
+        <SwordReading sword={sword} part="highlights" />
+
         <section class="mt-8" aria-labelledby="h-spec">
           <h2 id="h-spec" class="cap">作品データ</h2>
           <SwordSpec sword={sword} smiths={smiths} holderHref={holder.href} />
         </section>
 
         {
-          (sword.story || sword.provenance) && (
+          (sword.story || sword.episodes || sword.provenance) && (
             <div class="prose">
               {sword.story && (
                 <>
@@ -196,6 +199,7 @@ const lastChecked = latestRetrievedAt(sword.sources);
                   <p>{sword.story}</p>
                 </>
               )}
+              <SwordReading sword={sword} part="episodes" />
               {sword.provenance && (
                 <>
                   <h2>伝来</h2>
