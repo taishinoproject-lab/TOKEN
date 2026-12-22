@@ -1345,7 +1345,7 @@
   {
     "id": "nihongo",
     "go": "日本号",
-    "go_reading": null,
+    "go_reading": "にほんごう",
     "aliases": [
       "呑み取りの鎗"
     ],
@@ -1382,6 +1382,11 @@
         "title": "福岡市博物館 企画展「黒田家の名宝 4」第Ⅱ期 出品リスト",
         "retrieved_at": "2026-11-16",
         "quote": "※ 【通年展示】大身鎗 名物 日本号"
+      },
+      {
+        "url": "https://intojapanwaraku.com/craft/95321/",
+        "title": "和樂web「天下三名槍のひとつ、蜻蛉切。」（号の読み、「日本号（にほんごう）」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -1434,7 +1439,7 @@
   {
     "id": "kasen-kanesada",
     "go": "歌仙兼定",
-    "go_reading": null,
+    "go_reading": "かせんかねさだ",
     "aliases": [],
     "blade_type": "刀",
     "mei": "濃州関住兼定作",
@@ -1465,6 +1470,11 @@
         "url": "https://hakubutsukan.city.toyota.aichi.jp/exhibitions/special/18",
         "title": "豊田市博物館 企画展「戦国を生きる 細川家と永青文庫の名宝」（「名刀「歌仙兼定」（前・後期展示）」）",
         "retrieved_at": "2026-11-16"
+      },
+      {
+        "url": "https://intojapanwaraku.com/rock/art-rock/74317/",
+        "title": "和樂web（号の読み、「号 歌仙兼定」「ごう かせんかねさだ」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -1649,7 +1659,7 @@
   {
     "id": "gondo-shizunori",
     "go": "権藤鎮教",
-    "go_reading": null,
+    "go_reading": "ごんどうしげのり",
     "aliases": [],
     "blade_type": "薙刀",
     "mei": "不明",
@@ -1669,6 +1679,11 @@
         "title": "福岡市博物館 企画展示「黒田家の名宝4」解説",
         "retrieved_at": "2026-11-16",
         "quote": "現蔵の圧切長谷部（図12）、日光一文字（図11）、城井兼光（図13）、権藤鎮教（史料48）、一国長吉、碇切（史料63）"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/exhibition/630/",
+        "title": "福岡市博物館 企画展示の解説（号の読み、「権藤鎮教 ごんどうしげのり」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -2626,7 +2641,7 @@
   {
     "id": "nansen-ichimonji",
     "go": "南泉一文字",
-    "go_reading": null,
+    "go_reading": "なんせんいちもんじ",
     "aliases": [],
     "blade_type": "刀",
     "mei": "無銘",
@@ -2651,6 +2666,11 @@
         "title": "徳川美術館 作品検索「刀 無銘 一文字 名物 南泉一文字」（作者・指定・時代・寸法）",
         "retrieved_at": "2026-12-20",
         "quote": "作者名 文化財指定 重要文化財 作品分類 刀剣 国 日本 時代 鎌倉 世紀 13世紀 数量 1振 材質・技法 サイズ 刃長61.5cm 反り1.8cm 茎長15.5cm"
+      },
+      {
+        "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
+        "title": "富山県「日本刀の世界」出品目録（PDF）（号の読み、「名物 南泉一文字」「なんせんいちもんじ」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -2907,7 +2927,7 @@
   {
     "id": "fudo-yukimitsu",
     "go": "不動行光",
-    "go_reading": null,
+    "go_reading": "ふどうゆきみつ",
     "aliases": [],
     "blade_type": "短刀",
     "mei": "行光",
@@ -2927,6 +2947,11 @@
         "title": "佐野美術館 「さのび と とくび 名刀のいろは」展覧会ページ",
         "retrieved_at": "2026-10-07",
         "quote": "短刀 銘 行光 〈名物 不動行光〉 鎌倉時代 個人蔵"
+      },
+      {
+        "url": "https://intojapanwaraku.com/rock/craft-rock/2580/",
+        "title": "和樂web（号の読み、「不動行光（ふどうゆきみつ）」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -2974,7 +2999,7 @@
   {
     "id": "tonbo-kiri",
     "go": "蜻蛉切",
-    "go_reading": null,
+    "go_reading": "とんぼきり",
     "aliases": [],
     "blade_type": "槍",
     "mei": "藤原正真作",
@@ -3000,6 +3025,11 @@
         "url": "https://www.sanobi.or.jp/wp/wp-content/uploads/2017/01/katana2016_mokuroku_k.pdf",
         "title": "佐野美術館 2016年の刀剣展の出品目録（「県文 大笹穂槍 銘 藤原正真作（号 蜻蛉切） 43.6 なし 矢部コレクション」。県文は静岡県指定文化財）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://intojapanwaraku.com/craft/95321/",
+        "title": "和樂web「天下三名槍のひとつ、蜻蛉切。」（号の読み、「蜻蛉切（とんぼきり）」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -3176,7 +3206,7 @@
   {
     "id": "ishikirimaru",
     "go": "石切丸",
-    "go_reading": null,
+    "go_reading": "いしきりまる",
     "aliases": [],
     "blade_type": "太刀",
     "mei": "有成",
@@ -3197,6 +3227,11 @@
         "url": "https://www.ishikiri.or.jp/treasure/",
         "title": "石切劔箭神社 宝物館のページ（「重要美術品 太刀 石切丸 銘 有成 三條有成 作／平安時代」、昭和14年に重要美術品に認定との記載）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.ishikiri.or.jp/information/detail/336/",
+        "title": "石切劔箭神社「改元奉祝事業のご案内」（号の読み、「石切丸(いしきりまる)」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -5441,7 +5476,7 @@
   {
     "id": "inaba-go",
     "go": "稲葉江",
-    "go_reading": null,
+    "go_reading": "いなばごう",
     "aliases": [],
     "blade_type": "刀",
     "mei": "天正十三十二月日江本阿彌磨上之（花押）／所持稲葉勘右衛門尉",
@@ -5460,6 +5495,11 @@
         "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
         "title": "長野県立美術館 プレスリリース 2026-12-01「善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語」の「主な展示作品」の表（「国宝 刀 金象嵌銘 天正十三十二月日江本阿彌磨上之（花押）／所持稲葉勘右衛門尉（名物 稲葉江） 南北朝時代・14世紀 柏原美術館 前期」）",
         "retrieved_at": "2026-12-21"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148388",
+        "title": "文化遺産オンライン「刀〈金象嵌銘天正十三十二月日江本阿彌磨上之（花押）／所持稲葉勘右衛門尉（名物稲葉江）〉」（号の読み、「めいぶついなばごう」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -5494,7 +5534,7 @@
   {
     "id": "asakura-toshiro",
     "go": "朝倉藤四郎",
-    "go_reading": null,
+    "go_reading": "あさくらとうしろう",
     "aliases": [],
     "blade_type": "短刀",
     "mei": "吉光",
@@ -5513,6 +5553,11 @@
         "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
         "title": "長野県立美術館 プレスリリース 2026-12-01「善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語」の「主な展示作品」の表（「短刀 銘 吉光（名物 朝倉藤四郎） 鎌倉時代・13世紀 通期」）",
         "retrieved_at": "2026-12-21"
+      },
+      {
+        "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
+        "title": "富山県「日本刀の世界」出品目録（PDF）（号の読み、「名物 朝倉藤四郎」「あさくらとうしろう」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "unverified"
@@ -5573,7 +5618,7 @@
   {
     "id": "raikirimaru",
     "go": "雷切丸",
-    "go_reading": null,
+    "go_reading": "らいきりまる",
     "aliases": [],
     "blade_type": "脇指",
     "mei": "無銘",
@@ -5586,6 +5631,11 @@
         "url": "https://omuta.libweb.jp/oshirase/event/2026/20260929001.html",
         "title": "大牟田市立図書館「かたなたび 立花兄弟！三池編」（「脇差 無銘 号 「雷切丸」（立花家史料館所蔵）」）",
         "retrieved_at": "2026-12-21"
+      },
+      {
+        "url": "https://www.museum.or.jp/museum-chara/2018/553",
+        "title": "インターネットミュージアム「雷切丸くん（立花家史料館）」（号の読み、「立花雷切丸（たちばならいきりまる）」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -5620,7 +5670,7 @@
   {
     "id": "karakashiwa",
     "go": "唐柏",
-    "go_reading": null,
+    "go_reading": "からかしわ",
     "aliases": [],
     "blade_type": "太刀",
     "mei": "不明",
@@ -5632,6 +5682,11 @@
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
         "title": "米沢市上杉博物館 企画展「郷土刀の世界」主な出品作品（「〈特別出品〉 【上杉家伝来刀剣】太刀 長谷部国信（号 唐柏）（個人、重要美術品）」）",
         "retrieved_at": "2026-12-21"
+      },
+      {
+        "url": "https://intojapanwaraku.com/rock/craft-rock/101219/",
+        "title": "和樂web（号の読み、「唐柏（からかしわ）」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
