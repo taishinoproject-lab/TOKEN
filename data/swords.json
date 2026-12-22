@@ -594,7 +594,6 @@
       }
     ],
     "designation": "未指定",
-    "nbthk_rank": "特別重要刀剣",
     "era": "鎌倉時代末期",
     "blade_length_cm": 70.4,
     "sori_cm": 2,
@@ -607,11 +606,6 @@
         "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E5%B1%95%E7%A4%BA%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%8F%A0%E7%8E%89%E3%81%AE%E5%90%8D%E5%93%81%E5%B1%95%EF%BC%89.pdf",
         "title": "刀剣博物館「特別重要刀剣等指定制度五十周年記念 日本刀 珠玉の名品展」展示目録（会期 令和3年9月25日〜12月22日）（「27 刀 （金象嵌銘） 尻懸則長磨上之 本阿（花押） （光室） 70.4 大和 鎌倉時代末期 刀剣博物館」）",
         "retrieved_at": "2026-12-22"
-      },
-      {
-        "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L387",
-        "title": "旧データ（legacy/src/data/swords.ts の sword_20）で designation が「特別重要刀剣」。nbthk_rank はこの値から移した。日本美術刀剣保存協会の資料による裏付けはない",
-        "retrieved_at": "2026-10-07"
       }
     ],
     "confidence": "confirmed"
