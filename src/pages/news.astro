@@ -20,6 +20,7 @@ const feedUrl = Astro.site ? new URL(FEED_PATH, Astro.site).href : FEED_PATH;
 
 <BaseLayout
   title="新着の展覧会"
+  pageType="CollectionPage"
   width="full"
   current="exhibitions"
   description="このサイトに新しく載せた、刀剣の展覧会の一覧。開催中・開催予定の展覧会を、載せた日の新しい順に並べています。"

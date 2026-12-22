@@ -1,6 +1,8 @@
 ---
 // 展覧会の一覧（ヘッダーの「展覧会」の行き先）。開催中 → 開催予定 → 終了（直近のものだけ）の順。
 // ブラウザで今日の日付（日本時間）を使って分け直す。
+import { itemListLd } from "../../lib/seo";
+import { exhibitionStatus } from "../../lib/status";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHeader from "../../components/ui/PageHeader.astro";
@@ -30,12 +32,14 @@ const exhibitions: IndexExhibition[] = (await getCollection("exhibitions"))
       confidence: ex.confidence,
     };
   });
+// 構造化データの一覧には、終わっていない展覧会だけを入れる
+const current = exhibitions.filter((ex) => ["ongoing", "upcoming"].includes(exhibitionStatus(ex, todayJst())));
 const noticeGroups = venues.flatMap((v) =>
   v.notices ? [{ venue: { name: v.name, href: `/venues/${v.id}` }, notices: v.notices }] : [],
 );
 ---
 
-<BaseLayout title="展覧会" width="full" current="exhibitions" description="刀剣が見られる展覧会の一覧。開催中・開催予定・終了した展覧会。">
+<BaseLayout title="展覧会" seoTitle="刀剣の展覧会の一覧" pageType="CollectionPage" jsonLd={[Astro.site ? itemListLd(current.map((ex) => ({ name: ex.title, path: `/exhibitions/${ex.id}` })), "/exhibitions", Astro.site) : null]} width="full" current="exhibitions" description="刀剣が見られる展覧会の一覧。開催中・開催予定・終了した展覧会。">
   <div class="wrap">
     <PageHeader
       title="展覧会"
@@ -45,7 +49,7 @@ const noticeGroups = venues.flatMap((v) =>
     <ExhibitionTabs current="list" />
     <section class="sec" data-first aria-labelledby="h-exhibitions">
       <VenueNotices client:load groups={noticeGroups} heading="館の閉室・休館のお知らせ" compact buildToday={todayJst()} />
-      <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={todayJst()} endedLimit={ENDED_LIMIT} idPrefix="all-ex" />
+      <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={todayJst()} endedLimit={ENDED_LIMIT} idPrefix="all-ex" headingLevel={2} />
       <CoverageNote />
     </section>
   </div>

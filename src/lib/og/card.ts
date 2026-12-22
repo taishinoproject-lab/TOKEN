@@ -132,21 +132,6 @@ export function exhibitionCard(
   };
 }
 
-/**
- * ページの説明文（meta description と og:description）の既定値。ページ側で説明文を渡していないときに使う。
- * 刀剣のページは、ページ側で説明文を渡している。
- */
-export function defaultDescription(kind: OgKind, card: OgCard): string | null {
-  switch (kind) {
-    case "smiths":
-      return `${card.kicker ?? "刀匠"} ${card.title}${card.sub ? `（${card.sub}）` : ""}の作品と、その作が出品される展覧会。`;
-    case "exhibitions":
-      return `${card.title}の会期と出品リスト。${card.lines[0] ? `会場は${card.lines[0]}。` : ""}`;
-    case "swords":
-      return null;
-  }
-}
-
 // ---------- 見出しの大きさ ----------
 
 /** 文字の幅（全角を1とする）。半角の英数字は、およそ0.6 */

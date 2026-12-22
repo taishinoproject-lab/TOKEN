@@ -1,0 +1,10 @@
+---
+// 構造化データ（JSON-LD）。画面には出ない。内容は src/lib/seo.ts で組み立てる。
+import { serializeJsonLd, type JsonLd } from "../lib/seo";
+interface Props {
+  data: JsonLd;
+}
+const { data } = Astro.props;
+---
+
+<script is:inline type="application/ld+json" set:html={serializeJsonLd(data)} />

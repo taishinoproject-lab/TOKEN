@@ -8,6 +8,7 @@ import SwordIndex, { type IndexSword } from "../../components/SwordIndex.tsx";
 import { ATTRIBUTION_LEGEND } from "../../components/ui/AttributionMark.tsx";
 import { catalogSwordName, smithDisplayName } from "../../lib/display-name";
 import famous from "../../../data/famous-swords.json";
+import { itemListLd } from "../../lib/seo";
 import { todayJst } from "../../lib/date";
 import { normalizeForSearch } from "../../lib/normalize";
 import { compareSwordsForIndex } from "../../lib/listing";
@@ -63,7 +64,7 @@ const orderNote =
     : `号の読みの五十音順（号のない刀${noGo}件は後ろ）`;
 ---
 
-<BaseLayout title="刀剣" width="full" current="search" description="号・銘・刀匠の名から刀を探せます。登録されている刀剣の目録。">
+<BaseLayout title="刀剣" seoTitle="日本刀の一覧と検索" pageType="CollectionPage" jsonLd={[Astro.site ? itemListLd(rows.map((r) => ({ name: r.heading, path: `/swords/${r.id}` })), "/swords", Astro.site) : null]} width="full" current="search" description="号・銘・刀匠の名から刀を探せます。登録されている刀剣の目録。">
   <div class="wrap">
     <PageHeader title="刀剣" id="h-search" lead="号、銘、刀匠の名から探せます。旧字体やかなでも見つかります。" />
     <section class="sec" data-first aria-labelledby="h-search">
