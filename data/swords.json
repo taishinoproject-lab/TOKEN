@@ -94,10 +94,10 @@
       {
         "url": "https://kitanotenmangu.or.jp/story/%E5%8C%97%E9%87%8E%E5%A4%A9%E6%BA%80%E5%AE%AE%E3%81%A8%E5%AE%9D%E5%88%80/",
         "title": "北野天満宮「北野天満宮と宝刀 〜太刀 鬼切丸（髭切）〜」（「〜太刀 鬼切丸（髭切）〜」「図２ 重要文化財 太刀鬼切丸（髭切） 平安時代」）",
-        "retrieved_at": "2026-12-20"
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified"
+    "confidence": "confirmed"
   },
   {
     "id": "okanehira",
@@ -599,17 +599,17 @@
     "designation": "未指定",
     "nbthk_rank": "特別重要刀剣",
     "era": "鎌倉時代末期",
-    "blade_length_cm": 69.8,
+    "blade_length_cm": 70.4,
     "sori_cm": 2,
     "holder_venue_id": "touken-museum",
     "holder_text": "刀剣博物館",
-    "story": "大和五派の一つ尻懸派の作。本阿弥光室による金象嵌銘が入った特別重要刀剣指定第1号の作。",
+    "story": "本阿弥光室による金象嵌銘がある。",
     "provenance": "不明",
     "sources": [
       {
-        "url": "https://commons.wikimedia.org/wiki/File:%E5%88%80_%E5%B0%BB%E6%87%B8%E5%89%87%E9%95%B7,_Katana_forgrd_by_Shikkake_Norinaga.jpg",
-        "title": "旧データ（src/data）に記載のURL。内容は今回未確認",
-        "retrieved_at": "2026-10-07"
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E5%B1%95%E7%A4%BA%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%8F%A0%E7%8E%89%E3%81%AE%E5%90%8D%E5%93%81%E5%B1%95%EF%BC%89.pdf",
+        "title": "刀剣博物館「特別重要刀剣等指定制度五十周年記念 日本刀 珠玉の名品展」展示目録（会期 令和3年9月25日〜12月22日）（「27 刀 （金象嵌銘） 尻懸則長磨上之 本阿（花押） （光室） 70.4 大和 鎌倉時代末期 刀剣博物館」）",
+        "retrieved_at": "2026-12-22"
       },
       {
         "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L387",
@@ -617,7 +617,7 @@
         "retrieved_at": "2026-10-07"
       }
     ],
-    "confidence": "unverified"
+    "confidence": "confirmed"
   },
   {
     "id": "chogi-katana-1",
@@ -941,7 +941,7 @@
       {
         "url": "https://sanobi.or.jp/exhibition/japaneseswords_2026/",
         "title": "佐野美術館「さのび と とくび 名刀のいろは」（crawl/snapshots に保存済み）",
-        "retrieved_at": "2026-12-20",
+        "retrieved_at": "2026-12-22",
         "quote": "国宝 太刀 銘 一 鎌倉時代 個人蔵"
       }
     ],
@@ -1235,24 +1235,17 @@
     "sources": [
       {
         "url": "https://sanobi.or.jp/exhibition/japaneseswords_2026/",
-        "title": "佐野美術館「さのび と とくび 名刀のいろは」展覧会ページ（crawl/snapshots に保存済み）",
-        "retrieved_at": "2026-12-20",
+        "title": "佐野美術館「さのび と とくび 名刀のいろは」展覧会ページ",
+        "retrieved_at": "2026-12-22",
         "quote": "重要文化財 太刀 銘 豊後国行平作 平安時代末期～鎌倉時代初期 佐野美術館蔵"
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/165395",
-        "title": "文化遺産オンライン「秋草文黒漆太刀〈中身銘豊後国行平作〉」",
-        "retrieved_at": "2026-12-20",
-        "quote": "秋草文黒漆太刀〈中身銘豊後国行平作／）"
-      },
-      {
-        "url": "https://online.bunka.go.jp/heritages/detail/165395",
-        "title": "文化遺産オンライン「秋草文黒漆太刀〈中身銘豊後国行平作〉」（中身の寸法）",
-        "retrieved_at": "2026-12-20",
-        "quote": "中身長76.4 反り3.4 （㎝）"
+        "title": "文化遺産オンライン「秋草文黒漆太刀〈中身銘豊後国行平作／）」（重要文化財、所有者「公益財団法人佐野美術館」、「中身長76.4　反り3.4　（㎝）」、「中身は、鎌倉時代初期の豊後国行平の作。上杉家伝来。」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
+    "confidence": "confirmed",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/165395"
   },
   {

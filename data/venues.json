@@ -99,29 +99,24 @@
     "prefecture": "山形県",
     "city": "米沢市",
     "address": "山形県米沢市丸の内1-4-13",
-    "lat": 37.9096167,
-    "lng": 140.1051444,
+    "lat": 37.908833,
+    "lng": 140.106049,
     "official_url": "https://uesugi-keishoden.jp/",
     "exhibitions_page_url": "https://uesugi-keishoden.jp/exhibition/",
     "sources": [
       {
-        "url": "https://rurubu.jp/andmore/spot/80004445",
-        "title": "るるぶ&more 上杉神社（住所）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://uesugi-keishoden.jp/",
+        "title": "上杉神社 稽照殿 公式サイト（住所、「〒992-0052 山形県米沢市丸の内１丁目４−１３」）",
+        "retrieved_at": "2026-12-22"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Yonezawa_Castle",
-        "title": "Wikipedia Yonezawa Castle（米沢城跡の緯度経度。上杉神社は城跡に鎮座）",
-        "retrieved_at": "2026-10-07"
-      },
-      {
-        "url": "https://uesugi-keishoden.jp/exhibition/",
-        "title": "旧データ（src/data）に記載のURL。内容は今回未確認",
-        "retrieved_at": "2026-10-07"
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B1%B1%E5%BD%A2%E7%9C%8C%E7%B1%B3%E6%B2%A2%E5%B8%82%E4%B8%B8%E3%81%AE%E5%86%851-4-13",
+        "title": "国土地理院 住所検索（「山形県米沢市丸の内一丁目４番１３号」の代表点の緯度経度、「140.106049,37.908833」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
-    "verified_at": "2026-10-07"
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
   },
   {
     "id": "toyota-city-museum",
@@ -150,18 +145,23 @@
     "prefecture": "島根県",
     "city": "仁多郡奥出雲町",
     "address": "島根県仁多郡奥出雲町横田1380-1",
-    "lat": 35.179,
-    "lng": 133.101,
+    "lat": 35.17532,
+    "lng": 133.091217,
     "official_url": "https://www.touken-tatarafudoki.com/",
     "sources": [
       {
-        "url": "https://rurubu.jp/andmore/spot/80033504",
-        "title": "るるぶ&more 奥出雲たたらと刀剣館（住所）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://okuizumo.org/jp/zeus/wp-content/uploads/2023/10/823ea104b2501cffed65d9a00e2a9133.pdf",
+        "title": "奥出雲町・奥出雲たたらブランド推進会議 主催の展示のチラシ（PDF）（「奥出雲たたらと刀剣館 10:00-17:00 島根県仁多郡奥出雲町横田1380-1」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B3%B6%E6%A0%B9%E7%9C%8C%E4%BB%81%E5%A4%9A%E9%83%A1%E5%A5%A5%E5%87%BA%E9%9B%B2%E7%94%BA%E6%A8%AA%E7%94%B01380-1",
+        "title": "国土地理院 住所検索（「島根県奥出雲町横田１３８０番地」の代表点の緯度経度、「133.091217,35.17532」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
-    "verified_at": "2026-10-07"
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
   },
   {
     "id": "bizen-osafune-token-museum",
@@ -170,8 +170,8 @@
     "prefecture": "岡山県",
     "city": "瀬戸内市",
     "address": "岡山県瀬戸内市長船町長船966",
-    "lat": 34.689,
-    "lng": 134.106,
+    "lat": 34.721674,
+    "lng": 134.104822,
     "official_url": "https://www.city.setouchi.lg.jp/site/token/",
     "exhibitions_page_url": "https://www.city.setouchi.lg.jp/site/token/111308.html",
     "sources": [
@@ -180,10 +180,15 @@
         "title": "備前長船刀剣博物館 年間展示予定(2026年度)（ページ下部の住所）",
         "retrieved_at": "2026-10-07",
         "quote": "備前おさふね刀剣の里 備前長船刀剣博物館 〒701-4271 瀬戸内市長船町長船966番地"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/",
+        "title": "備前長船刀剣博物館 公式サイト トップの地図（Google マップの埋め込み。地点名「備前長船刀剣博物館」、中心の緯度経度「34.72167438042911, 134.1048220150835」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
-    "verified_at": "2026-10-07",
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22",
     "crawl": {
       "enabled": true,
       "notes": "瀬戸内市の公式サイト内。巡回先: 年間展示予定（2026年度）、現在の展示。緯度経度は出典がない（要確認）"
@@ -258,24 +263,24 @@
     "prefecture": "長野県",
     "city": "埴科郡坂城町",
     "address": "長野県埴科郡坂城町大字坂城6313-2",
-    "lat": 36.463,
-    "lng": 138.181,
+    "lat": 36.46357,
+    "lng": 138.18364,
     "official_url": "https://www.tetsu-museum.info/",
     "exhibitions_page_url": "https://www.tetsu-museum.info/event/",
     "sources": [
       {
-        "url": "https://tenki.jp/leisure/3/23/154/8328/",
-        "title": "tenki.jp 坂城町鉄の展示館（住所）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://www.tetsu-museum.info/",
+        "title": "坂城町 鉄の展示館 公式サイト（住所、「〒389-0601 長野県埴科郡坂城町大字坂城6313-2」）",
+        "retrieved_at": "2026-12-22"
       },
       {
-        "url": "https://www.tetsu-museum.info/event/",
-        "title": "旧データ（src/data）に記載のURL。内容は今回未確認",
-        "retrieved_at": "2026-10-07"
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E5%9F%B4%E7%A7%91%E9%83%A1%E5%9D%82%E5%9F%8E%E7%94%BA%E5%A4%A7%E5%AD%97%E5%9D%82%E5%9F%8E6313-2",
+        "title": "国土地理院 住所検索（「長野県坂城町坂城６３１３番地」の代表点の緯度経度、「138.18364,36.46357」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
-    "verified_at": "2026-10-07"
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
   },
   {
     "id": "edo-tokyo-museum",
@@ -304,18 +309,23 @@
     "prefecture": "愛知県",
     "city": "名古屋市熱田区",
     "address": "愛知県名古屋市熱田区神宮1-1-1",
-    "lat": 35.125579,
-    "lng": 136.909019,
+    "lat": 35.125946,
+    "lng": 136.910858,
     "official_url": "https://www.atsutajingu.or.jp/",
     "sources": [
       {
-        "url": "https://en.wikipedia.org/wiki/Atsuta_Shrine",
-        "title": "Wikipedia Atsuta Shrine（住所・緯度経度 35°7'32.086\"N 136°54'32.468\"E）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://www.atsutajingu.or.jp/",
+        "title": "熱田神宮 公式サイト（住所、「〒456-0031 愛知県名古屋市熱田区神宮1 丁目1 番1 号」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%86%B1%E7%94%B0%E5%8C%BA%E7%A5%9E%E5%AE%AE1-1-1",
+        "title": "国土地理院 住所検索（「愛知県名古屋市熱田区神宮一丁目１番１号」の代表点の緯度経度、「136.910858,35.125946」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
-    "verified_at": "2026-10-07",
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22",
     "exhibitions_page_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/schedule/index02.html",
     "crawl": {
       "enabled": true,
@@ -351,16 +361,16 @@
     "address": "新潟県十日町市稲葉1099-1",
     "lat": 37.105,
     "lng": 138.745,
-    "official_url": "https://www.museum.or.jp/museum/3066",
+    "official_url": "http://www.hoshi-uta-m.jp/",
     "sources": [
       {
-        "url": "https://www.museum.or.jp/museum/3066",
-        "title": "インターネットミュージアム 星と森の詩美術館（住所）",
-        "retrieved_at": "2026-10-07"
+        "url": "http://www.hoshi-uta-m.jp/",
+        "title": "星と森の詩美術館 公式サイト（住所、「〒948-0101 新潟県十日町市稲葉1099-1」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "unverified",
-    "verified_at": "2026-10-07"
+    "verified_at": "2026-12-22"
   },
   {
     "id": "tsuruga-city-museum",
@@ -369,18 +379,23 @@
     "prefecture": "福井県",
     "city": "敦賀市",
     "address": "福井県敦賀市相生町7-8",
-    "lat": 35.66,
-    "lng": 136.072,
-    "official_url": "https://www.museum.or.jp/museum/3443",
+    "lat": 35.656494,
+    "lng": 136.068817,
+    "official_url": "https://tsuruga-municipal-museum.jp/",
     "sources": [
       {
-        "url": "https://www.museum.or.jp/museum/3443",
-        "title": "インターネットミュージアム 敦賀市立博物館（住所）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://tsuruga-municipal-museum.jp/",
+        "title": "敦賀市立博物館 公式サイト（住所、「〒914-0062 福井県敦賀市相生町7-8」。トップの地図の中心「35.656540600000014, 136.06878470000004」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A6%8F%E4%BA%95%E7%9C%8C%E6%95%A6%E8%B3%80%E5%B8%82%E7%9B%B8%E7%94%9F%E7%94%BA7-8",
+        "title": "国土地理院 住所検索（「福井県敦賀市相生町７番８号」の代表点の緯度経度、「136.068817,35.656494」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
-    "verified_at": "2026-10-07"
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
   },
   {
     "id": "fukuyama-museum-of-art",
@@ -414,18 +429,24 @@
     "short_name": "福山城博物館",
     "prefecture": "広島県",
     "city": "福山市",
-    "lat": 34.4934,
-    "lng": 133.3614,
+    "address": "広島県福山市丸之内一丁目8番",
+    "lat": 34.490913,
+    "lng": 133.359985,
     "official_url": "https://fukuyamajo.jp/",
     "sources": [
       {
-        "url": "https://fukuyamajo.jp/en/en_miru/",
-        "title": "福山城 公式サイト（英語）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://fukuyamajo.jp/access/",
+        "title": "福山城 公式サイト アクセス（住所、「〒720-0061 広島県福山市丸之内一丁目8番」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B1%B1%E5%B8%82%E4%B8%B8%E4%B9%8B%E5%86%851-8",
+        "title": "国土地理院 住所検索（「広島県福山市丸之内一丁目８番」の代表点の緯度経度、「133.359985,34.490913」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
-    "verified_at": "2026-10-07"
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
   },
   {
     "id": "sanada-treasure-museum",
@@ -434,23 +455,23 @@
     "prefecture": "長野県",
     "city": "長野市",
     "address": "長野県長野市松代町松代4-1",
-    "lat": 36.563,
-    "lng": 138.196,
+    "lat": 36.563663,
+    "lng": 138.196854,
     "official_url": "https://www.sanadahoumotsukan.com/",
     "sources": [
       {
-        "url": "https://www.mapple.net/article/59072/",
-        "title": "まっぷる 真田宝物館（住所）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://www.sanadahoumotsukan.com/",
+        "title": "真田宝物館 公式サイト（住所、「〒381-1231 長野市松代町松代4-1 真田宝物館内」）",
+        "retrieved_at": "2026-12-22"
       },
       {
-        "url": "https://en.wikipedia.org/wiki/Matsushiro_Castle",
-        "title": "Wikipedia Matsushiro Castle（近接する松代城跡の緯度経度 36.566, 138.196。宝物館自体の値ではない）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E9%95%B7%E9%87%8E%E5%B8%82%E6%9D%BE%E4%BB%A3%E7%94%BA%E6%9D%BE%E4%BB%A34-1",
+        "title": "国土地理院 住所検索（「長野県長野市松代町松代４番地」の代表点の緯度経度、「138.196854,36.563663」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
-    "verified_at": "2026-10-07"
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
   },
   {
     "id": "kitano-tenmangu",
@@ -509,18 +530,23 @@
     "prefecture": "兵庫県",
     "city": "西宮市",
     "address": "兵庫県西宮市苦楽園三番町14-50",
-    "lat": 34.761,
-    "lng": 135.325,
+    "lat": 34.762802,
+    "lng": 135.309235,
     "official_url": "https://www.kurokawa-institute.or.jp/",
     "sources": [
       {
-        "url": "https://www.nishi.or.jp/access/shisetsu/bunkashisetsu/facility12_46.html",
-        "title": "西宮市 黒川古文化研究所（住所）",
-        "retrieved_at": "2026-10-07"
+        "url": "https://www.kurokawa-institute.or.jp/",
+        "title": "黒川古文化研究所 公式サイト（住所、「662-0081 兵庫県西宮市苦楽園三番町14-50」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E8%A5%BF%E5%AE%AE%E5%B8%82%E8%8B%A6%E6%A5%BD%E5%9C%92%E4%B8%89%E7%95%AA%E7%94%BA14-50",
+        "title": "国土地理院 住所検索（「兵庫県西宮市苦楽園三番町１４番５０号」の代表点の緯度経度、「135.309235,34.762802」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified",
-    "verified_at": "2026-10-07"
+    "confidence": "confirmed",
+    "verified_at": "2026-12-22"
   },
   {
     "id": "seikado-bunko-art-museum",
@@ -561,15 +587,15 @@
     "prefecture": "石川県",
     "city": "金沢市",
     "address": "石川県金沢市出羽町2-1",
-    "lat": 36.5604,
-    "lng": 136.6605,
+    "lat": 36.560917,
+    "lng": 136.661484,
     "official_url": "https://www.ishibi.pref.ishikawa.jp/",
     "exhibitions_page_url": "https://www.ishibi.pref.ishikawa.jp/exhibition/",
     "crawl": {
       "enabled": true,
       "notes": "前田育徳会尊經閣文庫分館を含む。巡回先: 展覧会一覧（取得日の展覧会）、アクセス。緯度経度は公式サイトに記載がなく、住所から入れた概略の値（要確認）"
     },
-    "verified_at": "2026-10-07",
+    "verified_at": "2026-12-22",
     "sources": [
       {
         "url": "https://www.ishibi.pref.ishikawa.jp/access/",
@@ -582,9 +608,14 @@
         "title": "石川県立美術館 アクセス（館名・住所）",
         "retrieved_at": "2026-10-07",
         "quote": "〒920-0963 石川県金沢市出羽町2-1"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E5%87%BA%E7%BE%BD%E7%94%BA2-1",
+        "title": "国土地理院 住所検索（「石川県金沢市出羽町２番１号」の代表点の緯度経度、「136.661484,36.560917」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified"
+    "confidence": "confirmed"
   },
   {
     "id": "kyoto-national-museum",
@@ -656,6 +687,7 @@
     "short_name": "九博",
     "prefecture": "福岡県",
     "city": "太宰府市",
+    "address": "福岡県太宰府市石坂4-7-2",
     "lat": 33.51802789729021,
     "lng": 130.5354013913958,
     "official_url": "https://www.kyuhaku.jp/",
@@ -664,7 +696,7 @@
       "enabled": true,
       "notes": "巡回先: 展示室年間スケジュール、ご利用案内。/exhibition/ は 403。公式サイトの本文に博物館の住所が見つからず、住所は省いた（要確認）。robots.txt はエラーページへ転送され、規則なしとして扱われる"
     },
-    "verified_at": "2026-10-07",
+    "verified_at": "2026-12-22",
     "sources": [
       {
         "url": "https://www.kyuhaku.jp/exhibition/exhibition_schedule.html",
@@ -676,9 +708,19 @@
         "url": "https://www.kyuhaku.jp/visit/visit_map.html",
         "title": "九州国立博物館 博物館へのアクセス（地図に埋め込まれた座標 33.51802789729021, 130.5354013913958。住所の記載は本文になし）",
         "retrieved_at": "2026-10-07"
+      },
+      {
+        "url": "https://www.kyuhaku.jp/",
+        "title": "九州国立博物館 公式サイト トップ（ページに埋め込まれた施設情報の住所、「太宰府市」「石坂4-7-2」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://online.bunka.go.jp/museums/detail/14321",
+        "title": "文化遺産オンライン 全国の美術館・博物館「九州国立博物館」（所在地、「太宰府市石坂4丁目7-2」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "unverified"
+    "confidence": "confirmed"
   },
   {
     "id": "shusui-museum-of-art",
