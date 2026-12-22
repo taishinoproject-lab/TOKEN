@@ -1,0 +1,69 @@
+---
+// ホーム画面への追加の案内（D-044）。Android の Chrome では、対応していればその場で追加できるボタンを出す。
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/doc.css";
+---
+
+<BaseLayout title="ホーム画面に置く" description="訪剣 −TOKEN− を、スマートフォンのホーム画面からアプリのように開けるようにする方法。">
+  <article class="doc">
+    <h1>ホーム画面に置く</h1>
+    <p class="lead">スマートフォンのホーム画面に置くと、アプリのように1回押すだけで開けます。無料で、ストアからの入手も会員登録も要りません。</p>
+
+    <p data-installed hidden><strong>いま、ホーム画面から開いています。</strong>設定は済んでいます。</p>
+    <div class="actions" data-install hidden>
+      <button type="button" class="btn" data-primary>ホーム画面に追加する</button>
+    </div>
+
+    <section data-os="android">
+      <h2>Android（Chrome）</h2>
+      <ol>
+        <li>Chrome でこのサイトを開き、右上の「︙」を押します。</li>
+        <li>「ホーム画面に追加」または「アプリをインストール」を選びます。</li>
+      </ol>
+    </section>
+
+    <section data-os="ios">
+      <h2>iPhone・iPad（Safari）</h2>
+      <ol>
+        <li>Safari でこのサイトを開き、「共有」（四角から上向きの矢印）を押します。</li>
+        <li>「ホーム画面に追加」を選びます。</li>
+      </ol>
+      <p>Safari で登録した推しの刀と訪剣帖の記録は、ホーム画面から開いたときに引き継がれないことがあります。先にホーム画面に置いてから登録するのがおすすめです。</p>
+    </section>
+
+    <h2>知っておいていただきたいこと</h2>
+    <ul>
+      <li>展示情報は、いつもインターネットから最新のものを読み込みます。古い情報を見せないため、通信のない場所では開けません。</li>
+      <li>お知らせ（プッシュ通知）は届きません。展示の予定は、刀のページの「カレンダーに入れる」をお使いください。</li>
+      <li>要らなくなったら、ほかのアプリと同じようにホーム画面から消せます。</li>
+    </ul>
+  </article>
+</BaseLayout>
+
+<script>
+  import { detectPlatform } from "../lib/platform";
+
+  // 使っている端末の手順を先に出す
+  const os = detectPlatform(navigator.userAgent, navigator.maxTouchPoints);
+  const android = document.querySelector("[data-os=android]");
+  const ios = document.querySelector("[data-os=ios]");
+  if (os === "ios" && android && ios) android.before(ios);
+
+  if (window.matchMedia("(display-mode: standalone)").matches || (navigator as { standalone?: boolean }).standalone) {
+    document.querySelector<HTMLElement>("[data-installed]")!.hidden = false;
+  }
+
+  interface InstallPromptEvent extends Event {
+    prompt(): Promise<unknown>;
+  }
+  const box = document.querySelector<HTMLElement>("[data-install]");
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    if (!box) return;
+    box.hidden = false;
+    box.querySelector("button")?.addEventListener("click", async () => {
+      box.hidden = true; // 1回の合図で開ける確認画面は1度だけ
+      await (e as InstallPromptEvent).prompt();
+    }, { once: true });
+  });
+</script>

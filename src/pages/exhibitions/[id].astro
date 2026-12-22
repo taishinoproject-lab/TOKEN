@@ -6,12 +6,14 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import ExhibitionInfo, { type ExhibitionInfoData } from "../../components/ExhibitionInfo.tsx";
 import ExhibitionStatusLabel from "../../components/ExhibitionStatusLabel.tsx";
 import { ExhibitionShare } from "../../components/share/PageShare.tsx";
+import GoogleEventLinks from "../../components/GoogleEventLinks.astro";
 import VenueMap from "../../components/map/VenueMap.tsx";
 import Catalog, { type CatalogRow, type CatalogSmith } from "../../components/ui/Catalog.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
 import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import { catalogSwordName, smithDisplayName } from "../../lib/display-name";
 import { todayJst } from "../../lib/date";
+import { areaCalendarEvents } from "../../lib/ics";
 import { exhibitRowPeriod } from "../../lib/listing";
 import { toMapVenue } from "../../lib/map-data";
 import { formatSession } from "../../lib/status-view";
@@ -92,6 +94,15 @@ const share = {
   venueName: venue?.name ?? "",
 };
 const sharePath = `/exhibitions/${ex.id}`;
+// 「Google カレンダーに追加」のリンクに使う、会期の予定（中止・延期・常設展示では空になる）
+const calendarEvents = areaCalendarEvents({
+  areaName: ex.title,
+  uidPrefix: "exhibition",
+  exhibitions: [ex],
+  venues,
+  dtstamp: new Date(),
+  exhibitionPageUrl: (id) => new URL(`/exhibitions/${id}`, Astro.site).href,
+});
 const hostOf = (url: string) => new URL(url).hostname;
 ---
 
@@ -126,6 +137,8 @@ const hostOf = (url: string) => new URL(url).hostname;
           ))
         }
       </div>
+
+      <GoogleEventLinks events={calendarEvents} />
 
       <ExhibitionShare client:load exhibition={share} url={Astro.site ? new URL(sharePath, Astro.site).href : sharePath} buildToday={buildToday} />
 

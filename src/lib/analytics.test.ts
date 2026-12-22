@@ -5,6 +5,7 @@ describe("calendarEventPath", () => {
   it("リンクの種類と刀のIDからパスを作る", () => {
     expect(calendarEventPath("webcal", "heshikiri-hasebe")).toBe("/_events/calendar-webcal/heshikiri-hasebe");
     expect(calendarEventPath("https", "abc")).toBe("/_events/calendar-https/abc");
+    expect(calendarEventPath("google", "abc")).toBe("/_events/calendar-google/abc");
   });
 
   it("IDに使えない文字があってもパスが壊れない", () => {

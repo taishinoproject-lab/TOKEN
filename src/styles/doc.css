@@ -38,6 +38,11 @@
 .doc p {
   margin: 10px 0 0;
 }
+.doc ol {
+  margin: 8px 0 0;
+  padding-left: 1.6em;
+  list-style: decimal;
+}
 .doc ul {
   margin: 8px 0 0;
   padding-left: 1.4em;

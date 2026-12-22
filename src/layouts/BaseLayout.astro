@@ -48,6 +48,11 @@ const navItems = [
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={pageDescription} />
     <link rel="icon" type="image/jpeg" href="/logo.jpg" />
+    <!-- ホーム画面に置けるようにする設定（D-044）。古い展示情報を見せないため、service worker でのキャッシュはしない -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="訪剣" />
+    <meta name="theme-color" content="#f3ede1" />
     <title>{pageTitle}</title>
     <!-- アクセス解析（Vercel Web Analytics）。Cookie は使わない。扱う情報は /privacy に書いている -->
     <Analytics />
@@ -99,6 +104,9 @@ const navItems = [
                   </li>
                 ))
               }
+              <li>
+                <a href="/app">ホーム画面に置く<small class="gothic ml-2 text-xs tracking-normal text-usuzumi">アプリのように使う</small></a>
+              </li>
             </ul>
           </nav>
         </details>
@@ -113,6 +121,7 @@ const navItems = [
         <ul class="mt-2 flex list-none flex-wrap gap-x-5 p-0">
           <li><a class="inline-block py-1" href="/news">新しく載せた展示</a></li>
           <li><a class="inline-block py-1" href="/calendars">地域ごとのカレンダー</a></li>
+          <li><a class="inline-block py-1" href="/app">ホーム画面に置く</a></li>
           <li><a class="inline-block py-1" href="/about">このサイトについて（免責・出典）</a></li>
           <li><a class="inline-block py-1" href="/privacy">プライバシー</a></li>
         </ul>
