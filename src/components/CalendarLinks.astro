@@ -2,8 +2,10 @@
 // 刀剣の展示予定をカレンダーに入れるための欄（D-043）。
 // 1. Google カレンダーに1件ずつ追加するリンク（Android で使えるのはこれだけ）
 // 2. iPhone・Mac のカレンダーでの購読（webcal://）。Android では開けないので隠す
-// 3. パソコンのブラウザでの、Google カレンダーの購読
+// 3. パソコンのブラウザでの、Google カレンダーの購読（手順ごと、たたんで置く）
+// .ics へのリンクは、スマホで押すとファイルのダウンロードになって戸惑うため置かず、URL をコピーするボタンにする。
 // 押された回数は、アクセス解析（Vercel Web Analytics）で数える（src/lib/analytics.ts）。
+import CopyUrlButton from "./CopyUrlButton.astro";
 import GoogleEventLinks from "./GoogleEventLinks.astro";
 import { todayJst } from "../lib/date";
 import { googleSubscribeUrl, upcomingEvents } from "../lib/google-calendar";
@@ -27,28 +29,35 @@ const hasEvents = upcomingEvents(events, todayJst()).length > 0;
   <GoogleEventLinks events={events} swordId={swordId} />
   {
     hasEvents ? (
-      <p class="note-line">追加した予定は、会期が変わっても自動では直りません。お出かけ前に公式サイトをご確認ください。</p>
+      <p class="note-line">
+        押すと、内容の入った登録画面が開きます。「保存」を押すと入ります。あとで会期が変わっても、入れた予定は自動では直りません。
+      </p>
     ) : (
-      <p class="note-line">いまカレンダーに入れられる予定はありません。下の「購読」をしておくと、予定が見つかったときに自動で入ります。</p>
+      <p class="note-line">いま入れられる展示の予定はありません。</p>
     )
   }
-  <div class="cal-sub">
-    <p class="cap-sub">購読する<span>新しい予定や変更が、自動で反映されます</span></p>
-    <ul>
-      <li data-hide-android>
-        <a href={webcalUrl} data-calendar-webcal>iPhone・Mac のカレンダーで購読</a>
-      </li>
-      <li>
-        <a href={googleSubscribeUrl(httpsUrl)} rel="noopener noreferrer" target="_blank" data-calendar-google-sub>
-          Google カレンダーで購読（パソコンのブラウザ用）
-        </a>
-        <span class="sub">スマートフォンのアプリからは購読の設定ができません。パソコンで一度設定してください。</span>
-      </li>
-      <li>
-        <a href={httpsUrl} data-calendar-https>カレンダーのURL（.ics）</a>
-      </li>
-    </ul>
+  <div data-hide-android>
+    <a class="btn mt-3" href={webcalUrl} data-calendar-webcal>
+      iPhone・Mac のカレンダーに入れる
+      <small>予定の追加や変更も、自動で反映されます</small>
+    </a>
   </div>
+
+  <details class="cal-sub">
+    <summary>予定の追加や変更を、自動で受け取りたい方へ</summary>
+    <p>この刀の予定をまとめて登録（購読）すると、新しい展示が見つかったときや会期が変わったときに、カレンダーにも反映されます。Google カレンダーでは、最初の設定だけ<strong>パソコン</strong>が必要です。</p>
+    <ol>
+      <li>パソコンのブラウザで、このページを開きます。</li>
+      <li>
+        <a href={googleSubscribeUrl(httpsUrl)} rel="noopener noreferrer" target="_blank" data-calendar-google-sub data-hide-android>
+          Google カレンダーで購読する
+        </a><span data-show-android hidden>「Google カレンダーで購読する」</span>を押し、確認の画面で「追加」を選びます。
+      </li>
+      <li>同じアカウントを使っているスマートフォンの Google カレンダーにも表示されます。</li>
+    </ol>
+    <p>ほかのカレンダーアプリでは、次のURLを「URLで追加」などの画面に貼り付けてください。</p>
+    <CopyUrlButton url={httpsUrl} label="カレンダーのURLをコピー" />
+  </details>
 </section>
 
 <script>
@@ -59,11 +68,11 @@ const hasEvents = upcomingEvents(events, todayJst()).length > 0;
   for (const section of document.querySelectorAll<HTMLElement>("[data-calendar-links]")) {
     const swordId = section.dataset.swordId;
     if (!swordId) continue;
-    // 押された回数を数える（src/lib/analytics.ts）。右クリックでのURLのコピーは数えられない
+    // 押された回数を数える（src/lib/analytics.ts）
     const count = (selector: string, kind: CalendarLinkKind) =>
       section.querySelector(selector)?.addEventListener("click", () => recordCalendarClick(kind, swordId));
     count("[data-calendar-webcal]", "webcal");
     count("[data-calendar-google-sub]", "google-sub");
-    count("[data-calendar-https]", "https");
+    count("[data-copy-url]", "https");
   }
 </script>
