@@ -1,6 +1,6 @@
 ---
-// トップ（T-207）。案Aの導入部（縦書きの見出し・検索窓）、推しの刀（D-034）、いま会える刀（目録）、会期終了が近い展覧会。
-// 「いま会える刀」と「会期終了が近い展覧会」は、ブラウザで今日の日付（日本時間）を使って判定し直す。
+// トップ（T-207）。案Aの導入部（縦書きの見出し・検索窓）、推しの刀（D-034）、いま会える刀（目録）、会期終了が近い展覧会、新しく載せた展示（D-039）。
+// 「いま会える刀」以降の欄は、ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Search from "../components/Search.tsx";
@@ -12,6 +12,8 @@ import { toNowExhibitions } from "../lib/now-exhibitions";
 import { exhibitionStatus } from "../lib/status";
 import CoverageNote from "../components/CoverageNote.astro";
 import OshiList from "../components/oshi/OshiList.tsx";
+import NewsList from "../components/news/NewsList.tsx";
+import { loadNews } from "../lib/news-collection";
 
 const swords = (await getCollection("swords")).map((e) => e.data);
 const smiths = (await getCollection("smiths")).map((e) => e.data);
@@ -61,6 +63,8 @@ const endingExhibitions: EndingExhibition[] = exhibitions
       confidence: ex.confidence,
     };
   });
+
+const newsExhibitions = await loadNews(buildToday);
 ---
 
 <BaseLayout width="full" current="search">
@@ -91,6 +95,10 @@ const endingExhibitions: EndingExhibition[] = exhibitions
       <EndingSoon client:load exhibitions={endingExhibitions} buildToday={buildToday} />
     </div>
   </section>
+
+  <!-- 新着がないときに欄ごと消せるように、section は部品の中で出す -->
+  <NewsList client:load exhibitions={newsExhibitions} buildToday={buildToday} variant="top" />
+
   <section class="sec" aria-label="載っている館について">
     <div class="wrap">
       <CoverageNote />

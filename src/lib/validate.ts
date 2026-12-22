@@ -264,7 +264,14 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
 
     checkConfirmedSources("exhibitions.json", ex, errors, warnings);
 
+    if (ex.added_at !== undefined && ex.added_at > today) {
+      errors.push({ ...at, message: `サイトに載せた日（added_at: ${ex.added_at}）が未来の日付です` });
+    }
+
     const status = exhibitionStatus(ex, today);
+    if ((status === "ongoing" || status === "upcoming") && ex.added_at === undefined) {
+      warnings.push({ ...at, message: "サイトに載せた日（added_at）がありません。新着の一覧と RSS に出ません" });
+    }
     if ((status === "ongoing" || status === "upcoming") && daysBetween(ex.verified_at, today) > VERIFIED_AT_MAX_AGE_DAYS) {
       warnings.push({
         ...at,

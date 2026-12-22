@@ -63,6 +63,7 @@ function validData() {
         exhibits: [{ label: "太刀 銘 甲", sword_id: "sword-a", period_ids: ["前期"] }] as Exhibit[],
         sources: [{ url: "https://example.com/ten", retrieved_at: today }],
         verified_at: today,
+        added_at: today as string | undefined,
         confidence: "confirmed",
       },
     ],
@@ -186,6 +187,18 @@ describe("validateData（data-model.md §12）", () => {
       expect(errors).toHaveLength(2);
     });
 
+    it("載せた日（added_at）が未来の日付。今日ならよい", () => {
+      const { errors } = run((d) => (d.exhibitions[0].added_at = "2026-10-08"));
+      expect(errors).toEqual([
+        {
+          file: "exhibitions.json",
+          target: "2026-museum-a-ten",
+          message: "サイトに載せた日（added_at: 2026-10-08）が未来の日付です",
+        },
+      ]);
+      expect(run((d) => (d.exhibitions[0].added_at = today)).errors).toEqual([]);
+    });
+
     it("_sample: true は許容する", () => {
       const { errors, warnings } = run((d) => {
         Object.assign(d.swords[0], { _sample: true });
@@ -280,6 +293,23 @@ describe("validateData（data-model.md §12）", () => {
       const { errors, warnings } = run((d) => (d.exhibitions[0].verified_at = "2026-09-22"));
       expect(errors).toEqual([]);
       expect(messages(warnings)).toEqual(["開催中・開催予定の展覧会ですが、最終確認日（2026-09-22）が14日より前です"]);
+    });
+
+    it("開催中・開催予定の展覧会に added_at がない（エラーにはしない）", () => {
+      const { errors, warnings } = run((d) => (d.exhibitions[0].added_at = undefined));
+      expect(errors).toEqual([]);
+      expect(warnings).toEqual([expect.objectContaining({ message: expect.stringContaining("added_at") })]);
+    });
+
+    it("終了した展覧会では、added_at がなくても警告しない", () => {
+      const { errors, warnings } = run((d) => {
+        d.exhibitions[0].added_at = undefined;
+        d.exhibitions[0].end_date = "2026-10-06";
+        d.exhibitions[0].periods = [];
+        d.exhibitions[0].exhibits = [];
+      });
+      expect(errors).toEqual([]);
+      expect(warnings).toEqual([]);
     });
 
     it("終了した展覧会では verified_at の古さを警告しない", () => {

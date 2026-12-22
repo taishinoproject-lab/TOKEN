@@ -68,6 +68,7 @@ Claude の有料プランを解約したあとも、サイトを更新し続け�
 | `periods` | 前期・後期がなければ `[]` |
 | `sources` | 公式ページの `url`、`title`（確かめた記載を「」で書く。例: `館の展覧会ページ（会期「令和9年1月9日～2月28日」）`）、`retrieved_at`（見た日） |
 | `verified_at` | 見た日 |
+| `added_at` | このサイトに足す日（今日）。`"2027-01-20"` の形。コピー元の日付のままにしない。新着の一覧と RSS に使う。足したあとは変えない |
 | `confidence` | 公式ページで会期まで確かめたら `"confirmed"`、自信がなければ `"unverified"` |
 
 4. **Commit changes…** → 「**Create a new branch**」を選んで PR を作る（main に直接保存しない）。
