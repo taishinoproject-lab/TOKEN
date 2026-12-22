@@ -17,5 +17,6 @@
 | `npm run dev` | 開発サーバーの起動 |
 | `npm run validate` | データの検証（data-model.md §12） |
 | `npm run build` | データ検証 → 型チェック → `dist/` に静的サイトを生成 |
+| `npm run watch:due` | 見直しの予定表から、今日までに見る館・刀を出す（D-047） |
 | `npm run lint` | oxlint |
 | `npm test` | Vitest による単体テスト |
