@@ -1,6 +1,9 @@
 ---
 // ページの見出し。すべてのページで同じ形・同じ大きさにする（docs/design/system.md §3）。
 // 現在の位置（パンくず）、種類を示す短い言葉、見出し、読み・所在地などの1行、説明文の順に出す。
+import JsonLd from "../JsonLd.astro";
+import { breadcrumbLd } from "../../lib/seo";
+
 interface Crumb {
   label: string;
   href?: string;
@@ -22,8 +25,10 @@ const { crumbs = [], kicker, title, sub, lead, id } = Astro.props;
 // 説明文は、文の切れ目（。）で折り返す。1文が1行に収まらないときだけ、文の途中で折り返す。
 const sentences = lead ? (lead.match(/[^。]+。?/g) ?? [lead]) : [];
 const trail: Crumb[] = [{ label: "トップ", href: "/" }, ...crumbs];
+const breadcrumb = Astro.site ? breadcrumbLd([...trail, { label: title }], Astro.url.pathname, Astro.site) : null;
 ---
 
+{breadcrumb && <JsonLd data={breadcrumb} />}
 <nav aria-label="現在の位置">
   <ol class="crumbs">
     {

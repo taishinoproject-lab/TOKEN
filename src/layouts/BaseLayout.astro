@@ -4,13 +4,16 @@ import "@fontsource-variable/inter/wght.css";
 import "@fontsource-variable/noto-sans-jp/wght.css";
 import "../styles/global.css";
 import { footerLinks, footerLinkText } from "../lib/site-links";
-import { allOgCards } from "../lib/og/collection";
-import { defaultDescription } from "../lib/og/card";
-import { ogPage, ogUrls } from "../lib/og/meta";
+import JsonLd from "../components/JsonLd.astro";
+import { ogUrls } from "../lib/og/meta";
+import { pageGraph, SITE_DESCRIPTION, SITE_NAME, type JsonLd as JsonLdData, type PageType } from "../lib/seo";
 import Analytics from "@vercel/analytics/astro";
 
 interface Props {
+  /** ページの名前。シェアしたときの題名にもなる */
   title?: string;
+  /** 検索結果に出す題名。title だけでは、何のページか分からないとき・ほかのページと重なるときに渡す */
+  seoTitle?: string;
   description?: string;
   /** ナビで現在のページを示す */
   current?: "home" | "search" | "exhibitions" | "guide";
@@ -21,20 +24,35 @@ interface Props {
   width?: "narrow" | "full";
   /** ページの先頭が黒い舞台（.stage）のとき true。上の帯も暗い色にして、舞台とつなげる */
   darkTop?: boolean;
+  /** 構造化データ（src/lib/seo.ts、D-050）。ページの種類、主題、情報を最後に確かめた日 */
+  pageType?: PageType;
+  jsonLd?: (JsonLdData | null)[];
+  modified?: string;
+  /** 検索結果に出さないページ（404） */
+  noindex?: boolean;
 }
 
-const { title, description, current, width = "narrow", darkTop = false } = Astro.props;
-const siteName = "訪剣 −TOKEN−";
-const pageTitle = title ? `${title}｜${siteName}` : siteName;
+const { title, description, seoTitle, current, width = "narrow", darkTop = false, pageType = "WebPage", jsonLd = [], modified, noindex = false } = Astro.props;
+const siteName = SITE_NAME;
+const pageTitle = (seoTitle ?? title) ? `${seoTitle ?? title}｜${siteName}` : siteName;
 // シェア時のプレビュー（OGP、T-208）。刀剣・刀匠・展覧会のページには、ビルド時に生成した画像を付ける
 const og = ogUrls(Astro.url.pathname, Astro.site);
-// 説明文をページ側で渡していない刀匠・展覧会のページは、画像と同じ内容から説明文を作る
-const page = ogPage(Astro.url.pathname);
-const pageCard = page ? (await allOgCards())[page.kind].get(page.id) : undefined;
-const pageDescription =
-  description ??
-  (page && pageCard ? defaultDescription(page.kind, pageCard) : null) ??
-  "推しの刀が、いま・どこで・いつまで見られるか。号・銘・刀匠の名から探せます。";
+const pageDescription = description ?? SITE_DESCRIPTION;
+const isHome = Astro.url.pathname === "/";
+const graph =
+  Astro.site && !noindex
+    ? pageGraph({
+        site: Astro.site,
+        path: Astro.url.pathname,
+        name: title ?? siteName,
+        description: pageDescription,
+        image: og.image,
+        type: pageType,
+        modified,
+        hasBreadcrumb: !isHome,
+        entities: jsonLd.filter((d) => d !== null),
+      })
+    : null;
 
 // ナビは3つだけ（D-048）。地図・新着・訪剣帖は「展覧会」の下の階層（ExhibitionTabs.astro）にまとめる
 const navItems = [
@@ -71,19 +89,22 @@ const navItems = [
     <!-- アクセス解析（Vercel Web Analytics）。Cookie は使わない。扱う情報は /privacy に書いている -->
     <Analytics />
     <meta property="og:site_name" content={siteName} />
-    <meta property="og:type" content={Astro.url.pathname === "/" ? "website" : "article"} />
-    <meta property="og:title" content={pageTitle} />
+    <meta property="og:type" content={isHome || pageType === "CollectionPage" ? "website" : "article"} />
+    <meta property="og:title" content={title ?? siteName} />
     <meta property="og:description" content={pageDescription} />
     {og.url && <meta property="og:url" content={og.url} />}
-    {og.url && <link rel="canonical" href={og.url} />}
+    {og.url && !noindex && <link rel="canonical" href={og.url} />}
+    <meta name="robots" content={noindex ? "noindex" : "max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/rss+xml" title={`${siteName}　新着の展覧会`} href={Astro.site ? new URL("/feed.xml", Astro.site).href : "/feed.xml"} />
     <meta property="og:image" content={og.image} />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={title ?? siteName} />
     <meta property="og:locale" content="ja_JP" />
     <meta name="twitter:card" content="summary_large_image" />
+    {graph && <JsonLd data={graph} />}
   </head>
   <body class="flex min-h-screen flex-col">
     <header class="site-hdr" data-dark={darkTop ? "" : undefined}>

@@ -29,6 +29,8 @@ interface Props {
   /** 終了した展覧会を何件まで出すか（終了日の新しい順）。省略時はすべて */
   endedLimit?: number;
   /** 区分の見出しの id の接頭辞（同じページに2つ置くとき用） */
+  /** 見出しの段。すぐ上の見出しがページの見出し（h1）なら 2 */
+  headingLevel?: 2 | 3;
   idPrefix?: string;
 }
 
@@ -73,6 +75,7 @@ export function ExhibitionIndexView({
   groups = ["ongoing", "permanent", "upcoming", "ended"],
   endedLimit,
   idPrefix = "ex",
+  headingLevel = 3,
 }: Omit<Props, "buildToday"> & { today: string }) {
   const grouped = groupExhibitions(exhibitions, today, { endedLimit });
   return (
@@ -80,15 +83,16 @@ export function ExhibitionIndexView({
       {groups.map((key) => {
         const list = grouped[key];
         if (key === "permanent" && list.length === 0) return null;
+        const Heading = headingLevel === 2 ? "h2" : "h3";
         const headingId = `${idPrefix}-${key}`;
         return (
           <section key={key} className="ex-group" aria-labelledby={headingId} data-group={key}>
-            <h3 id={headingId} className="cap">
+            <Heading id={headingId} className="cap">
               {GROUP_LABELS[key]}
               <span>
                 {list.length}件{key === "ended" && endedLimit !== undefined && "（終了日の新しいものから）"}
               </span>
-            </h3>
+            </Heading>
             {list.length === 0 ? (
               <p className="empty">{GROUP_LABELS[key]}の展覧会は登録されていません。</p>
             ) : (

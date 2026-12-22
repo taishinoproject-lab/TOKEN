@@ -1,7 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Exhibition, Smith, Sword } from "../schema";
 import {
-  defaultDescription,
   exhibitionCard,
   holderLine,
   smithCard,
@@ -154,16 +153,6 @@ describe("exhibitionCard", () => {
     expect(card.title).toBe("東博コレクション展 刀剣");
     expect(card.lines).toEqual(["東京国立博物館（東京都台東区）", "出品　三日月宗近・童子切安綱・大包平 ほか"]);
     expect(cardText(card)).not.toMatch(/2026|10月/);
-  });
-
-  it("説明文の既定値", () => {
-    expect(defaultDescription("exhibitions", exhibitionCard(ex, venue, swords))).toBe(
-      "東博コレクション展 刀剣の会期と出品リスト。会場は東京国立博物館（東京都台東区）。",
-    );
-    expect(defaultDescription("smiths", smithCard(smiths[2]))).toBe(
-      "流派 福岡一文字派（ふくおかいちもんじは）の作品と、その作が出品される展覧会。",
-    );
-    expect(defaultDescription("swords", swordCard(baseSword, smiths))).toBeNull();
   });
 });
 

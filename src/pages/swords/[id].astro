@@ -10,6 +10,11 @@ import SwordSpec from "../../components/SwordSpec.tsx";
 import { SwordShare } from "../../components/share/PageShare.tsx";
 import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
+import { getImage } from "astro:assets";
+import JsonLd from "../../components/JsonLd.astro";
+import { exhibitionStatus } from "../../lib/status";
+import { breadcrumbLd, exhibitionLd, swordDescription, swordLd, swordTitles } from "../../lib/seo";
+import { swordImageAsset } from "../../lib/sword-images";
 import { holderLine } from "../../lib/og/card";
 import { catalogSwordName, swordDisplayName } from "../../lib/display-name";
 import { todayJst } from "../../lib/date";
@@ -103,15 +108,47 @@ const exhibitionSourceGroups = exhibitions.map((ex) => ({
   confidence: ex.confidence,
 }));
 const lastChecked = latestRetrievedAt(sword.sources);
+
+// 検索エンジン向けの情報（D-050）
+const seoTitle = `${swordTitles((await getCollection("swords")).map((e) => e.data), smiths).get(sword.id) ?? name.heading}の展示情報`;
+const trail = [
+  { label: "トップ", href: "/" },
+  { label: "刀剣", href: "/swords" },
+  ...(firstSmith ? [{ label: firstSmith.name, href: `/smiths/${firstSmith.id}` }] : []),
+  { label: name.heading },
+];
+const site = Astro.site;
+const ldPhoto = sword.image ? await getImage({ src: swordImageAsset(sword.image), width: 1920, format: "webp" }) : null;
+const today = todayJst();
+const ld = site
+  ? swordLd({
+      sword,
+      smiths,
+      events: exhibitions
+        .filter((ex) => ["ongoing", "upcoming"].includes(exhibitionStatus(ex, today)))
+        .map((ex) => exhibitionLd({ ...ex, exhibits: ex.exhibits.filter((e) => e.sword_id === sword.id) }, venues.find((v) => v.id === ex.venue_id), [sword], site))
+        .filter((e) => e !== null),
+      photo: ldPhoto
+        ? { url: new URL(ldPhoto.src, site).href, width: Number(ldPhoto.attributes.width), height: Number(ldPhoto.attributes.height) }
+        : null,
+      site,
+    })
+  : null;
+const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filter((d) => d !== null && d !== undefined).sort().at(-1);
 ---
 
 <BaseLayout
   title={name.heading}
+  seoTitle={seoTitle}
+  pageType="ItemPage"
+  jsonLd={[ld]}
+  modified={modified}
   width="full"
   current="search"
   darkTop
-  description={`${name.heading}（${[name.subtitle, holderTag].filter(Boolean).join("・")}）の展示情報。いま・どこで・いつまで見られるか。`}
+  description={swordDescription(sword, smiths)}
 >
+  {site && <JsonLd data={breadcrumbLd(trail, Astro.url.pathname, site)} />}
   <div class="stage sword-stage">
     <div class="wrap">
       <nav aria-label="現在の位置">

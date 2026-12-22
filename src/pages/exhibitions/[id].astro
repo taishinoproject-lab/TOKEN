@@ -13,10 +13,11 @@ import Catalog, { type CatalogRow, type CatalogSmith } from "../../components/ui
 import SourceList from "../../components/ui/SourceList.tsx";
 import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import { catalogSwordName, smithDisplayName } from "../../lib/display-name";
-import { todayJst } from "../../lib/date";
+import { formatFullDate, todayJst } from "../../lib/date";
 import { areaCalendarEvents } from "../../lib/ics";
 import { exhibitRowPeriod } from "../../lib/listing";
 import { toMapVenue } from "../../lib/map-data";
+import { distinctTitles, exhibitionDescription, exhibitionLd } from "../../lib/seo";
 import { formatSession } from "../../lib/status-view";
 
 export const getStaticPaths = (async () => {
@@ -104,10 +105,26 @@ const calendarEvents = areaCalendarEvents({
   dtstamp: new Date(),
   exhibitionPageUrl: (id) => new URL(`/exhibitions/${id}`, Astro.site).href,
 });
+// 同じ名前の展覧会は、館と始まりの日で区別する
+const titles = distinctTitles(
+  (await getCollection("exhibitions")).map(({ data }) => ({
+    id: data.id,
+    name: data.title,
+    details: [venues.find((v) => v.id === data.venue_id)?.name, `${formatFullDate(data.start_date)}から`],
+  })),
+);
 const hostOf = (url: string) => new URL(url).hostname;
 ---
 
-<BaseLayout title={ex.title} width="full" current="exhibitions" description={`${ex.title}（${venue?.name ?? ""}）の会期・展示期間・出品リスト。`}>
+<BaseLayout
+  title={ex.title}
+  seoTitle={titles.get(ex.id)}
+  width="full"
+  current="exhibitions"
+  description={exhibitionDescription(ex, venue, swords)}
+  jsonLd={[Astro.site ? exhibitionLd(ex, venue, swords, Astro.site) : null]}
+  modified={ex.verified_at}
+>
   <div class="wrap">
     <article>
       <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title={ex.title} sub={venue ? `${venue.name}${ex.room ? `　${ex.room}` : ""}` : undefined}>

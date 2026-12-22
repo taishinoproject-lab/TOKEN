@@ -15,6 +15,7 @@ import { catalogSwordName, smithDisplayName } from "../../lib/display-name";
 import { todayJst } from "../../lib/date";
 import { latestRetrievedAt } from "../../lib/ui-format";
 import { BASIS_ORDER, smithExhibitions, smithExhibitLabels, smithStudents, smithWorks } from "../../lib/listing";
+import { smithDescription, smithLd, smithTitles } from "../../lib/seo";
 import { exhibitionStatus } from "../../lib/status";
 
 export const getStaticPaths = (async () => {
@@ -103,8 +104,11 @@ const tags = [
 
 <BaseLayout
   title={smithDisplayName(smith)}
+  seoTitle={`${smithTitles(smiths).get(smith.id) ?? smithDisplayName(smith)}の刀と展示情報`}
+  jsonLd={[Astro.site ? smithLd(smith, Astro.site) : null]}
+  modified={latestRetrievedAt(smith.sources) ?? undefined}
   width="full"
-  description={`${kindLabel} ${smith.name}（${smith.reading}）の作と、作が出品される展覧会。`}
+  description={smithDescription(smith)}
 >
   <div class="wrap">
     <article>

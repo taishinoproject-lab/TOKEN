@@ -11,6 +11,7 @@ import VenueMap from "../../components/map/VenueMap.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
 import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import { todayJst } from "../../lib/date";
+import { venueLd } from "../../lib/seo";
 import { toMapVenue } from "../../lib/map-data";
 
 export const getStaticPaths = (async () => {
@@ -37,7 +38,7 @@ const address = venue.address ?? `${venue.prefecture}${venue.city}`;
 const hostOf = (url: string) => new URL(url).hostname;
 ---
 
-<BaseLayout title={venue.name} width="full" description={`${venue.name}（${venue.prefecture}${venue.city}）の刀剣の展覧会と地図。`}>
+<BaseLayout title={venue.name} seoTitle={`${venue.name}の刀剣の展覧会`} jsonLd={[Astro.site && venue.confidence === "confirmed" ? venueLd(venue, Astro.site) : null]} modified={venue.verified_at} width="full" description={`${venue.name}（${venue.prefecture}${venue.city}）の刀剣の展覧会と地図。`}>
   <div class="wrap">
     <article>
       <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }, { label: "地図", href: "/map" }]} kicker="館" title={venue.name} sub={`${venue.prefecture}${venue.city}`}>
