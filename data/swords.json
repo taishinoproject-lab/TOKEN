@@ -68,7 +68,7 @@
     "sori_cm": 2.7,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
-    "story": "源頼光が大江山の酒呑童子を斬った伝説に由来。天下五剣の一つ。",
+    "story": "源頼光が、丹波国の大江山で酒呑童子を斬った太刀という伝説から、この名で呼ばれる。江戸時代の刀剣書『享保名物帳』に記された話で、酒呑童子の伝説そのものは室町時代に生まれたと考えられている。「天下五剣」の一つ。",
     "provenance": "源頼光→足利将軍家→豊臣秀吉→徳川家康・秀忠→津山藩松平家→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19931-1?locale=ja",
     "sources": [
@@ -81,6 +81,11 @@
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19931-1?locale=ja",
         "title": "旧データ（src/data）に記載のURL。内容は今回未確認",
         "retrieved_at": "2026-10-07"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100186",
+        "title": "e国宝「太刀 銘安綱（名物童子切安綱）」（『享保名物帳』にある源頼光の酒呑童子退治の伝説、伝説は室町時代に生まれたと考えられること、「天下五剣」の一つとの記載）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -136,7 +141,7 @@
     "blade_length_cm": 89.2,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
-    "story": "長大な寸法と包平作中の最高傑作。童子切と並び東西の両横綱と称される。",
+    "story": "「大」は、堂々として優れているという意味で、刀工・包平のすばらしい作であることをたたえた名とされる。包平はふつう「包平」と2文字だけ銘を切るが、この太刀には「備前国包平作」と長い銘がある。岡山藩主・池田家の第一の宝で、門外不出とされた。",
     "provenance": "池田輝政→岡山藩池田家→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-133?locale=ja",
     "sources": [
@@ -155,6 +160,11 @@
         "title": "文化遺産オンライン「太刀（名物 大包平）」（東京国立博物館の登録。作者・銘・作品の評価）",
         "retrieved_at": "2026-12-22",
         "quote": "太刀（名物 大包平）"
+      },
+      {
+        "url": "https://intojapanwaraku.com/craft/104143/",
+        "title": "和樂web「大包平」（「大」は堂々とした素晴らしいものの意という号の由来、池田家第一の重宝で門外不出とされたとの記載）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -211,13 +221,28 @@
     "designation": "御物",
     "era": "平安時代",
     "holder_text": "皇室（御物・宮内庁侍従職管理）",
-    "story": "細身で反り高く優美。古い拵えの鶴紋様など名の由来に諸説。",
-    "provenance": "織田信長→伊達家→明治天皇→宮内庁",
+    "story": "「鶴丸」の由来ははっきりしない。拵（外装）に鶴丸の文様が使われていたからではないか、と推測されている。ほとんど公開されない皇室の御物で、2009年に東京国立博物館の展覧会に出品されたことがある。",
+    "provenance": "北条家→織田信長→三枝勘兵衛→伊達家→明治天皇（明治34年に献上）→宮内庁",
     "sources": [
       {
         "url": "https://renote.net/articles/165025",
         "title": "RENOTE 鶴丸国永の解説（御物・宮内庁侍従職が管理）",
         "retrieved_at": "2026-10-07"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=77",
+        "title": "東京国立博物館 特別展「皇室の名宝－日本美の華」作品リスト（2009年。「91 太刀 銘 国永（名物鶴丸) 五条国永作 平安時代・12世紀 御物」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000281359",
+        "title": "レファレンス協同データベース（東京国立博物館資料館の回答。「太刀 銘 国永（名物鶴丸）」は御物で、2009年の「皇室の名宝」展に出品されたとの記載）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.shirahata-jinja.jp/blog/%E8%B1%86%E7%9F%A5%E8%AD%98/%E7%A5%9E%E7%A4%BE%E6%96%B0%E5%A0%B1%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E3%80%90%E5%88%80%E5%89%A3%E3%81%AF%E8%AA%9E%E3%82%8B%E3%80%80%E3%81%9D%E3%81%AE%E5%8F%82%E6%8B%BE%E5%A3%B1%EF%BD%9E%E8%97%A4/",
+        "title": "白旗神社（神奈川県藤沢市）による『神社新報』2023年1月30日号コラムの紹介（号の由来は不明で拵の鶴丸文によるとの推測、北条家・織田信長・三枝勘兵衛・伊達家の伝来、明治34年に明治天皇へ献上との記載）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -298,13 +323,24 @@
     "blade_length_cm": 70.3,
     "sori_cm": 2.8,
     "holder_text": "公益財団法人足利市民文化財団",
-    "story": "長義の刀を国広に写させた作で、国広天正打の最高傑作。山姥退治の伝説を持つ。",
+    "story": "「山姥切」と呼ばれるようになったいわれは、分かっていない。足利の城主だった長尾顕長が、北条氏直から与えられた長義の刀を、刀工・国広に写させたものと伝えられる。2024年に、寄付の支えを受けて足利に戻った。",
     "provenance": "長尾顕長→井伊家→個人→足利市民文化財団",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/db/heritages/detail/184252",
         "title": "文化遺産オンライン 刀〈銘九州日向住国広作／天正十八年庚（刁）弐月吉日平顕長（山姥切）〉",
         "retrieved_at": "2026-10-07"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/184252",
+        "title": "文化遺産オンライン「刀〈銘九州日向住国広作…平顕長（山姥切）〉」（長義の刀の写しと伝えること、「山姥切」のいわれは不明であること）",
+        "retrieved_at": "2026-12-22",
+        "quote": "刀〈銘九州日向住国広作／天正十八年庚（刀）弐月吉日平顕長（山姥切）〉"
+      },
+      {
+        "url": "https://www.atpress.ne.jp/releases/386917/att_386917_1.pdf",
+        "title": "足利市 プレスリリース 2024-03-07（クラウドファンディングやふるさと納税の支援を受け、足利市民文化財団が山姥切国広を取得したとの記載）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -369,6 +405,11 @@
       {
         "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/08/m-exhbt/20171011AM/images/paneru-fukuitokenshiro.pdf",
         "title": "福井県文書館 展示パネル「福井ゆかりの刀剣」（吉光が一生に一振だけ作った太刀という号の由来と、ほかにも太刀があること、秀吉の所有、大坂夏の陣での焼失と越前康継の焼き直し、秀吉以前の持ち主は諸説あることの記載）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://crd.ndl.go.jp/reference/entry/reference/show?page=ref_view&id=1000336445",
+        "title": "レファレンス協同データベース（東京国立博物館資料館の回答。神宮徴古館『第八回 名刀展』（1963年）の目録に「御物 一期一振」の解説が載っていること、キーワードに「額銘吉光」）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -496,9 +537,21 @@
     "era": "安土桃山時代（慶長12年）",
     "holder_venue_id": "kitano-tenmangu",
     "holder_text": "北野天満宮",
-    "story": "豊臣秀頼による北野天満宮造営の際に奉納された品。国広晩年の傑作。",
+    "story": "慶長12年（1607）、豊臣秀頼が北野天満宮の本殿を造営したときに、守り刀として奉納した。",
     "provenance": "豊臣秀頼→北野天満宮",
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155801",
+        "title": "文化遺産オンライン「刀〈銘北野天満天神豊臣秀頼公御造営…信濃守国広造（豊臣秀頼寄進）〉」（銘に記された造営の年と寄進）",
+        "retrieved_at": "2026-12-22",
+        "quote": "刀〈銘北野天満天神豊臣秀頼公御造営之時于時／慶長十二丁未十一月日信濃守国広造（豊臣秀頼寄進）〉"
+      },
+      {
+        "url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+        "title": "北野天満宮 宝物殿（豊臣秀頼による御本殿造営のときに守刀として奉納された太刀國広との記載）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
     "confidence": "unverified"
   },
   {
@@ -521,7 +574,13 @@
     "holder_text": "北野天満宮",
     "story": "古調な姿と小乱れに小丁子が交じる刃文が特徴。加賀藩主が奉納した金置平目地鞘糸巻太刀拵が付属する。",
     "provenance": "前田斉泰（加賀藩）→北野天満宮",
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+        "title": "北野天満宮 宝物殿（加賀前田家の崇敬を伝える太刀助守、重要文化財との記載）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
     "confidence": "unverified"
   },
   {
@@ -545,13 +604,18 @@
     "blade_length_cm": 65.1,
     "sori_cm": 2.7,
     "holder_text": "公益財団法人前田育徳会",
-    "story": "天下五剣の一つ。病を治癒し鳥獣を恐れさせる強い霊力を持つとされる。加賀前田家の第一の重宝。",
-    "provenance": "足利将軍家→豊臣秀吉→前田利家→前田家",
+    "story": "筑後国三池の刀工・光世は「典太（伝太）」と呼ばれたという。前田家には光世の刀が二口あり、長い方を「大典太」と呼び分けたとみられる。前田利家の娘・豪が病気になったとき、枕元に置くと治ったので、豊臣秀吉から利家に与えられたという話が『享保名物帳』にある。",
+    "provenance": "足利将軍家→足利義昭→豊臣秀吉→前田利家→加賀前田家→前田育徳会",
     "sources": [
       {
         "url": "https://intojapanwaraku.com/rock/art-rock/41608/",
         "title": "和樂web 大典太光世の記事（刃長65.1cm、反り2.7cm）",
         "retrieved_at": "2026-10-07"
+      },
+      {
+        "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-16305/",
+        "title": "石川県立美術館「加賀藩前田家の名刀－天下五剣の名宝「大典太光世」が石川に－」（大典太・小典太の呼び分け、足利将軍家から秀吉・利家への伝来、豪の病気の話の記載）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -819,6 +883,11 @@
         "url": "https://online.bunka.go.jp/heritages/search/page:6686",
         "title": "文化遺産オンライン 検索結果（致道博物館 国宝 太刀 銘信房作）",
         "retrieved_at": "2026-10-07"
+      },
+      {
+        "url": "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1002",
+        "title": "山形県「山形の宝 検索navi」（酒井忠次が小牧山の戦いの戦功により徳川家康から拝領したこと、当時の糸巻太刀拵が付くことの記載）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -843,7 +912,7 @@
     "sori_cm": 2.9,
     "holder_venue_id": "chido-museum",
     "holder_text": "致道博物館",
-    "story": "長篠の戦いの戦功を賞して、織田信長が酒井忠次に黄金200両とともに下賜した太刀。当時の糸巻太刀拵も附として国宝指定されている。",
+    "story": "天正10年（1582）、武田氏を滅ぼした帰りの織田信長が、もてなしに当たった酒井忠次に、長篠の戦いなどでの働きをたたえて、黄金200両とともに与えた太刀。このとき贈られた糸巻太刀拵（外装）もそのまま残り、一緒に国宝に指定されている。",
     "provenance": "織田信長→酒井忠次→庄内藩酒井家→致道博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/192603",
     "sources": [
@@ -1122,8 +1191,8 @@
     "era": "鎌倉時代",
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
-    "story": "池田輝政が所持していたことに由来。輝政の死後、遺物として徳川秀忠に献上された。",
-    "provenance": "池田輝政→徳川秀忠→徳川家光→徳川光友(尾張徳川家)→徳川美術館",
+    "story": "池田備中守（長吉）が持っていたことから、この名で呼ばれる。のちに徳川将軍家に渡り、尾張徳川家に贈られた。",
+    "provenance": "伊達政宗→池田長吉→池田長幸→徳川秀忠→徳川家光→徳川義直（尾張徳川家初代）→徳川美術館",
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/名刀正宗と相模伝_展示作品リスト.pdf",
@@ -1134,6 +1203,17 @@
         "url": "https://online.bunka.go.jp/heritages/search/artist:正宗",
         "title": "文化遺産オンライン 検索結果（作者：正宗）",
         "retrieved_at": "2026-10-07"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203510",
+        "title": "文化遺産オンライン「刀〈金象嵌銘正宗磨上／本阿弥花押〉（名物池田正宗）」（池田備中守の所持による号）",
+        "retrieved_at": "2026-12-22",
+        "quote": "刀〈／金象嵌銘正宗磨上／本阿弥花押〉（名物池田正宗）"
+      },
+      {
+        "url": "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
+        "title": "徳川美術館・蓬左文庫「時をかける名刀」出品目録（2025年。伝来の欄に「伊達政宗・池田長吉・長幸・徳川秀忠・家光・徳川義直」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -1281,8 +1361,8 @@
     "era": "鎌倉時代中期",
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
-    "story": "金座御金改役の後藤庄三郎が所持していたことに由来。吉光の作中で最も大振りな短刀。",
-    "provenance": "後藤庄三郎光次→徳川家光→徳川光友(尾張徳川家)→徳川美術館",
+    "story": "金貨や銀貨をつくる金銀座の元締だった後藤庄三郎が持っていたことから、この名で呼ばれる。短刀の名手・吉光の作のなかでは、大振りな方である。",
+    "provenance": "後藤庄三郎→土井利勝→徳川家光→徳川光友（尾張徳川家2代）→徳川美術館",
     "sources": [
       {
         "url": "https://bijutsutecho.com/magazine/news/report/30897/pictures/1",
@@ -1293,6 +1373,17 @@
         "url": "https://intojapanwaraku.com/rock/craft-rock/124513/",
         "title": "和樂web 藤四郎吉光の記事（後藤藤四郎）",
         "retrieved_at": "2026-10-07"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197480",
+        "title": "文化遺産オンライン「短刀〈銘吉光（名物後藤藤四郎）〉」（後藤庄三郎の所持による号、作中で比較的大振りであること）",
+        "retrieved_at": "2026-12-22",
+        "quote": "短刀〈銘吉光（名物後藤藤四郎）／〉"
+      },
+      {
+        "url": "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
+        "title": "徳川美術館・蓬左文庫「時をかける名刀」出品目録（2025年。伝来の欄に「後藤庄三郎・土井利勝・徳川家光・徳川光友」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -2688,7 +2779,7 @@
     "sori_cm": 1.5,
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
-    "provenance": "徳川家光→徳川光友（尾張徳川家2代）→徳川美術館",
+    "provenance": "黒田長政→徳川秀忠→前田利常→徳川家光→徳川光友（尾張徳川家2代）→徳川美術館",
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e9%83%b7%e7%be%a9%e5%bc%98%e3%80%80%e5%90%8d%e7%89%a9-%e4%ba%94%e6%9c%88%e9%9b%a8%e9%83%b7/",
     "sources": [
       {
@@ -2713,6 +2804,11 @@
         "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
         "title": "「日本刀の世界」展の出品目録（富山県。「刀 無銘 義弘 名物 五月雨江 徳川美術館」。別の表記の出典）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
+        "title": "徳川美術館・蓬左文庫「時をかける名刀」出品目録（2025年。伝来の欄に「黒田長政・徳川秀忠・前田利常・徳川家光・徳川光友」など）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -5924,11 +6020,22 @@
     "era": "鎌倉時代（14世紀）",
     "holder_venue_id": "shozokan",
     "holder_text": "皇居三の丸尚蔵館",
+    "provenance": "木下勝俊→徳川家康→池田輝政→池田光政→徳川家綱→徳川将軍家→明治天皇（明治20年に徳川家達が献上）→皇居三の丸尚蔵館",
     "sources": [
       {
         "url": "https://shozokan.nich.go.jp/exhibitions/2027swords",
         "title": "皇居三の丸尚蔵館 特別展「皇室と刀剣」（主な出品作品「刀 無銘 伝正宗（名物 若狭正宗） 鎌倉時代（14世紀） 展示期間：令和9年（2027）7月22日（木）〜10月11日（月・祝） 皇居三の丸尚蔵館収蔵」）",
         "retrieved_at": "2026-12-21"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/267744.pdf",
+        "title": "ふくやま美術館「正宗十哲―名刀匠正宗とその弟子たち―」出品目録（伝来の欄に「木下勝俊→徳川家康→池田輝政・光政→徳川家綱→明治天皇」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://bijutsutecho.com/magazine/news/exhibition/33400",
+        "title": "美術手帖「皇室と刀剣」展の紹介（1887年に徳川家達から明治天皇へ献上されたとの記載）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
