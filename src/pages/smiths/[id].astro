@@ -135,11 +135,15 @@ const tags = [
         }
       </header>
 
-      <div class="mt-6 grid gap-6 min-[900px]:grid-cols-[minmax(0,1fr)_300px] min-[900px]:gap-10">
-        <section aria-labelledby="h-about">
-          <h2 id="h-about" class="cap rule-double pt-3">紹介</h2>
-          {smith.description ? <p class="mt-3 text-[15px]">{smith.description}</p> : <p class="gothic mt-3 text-sm">紹介文は登録されていません。</p>}
-        </section>
+      <div class:list={["mt-6 grid gap-6 min-[900px]:gap-10", smith.description && "min-[900px]:grid-cols-[minmax(0,1fr)_300px]"]}>
+        {
+          smith.description && (
+            <section aria-labelledby="h-about">
+              <h2 id="h-about" class="cap rule-double pt-3">紹介</h2>
+              <p class="mt-3 text-[15px]">{smith.description}</p>
+            </section>
+          )
+        }
         <section aria-labelledby="h-profile">
           <h2 id="h-profile" class="cap rule-double pt-3">基本情報</h2>
           <SpecTable rows={profileRows} caption={`${kindLabel}の基本情報`} />

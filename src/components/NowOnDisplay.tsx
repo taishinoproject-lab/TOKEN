@@ -7,6 +7,7 @@ import type { ExhibitionForStatus } from "../lib/status";
 import { nowOnDisplay } from "../lib/top-page";
 import Catalog, { type CatalogRow, type CatalogSmith } from "./ui/Catalog";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
+import { quoteTitle } from "../lib/quote-title";
 
 export interface NowSword {
   id: string;
@@ -57,7 +58,7 @@ export function NowOnDisplayView({ swords, exhibitions, today }: Omit<Props, "bu
             {ex.venueName}
             {ex.room && ` ${ex.room}`}
             <a className="note" href={`/exhibitions/${ex.id}`}>
-              「{ex.title}」
+              {quoteTitle(ex.title)}
             </a>
           </>
         ),

@@ -35,7 +35,7 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
   // 未来の日付を選べないように、ブラウザで今日の日付を使う（ビルドした日ではない）
   const today = ready ? todayJst() : buildToday;
 
-  const matches = useMemo(() => searchExhibitionOptions(exhibitions, query), [exhibitions, query]);
+  const matches = useMemo(() => searchExhibitionOptions(exhibitions, query, today), [exhibitions, query, today]);
   const shown = matches.slice(0, OPTIONS_SHOWN);
   const selected = exhibitions.find((e) => e.id === exhibitionId);
 
