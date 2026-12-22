@@ -503,6 +503,87 @@
       "changed_at": "2026-11-16",
       "fetched_at": "2026-12-21",
       "sha256": "8caa42ad752fac21a2c83d439cf4fcdd0e98eaad538beaea9ca28fd3fd767bcf"
+    },
+    {
+      "venue_id": "fukuyama-castle-museum",
+      "url": "https://fukuyamajo.jp/event/",
+      "type": "html",
+      "file": "fukuyama-castle-museum/fukuyamajo.jp_event-a6a6aa8c.txt",
+      "changed_at": "2026-12-21",
+      "fetched_at": "2026-12-21",
+      "sha256": "2c43470ec46ad24bf6aaf34dbc650de7cd8aa559923398fbb32a826617df98de"
+    },
+    {
+      "venue_id": "fukuyama-castle-museum",
+      "url": "https://fukuyamajo.jp/event/4209/",
+      "type": "html",
+      "file": "fukuyama-castle-museum/fukuyamajo.jp_event_4209-798e674f.txt",
+      "changed_at": "2026-12-21",
+      "fetched_at": "2026-12-21",
+      "sha256": "07926e45f48c19bf84ea04c28cf74976c8132821d71b2497da3e2a0a9b163be2"
+    },
+    {
+      "venue_id": "kasugataisha-museum",
+      "url": "https://www.kasugataisha.or.jp/museum/exhibitions/",
+      "type": "html",
+      "file": "kasugataisha-museum/www.kasugataisha.or.jp_museum_exhibitions-6e106dcf.txt",
+      "changed_at": "2026-12-21",
+      "fetched_at": "2026-12-21",
+      "sha256": "f5eec4fbc19aa5a99eb1c61dafa962114865b187bc75548f870bbd8a29039c02"
+    },
+    {
+      "venue_id": "kitano-tenmangu",
+      "url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+      "type": "html",
+      "file": "kitano-tenmangu/kitanotenmangu.or.jp_guidance_houmotsuden-4ef42378.txt",
+      "changed_at": "2026-12-21",
+      "fetched_at": "2026-12-21",
+      "sha256": "52435928cdaa8601547dad293a6a69685a095e7ca7c7816dd9964cb7a37eb2fd"
+    },
+    {
+      "venue_id": "kuwana-city-museum",
+      "url": "https://www.city.kuwana.lg.jp/hakubutukan/bunka/bunkashisetsu/2026calendar.html",
+      "type": "html",
+      "file": "kuwana-city-museum/www.city.kuwana.lg.jp_hakubutukan_bunka_bunkashisetsu_2026calendar.html-832894a6.txt",
+      "changed_at": "2026-12-21",
+      "fetched_at": "2026-12-21",
+      "sha256": "ce4095172a2b09d0591e91d8ca9aba02b6be57cf968f583e5b1f72810599c6c2"
+    },
+    {
+      "venue_id": "nagano-art-museum",
+      "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
+      "type": "html",
+      "file": "nagano-art-museum/nagano.art.museum_exhibition_exhibit2027_meitomonogatari-cd966eb2.txt",
+      "changed_at": "2026-12-21",
+      "fetched_at": "2026-12-21",
+      "sha256": "1b77790c9d5a9d01dca3ba9a1ccc9dc57bfcadabbde5495536081f2fdcb5066f"
+    },
+    {
+      "venue_id": "shozokan",
+      "url": "https://shozokan.nich.go.jp/exhibitions/2027swords",
+      "type": "html",
+      "file": "shozokan/shozokan.nich.go.jp_exhibitions_2027swords-34f9f918.txt",
+      "changed_at": "2026-12-21",
+      "fetched_at": "2026-12-21",
+      "sha256": "3c2d6750fce10c9f53a614d28b679cf534143d8f69f97f059c752d400ae84f7d"
+    },
+    {
+      "venue_id": "yushukan",
+      "url": "https://www.yasukuni.or.jp/yusyukan/",
+      "type": "html",
+      "file": "yushukan/www.yasukuni.or.jp_yusyukan-befff509.txt",
+      "changed_at": "2026-12-21",
+      "fetched_at": "2026-12-21",
+      "sha256": "4ff40d10137c29380343a8fe8e25482d755dada97ca30dd1bfd787912c058107"
+    },
+    {
+      "venue_id": "yushukan",
+      "url": "https://www.yasukuni.or.jp/yusyukan/news_detail.html?id=739",
+      "type": "html",
+      "file": "yushukan/www.yasukuni.or.jp_yusyukan_news_detail.html_id_739-83d52ffc.txt",
+      "changed_at": "2026-12-21",
+      "fetched_at": "2026-12-21",
+      "sha256": "fbffd7e130ad6933de75ede2c5613c67a3363ed7b415f1fa5c285380f1fc9072"
     }
   ]
 }
