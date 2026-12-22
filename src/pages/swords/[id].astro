@@ -7,6 +7,7 @@ import CalendarLinks from "../../components/CalendarLinks.astro";
 import SwordExhibit, { type SwordExhibitionView } from "../../components/SwordExhibit.tsx";
 import Saya from "../../components/ui/Saya.tsx";
 import SwordSpec from "../../components/SwordSpec.tsx";
+import OshiButton from "../../components/oshi/OshiButton.tsx";
 import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
 import { holderLine } from "../../lib/og/card";
@@ -124,6 +125,8 @@ const lastChecked = latestRetrievedAt(sword.sources);
             )
           }
         </ul>
+
+        <OshiButton client:load swordId={sword.id} />
 
         <section class="mt-6" aria-labelledby="h-exhibit">
           <h2 id="h-exhibit" class="cap rule-double pt-3">展示<span>この刀に会える場所と期間</span></h2>

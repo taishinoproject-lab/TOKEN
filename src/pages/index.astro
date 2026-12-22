@@ -1,5 +1,5 @@
 ---
-// トップ（T-207）。案Aの導入部（縦書きの見出し・検索窓）、いま会える刀（目録）、会期終了が近い展覧会。
+// トップ（T-207）。案Aの導入部（縦書きの見出し・検索窓）、推しの刀（D-034）、いま会える刀（目録）、会期終了が近い展覧会。
 // 「いま会える刀」と「会期終了が近い展覧会」は、ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -11,6 +11,7 @@ import { todayJst } from "../lib/date";
 import { toNowExhibitions } from "../lib/now-exhibitions";
 import { exhibitionStatus } from "../lib/status";
 import CoverageNote from "../components/CoverageNote.astro";
+import OshiList from "../components/oshi/OshiList.tsx";
 
 const swords = (await getCollection("swords")).map((e) => e.data);
 const smiths = (await getCollection("smiths")).map((e) => e.data);
@@ -70,6 +71,12 @@ const endingExhibitions: EndingExhibition[] = exhibitions
         <p class="lead">いま・どこで・いつまで見られるか。<br />号、銘、刀匠の名から探せます。</p>
         <Search client:load />
       </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-oshi">
+    <div class="wrap">
+      <OshiList client:load />
     </div>
   </section>
 
