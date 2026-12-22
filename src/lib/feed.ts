@@ -4,7 +4,7 @@ import { swordNamesText, type NewsItem } from "./news";
 import { formatSession } from "./status-view";
 
 export const FEED_PATH = "/feed.xml";
-export const FEED_TITLE = "訪剣 −TOKEN−　新しく載せた展示";
+export const FEED_TITLE = "訪剣 −TOKEN−　新着の展覧会";
 const FEED_DESCRIPTION = "新しく載せた、刀剣の展覧会のお知らせ。";
 
 // XML 1.0 で使えない文字（タブ・改行以外の制御文字、対になっていないサロゲート、U+FFFE・U+FFFF）

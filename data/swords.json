@@ -22,6 +22,15 @@
     "story": "刃文のすぐ上に、三日月のような形の白い線がいくつも輝いて見えることから、この名が付いた。室町時代から「天下五剣」の一つに数えられる。豊臣秀吉の妻・高台院の遺品として、徳川秀忠に贈られた。",
     "provenance": "高台院→徳川秀忠→徳川将軍家→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20103-1?locale=ja",
+    "image": {
+      "file": "mikazuki-munechika.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20103-1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/search/title:三日月",
@@ -71,6 +80,15 @@
     "story": "源頼光が、丹波国の大江山で酒呑童子を斬った太刀という伝説から、この名で呼ばれる。江戸時代の刀剣書『享保名物帳』に記された話で、酒呑童子の伝説そのものは室町時代に生まれたと考えられている。「天下五剣」の一つ。",
     "provenance": "源頼光→足利将軍家→豊臣秀吉→徳川家康・秀忠→津山藩松平家→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19931-1?locale=ja",
+    "image": {
+      "file": "dojigiri-yasutsuna.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19931-2?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/db/heritages/detail/125697/3",
@@ -366,6 +384,15 @@
     "story": "代価が破格の600貫と極められ、全600巻の大般若経に掛けて命名された名物。",
     "provenance": "足利義輝→三好長慶→織田信長→徳川家康→奥平信昌→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19789?locale=ja",
+    "image": {
+      "file": "daihannya-nagamitsu.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19789?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/585889",
@@ -436,6 +463,15 @@
     "story": "刀身の長さや身幅に比べて、重ね（厚さ）が極端に厚いことに由来する。",
     "provenance": "足利将軍家→徳川将軍家など→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19547?locale=ja",
+    "image": {
+      "file": "atsu-toshiro.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19547?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/542979",
@@ -1924,6 +1960,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19989?locale=ja",
+    "image": {
+      "file": "osafune-nagamitsu-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19989?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja",
@@ -1973,6 +2018,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20097?locale=ja",
+    "image": {
+      "file": "osumi-no-jo-masahiro-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20097?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja",
@@ -2005,6 +2059,15 @@
     "story": "もとは正倉院に伝わった奈良時代の直刀で、一説に聖武天皇の持ち物ともいう。明治時代に、金工の加納夏雄が水と龍の模様の金具で拵（外装）を作ったことから「水龍剣」と呼ばれる。",
     "provenance": "正倉院→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-262?locale=ja",
+    "image": {
+      "file": "suiryuken.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-262?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja",
@@ -2046,6 +2109,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19986?locale=ja",
+    "image": {
+      "file": "ko-aoe-sadatsugu-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19986?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja",
@@ -2082,6 +2154,15 @@
     "holder_text": "東京国立博物館",
     "story": "大きさの違う丁子の実を並べたような、躍動感のある刃文をもつ。荒波を思わせるその刃文から「今荒波」の名が付いたとみられている。",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-140?locale=ja",
+    "image": {
+      "file": "ima-aranami.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-140?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja",
@@ -2123,6 +2204,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20200?locale=ja",
+    "image": {
+      "file": "osafune-kagemitsu-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20200?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja",
@@ -2158,6 +2248,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20113?locale=ja",
+    "image": {
+      "file": "soshu-kunimitsu-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20113?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
@@ -2193,6 +2292,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20114?locale=ja",
+    "image": {
+      "file": "aoe-tsuginao-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20114?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
@@ -2234,6 +2342,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19994?locale=ja",
+    "image": {
+      "file": "yasutsuna-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19994?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "明るさを調整した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
@@ -2271,6 +2388,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19974?locale=ja",
+    "image": {
+      "file": "bungo-yukihira-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19974?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
@@ -2324,6 +2450,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19968?locale=ja",
+    "image": {
+      "file": "osafune-mitsutada-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19968?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
@@ -2361,6 +2496,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20269?locale=ja",
+    "image": {
+      "file": "osafune-norimitsu-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20269?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
@@ -2397,6 +2541,15 @@
     "holder_text": "東京国立博物館",
     "story": "石田三成が所持していたことから、この名で呼ばれる。",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20139?locale=ja",
+    "image": {
+      "file": "ishida-masamune.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20139?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/507507",
@@ -2449,6 +2602,15 @@
     "holder_text": "東京国立博物館",
     "story": "刀身の根元に、剣に巻きつく倶利伽羅龍が彫られている。のちに刀を短く詰めたため、柄をつけると龍の一部が隠れて小さく見えることから「小龍」と呼ばれる。楠木正成が帯びたという伝えから「楠公景光」の名もある。",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-130?locale=ja",
+    "image": {
+      "file": "koryu-kagemitsu.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-130?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/483462",
@@ -2499,6 +2661,15 @@
     "holder_text": "東京国立博物館",
     "story": "城和泉守が所持したことを記した金象嵌の銘がある。",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19975?locale=ja",
+    "image": {
+      "file": "jo-izumi-masamune.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19975?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/545506",
@@ -2553,6 +2724,15 @@
     "story": "「鳴狐」の号がなぜ付いたのかは、分かっていない。短刀をそのまま大きくしたような形で、鎌倉時代の打刀（刃を上に向けて腰に差す刀）と考えられている。",
     "provenance": "秋元家（山形）→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20111?locale=ja",
+    "image": {
+      "file": "nakigitsune.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20111?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/505304",
@@ -3783,6 +3963,15 @@
     "story": "茎に亀甲形の文様が彫られていることから、この名で呼ばれる。",
     "provenance": "徳川将軍家伝来",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20107?locale=ja",
+    "image": {
+      "file": "kikko-sadamune.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20107?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/502786",
@@ -4011,6 +4200,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20188?locale=ja",
+    "image": {
+      "file": "ko-bizen-tomonari-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20188?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/468166",
@@ -4055,6 +4253,15 @@
     "holder_text": "東京国立博物館",
     "provenance": "紀州徳川家伝来",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19985-1?locale=ja",
+    "image": {
+      "file": "sukezane-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19985-1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/490315",
@@ -4103,6 +4310,15 @@
     "holder_text": "東京国立博物館",
     "story": "織田信雄が、家臣の岡田重孝をこの太刀で斬ったことから、この名で呼ばれる。",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-141-1?locale=ja",
+    "image": {
+      "file": "okada-giri.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-141-1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/549725",
@@ -4151,6 +4367,15 @@
     "holder_text": "東京国立博物館",
     "provenance": "豊臣秀吉→竹腰正信（以後、竹腰家に伝来）",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-144-1?locale=ja",
+    "image": {
+      "file": "fukuoka-yoshifusa-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-144-1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/587810",
@@ -4190,6 +4415,15 @@
     "story": "上杉氏が三嶋大社に奉納したことから、この名で呼ばれる（東京国立博物館の解説による）。",
     "provenance": "上杉氏→三嶋大社→明治20年（1887）明治天皇に献上→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-147-1?locale=ja",
+    "image": {
+      "file": "uesugi-tachi.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-147-1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/536187",
@@ -4251,6 +4485,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-9?locale=ja",
+    "image": {
+      "file": "ayanokoji-sadatoshi-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-9?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/464725",
@@ -4294,6 +4537,15 @@
     "holder_text": "東京国立博物館",
     "provenance": "加賀前田家伝来",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19967-1?locale=ja",
+    "image": {
+      "file": "tosaburo-yukimitsu-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19967-1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/582993",
@@ -4341,6 +4593,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-21?locale=ja",
+    "image": {
+      "file": "rai-kunimitsu-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-21?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/548393",
@@ -4373,6 +4634,15 @@
     "holder_text": "九州国立博物館",
     "provenance": "松平忠明→松平家→山県有朋→明治18年（1885）明治天皇に献上",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F1?locale=ja",
+    "image": {
+      "file": "rai-kunimitsu-tachi-3.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/538118",
@@ -4422,6 +4692,15 @@
     "holder_venue_id": "kyushu-national-museum",
     "holder_text": "九州国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F57?locale=ja",
+    "image": {
+      "file": "norifusa-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F57?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/582833",
@@ -4453,6 +4732,15 @@
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2204?locale=ja",
+    "image": {
+      "file": "awataguchi-norikuni-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2204?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/574106",
@@ -4497,6 +4785,15 @@
     "holder_text": "京都国立博物館",
     "provenance": "黒田家伝来",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2208?locale=ja",
+    "image": {
+      "file": "yasuie-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2208?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/509677",
@@ -7056,6 +7353,15 @@
     "story": "鵺退治で知られる源頼政が、朝廷から授かった太刀という伝説がある。附の黒漆太刀拵は鎌倉時代の作。",
     "provenance": "源頼政（伝承）→皇室（旧御物）→東京国立博物館",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-152?locale=ja",
+    "image": {
+      "file": "shishio.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-152?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/507539",
@@ -7098,6 +7404,15 @@
     "holder_text": "京都国立博物館",
     "story": "薩摩国の波平に住んだ行安の初期の作で、作例は少ない。「笹貫」の号で、古くから薩摩に伝わった。",
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2186?locale=ja",
+    "image": {
+      "file": "sasanuki.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2186?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-22"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/587609",

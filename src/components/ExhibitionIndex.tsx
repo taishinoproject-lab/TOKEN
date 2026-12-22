@@ -60,7 +60,8 @@ function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: Exhibition
   if (group === "ongoing") {
     // 終了日が未定（D-012）なら開始日を出す。会期の行に「会期未定（公式サイトで確認）」が入る
     if (ex.end_date === null) return { ...base, end: ex.start_date, dateSuffix: "から" };
-    return { ...base, end: ex.end_date, emphasis: daysBetween(today, ex.end_date) <= ENDING_SOON_EMPHASIS_DAYS };
+    const daysLeft = daysBetween(today, ex.end_date);
+    return { ...base, end: ex.end_date, emphasis: daysLeft <= ENDING_SOON_EMPHASIS_DAYS, daysLeft };
   }
   if (group === "upcoming") return { ...base, end: ex.start_date, dateSuffix: "から" };
   return { ...base, end: ex.end_date ?? ex.start_date, dateSuffix: ex.end_date ? "まで" : "から" };
@@ -81,7 +82,7 @@ export function ExhibitionIndexView({
         if (key === "permanent" && list.length === 0) return null;
         const headingId = `${idPrefix}-${key}`;
         return (
-          <section key={key} className="mt-6" aria-labelledby={headingId} data-group={key}>
+          <section key={key} className="ex-group" aria-labelledby={headingId} data-group={key}>
             <h3 id={headingId} className="cap">
               {GROUP_LABELS[key]}
               <span>
@@ -89,7 +90,7 @@ export function ExhibitionIndexView({
               </span>
             </h3>
             {list.length === 0 ? (
-              <p className="gothic mt-3 text-sm">{GROUP_LABELS[key]}の展覧会は登録されていません。</p>
+              <p className="empty">{GROUP_LABELS[key]}の展覧会は登録されていません。</p>
             ) : (
               <ExList items={list.map(({ exhibition, status }) => toItem(exhibition, status, key, today))} />
             )}

@@ -175,7 +175,7 @@ export default function Search() {
       <div aria-live="polite" className={result && total > 0 ? "search-results" : undefined}>
         {state.kind === "loading" && <p className="search-note">読み込み中…</p>}
         {state.kind === "error" && (
-          <p className="search-note text-shu">検索の準備に失敗しました。ページを再読み込みしてください。</p>
+          <p className="search-note text-alert">検索の準備に失敗しました。ページを再読み込みしてください。</p>
         )}
         {result && total === 0 && <p className="search-note">「{query.trim()}」に一致する刀・刀匠は見つかりませんでした。</p>}
         {result?.featured && (

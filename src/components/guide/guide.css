@@ -1,17 +1,13 @@
-/* 鑑賞の手引き（/guide、D-038）。文章の体裁は styles/doc.css、色と書体は案A（docs/design/system.md）。 */
+/* 刀の基礎知識（/guide、D-038）。文章の体裁は styles/doc.css。 */
 .guide {
-  --g-ji: color-mix(in srgb, var(--color-usuzumi) 34%, var(--color-washi));
+  --g-ji: color-mix(in srgb, var(--color-ink-2) 38%, var(--color-bg));
 }
 .guide h2,
 .guide h3 {
-  scroll-margin-top: 12px;
-}
-.guide h3 {
-  margin-top: 26px;
+  scroll-margin-top: 72px;
 }
 .guide h3:target {
-  background: var(--color-shiraki-2);
-  box-shadow: 0 0 0 6px var(--color-shiraki-2);
+  box-shadow: inset 0 -2px 0 var(--color-ink);
 }
 .guide figure {
   margin: 0;
@@ -19,9 +15,8 @@
 
 /* 目次 */
 .g-toc {
-  margin-top: 18px;
-  border-top: 3px double var(--color-sumi);
-  border-bottom: 1px solid var(--color-sumi);
+  margin-top: 40px;
+  border-top: 1px solid var(--color-ink);
 }
 .g-toc ol {
   margin: 0;
@@ -31,29 +26,29 @@
 }
 .g-toc li {
   margin: 0;
+  max-width: none;
 }
-.g-toc li + li {
-  border-top: 1px solid var(--color-mokume);
+.g-toc li {
+  border-bottom: 1px solid var(--color-line);
 }
 .guide .g-toc a {
   display: flex;
   align-items: center;
-  min-height: 46px;
-  padding: 4px 6px;
-  text-decoration: none;
+  min-height: 48px;
+  font-size: var(--text-callout);
   font-weight: 600;
+  text-decoration: none;
   counter-increment: toc;
+}
+.guide .g-toc a:hover {
+  text-decoration: underline;
 }
 .g-toc a::before {
   content: counter(toc);
   width: 1.8em;
-  font-family: var(--font-gothic);
-  font-size: 13px;
+  font-size: var(--text-footnote);
   font-weight: 400;
-  color: var(--color-usuzumi);
-}
-.g-toc a:hover {
-  background: var(--color-washi);
+  color: var(--color-ink-2);
 }
 
 /* 略図 */
@@ -66,20 +61,20 @@
   fill: var(--g-ji);
 }
 .guide svg .ha {
-  fill: var(--color-washi);
+  fill: var(--color-bg);
 }
 .guide svg .nakago {
-  fill: var(--color-shiraki-2);
-  stroke: var(--color-sumi);
+  fill: var(--color-fill);
+  stroke: var(--color-ink);
   stroke-width: 1.2;
 }
 .guide svg .hole {
-  fill: var(--color-shiraki);
-  stroke: var(--color-sumi);
+  fill: var(--color-bg);
+  stroke: var(--color-ink);
 }
 .guide svg .line {
   fill: none;
-  stroke: var(--color-sumi);
+  stroke: var(--color-ink);
   stroke-width: 1;
 }
 .guide svg .thin {
@@ -90,37 +85,40 @@
 }
 .guide svg .chord {
   fill: none;
-  stroke: var(--color-usuzumi);
+  stroke: var(--color-ink-2);
   stroke-dasharray: 3 3;
 }
 .guide svg .lead {
   fill: none;
-  stroke: var(--color-shu);
+  stroke: var(--color-alert);
   stroke-width: 0.8;
 }
 .guide svg .dot {
-  fill: var(--color-shu);
+  fill: var(--color-alert);
 }
 .guide svg .name {
-  font-family: var(--font-mincho);
-  font-size: 17px;
-  font-weight: 600;
-  fill: var(--color-sumi);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 700;
+  fill: var(--color-ink);
 }
 .guide svg .yomi {
-  font-family: var(--font-gothic);
+  font-family: var(--font-sans);
   font-size: 12px;
-  fill: var(--color-usuzumi);
+  fill: var(--color-ink-2);
 }
 .guide .g-parts {
   max-width: 400px;
   margin: 16px auto 0;
 }
+.g-parts-wrap {
+  padding: 8px 0;
+}
 @media (min-width: 720px) {
   .g-parts-wrap {
     display: grid;
-    grid-template-columns: 360px minmax(0, 1fr);
-    gap: 32px;
+    grid-template-columns: 340px minmax(0, 1fr);
+    gap: 48px;
     align-items: center;
   }
 }
@@ -139,8 +137,7 @@
 }
 .guide figcaption {
   margin-top: 4px;
-  font-family: var(--font-gothic);
-  font-size: 13px;
+  font-size: var(--text-footnote);
   line-height: 1.6;
 }
 .g-facing figcaption b {
@@ -150,27 +147,28 @@
 /* 言葉と説明の一覧 */
 .g-dl {
   margin: 14px 0 0;
-  border-top: 1px solid var(--color-mokume);
 }
 .g-dl > div {
   display: grid;
   grid-template-columns: 5.6em minmax(0, 1fr);
   gap: 0 12px;
-  padding: 7px 4px;
-  border-bottom: 1px solid var(--color-mokume);
-  font-size: 15px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--color-line);
+  font-size: var(--text-callout);
   line-height: 1.7;
 }
+.g-dl > div:last-child {
+  border-bottom: 0;
+}
 .g-dl dt {
-  font-weight: 600;
+  font-weight: 700;
 }
 .g-dl dt small {
   display: block;
-  font-family: var(--font-gothic);
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 400;
   line-height: 1.5;
-  color: var(--color-usuzumi);
+  color: var(--color-ink-2);
 }
 .g-dl dd {
   margin: 0;
@@ -178,15 +176,17 @@
 
 /* 札の例 */
 .g-label {
-  margin-top: 14px;
-  padding: 14px 14px 6px;
-  background: var(--color-washi);
-  border: 1px solid var(--color-mokume);
+  margin-top: 16px;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-ink);
 }
 .guide .g-label-t {
+  max-width: none;
   margin: 0;
-  font-size: 17px;
-  font-weight: 600;
+  font-size: 1.375rem;
+  font-weight: 300;
+  line-height: 1.6;
   text-align: center;
 }
 
@@ -196,64 +196,15 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  font-family: var(--font-gothic);
-  font-size: 12px;
-  color: var(--color-usuzumi);
+  font-size: var(--text-footnote);
+  color: var(--color-ink-2);
 }
 .g-exs .g-ex {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  padding: 4px 12px;
-  border: 1px solid var(--color-sumi);
-  background: var(--color-washi);
-  color: var(--color-sumi);
-  font-size: 14px;
-  text-decoration: none;
-}
-.g-exs .g-ex:hover {
-  text-decoration: underline;
-}
-
-/* 会場での見方など、いちばん使ってほしい部分 */
-.g-box {
-  margin-top: 26px;
-  padding: 14px 16px 10px;
-  background: var(--color-washi);
-  border: 1px solid var(--color-sumi);
-}
-.guide .g-box h3 {
-  margin: 0;
-}
-
-/* 行く前に確かめること */
-.guide .g-check {
-  margin: 4px 0 0;
-  padding: 0;
-  list-style: none;
-  counter-reset: check;
-}
-.g-check > li {
-  position: relative;
-  margin: 0;
-  padding: 14px 0 14px 2.2em;
-  border-bottom: 1px solid var(--color-mokume);
-  counter-increment: check;
-}
-.g-check > li::before {
-  content: counter(check);
-  position: absolute;
-  left: 0.2em;
-  top: 12px;
-  font-size: 20px;
-  font-weight: 600;
-  line-height: 1.6;
-}
-.guide .g-check h3 {
-  margin: 0;
-}
-.guide .g-check p {
-  margin-top: 4px;
+  min-height: 40px;
+  color: var(--color-ink);
+  font-size: var(--text-callout);
 }
 
 /* 種類の一覧 */
@@ -262,17 +213,15 @@
 }
 .guide .g-types tbody th {
   width: 5.5em;
-  font-family: var(--font-mincho);
-  font-size: 16px;
-  font-weight: 600;
-  color: var(--color-sumi);
+  font-size: var(--text-callout);
+  font-weight: 700;
+  color: var(--color-ink);
 }
 .g-types th small {
   display: block;
-  font-family: var(--font-gothic);
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 400;
-  color: var(--color-usuzumi);
+  color: var(--color-ink-2);
 }
 .g-types td:last-child {
   width: 12em;
@@ -293,30 +242,29 @@
   .guide .g-types tbody tr {
     display: grid;
     grid-template-columns: 5.4em minmax(0, 1fr);
-    border-bottom: 1px solid var(--color-mokume);
+    border-bottom: 1px solid var(--color-line);
   }
   .guide .g-types tbody th {
     grid-row: 1 / span 2;
     width: auto;
     border: 0;
-    padding: 10px 8px;
+    padding: 12px 8px 12px 0;
   }
   .guide .g-types tbody td {
     width: auto;
     border: 0;
-    padding: 9px 10px 0;
+    padding: 11px 0 0 6px;
   }
   .guide .g-types tbody td:last-child {
-    padding: 0 10px;
+    padding: 0 0 4px 6px;
   }
 }
 
 /* 項目ごとの出典 */
 .g-src {
   margin-top: 4px;
-  font-family: var(--font-gothic);
-  font-size: 12px;
-  color: var(--color-usuzumi);
+  font-size: var(--text-caption);
+  color: var(--color-ink-2);
 }
 .g-src summary {
   display: inline-flex;
@@ -343,16 +291,11 @@
 }
 .guide .g-src li {
   margin: 0;
-  font-size: 12px;
+  font-size: var(--text-caption);
 }
 .g-src a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
   line-height: 1.5;
-}
-
-.guide .note-line {
-  margin-top: 12px;
-  font-size: 12px;
 }

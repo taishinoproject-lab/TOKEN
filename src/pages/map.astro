@@ -1,58 +1,29 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/ui/PageHeader.astro";
+import ExhibitionTabs from "../components/ui/ExhibitionTabs.astro";
 import CoverageNote from "../components/CoverageNote.astro";
 import ExhibitionMap from "../components/map/ExhibitionMap.tsx";
-import VisitNotebook from "../components/visits/VisitNotebook.tsx";
-import type { VisitExhibitionOption } from "../lib/visits";
-import { bladeAndMei, catalogSwordName, smithNames } from "../lib/display-name";
 import { todayJst } from "../lib/date";
 import { toMapData } from "../lib/map-data";
 
 const venues = (await getCollection("venues")).map((e) => e.data);
 const exhibitions = (await getCollection("exhibitions")).map((e) => e.data);
-const swords = new Map((await getCollection("swords")).map((e) => [e.id, e.data]));
-const smiths = (await getCollection("smiths")).map((e) => e.data);
 const buildToday = todayJst();
 // 地図に必要な項目だけを埋め込む。開催中・開催予定の判定は、ブラウザで今日の日付を使ってやり直す。
 const mapData = toMapData(venues, exhibitions, buildToday);
-// 訪剣帖で選べる刀（D-037）：出品リストのうち、刀のページがあるもの（同じ刀は1回だけ）
-const visitSwords = (exhibits: (typeof exhibitions)[number]["exhibits"]): VisitExhibitionOption["swords"] =>
-  [...new Set(exhibits.map((e) => e.sword_id))].flatMap((id) => {
-    const sword = id ? swords.get(id) : undefined;
-    if (!sword) return [];
-    const isGo = Boolean(sword.go?.trim());
-    return [{ id: sword.id, heading: catalogSwordName(sword).heading, isGo, sub: isGo ? bladeAndMei(sword) : smithNames(sword, smiths) }];
-  });
-// 訪剣帖で選べる展覧会（終了したものも含む）。表示と検索に必要な項目だけを埋め込む
-const visitOptions: VisitExhibitionOption[] = exhibitions.flatMap((ex) => {
-  const venue = venues.find((v) => v.id === ex.venue_id);
-  return venue
-    ? [{ id: ex.id, title: ex.title, venueId: venue.id, venueName: venue.name, start_date: ex.start_date, end_date: ex.end_date, permanent: ex.permanent, swords: visitSwords(ex.exhibits) }]
-    : [];
-});
 ---
 
-<BaseLayout title="地図" current="map" width="full" description="開催中・開催予定の刀剣の展覧会がある館を、全国の地図で示します。">
+<BaseLayout title="展覧会の地図" current="exhibitions" width="full" description="開催中・開催予定の刀剣の展覧会がある館を、全国の地図で示します。">
   <div class="wrap">
-    <nav class="gothic pt-4 text-xs text-usuzumi" aria-label="現在の位置">
-      <a href="/">トップ</a>{" ／ "}<span aria-current="page">地図</span>
-    </nav>
-    <section class="sec pt-5!" aria-labelledby="h-map">
-      <div class="sec-h">
-        <h1 id="h-map" class="m-0 text-[22px] leading-[1.4] font-semibold tracking-[0.12em]">地図</h1>
-        <span class="aside">開催中・開催予定の展覧会がある館</span>
-      </div>
-      <p class="note-line mb-3">ピンを押すと、館名と展覧会が表示されます。</p>
+    <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title="地図" id="h-map" lead="開催中・開催予定の展覧会がある館です。ピンを押すと、館名と展覧会が表示されます。" />
+    <ExhibitionTabs current="map" />
+    <section class="sec" data-first aria-labelledby="h-map">
       <ExhibitionMap client:only="react" data={mapData} buildToday={buildToday}>
-        <p slot="fallback" class="gothic text-sm">地図を読み込んでいます…</p>
+        <p slot="fallback" class="empty">地図を読み込んでいます…</p>
       </ExhibitionMap>
       <CoverageNote />
-    </section>
-    <section class="sec">
-      <VisitNotebook client:only="react" exhibitions={visitOptions} buildToday={buildToday}>
-        <p slot="fallback" class="note-line">訪剣帖を読み込んでいます…</p>
-      </VisitNotebook>
     </section>
   </div>
 </BaseLayout>

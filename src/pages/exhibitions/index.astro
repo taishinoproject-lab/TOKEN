@@ -3,6 +3,8 @@
 // ブラウザで今日の日付（日本時間）を使って分け直す。
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHeader from "../../components/ui/PageHeader.astro";
+import ExhibitionTabs from "../../components/ui/ExhibitionTabs.astro";
 import VenueNotices from "../../components/VenueNotices.tsx";
 import CoverageNote from "../../components/CoverageNote.astro";
 import ExhibitionIndex, { type IndexExhibition } from "../../components/ExhibitionIndex.tsx";
@@ -35,20 +37,13 @@ const noticeGroups = venues.flatMap((v) =>
 
 <BaseLayout title="展覧会" width="full" current="exhibitions" description="刀剣が見られる展覧会の一覧。開催中・開催予定・終了した展覧会。">
   <div class="wrap">
-    <nav class="gothic pt-4 text-xs text-usuzumi" aria-label="現在の位置">
-      <a href="/">トップ</a>{" ／ "}<span aria-current="page">展覧会</span>
-    </nav>
-    <section class="sec pt-5!" aria-labelledby="h-exhibitions">
-      <div class="sec-h">
-        <h1 id="h-exhibitions" class="m-0 text-[22px] leading-[1.4] font-semibold tracking-[0.12em]">展覧会</h1>
-        <span class="aside">開催中 → 開催予定 → 終了（直近の{ENDED_LIMIT}件）</span>
-      </div>
-      <p class="note-line">
-        開催中は会期の終わりが近い順、開催予定は始まりが近い順です。日付の朱は、会期の終わりが近いことを示します。
-      </p>
-      <p class="note-line">
-        地方・都道府県ごとの展覧会の会期を、カレンダーアプリで受け取れます。<a href="/calendars">地域ごとのカレンダー</a> ／ <a href="/news">新しく載せた展示</a>
-      </p>
+    <PageHeader
+      title="展覧会"
+      id="h-exhibitions"
+      lead="開催中は会期の終わりが近い順、開催予定は始まりが近い順に並べています。開催中の行の下の濃い線は、会期の残りの長さです（30日で端まで）。"
+    />
+    <ExhibitionTabs current="list" />
+    <section class="sec" data-first aria-labelledby="h-exhibitions">
       <VenueNotices client:load groups={noticeGroups} heading="館の閉室・休館のお知らせ" compact buildToday={todayJst()} />
       <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={todayJst()} endedLimit={ENDED_LIMIT} idPrefix="all-ex" />
       <CoverageNote />

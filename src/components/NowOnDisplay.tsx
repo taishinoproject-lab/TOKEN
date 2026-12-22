@@ -77,13 +77,13 @@ export function NowOnDisplayView({ swords, exhibitions, today }: Omit<Props, "bu
       <div className="sec-h">
         <h2 id="h-now">いま会える刀</h2>
         <span className="aside">
-          {formatMonthDayJa(today)} 現在、展示中 ／ {rows.length}件
+          {formatMonthDayJa(today)}現在、{rows.length}件を展示中
         </span>
       </div>
       {rows.length === 0 ? (
-        <p className="gothic mt-4 text-sm">今日、展示されている刀は登録されていません。</p>
+        <p className="empty">今日、展示されている刀は登録されていません。</p>
       ) : (
-        <Catalog rows={rows} caption="いま会える刀の目録" />
+        <Catalog rows={rows} caption="いま会える刀の目録" layout="tiles" />
       )}
     </>
   );

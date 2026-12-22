@@ -5,7 +5,6 @@ import Catalog from "./Catalog";
 import DesignationMark from "./DesignationMark";
 import ExhibitTable from "./ExhibitTable";
 import ExList from "./ExList";
-import Saya from "./Saya";
 import SourceList from "./SourceList";
 import SpecTable from "./SpecTable";
 import StatusBadge from "./StatusBadge";
@@ -98,20 +97,6 @@ describe("表", () => {
     );
     expect(out).toContain('<td class="num">80 cm</td>');
     expect(out).toContain("<td>太刀</td>");
-  });
-});
-
-describe("Saya（白鞘の号表示）", () => {
-  it("号は筆の書体、読み上げからは外す", () => {
-    const out = html(<Saya text="三日月宗近" isGo reading="みかづきむねちか" side="太刀 銘 三条" />);
-    expect(out).toContain('aria-hidden="true"');
-    expect(out).toContain('data-size="l"');
-    expect(out).toContain('<span class="go" data-font="fude">三日月宗近</span>');
-    expect(out).toContain('<span class="yomi">みかづきむねちか</span>');
-  });
-
-  it("筆の書体に字形がない字を含む号は明朝", () => {
-    expect(html(<Saya text="鎺切" isGo />)).toContain('data-font="mincho"');
   });
 });
 

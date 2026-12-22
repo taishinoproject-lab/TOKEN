@@ -1,59 +1,51 @@
 /* 「その年に会えた刀」の画像（D-037） */
 .yc {
-  margin-top: 32px;
+  margin-top: 56px;
 }
 .yc-empty {
-  margin: 12px 0 0;
-  font-family: var(--font-gothic);
-  font-size: 13px;
+  padding: 14px 0;
+  font-size: var(--text-callout);
   line-height: 1.8;
+  color: var(--color-ink-2);
 }
 .yc-form {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   margin-top: 14px;
-  font-family: var(--font-gothic);
-  font-size: 14px;
+  font-size: var(--text-callout);
 }
-.yc-form select,
-.yc-form button {
-  min-height: 46px;
-  padding: 8px 14px;
-  border: 1px solid var(--color-sumi);
+.yc-form select {
+  min-height: 44px;
+  padding: 8px 4px;
+  border: 0;
+  border-bottom: 1px solid var(--color-ink);
   border-radius: 0;
-  background: var(--color-washi);
-  color: var(--color-sumi);
+  background: none;
+  color: var(--color-ink);
   font: inherit;
-  font-size: 16px; /* iPhone で選ぶときに拡大されないように 16px 以上 */
+  font-size: 1rem; /* iPhone で選ぶときに拡大されないように 16px 以上 */
 }
 .yc-form button {
   min-width: 10em;
-  font-size: 14px;
-  font-weight: 700;
-  cursor: pointer;
 }
 .yc-form button:disabled {
-  opacity: 0.55;
+  opacity: 0.45;
   cursor: default;
 }
 .yc-result {
   display: grid;
   gap: 14px;
   max-width: 360px;
-  margin-top: 8px;
+  margin-top: 12px;
 }
 .yc-result img {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid var(--color-mokume);
 }
 .yc-actions {
   display: grid;
   gap: 10px;
-}
-.yc-actions .btn {
-  cursor: pointer;
 }

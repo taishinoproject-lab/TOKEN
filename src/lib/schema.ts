@@ -114,6 +114,23 @@ export const nbthkRankSchema = z.enum(["特別重要刀剣", "重要刀剣", "�
 
 export const attributionBasisSchema = z.enum(["在銘", "極め", "伝"]);
 
+// 刀の写真（D-047）。利用条件を確かめた画像だけを載せる。ファイルは src/assets/swords/ に置く。
+export const swordImageSchema = z.strictObject({
+  // src/assets/swords/ の中のファイル名
+  file: z.string().regex(/^[a-z0-9][a-z0-9-]*\.(jpg|png|webp)$/, { error: "画像のファイル名は、英小文字・数字・ハイフンと、拡張子 jpg・png・webp にしてください" }),
+  // 画像を載せている公式のページ
+  source_url: httpUrl,
+  // 画面に出す出典の表記（利用条件で決められた書き方）
+  credit: z.string().min(1),
+  // 利用条件の名前と、その条件を定めたページ
+  license: z.string().min(1),
+  license_url: httpUrl,
+  // 切り抜きなどの加工をしたときは、その内容（利用条件で、加工したことの記載が求められるため）
+  edited: z.string().min(1).optional(),
+  retrieved_at: isoDateSchema,
+});
+export type SwordImage = z.infer<typeof swordImageSchema>;
+
 export const swordSchema = z.strictObject({
   id: idSchema,
   go: z.string().min(1).nullable(),
@@ -142,6 +159,7 @@ export const swordSchema = z.strictObject({
   story: z.string().optional(),
   provenance: z.string().optional(),
   official_image_url: httpUrl.optional(),
+  image: swordImageSchema.optional(),
   sources: z.array(sourceSchema),
   confidence: confidenceSchema,
   ...sampleFlag,

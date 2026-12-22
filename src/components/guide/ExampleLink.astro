@@ -11,7 +11,7 @@ interface Props {
 }
 const { id, text } = Astro.props;
 const entry = await getEntry("swords", id);
-if (!entry) throw new Error(`鑑賞の手引きで例に使っている刀が、データにありません: ${id}`);
+if (!entry) throw new Error(`刀の基礎知識で例に使っている刀が、データにありません: ${id}`);
 ---
 
 <a class="g-ex" href={`/swords/${id}`}>{text ?? catalogSwordName(entry.data).heading}</a>

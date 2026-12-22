@@ -4,6 +4,7 @@
 import type { GetStaticPaths } from "astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHeader from "../../components/ui/PageHeader.astro";
 import ExhibitionIndex, { type IndexExhibition } from "../../components/ExhibitionIndex.tsx";
 import Catalog, { type CatalogRow } from "../../components/ui/Catalog.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
@@ -106,22 +107,14 @@ const tags = [
   description={`${kindLabel} ${smith.name}（${smith.reading}）の作と、作が出品される展覧会。`}
 >
   <div class="wrap">
-    <nav class="gothic pt-4 text-xs text-usuzumi" aria-label="現在の位置">
-      <a href="/">トップ</a>{" ／ "}<a href="/swords">刀剣</a>{" ／ "}<span aria-current="page">{kindLabel} {smith.name}</span>
-    </nav>
-
-    <article class="max-w-[880px] pt-5 pb-4">
-      <header>
-        <p class="gothic m-0 text-xs tracking-[0.2em] text-usuzumi">{kindLabel}</p>
-        <h1 class="m-0 text-[30px] leading-[1.4] font-extrabold tracking-[0.12em]">
-          {smith.name}{isSchool && <span class="ml-2 text-lg font-semibold tracking-[0.08em]">（流派）</span>}
-        </h1>
-        <p class="mt-1 text-base text-usuzumi">{smith.reading}</p>
+    <article>
+      <PageHeader crumbs={[{ label: "刀剣", href: "/swords" }]} kicker={kindLabel} title={smith.name} sub={smith.reading}>
+        {isSchool && <span slot="title-suffix" class="ml-2 text-[0.5em] font-semibold">（流派）</span>}
         <ul class="tags">
           {tags.map((t) => <li data-kind={t.kind}>{t.text}</li>)}
           {
             smith.confidence === "unverified" && (
-              <li class="border-0! p-0!">
+              <li data-plain>
                 <UnverifiedBadge title={`この${kindLabel}の情報は、出典での確認がまだ済んでいません`} />
               </li>
             )
@@ -134,19 +127,19 @@ const tags = [
             </p>
           )
         }
-      </header>
+      </PageHeader>
 
-      <div class:list={["mt-6 grid gap-6 min-[900px]:gap-10", smith.description && "min-[900px]:grid-cols-[minmax(0,1fr)_300px]"]}>
+      <div class:list={["sec grid gap-8 min-[900px]:gap-12", smith.description && "min-[900px]:grid-cols-[minmax(0,1fr)_360px]"]} data-first>
         {
           smith.description && (
             <section aria-labelledby="h-about">
-              <h2 id="h-about" class="cap rule-double pt-3">紹介</h2>
-              <p class="mt-3 text-[15px]">{smith.description}</p>
+              <h2 id="h-about" class="cap">紹介</h2>
+              <div class="prose"><p>{smith.description}</p></div>
             </section>
           )
         }
         <section aria-labelledby="h-profile">
-          <h2 id="h-profile" class="cap rule-double pt-3">基本情報</h2>
+          <h2 id="h-profile" class="cap">基本情報</h2>
           <SpecTable rows={profileRows} caption={`${kindLabel}の基本情報`} />
         </section>
       </div>
@@ -160,7 +153,7 @@ const tags = [
         </div>
         {
           rows.length === 0 ? (
-            <p class="gothic mt-4 text-sm">登録されている刀剣はありません。</p>
+            <p class="empty">登録されている刀剣はありません。</p>
           ) : (
             <>
               <Catalog rows={rows} columns={{ venue: "所蔵", display: false }} caption={`${smith.name}に帰属する刀剣の目録`} />
@@ -177,7 +170,7 @@ const tags = [
         </div>
         {
           relatedExhibitions.length === 0 ? (
-            <p class="gothic mt-4 text-sm">開催中・開催予定の展覧会で、この{kindLabel}の作の出品は登録されていません。</p>
+            <p class="empty">開催中・開催予定の展覧会で、この{kindLabel}の作の出品は登録されていません。</p>
           ) : (
             <ExhibitionIndex
               client:load

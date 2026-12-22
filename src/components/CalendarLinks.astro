@@ -24,7 +24,7 @@ const webcalUrl = httpsUrl.replace(/^https?:/, "webcal:");
 const hasEvents = upcomingEvents(events, todayJst()).length > 0;
 ---
 
-<section class="mt-6" aria-labelledby="h-calendar" data-calendar-links data-sword-id={swordId}>
+<section aria-labelledby="h-calendar" data-calendar-links data-sword-id={swordId}>
   <h2 id="h-calendar" class="cap">カレンダーに入れる</h2>
   <GoogleEventLinks events={events} swordId={swordId} />
   {
@@ -37,7 +37,7 @@ const hasEvents = upcomingEvents(events, todayJst()).length > 0;
     )
   }
   <div data-hide-android>
-    <a class="btn mt-3" href={webcalUrl} data-calendar-webcal>
+    <a class="btn mt-2.5" href={webcalUrl} data-calendar-webcal>
       iPhone・Mac のカレンダーに入れる
       <small>予定の追加や変更も、自動で反映されます</small>
     </a>

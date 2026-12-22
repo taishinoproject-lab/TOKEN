@@ -1,6 +1,7 @@
 ---
 // このサイトについて（T-402）。目的、情報の集め方、免責、出典、使用している書体とライセンス。
 import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/ui/PageHeader.astro";
 import "../styles/doc.css";
 import { loadCoverage } from "../lib/coverage-data";
 import { formatFullDate } from "../lib/date";
@@ -10,35 +11,44 @@ const coverage = await loadCoverage();
 
 const fonts = [
   {
+    name: "Noto Sans JP",
+    use: "日本語の文字",
+    copyright: "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'",
+    project: "https://github.com/notofonts/noto-cjk",
+  },
+  {
+    name: "Inter",
+    use: "英字・数字",
+    copyright: "Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+    project: "https://github.com/rsms/inter",
+  },
+  {
     name: "Shippori Mincho（しっぽり明朝）",
-    use: "見出し・本文",
+    use: "シェア用の画像",
     copyright: "Copyright 2021 The Shippori Mincho Project Authors",
     project: "https://github.com/fontdasu/ShipporiMincho",
   },
   {
     name: "Zen Kaku Gothic New",
-    use: "日付・数字・注記など",
+    use: "シェア用の画像",
     copyright: "Copyright 2022 The Zen Kaku Gothic Project Authors",
     project: "https://github.com/googlefonts/zen-kakugothic",
   },
   {
     name: "Yuji Syuku（佑字 肅）",
-    use: "号の筆文字",
+    use: "シェア用の画像",
     copyright: "Copyright 2021 The Yuji Project Authors",
     project: "https://github.com/Kinutafontfactory/Yuji",
   },
-];
+]
 ---
 
 <BaseLayout
   title="このサイトについて"
   description="訪剣 −TOKEN− の目的、情報の集め方、免責事項、出典、使用している書体について。"
 >
+  <PageHeader title="このサイトについて" lead="訪剣 −TOKEN− は、日本刀を見に行きたい人のために、「推しの刀が、いま・どこで・いつまで見られるか」をまとめるサイトです。号・銘・刀匠の名前から刀を探し、その刀が展示される展覧会と会期を確認できます。" />
   <article class="doc">
-    <h1>このサイトについて</h1>
-    <p class="lead">
-      訪剣 −TOKEN− は、日本刀を見に行きたい人のために、「推しの刀が、いま・どこで・いつまで見られるか」をまとめるサイトです。号・銘・刀匠の名前から刀を探し、その刀が展示される展覧会と会期を確認できます。
-    </p>
 
     <h2>情報の集め方</h2>
     <ul>
@@ -50,7 +60,7 @@ const fonts = [
         刀剣の目録の「有名な刀から」の並びは、運営者が有名な刀を選んで順を決めたものです。人気の調査や投票の結果ではありません。
       </li>
       <li>
-        刀の写真は掲載していません。写真を見たい場合は、各ページの「公式の画像ページを見る」から、所蔵館などの公式ページをご覧ください。SNS
+        刀の写真は、利用の条件を確かめられた画像だけを、出典を付けて載せています（下の「刀の写真」）。写真のない刀は、各ページの「公式の画像ページを見る」から、所蔵館などの公式ページをご覧ください。SNS
         などで共有したときに表示される画像は、刀の名前を文字で組んで自動で作っています。
       </li>
     </ul>
@@ -126,9 +136,19 @@ const fonts = [
     </ul>
     <p class="small">地図の表示には、Leaflet（BSD 2-Clause License）を使っています。</p>
 
+    <h2 id="photos">刀の写真</h2>
+    <p>
+      刀の写真は、<a href="https://colbase.nich.go.jp/" rel="noopener noreferrer" target="_blank">ColBase（国立文化財機構所蔵品統合検索システム）</a>の画像を、
+      <a href="https://colbase.nich.go.jp/pages/term?locale=ja" rel="noopener noreferrer" target="_blank">ColBase の利用規約</a>に従って使っています。写真ごとに、出典と、もとの画像のページへのリンクを表示しています。
+    </p>
+    <ul>
+      <li>写真は、ColBase の各作品のページにある「作品画像一式」の画像を使い、周囲の余白を切り抜いています。縦向きの写真は横向きに回し、一部の写真は地の黒の濃さや明るさを調整しています。加工の内容は、写真ごとに刀のページの出典に書いています。トップページの先頭の写真は、明るさも調整しています。</li>
+      <li>加工した写真は、国立文化財機構が作成したものではありません。</li>
+    </ul>
+
     <h2>使用している書体</h2>
     <p>
-      次の書体を、Google Fonts を通じて使っています。いずれも
+      次の書体を使っています。Apple の端末では、端末に入っている書体で表示します。いずれも
       <a href="https://openfontlicense.org/" rel="noopener noreferrer" target="_blank">SIL Open Font License 1.1</a>
       のもとで公開されています。
     </p>

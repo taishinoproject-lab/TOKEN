@@ -1,0 +1,43 @@
+---
+// ページの見出し。すべてのページで同じ形・同じ大きさにする（docs/design/system.md §3）。
+// 現在の位置（パンくず）、種類を示す短い言葉、見出し、読み・所在地などの1行、説明文の順に出す。
+interface Crumb {
+  label: string;
+  href?: string;
+}
+interface Props {
+  /** トップから親のページまで。最後に、このページの見出しを自動で付ける */
+  crumbs?: Crumb[];
+  /** 「刀匠」「館」など、何のページかを示す短い言葉 */
+  kicker?: string;
+  title: string;
+  /** 見出しのすぐ下の1行（読み、所在地など） */
+  sub?: string;
+  /** 説明文 */
+  lead?: string;
+  /** 見出しの id（aria-labelledby 用） */
+  id?: string;
+}
+const { crumbs = [], kicker, title, sub, lead, id } = Astro.props;
+const trail: Crumb[] = [{ label: "トップ", href: "/" }, ...crumbs];
+---
+
+<nav aria-label="現在の位置">
+  <ol class="crumbs">
+    {
+      trail.map((c) => (
+        <li>
+          <a href={c.href}>{c.label}</a>
+        </li>
+      ))
+    }
+    <li><span aria-current="page">{title}</span></li>
+  </ol>
+</nav>
+<header class="page-head">
+  {kicker && <p class="kicker">{kicker}</p>}
+  <h1 id={id} class="t-title-1">{title}<slot name="title-suffix" /></h1>
+  {sub && <p class="sub">{sub}</p>}
+  {lead && <p class="lead">{lead}</p>}
+  <slot />
+</header>

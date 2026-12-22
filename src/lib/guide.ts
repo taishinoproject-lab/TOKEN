@@ -1,4 +1,4 @@
-// 鑑賞の手引き（/guide、D-038）の出典と、ほかのページから参照する見出しのID。
+// 刀の基礎知識（/guide、D-038）の出典と、ほかのページから参照する見出しのID。
 // 本文は src/pages/guide.astro。説明を直すときは、出典のページを確かめて GUIDE_CHECKED_AT も更新する。
 import type { Sword } from "./schema";
 
@@ -14,10 +14,6 @@ export const GUIDE_SOURCES = {
     label: "京都国立博物館「日本刀 鑑賞ポイント」",
     url: "https://www.kyohaku.go.jp/jp/learn/assets/guides/2025-2_sword_guide_ja.pdf",
   },
-  kyohakuRequests: {
-    label: "京都国立博物館「ご来館の皆様へのお願い」",
-    url: "https://www.kyohaku.go.jp/jp/visit/requests/",
-  },
   osafuneParts: {
     label: "備前長船刀剣博物館「刀剣の各部の名称」",
     url: "https://www.city.setouchi.lg.jp/site/token/3029.html",
@@ -25,10 +21,6 @@ export const GUIDE_SOURCES = {
   osafuneTypes: {
     label: "備前長船刀剣博物館「刀剣の種類」",
     url: "https://www.city.setouchi.lg.jp/site/token/1986.html",
-  },
-  osafuneVisit: {
-    label: "備前長船刀剣博物館「ご利用案内」",
-    url: "https://www.city.setouchi.lg.jp/site/token/107413.html",
   },
   toukenCharm: { label: "刀剣博物館「魅力」", url: "https://www.touken.or.jp/museum/sword/attraction.html" },
   toukenTypes: { label: "刀剣博物館「種類と作り」", url: "https://www.touken.or.jp/museum/sword/making.html" },
@@ -41,14 +33,6 @@ export const GUIDE_SOURCES = {
   tnmHistory: {
     label: "東京国立博物館「刀剣鑑賞の歴史」",
     url: "https://www.tnm.jp/modules/r_free_page/index.php?id=1890&lang=ja",
-  },
-  tnmRequests: {
-    label: "東京国立博物館「お客様へのお願い」",
-    url: "https://www.tnm.jp/modules/r_free_page/index.php?id=127&lang=ja",
-  },
-  tnmFaq: {
-    label: "東京国立博物館「よくある質問」",
-    url: "https://www.tnm.jp/modules/r_free_page/index.php?id=156&lang=ja",
   },
   bunkaIshida: { label: "文化遺産オンライン「石田正宗」", url: "https://online.bunka.go.jp/heritages/detail/507507" },
   bunkaKoryu: { label: "文化遺産オンライン「小龍景光」", url: "https://online.bunka.go.jp/heritages/detail/483462" },
@@ -77,10 +61,6 @@ export const GUIDE_SOURCES = {
   fukuokaYari: {
     label: "福岡市博物館「弓・鑓・鉄砲」",
     url: "https://museum.city.fukuoka.jp/archives/leaflet/228/index.html",
-  },
-  tokugawaTicket: {
-    label: "徳川美術館「時をかける名刀」（2025年）",
-    url: "https://www.tokugawa-art-museum.jp/touken2025/",
   },
 } as const satisfies Record<string, { label: string; url: string }>;
 

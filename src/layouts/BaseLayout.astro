@@ -1,5 +1,7 @@
 ---
-// 共通レイアウト（案A）。ヘッダー（ロゴ・ナビ・スマホ用メニュー）とフッター（免責文）。
+// 共通レイアウト（docs/design/system.md）。上の帯（ロゴ・ナビ）とフッター（免責文）。
+import "@fontsource-variable/inter/wght.css";
+import "@fontsource-variable/noto-sans-jp/wght.css";
 import "../styles/global.css";
 import { footerLinks, footerLinkText } from "../lib/site-links";
 import { allOgCards } from "../lib/og/collection";
@@ -11,15 +13,17 @@ interface Props {
   title?: string;
   description?: string;
   /** ナビで現在のページを示す */
-  current?: "search" | "exhibitions" | "plan" | "map" | "guide";
+  current?: "home" | "search" | "exhibitions" | "guide";
   /**
-   * main の組み方。narrow（既定）は本文の幅に収めて余白を付ける。
+   * main の組み方。narrow（既定）は文章の幅に収める。
    * full はページ側で .wrap を使って組む（トップ・刀剣詳細など）。
    */
   width?: "narrow" | "full";
+  /** ページの先頭が黒い舞台（.stage）のとき true。上の帯も暗い色にして、舞台とつなげる */
+  darkTop?: boolean;
 }
 
-const { title, description, current, width = "narrow" } = Astro.props;
+const { title, description, current, width = "narrow", darkTop = false } = Astro.props;
 const siteName = "訪剣 −TOKEN−";
 const pageTitle = title ? `${title}｜${siteName}` : siteName;
 // シェア時のプレビュー（OGP、T-208）。刀剣・刀匠・展覧会のページには、ビルド時に生成した画像を付ける
@@ -32,12 +36,11 @@ const pageDescription =
   (page && pageCard ? defaultDescription(page.kind, pageCard) : null) ??
   "推しの刀が、いま・どこで・いつまで見られるか。号・銘・刀匠の名から探せます。";
 
+// ナビは3つだけ（D-048）。地図・新着・訪剣帖は「展覧会」の下の階層（ExhibitionTabs.astro）にまとめる
 const navItems = [
-  { key: "search", href: "/swords", label: "刀を探す" },
+  { key: "search", href: "/swords", label: "刀剣" },
   { key: "exhibitions", href: "/exhibitions", label: "展覧会" },
-  { key: "plan", href: "/plan", label: "遠征の計画" },
-  { key: "map", href: "/map", label: "地図・訪剣帖" },
-  { key: "guide", href: "/guide", label: "鑑賞の手引き" },
+  { key: "guide", href: "/guide", label: "基礎知識" },
 ] as const;
 ---
 
@@ -45,14 +48,23 @@ const navItems = [
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content={pageDescription} />
     <link rel="icon" type="image/jpeg" href="/logo.jpg" />
     <!-- ホーム画面に置けるようにする設定（D-044）。古い展示情報を見せないため、service worker でのキャッシュはしない -->
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-title" content="訪剣" />
-    <meta name="theme-color" content="#f3ede1" />
+    {
+      darkTop ? (
+        <meta name="theme-color" content="#000000" />
+      ) : (
+        <>
+          <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+          <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+        </>
+      )
+    }
     <title>{pageTitle}</title>
     <!-- アクセス解析（Vercel Web Analytics）。Cookie は使わない。扱う情報は /privacy に書いている -->
     <Analytics />
@@ -63,25 +75,18 @@ const navItems = [
     {og.url && <meta property="og:url" content={og.url} />}
     {og.url && <link rel="canonical" href={og.url} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <link rel="alternate" type="application/rss+xml" title={`${siteName}　新しく載せた展示`} href={Astro.site ? new URL("/feed.xml", Astro.site).href : "/feed.xml"} />
+    <link rel="alternate" type="application/rss+xml" title={`${siteName}　新着の展覧会`} href={Astro.site ? new URL("/feed.xml", Astro.site).href : "/feed.xml"} />
     <meta property="og:image" content={og.image} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={title ?? siteName} />
     <meta property="og:locale" content="ja_JP" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- 書体は使う太さだけを読み込む（docs/design/system.md §2） -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=Yuji+Syuku&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body class="flex min-h-screen flex-col">
-    <header class="site-hdr">
+    <header class="site-hdr" data-dark={darkTop ? "" : undefined}>
       <div class="wrap">
-        <a class="logo" href="/">訪剣<small>−TOKEN−</small></a>
+        <a class="logo" href="/">訪剣</a>
         <nav class="site-nav" aria-label="サイト内">
           {
             navItems.map((item) => (
@@ -91,51 +96,26 @@ const navItems = [
             ))
           }
         </nav>
-        <details class="site-menu">
-          <summary aria-label="メニューを開く">目次</summary>
-          <nav aria-label="サイト内（メニュー）">
-            <ul>
-              {
-                navItems.map((item) => (
-                  <li>
-                    <a href={item.href} aria-current={current === item.key ? "page" : undefined}>
-                      {item.label}
-                    </a>
-                  </li>
-                ))
-              }
-              <li>
-                <a href="/app">ホーム画面に置く<small class="gothic ml-2 text-xs tracking-normal text-usuzumi">アプリのように使う</small></a>
-              </li>
-            </ul>
-          </nav>
-        </details>
       </div>
     </header>
-    <main class:list={["flex-1", width === "narrow" && "wrap max-w-3xl py-6"]}>
+    <main class:list={["flex-1", width === "narrow" && "wrap"]} data-width={width === "narrow" ? "text" : undefined}>
       <slot />
     </main>
     <footer class="site-ftr">
       <div class="wrap">
-        <p>訪剣 −TOKEN−　展示情報は各館の公式サイトで最終確認してください。</p>
-        <ul class="mt-2 flex list-none flex-wrap gap-x-5 p-0">
-          <li><a class="inline-block py-1" href="/news">新しく載せた展示</a></li>
-          <li><a class="inline-block py-1" href="/calendars">地域ごとのカレンダー</a></li>
-          <li><a class="inline-block py-1" href="/app">ホーム画面に置く</a></li>
-          <li><a class="inline-block py-1" href="/about">このサイトについて（免責・出典）</a></li>
-          <li><a class="inline-block py-1" href="/privacy">プライバシー</a></li>
-        </ul>
-        <!-- 外部の受付先（src/lib/site-links.ts）。URL が未設定のものは、リンクにせず「（準備中）」と表示する -->
-        <ul class="mt-1 flex list-none flex-wrap gap-x-5 p-0">
+        <p>訪剣 −TOKEN−　展示情報は、お出かけの前に各館の公式サイトで確かめてください。</p>
+        <ul>
+          <li><a href="/about">このサイトについて</a></li>
+          <li><a href="/privacy">プライバシー</a></li>
           {
             footerLinks.map((link) => (
               <li>
                 {link.url ? (
-                  <a class="inline-block py-1" href={link.url} rel="noopener noreferrer" target="_blank">
+                  <a href={link.url} rel="noopener noreferrer" target="_blank">
                     {footerLinkText(link)}
                   </a>
                 ) : (
-                  <span class="inline-block py-1 opacity-70">{footerLinkText(link)}</span>
+                  <span>{footerLinkText(link)}</span>
                 )}
               </li>
             ))
@@ -143,13 +123,5 @@ const navItems = [
         </ul>
       </div>
     </footer>
-    <script>
-      // スマホ用メニュー：項目を選んだら閉じる（同じページ内の移動でも閉じるように）
-      for (const menu of document.querySelectorAll<HTMLDetailsElement>(".site-menu")) {
-        menu.addEventListener("click", (e) => {
-          if ((e.target as HTMLElement).closest("a")) menu.open = false;
-        });
-      }
-    </script>
   </body>
 </html>

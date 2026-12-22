@@ -47,7 +47,7 @@ describe("NewsPageView（/news の一覧）", () => {
 describe("NewsTopView（トップの小さな欄）", () => {
   it("直近3件と、/news へのリンクを出す", () => {
     const out = top(["a", "b", "c", "d"].map((id) => news(id)), "2026-12-22");
-    expect(out).toContain("新しく載せた展示");
+    expect(out).toContain("新着の展覧会");
     expect(out.match(/<li>/g)).toHaveLength(3);
     expect(out).toContain('href="/news"');
     expect(out).toContain("12月21日に掲載");

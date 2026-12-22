@@ -107,7 +107,7 @@ export default function ExhibitionMap({ data, buildToday }: Props) {
     <div className="token-map">
       <div
         ref={containerRef}
-        className="h-[70vh] max-h-[640px] min-h-80 w-full border border-mokume"
+        className="h-[70vh] max-h-[640px] min-h-80 w-full border border-line"
         role="region"
         aria-label="開催中・開催予定の展覧会がある館の地図"
       />
@@ -129,7 +129,7 @@ export default function ExhibitionMap({ data, buildToday }: Props) {
           </span>
         </div>
         {pins.length === 0 ? (
-          <p className="gothic mt-4 text-sm">開催中・開催予定の展覧会はありません。</p>
+          <p className="empty">開催中・開催予定の展覧会はありません。</p>
         ) : (
           <ul className="map-venues">
             {pins.map((pin) => (

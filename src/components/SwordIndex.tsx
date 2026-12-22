@@ -21,6 +21,8 @@ import UnverifiedBadge from "./ui/UnverifiedBadge";
 
 export interface IndexSword extends NowSword {
   holderText: string;
+  /** 写真（D-047）があるか */
+  hasPhoto?: boolean;
 }
 
 interface Props {
@@ -66,6 +68,7 @@ function DisplayCell({ status, exhibition }: { status: SwordStatus; exhibition?:
 const BUTTONS: { key: keyof SwordFilter; label: string }[] = [
   { key: "display", label: "展示中・予定だけ" },
   { key: "designated", label: "国宝・重要文化財だけ" },
+  { key: "photo", label: "写真のある刀だけ" },
 ];
 
 const SORTS: { key: SwordSort; label: string }[] = [
@@ -119,7 +122,7 @@ export function SwordIndexView({
     <>
       <div className="filters" role="group" aria-label="目録の絞り込み">
         {BUTTONS.map(({ key, label }) => (
-          <button key={key} type="button" aria-pressed={filter[key]} onClick={() => onToggle?.(key)}>
+          <button key={key} type="button" aria-pressed={filter[key] === true} onClick={() => onToggle?.(key)}>
             {label}
           </button>
         ))}

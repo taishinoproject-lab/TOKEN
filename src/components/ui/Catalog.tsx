@@ -53,6 +53,8 @@ interface Props {
   columns?: CatalogColumns;
   /** 表の説明（読み上げ用） */
   caption?: string;
+  /** tiles：1件を1枚のカードにして並べる（トップの「いま会える刀」）。既定は表 */
+  layout?: "table" | "tiles";
 }
 
 function SmithList({ smiths }: { smiths: CatalogSmith[] }) {
@@ -69,10 +71,10 @@ function SmithList({ smiths }: { smiths: CatalogSmith[] }) {
   );
 }
 
-export default function Catalog({ rows, columns, caption }: Props) {
+export default function Catalog({ rows, columns, caption, layout = "table" }: Props) {
   const cols = { ...DEFAULT_COLUMNS, ...columns };
   return (
-    <table className="cat">
+    <table className="cat" data-layout={layout === "tiles" ? "tiles" : undefined}>
       {caption && <caption className="sr-only">{caption}</caption>}
       <thead>
         <tr>

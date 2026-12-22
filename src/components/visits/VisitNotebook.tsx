@@ -76,11 +76,7 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
   };
 
   return (
-    <section className="sec notebook" aria-labelledby={`${ids}-h`}>
-      <div className="sec-h">
-        <h2 id={`${ids}-h`}>訪剣帖</h2>
-        <span className="aside">訪れた展覧会の記録。この端末のブラウザの中にだけ保存します</span>
-      </div>
+    <section className="sec notebook" data-first aria-label="訪剣帖">
       <p className="note-line">
         記録はサーバーには送りません。ブラウザのデータを消すと、記録も消えます。別の端末やブラウザとは共有されません。
       </p>

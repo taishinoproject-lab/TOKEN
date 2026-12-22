@@ -1,0 +1,43 @@
+---
+// 刀の写真と出典の表記（D-047）。黒い舞台（.stage）の中で使う。
+// 出典は、利用条件で決められた書き方（image.credit）をそのまま出し、公式の画像ページにつなげる。
+import { Picture } from "astro:assets";
+import type { SwordImage } from "../../lib/schema";
+import { swordImageAsset } from "../../lib/sword-images";
+
+interface Props {
+  image: SwordImage;
+  /** 写真の説明（読み上げ用）。「三日月宗近の刀身の全体」など */
+  alt: string;
+  /** 画面のどの幅で表示するか（sizes 属性） */
+  sizes: string;
+  /** 最初の画面に入る写真は true（先に読み込む） */
+  eager?: boolean;
+  /** 出典の前に付ける言葉（トップで、どの刀の写真かを示す） */
+  label?: string;
+  /** スマホで、写真を大きく出して横になぞれるようにする（刀のページ） */
+  pan?: boolean;
+}
+const { image, alt, sizes, eager = false, label, pan = false } = Astro.props;
+const asset = swordImageAsset(image);
+const widths = [800, 1280, 1920, asset.width].filter((w, i, a) => w <= asset.width && a.indexOf(w) === i);
+---
+
+<figure class="blade" data-pan={pan ? "" : undefined}>
+  <div class="blade-view" tabindex={pan ? 0 : undefined} role={pan ? "group" : undefined} aria-label={pan ? "刀の写真。横に動かせます" : undefined}>
+  <Picture
+    src={asset}
+    alt={alt}
+    formats={["webp"]}
+    widths={widths}
+    sizes={sizes}
+    loading={eager ? "eager" : "lazy"}
+    fetchpriority={eager ? "high" : undefined}
+    decoding="async"
+  />
+  </div>
+  <figcaption>
+    {label}
+    <a href={image.source_url} rel="noopener noreferrer" target="_blank">{image.credit}</a>{image.edited && "を加工して作成"}
+  </figcaption>
+</figure>
