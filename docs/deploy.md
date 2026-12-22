@@ -18,7 +18,7 @@ Cloudflare Pages の **Git 連携**（GitHub のリポジトリを Cloudflare �
 
 1. PR を `main` に取り込む。`main` への push で、本番の公開が自動で始まる。
 2. Vercel のダッシュボードで、プロジェクト `token` → **Settings** → **Build and Deployment**（**要確認**：画面の名前は変わることがある）を開き、Framework Preset が **Astro** または **Other** で、`vercel.json` の設定が使われていることを確かめる。中間発表のときの設定（Vite）が残っている場合は、Astro に変える。
-3. **Settings** → **Environment Variables** で、`SITE_URL` に本番の URL（例：`https://token-xxxx.vercel.app`、独自ドメインを使う場合はそのドメイン）を、Production の環境に登録する。登録後、**Deployments** から最新の本番を選んで再デプロイする。
+3. （独自ドメインに変えるときだけ。2026-12-22 から、`SITE_URL` がなければ `https://token-eight-coral.vercel.app` を使う）**Settings** → **Environment Variables** で、`SITE_URL` に本番の URL（例：`https://token-xxxx.vercel.app`、独自ドメインを使う場合はそのドメイン）を、Production の環境に登録する。登録後、**Deployments** から最新の本番を選んで再デプロイする。
 4. 本番の URL を、スマホとPCで開いて確かめる（§4 と同じ確認）。
 5. PR ごとのプレビューは、Vercel のログインが必要な設定（Deployment Protection）になっている。本番の URL は誰でも見られることを、ログアウトした状態で確かめる。
 6. **計測（Vercel Web Analytics）**: ダッシュボードの **Analytics** でプロジェクト `token` を選び、**Enable** を選ぶ。次のデプロイから集計が始まる（`/_vercel/insights/*` などの経路が追加される）。サイト側には `@vercel/analytics` の `<Analytics />` を `src/layouts/BaseLayout.astro` に入れてある。
@@ -52,9 +52,9 @@ Cloudflare Pages の **Git 連携**（GitHub のリポジトリを Cloudflare �
 
 | ファイル | 内容 |
 |---|---|
-| `.node-version` | ビルドに使う Node.js のバージョン（`22.16.0`）。Cloudflare Pages はこのファイルを読む |
+| `.node-version` | ビルドに使う Node.js のバージョン（`22.22.1`。サイトマップの作成に必要な版以上）。Cloudflare Pages はこのファイルを読む |
 | `public/_headers` | 応答ヘッダーの設定。ビルドで `dist/_headers` にコピーされる。`/swords/*.ics` を `text/calendar; charset=utf-8` で配信する、プレビューの URL を検索結果に出さない、など |
-| `astro.config.mjs` | 環境変数 `SITE_URL` を公開先の URL として使う（カレンダー購読のリンク、`.ics` の中、OGP の `og:url`・`og:image` の絶対 URL になる） |
+| `astro.config.mjs` | 公開先の URL。既定は `https://token-eight-coral.vercel.app` で、環境変数 `SITE_URL` があればそちらを使う（カレンダー購読のリンク、`.ics` の中、OGP の `og:url`・`og:image` の絶対 URL になる） |
 | `src/lib/og/fonts.ts` | シェア用画像（OGP、T-208）の書体を、ビルド時に Google Fonts（`fonts.googleapis.com`、`fonts.gstatic.com`）から必要な文字だけ取得する。**ビルドする環境から、この2つに通信できる必要がある**。取得した書体は `node_modules/.cache/token-og-fonts/` に保存される |
 
 ビルドの設定値（3. で入力する）:

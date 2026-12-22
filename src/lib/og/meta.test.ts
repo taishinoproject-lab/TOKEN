@@ -22,7 +22,7 @@ describe("ogUrls", () => {
     });
     expect(ogUrls("/about", new URL("https://token.example.jp"))).toEqual({
       url: "https://token.example.jp/about",
-      image: null,
+      image: "https://token.example.jp/og/site.png",
     });
   });
 
