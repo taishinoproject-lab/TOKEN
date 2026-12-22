@@ -31,6 +31,9 @@ interface RecordLike {
   sources?: unknown;
   /** 館のお知らせ（D-033）。出典の引用も照合する */
   notices?: unknown;
+  /** 館の最寄り駅・撮影の案内（D-040）。出典の引用も照合する */
+  nearest_station?: unknown;
+  photography?: unknown;
 }
 
 export interface DataFileInput {
@@ -68,8 +71,12 @@ export function verifyQuotes(
       const id = typeof raw.id === "string" ? raw.id : "(id なし)";
       const toSources = (value: unknown) => (Array.isArray(value) ? (value as SourceLike[]) : []);
       const notices = Array.isArray(raw.notices) ? (raw.notices as { end_date?: unknown; sources?: unknown }[]) : [];
+      const guideSources = [raw.nearest_station, raw.photography].flatMap((v) => {
+        const source = (v as { source?: SourceLike } | undefined)?.source;
+        return source ? [source] : [];
+      });
       const sources = [
-        ...toSources(raw.sources).map((source) => ({ source, expired: false })),
+        ...[...toSources(raw.sources), ...guideSources].map((source) => ({ source, expired: false })),
         ...notices.flatMap((n) => {
           const expired = options.today !== undefined && typeof n.end_date === "string" && n.end_date < options.today;
           return toSources(n.sources).map((source) => ({ source, expired }));

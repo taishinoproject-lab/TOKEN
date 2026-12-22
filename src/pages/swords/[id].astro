@@ -44,7 +44,7 @@ const exhibitionViews: SwordExhibitionView[] = exhibitions.map((ex) => {
         period_ids: exhibit.period_ids,
         dates_unconfirmed: exhibit.dates_unconfirmed,
       })),
-    venue: venue ? { name: venue.name, href: `/venues/${venue.id}` } : null,
+    venue: venue ? { name: venue.name, href: `/venues/${venue.id}`, guide_url: venue.guide_url } : null,
     room: ex.room,
     admission: ex.admission,
     official_url: ex.official_url,

@@ -4,6 +4,7 @@ import type { GetStaticPaths } from "astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ExhibitionIndex, { type IndexExhibition } from "../../components/ExhibitionIndex.tsx";
+import VenueGuide from "../../components/venue-guide/VenueGuide.tsx";
 import VenueNotices from "../../components/VenueNotices.tsx";
 import VenueMap from "../../components/map/VenueMap.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
@@ -78,6 +79,8 @@ const hostOf = (url: string) => new URL(url).hostname;
           )
         }
       </div>
+
+      <VenueGuide venue={venue} />
 
       <section class="sec" aria-labelledby="h-map">
         <div class="sec-h">

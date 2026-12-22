@@ -142,3 +142,16 @@ describe("verifyQuotes（館のお知らせ）", () => {
     expect(result.warnings).toHaveLength(1);
   });
 });
+
+describe("verifyQuotes（館の最寄り駅・撮影の案内）", () => {
+  it("出典の引用も照合する（引用がなければ照合しない）", () => {
+    const run = (quote?: string) => {
+      const source = { url: URL_A, retrieved_at: "2026-10-07", ...(quote ? { quote } : {}) };
+      const venue = { id: "museum", sources: [], nearest_station: { text: "A駅", source }, photography: { text: "可", source } };
+      return verifyQuotes([{ file: "venues.json", records: [venue] }], manifest, read);
+    };
+    expect(run("令和8年度 展覧予定表")).toMatchObject({ checked: 2, errors: [] });
+    expect(run("本文にない撮影の案内").errors).toHaveLength(2);
+    expect(run()).toMatchObject({ checked: 0, errors: [] });
+  });
+});

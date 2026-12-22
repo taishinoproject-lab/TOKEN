@@ -4,6 +4,7 @@ import { EndingSoonView, type EndingExhibition } from "./EndingSoon";
 import { ExhibitionIndexView, type IndexExhibition } from "./ExhibitionIndex";
 import { ExhibitionInfoView, type ExhibitionInfoData } from "./ExhibitionInfo";
 import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
+import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
 import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
@@ -342,5 +343,42 @@ describe("館のお知らせ（D-033）", () => {
       );
     expect(render([])).toContain("所蔵館のお知らせ");
     expect(render(exhibitions)).not.toContain("所蔵館のお知らせ");
+  });
+});
+
+describe("館の実用情報（D-040）", () => {
+  const link = "開館時間・休館日を確認する";
+  const guide_url = "https://example.com/guide";
+
+  it("刀のページ：展示中の会場に利用案内があるときだけ、リンクを出す", () => {
+    const withGuide = exhibitions.map((e) => ({ ...e, venue: { name: "館A", guide_url } }));
+    expect(render("2026-10-07", withGuide)).toContain(link);
+    expect(render("2026-10-07")).not.toContain(link);
+    expect(render("2027-04-01", withGuide)).not.toContain(link);
+  });
+
+  it("展覧会のページ：会期が終わったら出さない", () => {
+    const info: ExhibitionInfoData = {
+      start_date: "2026-10-01",
+      end_date: "2026-10-31",
+      periods: [],
+      venue: { name: "館A", guide_url },
+      official_url: "https://example.com/",
+      verified_at: "2026-10-07",
+      confidence: "confirmed",
+    };
+    expect(renderToStaticMarkup(<ExhibitionInfoView exhibition={info} today="2026-10-31" />)).toContain(link);
+    expect(renderToStaticMarkup(<ExhibitionInfoView exhibition={info} today="2026-11-01" />)).not.toContain(link);
+  });
+
+  it("館のページ：撮影の案内には、必ず注意の文を添える", () => {
+    const source = { url: "https://example.com/faq", title: "よくある質問", retrieved_at: "2026-12-22" };
+    const html = renderToStaticMarkup(
+      <VenueGuide venue={{ guide_url, photography: { text: "一部を除いて撮影できます。", source }, verified_at: "2026-10-07" }} />,
+    );
+    expect(html).toContain("展覧会や作品によって違います。会場の案内に従ってください");
+    expect(html).toContain("最終確認日：2026年12月22日");
+    expect(html).toContain("https://example.com/faq");
+    expect(renderToStaticMarkup(<VenueGuide venue={{ verified_at: "2026-10-07" }} />)).toBe("");
   });
 });

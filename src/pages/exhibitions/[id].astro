@@ -34,7 +34,12 @@ const info: ExhibitionInfoData = {
   status: ex.status,
   periods: ex.periods,
   venue: venue
-    ? { name: venue.name, href: `/venues/${venue.id}`, address: venue.address ?? `${venue.prefecture}${venue.city}` }
+    ? {
+        name: venue.name,
+        href: `/venues/${venue.id}`,
+        address: venue.address ?? `${venue.prefecture}${venue.city}`,
+        guide_url: venue.guide_url,
+      }
     : null,
   room: ex.room,
   admission: ex.admission,
