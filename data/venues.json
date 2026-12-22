@@ -792,6 +792,16 @@
     "confidence": "confirmed",
     "verified_at": "2026-10-07",
     "exhibitions_page_url": "https://www.chido.jp/exhibition/",
+    "guide_url": "https://www.chido.jp/guide-2/",
+    "access_url": "https://www.chido.jp/access/",
+    "nearest_station": {
+      "text": "鶴岡駅から車で10分",
+      "source": {
+        "url": "https://www.chido.jp/access/",
+        "title": "致道博物館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 企画展示（今月・来月・年間スケジュール）"
@@ -807,6 +817,15 @@
     "lat": 34.762802,
     "lng": 135.309235,
     "official_url": "https://www.kurokawa-institute.or.jp/",
+    "access_url": "https://www.kurokawa-institute.or.jp/pages/29/",
+    "nearest_station": {
+      "text": "阪急夙川駅・JRさくら夙川駅からバス「柏堂町」下車、急な坂を徒歩15〜20分",
+      "source": {
+        "url": "https://www.kurokawa-institute.or.jp/pages/29/",
+        "title": "黒川古文化研究所 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "sources": [
       {
         "url": "https://www.kurokawa-institute.or.jp/",
@@ -833,6 +852,15 @@
     "lng": 139.7621353188437,
     "official_url": "https://www.seikado.or.jp/",
     "exhibitions_page_url": "https://www.seikado.or.jp/exhibition/schedule/",
+    "access_url": "https://www.seikado.or.jp/guide/access/",
+    "nearest_station": {
+      "text": "地下鉄千代田線 二重橋前〈丸の内〉駅 3番出口直結／JR東京駅 丸の内南口から徒歩5分",
+      "source": {
+        "url": "https://www.seikado.or.jp/guide/access/",
+        "title": "静嘉堂文庫美術館 交通案内・アクセス",
+        "retrieved_at": "2026-10-07"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 年間スケジュール、開催中の展覧会、交通案内・アクセス。2026年度は刀剣が主題の展覧会がない"
@@ -865,6 +893,24 @@
     "lng": 136.661484,
     "official_url": "https://www.ishibi.pref.ishikawa.jp/",
     "exhibitions_page_url": "https://www.ishibi.pref.ishikawa.jp/exhibition/",
+    "guide_url": "https://www.ishibi.pref.ishikawa.jp/guide/hours/",
+    "access_url": "https://www.ishibi.pref.ishikawa.jp/access/",
+    "nearest_station": {
+      "text": "JR金沢駅 東口からバス「広坂・21世紀美術館（石浦神社前）」か「出羽町」下車、徒歩約5分",
+      "source": {
+        "url": "https://www.ishibi.pref.ishikawa.jp/access/",
+        "title": "石川県立美術館 アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "コレクション展だけ、写真を撮影できます（前田育徳会尊經閣文庫分館を除く）。館内の表示を確かめてください。",
+      "source": {
+        "url": "https://www.ishibi.pref.ishikawa.jp/contact/faq/",
+        "title": "石川県立美術館 よくあるご質問",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "前田育徳会尊經閣文庫分館を含む。巡回先: 展覧会一覧（取得日の展覧会）、アクセス。緯度経度は公式サイトに記載がなく、住所から入れた概略の値（要確認）"
@@ -902,6 +948,24 @@
     "lng": 135.77115798728232,
     "official_url": "https://www.kyohaku.go.jp/jp/",
     "exhibitions_page_url": "https://www.kyohaku.go.jp/jp/exhibitions/",
+    "guide_url": "https://www.kyohaku.go.jp/jp/visit/info/",
+    "access_url": "https://www.kyohaku.go.jp/jp/visit/access/",
+    "nearest_station": {
+      "text": "京阪 七条駅から徒歩7分／JR京都駅から徒歩20分",
+      "source": {
+        "url": "https://www.kyohaku.go.jp/jp/visit/access/",
+        "title": "京都国立博物館 交通アクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
+    "photography": {
+      "text": "展示室内での写真撮影は、特別展などのフォトスポットを除いて、控えるように案内しています。",
+      "source": {
+        "url": "https://www.kyohaku.go.jp/jp/visit/requests/",
+        "title": "京都国立博物館 ご来館の皆様へのお願い",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展示一覧、交通アクセス。2026年10月6日〜11月29日は特別展のため名品ギャラリー（平常展示）を休止"
@@ -934,6 +998,16 @@
     "lng": 133.933314,
     "official_url": "https://www.hayashibara-museumofart.jp/",
     "exhibitions_page_url": "https://www.hayashibara-museumofart.jp/list/exhibition/",
+    "guide_url": "https://www.hayashibara-museumofart.jp/data/guide/",
+    "access_url": "https://www.hayashibara-museumofart.jp/data/guide/",
+    "nearest_station": {
+      "text": "JR岡山駅から徒歩25分／市内電車 東山行「県庁通」から徒歩7分",
+      "source": {
+        "url": "https://www.hayashibara-museumofart.jp/data/guide/",
+        "title": "林原美術館 利用案内",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展覧会一覧、利用案内。robots.txt は https から http のトップページへ転送され、規則なしとして扱われる"
@@ -966,6 +1040,16 @@
     "lng": 130.5354013913958,
     "official_url": "https://www.kyuhaku.jp/",
     "exhibitions_page_url": "https://www.kyuhaku.jp/exhibition/exhibition_schedule.html",
+    "guide_url": "https://www.kyuhaku.jp/visit/visit_top.html",
+    "access_url": "https://www.kyuhaku.jp/visit/visit_map.html",
+    "nearest_station": {
+      "text": "西鉄 太宰府駅から徒歩約10分",
+      "source": {
+        "url": "https://www.kyuhaku.jp/visit/visit_map.html",
+        "title": "九州国立博物館 博物館へのアクセス",
+        "retrieved_at": "2026-12-22"
+      }
+    },
     "crawl": {
       "enabled": true,
       "notes": "巡回先: 展示室年間スケジュール、ご利用案内。/exhibition/ は 403。公式サイトの本文に博物館の住所が見つからず、住所は省いた（要確認）。robots.txt はエラーページへ転送され、規則なしとして扱われる"
