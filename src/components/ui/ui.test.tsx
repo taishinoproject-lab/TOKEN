@@ -123,7 +123,8 @@ describe("SourceList（出典と最終確認日）", () => {
 
   it("同じ出典は1つにまとめ、最終確認日を出す", () => {
     const out = html(<SourceList groups={[{ sources, confidence: "confirmed" }]} verifiedAt="2026-10-07" />);
-    expect(out.match(/<li>/g)).toHaveLength(1);
+    expect(out.match(/<li /g)).toHaveLength(1);
+    expect(out).toContain('<li id="src-1">');
     expect(out).toContain("（取得 2026年10月7日）");
     expect(out).toContain("最終確認日：2026年10月7日");
     expect(out).not.toContain("要確認");

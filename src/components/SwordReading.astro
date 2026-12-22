@@ -1,6 +1,6 @@
 ---
 // 刀の読み物（D-046）：評価と見どころ、または言い伝え。文の終わりに、出典の欄の番号を付ける。
-import { sourceNumbers } from "../lib/ui-format";
+import SourceRefs from "./SourceRefs.astro";
 import type { Sword } from "../lib/schema";
 
 interface Props {
@@ -9,7 +9,6 @@ interface Props {
 }
 const { sword, part } = Astro.props;
 const { highlights = [], episodes = [], reputation } = sword;
-const numbers = (urls: readonly string[]) => sourceNumbers(sword.sources, urls);
 ---
 
 {
@@ -20,10 +19,7 @@ const numbers = (urls: readonly string[]) => sourceNumbers(sword.sources, urls);
       </h2>
       {reputation && (
         <p class="reputation">
-          {reputation.text}
-          {numbers(reputation.source_urls).map((n) => (
-            <a class="ref" href={`#src-${n}`} aria-label={`出典${n}`}>{n}</a>
-          ))}
+          {reputation.text}<SourceRefs sources={sword.sources} urls={reputation.source_urls} />
         </p>
       )}
       <dl class="highlights">
@@ -31,16 +27,13 @@ const numbers = (urls: readonly string[]) => sourceNumbers(sword.sources, urls);
           <div>
             <dt>{h.part}</dt>
             <dd>
-              {h.text}
-              {numbers(h.source_urls).map((n) => (
-                <a class="ref" href={`#src-${n}`} aria-label={`出典${n}`}>{n}</a>
-              ))}
+              {h.text}<SourceRefs sources={sword.sources} urls={h.source_urls} />
             </dd>
           </div>
         ))}
       </dl>
       <p class="note-line">
-        言葉の意味や見方は、<a href="/guide#points">鑑賞の手引き</a>で図と一緒に説明しています。
+        姿・刃文・地鉄の見方は、<a href="/guide#points">鑑賞の手引き</a>で図と一緒に説明しています。
       </p>
     </section>
   )
@@ -51,10 +44,7 @@ const numbers = (urls: readonly string[]) => sourceNumbers(sword.sources, urls);
       <h2>言い伝え</h2>
       {episodes.map((e) => (
         <p>
-          {e.text}
-          {numbers(e.source_urls).map((n) => (
-            <a class="ref" href={`#src-${n}`} aria-label={`出典${n}`}>{n}</a>
-          ))}
+          {e.text}<SourceRefs sources={sword.sources} urls={e.source_urls} />
         </p>
       ))}
     </>

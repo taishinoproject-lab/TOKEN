@@ -1348,15 +1348,28 @@
   }
   /* 出典の欄の番号 */
   .ref {
-    display: inline-block;
-    min-width: 1.6em;
-    margin-left: 2px;
+    padding: 0 6px;
     font-family: var(--font-gothic);
     font-size: 11px;
     line-height: 1.5;
     text-align: center;
     vertical-align: super;
     color: var(--color-usuzumi);
+    position: relative;
+  }
+  /* 押せる範囲だけを24px四方に広げる（見た目は変えない） */
+  .ref::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 24px;
+    height: 24px;
+    transform: translate(-50%, -50%);
+  }
+  /* 番号が並ぶときに、押せる範囲が重ならない間隔にする */
+  .ref + .ref {
+    margin-left: 8px;
   }
   .sources li:target {
     background: var(--color-washi);

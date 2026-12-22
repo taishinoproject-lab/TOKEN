@@ -24,23 +24,26 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "刃のふちに沿って、三日月のように反った白い線がいくつも浮かぶ。名前のもとになった模様。",
+        "text": "刃文そのものは、細かく乱れて複雑。号のもとになった三日月は、黒い地との境目あたりを探したい。",
         "source_urls": [
-          "https://www.gov-online.go.jp/hlj/ja/july_2024/july_2024-12.html",
-          "https://online.bunka.go.jp/heritages/detail/125494"
+          "https://online.bunka.go.jp/heritages/detail/125494",
+          "https://online.bunka.go.jp/heritages/detail/516167",
+          "https://www.gov-online.go.jp/hlj/ja/july_2024/july_2024-12.html"
         ]
       },
       {
         "part": "姿",
-        "text": "手元の近くで強く反り、先へ行くほどまっすぐに近づく。日本刀のなかでも古い時代の形。",
+        "text": "細身で、切先も小さい。反りは手元に集まり、切先側はほぼまっすぐ。反りのある日本刀の、初期の姿を伝える。",
         "source_urls": [
-          "https://emuseum.nich.go.jp/detail?content_base_id=100192"
+          "https://emuseum.nich.go.jp/detail?content_base_id=100192",
+          "https://online.bunka.go.jp/heritages/detail/516167",
+          "https://online.bunka.go.jp/heritages/detail/125494"
         ]
       }
     ],
     "reputation": {
       "kind": "title",
-      "text": "室町時代から「天下五剣」の一つに数えられてきた。",
+      "text": "「天下五剣」の一つ。",
       "source_urls": [
         "https://emuseum.nich.go.jp/detail?content_base_id=100192",
         "https://online.bunka.go.jp/heritages/detail/125494"
@@ -108,22 +111,24 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "手元に近いところで大きく反る、平安時代の太刀らしい形。",
+        "text": "いちばん深く反るのは手元寄り。刀身は細く、切先も控えめで、全体に優美な印象を与える。",
         "source_urls": [
-          "https://emuseum.nich.go.jp/detail?content_base_id=100186"
+          "https://emuseum.nich.go.jp/detail?content_base_id=100186",
+          "https://online.bunka.go.jp/heritages/detail/125697"
         ]
       },
       {
         "part": "刃文",
-        "text": "細かく乱れた「小乱れ」。一定の形を繰り返さず、見る場所ごとに表情が変わる。",
+        "text": "細かく乱れた「小乱れ」。同じ調子が続かず、場所によって表情が変わる。",
         "source_urls": [
-          "https://emuseum.nich.go.jp/detail?content_base_id=100186"
+          "https://emuseum.nich.go.jp/detail?content_base_id=100186",
+          "https://online.bunka.go.jp/heritages/detail/125697"
         ]
       }
     ],
     "reputation": {
       "kind": "title",
-      "text": "古くから「天下五剣」の一つといわれる。",
+      "text": "「天下五剣」の一つ。",
       "source_urls": [
         "https://emuseum.nich.go.jp/detail?content_base_id=100186"
       ]
@@ -143,6 +148,11 @@
       {
         "url": "https://emuseum.nich.go.jp/detail?content_base_id=100186",
         "title": "e国宝「太刀 銘安綱（名物童子切安綱）」（『享保名物帳』にある源頼光の酒呑童子退治の伝説、伝説は室町時代に生まれたと考えられること、「天下五剣」の一つとの記載）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125697",
+        "title": "文化遺産オンライン「太刀〈銘安綱（名物童子切安綱）〉」（細身で反りの高い姿、小乱れの刃文）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -212,16 +222,17 @@
       },
       {
         "part": "彫刻",
-        "text": "表と裏の両方に、幅の広い溝（棒樋）がまっすぐ通る。",
+        "text": "溝（棒樋）が、表と裏の両方に通る。幅はやや広め。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192523"
         ]
       },
       {
-        "part": "銘",
-        "text": "ふだんは2文字の小さな銘を切る包平が、この太刀には「備前国包平作」と長く切っている。",
+        "part": "刃文",
+        "text": "細かく乱れた「小乱れ」。地鉄とともに、出来のよさがたたえられてきた。",
         "source_urls": [
-          "https://emuseum.nich.go.jp/detail?content_base_id=100187"
+          "https://online.bunka.go.jp/heritages/detail/192523",
+          "https://online.bunka.go.jp/heritages/detail/524275"
         ]
       }
     ],
@@ -1591,22 +1602,23 @@
     "highlights": [
       {
         "part": "彫刻",
-        "text": "剣に巻きついた龍が、剣先をのみ込もうとする場面が彫られている。",
+        "text": "龍の彫り物が入る。体を剣にからませ、先端に食いつく寸前のような姿。",
         "source_urls": [
           "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/miryokuhasshin_chuo-ku/miryokudai20kai.html"
         ]
       },
       {
         "part": "大きさ",
-        "text": "刃だけで約79cm。柄まで入れると約3.2mになる。",
+        "text": "刃だけで約79cm、柄まで入れると約3.2m。重さは約2.8kgある。",
         "source_urls": [
-          "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/miryokuhasshin_chuo-ku/miryokudai20kai.html"
+          "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/miryokuhasshin_chuo-ku/miryokudai20kai.html",
+          "https://www.pref.fukuoka.lg.jp/somu/graph-f/2013autumn/walk"
         ]
       }
     ],
     "episodes": [
       {
-        "text": "黒田家の家臣・母里太兵衛は、福島正則に酒を勧められ、大杯を飲み干せば望みの物を与えると言われた。見事に飲み干して、この鎗をもらい受けたと伝わる。この話は、のちに民謡「黒田節」になった。",
+        "text": "黒田家の使者として福島正則を訪ねた母里太兵衛は、はじめ、勧められた酒を断った。それでも正則は引かず、飲み干せば褒美は思いのままだと迫る。太兵衛は大杯を空け、日本号を望んだと伝わる。民謡「黒田節」のもとになった話。",
         "source_urls": [
           "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/miryokuhasshin_chuo-ku/miryokudai20kai.html",
           "https://www.pref.fukuoka.lg.jp/somu/graph-f/2013autumn/walk"
@@ -1689,21 +1701,21 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "刃のふちだけでなく、刀身のあちこちに点が散ったような模様が出る「皆焼（ひたつら）」。",
+        "text": "「皆焼（ひたつら）」という刃文。点をあちこちに散らしたように見える。",
         "source_urls": [
           "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html"
         ]
       },
       {
         "part": "姿",
-        "text": "幅が広く、切先が大きい。もとはもっと長い太刀で、短く仕立て直されている。",
+        "text": "長い太刀を、短く仕立て直した刀。幅の広さと大きな切先に、南北朝時代らしさが残る。",
         "source_urls": [
           "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html"
         ]
       },
       {
         "part": "銘",
-        "text": "茎に金で文字が入る。本阿弥光徳の鑑定と、持ち主の黒田筑前守の名を記したもの。",
+        "text": "茎に、金の象嵌で文字が入る。作者を長谷部国重とみた本阿弥光徳の鑑定と、「黒田筑前守」の名。",
         "source_urls": [
           "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html"
         ]
@@ -2616,23 +2628,25 @@
     "highlights": [
       {
         "part": "彫刻",
-        "text": "根元の溝のなかに、表は剣に巻きつく龍、裏は梵字が浮き彫りになっている。",
+        "text": "龍の裏側にあたる面には、梵字が浮き彫りになっている。龍も梵字も、不動明王を表す。",
         "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/483462",
           "https://online.bunka.go.jp/heritages/detail/203669"
         ]
       },
       {
         "part": "刃文",
-        "text": "まっすぐな線を基本に、片側だけが角ばった半円が交じる。景光とその弟子によく見られる形。",
+        "text": "ほぼまっすぐな刃文のところどころに、片側だけ角ばった半円がのぞく。景光の一門らしい特徴。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/483462"
         ]
       },
       {
         "part": "地鉄",
-        "text": "年輪のような模様が、とても細かく詰まっている。",
+        "text": "肌の木目がごく細かい。鍛えの美しさと冴えが、この太刀の持ち味とされる。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/483462"
+          "https://online.bunka.go.jp/heritages/detail/483462",
+          "https://online.bunka.go.jp/heritages/detail/203669"
         ]
       }
     ],
@@ -4732,14 +4746,14 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "大きく乱れた刃文に、細かな粒（沸）が深くつき、明るくさえる。",
+        "text": "大きな乱れの刃文。刃のふちが冴え、沸の細かな粒が深くつく。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/149891"
         ]
       },
       {
         "part": "作者",
-        "text": "左文字は短刀の名手として知られる。銘の入った太刀は、きわめて珍しい。",
+        "text": "左文字が得意としたのは短刀。銘のある太刀は、ほとんど知られていない。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/149891",
           "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf"
@@ -4748,7 +4762,7 @@
     ],
     "episodes": [
       {
-        "text": "江雪斎から徳川家康へ、さらに子の頼宣へ渡った。頼宣はこの太刀を身に着けて、初陣の大坂冬の陣に臨んだと伝わる。",
+        "text": "持ち主の江雪斎が徳川家康に仕え、太刀は家康の手に移った。その後、十男の頼宣に譲られる。頼宣にとって初めての戦となった大坂冬の陣でも、腰にあったと伝わる。",
         "source_urls": [
           "https://nact.jp/artcommons/user/detail/72879",
           "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf"
@@ -5443,22 +5457,24 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "丸い山が大小さまざまに連なり、高く低く波打つ「丁子乱れ」。",
+        "text": "丁子のつぼみのような丸い山が、大小に重なり合う「丁子乱れ」。高いところは、鎬の近くまで届く。",
         "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125727",
           "https://www.okayama-kanko.jp/okatabi/detail_1723.html"
         ]
       },
       {
         "part": "姿",
-        "text": "力強く反った太刀の形。鎌倉時代に作られたころの姿を、よく残している。",
+        "text": "手元から深く反る、堂々とした形。研ぎによる減りが少なく、鎌倉時代の姿に近いまま残る。",
         "source_urls": [
           "https://www.city.setouchi.lg.jp/site/token/109319.html",
-          "https://www.okayama-kanko.jp/okatabi/detail_1723.html"
+          "https://www.okayama-kanko.jp/okatabi/detail_1723.html",
+          "https://online.bunka.go.jp/heritages/detail/125727"
         ]
       },
       {
         "part": "光",
-        "text": "刃文のまわりの細かな粒（沸）が、見る角度を変えると星のように光る。",
+        "text": "刃文のふちや内側に、沸という細かな粒がつく。立つ位置を少しずつ変えて、光り方の違いを見たい。",
         "source_urls": [
           "https://www.okayama-kanko.jp/okatabi/detail_1723.html"
         ]
@@ -5558,7 +5574,7 @@
     "highlights": [
       {
         "part": "彫刻",
-        "text": "片面に「秩父大菩薩」の5文字、もう片面に梵字が彫られている。",
+        "text": "文字の彫り物が両面にある。片側は「秩父大菩薩」の5文字、もう片側は梵字。",
         "source_urls": [
           "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ",
           "https://www.city.saitama.lg.jp/en/sc/sightseeing-cp-omiya-2.html"
@@ -5567,9 +5583,10 @@
     ],
     "episodes": [
       {
-        "text": "注文したのは、いまの埼玉県秩父地方の武士・大河原時基。彫られた文字などから、秩父神社に納めるための刀だったと考えられている。のちに上杉謙信が愛用したと伝わる。",
+        "text": "注文したのは、いまの埼玉県秩父地方の武士・大河原時基。両面の彫り物から、秩父神社に納めるための刀だったと考えられている。戦国時代には上杉謙信が愛用し、「謙信景光」の名のもとになったと伝わる。",
         "source_urls": [
-          "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ"
+          "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ",
+          "https://online.bunka.go.jp/heritages/detail/154821"
         ]
       }
     ],
@@ -5600,6 +5617,11 @@
       {
         "url": "https://www.city.saitama.lg.jp/en/sc/sightseeing-cp-omiya-2.html",
         "title": "さいたま市の文化財紹介（英文）「Tanto mei bishu osafune no ju kagemitsu」（「秩父大菩薩」の彫刻、上杉謙信の所持）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154821",
+        "title": "文化遺産オンライン「太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政…〉」（同じ注文主の別の太刀。大河原時基の名の表記）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -6597,21 +6619,21 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "手元で反り、先は少しうつむいて、切先は小さい。髭切（北野天満宮）にも通じる古い形。",
+        "text": "切先は小さく、先に向かってややうつむく。反りは手元寄り。北野天満宮の髭切にも、同じ特徴がある。",
         "source_urls": [
           "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
         ]
       },
       {
         "part": "刃文",
-        "text": "まっすぐな調子のなかに、丁子や互の目の小さな山が交じる。",
+        "text": "ほぼまっすぐな線のなかに、小さな丸い山（丁子・互の目）が交じる。",
         "source_urls": [
           "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
         ]
       },
       {
         "part": "銘",
-        "text": "1文字目が大きく傷んで読めず、「忠」だけが残る。刀身を留める金具（鎺）の影響とされる。",
+        "text": "読めるのは「忠」の字だけ。上の1文字は大きく損なわれている。刀身と同じ鉄で作った鎺（手元にはめる金具）が原因とみられている。",
         "source_urls": [
           "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
         ]
