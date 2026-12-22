@@ -3198,6 +3198,13 @@
           "後期"
         ],
         "note": "通期展示"
+      },
+      {
+        "label": "重要文化財 短刀 銘 吉光（名物 秋田藤四郎）",
+        "sword_id": "akita-toshiro",
+        "smith_id": "awataguchi-yoshimitsu",
+        "dates_unconfirmed": true,
+        "note": "京都国立博物館蔵。前期・後期のどちらかに展示（どちらかは未発表）"
       }
     ],
     "sources": [
@@ -3211,9 +3218,20 @@
         "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
         "title": "長野県立美術館 プレスリリース 2026-12-01（「主な展示作品」の表に8口の指定・所蔵・展示時期、「太刀 銘 康次 鎌倉時代・13世紀 光ミュージアム 後期」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
+        "title": "長野県立美術館 展覧会ページ（秋田藤四郎の出品）",
+        "retrieved_at": "2026-12-22",
+        "quote": "吉光の名高い《秋田藤四郎》（重要文化財）"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
+        "title": "京都国立博物館 館外での作品公開（長野県立美術館への出品作品の一覧に、重文「短刀 銘吉光（名物秋田藤四郎）」、E甲459。展示期間の記載はない）",
+        "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-22",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4194,6 +4212,108 @@
         "title": "熱田神宮 剣の宝庫 草薙館（大太刀の銘・刃長）",
         "retrieved_at": "2026-12-22",
         "quote": "大太刀 銘末之青江 刃長221.5cm 反り3.4cm 全長303cm"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-daikakuji-kyo-no-fuyu-no-tabi",
+    "title": "「京の冬の旅」非公開文化財特別公開 大覚寺 霊宝館",
+    "venue_id": "daikakuji",
+    "room": "霊宝館",
+    "start_date": "2027-01-08",
+    "end_date": "2027-03-18",
+    "official_url": "https://ja.kyoto.travel/event/single.php?event_id=15860",
+    "admission": "小学生以上 500円（別途、通常拝観料 大人800円）",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "重要文化財 太刀「薄緑（膝丸）」",
+        "sword_id": "hizamaru",
+        "note": "「膝丸」の伝承をもつ太刀"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ja.kyoto.travel/event/single.php?event_id=15860",
+        "title": "京都市観光協会（主催者）「京の冬の旅」大覚寺 霊宝館（会期、「2027年1月8日（金）～3月18日（木）」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://ja.kyoto.travel/event/single.php?event_id=15860",
+        "title": "京都市観光協会（主催者）「京の冬の旅」大覚寺 霊宝館（公開される太刀、「「膝丸（ひざまる）」の伝承をもつ太刀「薄緑(うすみどり)」（重文）を特別公開」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://ja.kyoto.travel/event/single.php?event_id=15860",
+        "title": "京都市観光協会（主催者）「京の冬の旅」大覚寺 霊宝館（料金、「小学生以上500円」、別途通常拝観料）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "verified_at": "2026-12-22",
+    "added_at": "2026-12-22",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-kyoto-national-museum-mei-ni-kizamu",
+    "title": "名品ギャラリー 金工「銘に刻む」",
+    "venue_id": "kyoto-national-museum",
+    "room": "平成知新館 1F-5・6",
+    "start_date": "2027-02-10",
+    "end_date": "2027-03-22",
+    "official_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+    "list_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+    "admission": "一般 700円",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "短刀 銘 正宗",
+        "smith_id": "masamune",
+        "note": "京都国立博物館蔵（永美月氏寄贈）"
+      },
+      {
+        "label": "重要美術品 太刀 正宗ト銘アリ（名物木下正宗）",
+        "smith_id": "masamune"
+      },
+      {
+        "label": "短刀 朱銘 元和二 正宗／光徳（花押）（名物朱判正宗）",
+        "smith_id": "masamune"
+      },
+      {
+        "label": "重要文化財 刀 金象嵌銘 本多美濃守所持／義弘本阿（花押）（名物桑名江）",
+        "sword_id": "kuwana-go",
+        "smith_id": "go-yoshihiro",
+        "note": "京都国立博物館蔵"
+      },
+      {
+        "label": "太刀 銘 （菊紋） 和泉守来金道／遥奉鈞命享保庚戌年於京師二柄ヲ打一柄ハ献シ一柄ハ則是也",
+        "note": "京都国立博物館蔵"
+      },
+      {
+        "label": "薙刀 銘 大和尻懸住則長作／切付銘宮本能登守包則継之",
+        "note": "京都国立博物館蔵（渡辺実氏寄贈）"
+      },
+      {
+        "label": "短刀 銘 備前国長船彦右衛門尉藤原賀光作／文明十四壬刁年二月十七日／為後藤八千草基信重代也"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+        "title": "京都国立博物館 2027年2月の展示（会期、「2027年2月10日（水）～3月22日（月・休）」、展示室、「1F-5・6」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+        "title": "京都国立博物館 2027年2月の展示（展示作品リスト、「重文 刀 金象嵌銘 本多美濃守所持／義弘本阿（花押）（名物桑名江） 1口 京都国立博物館」）",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/",
+        "title": "京都国立博物館 展示一覧（名品ギャラリーの観覧料、「観覧料700円（一般）」）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "verified_at": "2026-12-22",
