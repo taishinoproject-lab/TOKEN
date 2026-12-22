@@ -1,6 +1,7 @@
 // 刀剣詳細の「作品データ」欄（案Bの .spec の形式。docs/design/system.md §4.3）。
 // 号・別名・種別・銘・刀匠〔帰属〕・指定・認定（日本美術刀剣保存協会、D-012）・時代・刃長・反り・所蔵。
 import { smithDisplayName, MEI_UNKNOWN } from "../lib/display-name";
+import { guideHref } from "../lib/guide";
 import type { Smith, Sword } from "../lib/schema";
 import { meiText } from "../lib/ui-format";
 import AttributionMark, { ATTRIBUTION_LEGEND } from "./ui/AttributionMark";
@@ -77,6 +78,15 @@ export default function SwordSpec({ sword, smiths, holderHref }: Props) {
     <>
       <SpecTable rows={rows} caption="作品データ" />
       {attributions.length > 0 && <p className="legend">帰属の区別：{ATTRIBUTION_LEGEND}</p>}
+      <p className="legend flex flex-wrap items-center gap-x-4">
+        用語の説明：
+        <a className="inline-flex min-h-11 items-center" href={guideHref("attribution")}>
+          在銘・極め・伝
+        </a>
+        <a className="inline-flex min-h-11 items-center" href={guideHref("designation")}>
+          国宝などの指定
+        </a>
+      </p>
     </>
   );
 }
