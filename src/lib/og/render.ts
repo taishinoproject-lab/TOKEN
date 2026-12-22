@@ -3,13 +3,17 @@ import { Resvg } from "@resvg/resvg-js";
 import { createElement } from "react";
 import satori from "satori";
 import type { OgCard } from "./card";
-import type { LoadedOgFont } from "./fonts";
+import { loadExtraFonts, type LoadedOgFont } from "./fonts";
 import OgImage from "./OgImage";
+import { loadPhoto, OG_HEIGHT, OG_WIDTH, photoWidth } from "./photo";
 
-export const OG_WIDTH = 1200;
-export const OG_HEIGHT = 630;
-
-export async function renderOgPng(card: OgCard, fonts: LoadedOgFont[]): Promise<Buffer> {
-  const svg = await satori(createElement(OgImage, { card }), { width: OG_WIDTH, height: OG_HEIGHT, fonts });
+export async function renderOgPng(card: OgCard, fonts: LoadedOgFont[], isSite = false): Promise<Buffer> {
+  const photo = card.photo ? await loadPhoto(card.photo.file, photoWidth(isSite)) : null;
+  const svg = await satori(createElement(OgImage, { card, photo, isSite }), {
+    width: OG_WIDTH,
+    height: OG_HEIGHT,
+    fonts,
+    loadAdditionalAsset: (_code, segment) => loadExtraFonts(segment),
+  });
   return new Resvg(svg, { fitTo: { mode: "width", value: OG_WIDTH } }).render().asPng();
 }

@@ -1,6 +1,6 @@
 // 「その年に会えた刀」の画像（D-037）を、端末の中の canvas に描く。サーバーには送らない（D-008）。
 // 見た目はシェア用画像（src/lib/og/OgImage.tsx）と同じく案A：白木の地、二重罫、白鞘の枠に縦書きの名。
-import { verticalChars } from "./og/card";
+import { verticalChars } from "./vertical";
 import { sayaFont } from "./saya";
 import { layoutNames, NAME_LINE_HEIGHT, type YearCardContent } from "./year-card";
 
