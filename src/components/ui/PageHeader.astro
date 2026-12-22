@@ -19,6 +19,8 @@ interface Props {
   id?: string;
 }
 const { crumbs = [], kicker, title, sub, lead, id } = Astro.props;
+// 説明文は、文の切れ目（。）で折り返す。1文が1行に収まらないときだけ、文の途中で折り返す。
+const sentences = lead ? (lead.match(/[^。]+。?/g) ?? [lead]) : [];
 const trail: Crumb[] = [{ label: "トップ", href: "/" }, ...crumbs];
 ---
 
@@ -38,6 +40,6 @@ const trail: Crumb[] = [{ label: "トップ", href: "/" }, ...crumbs];
   {kicker && <p class="kicker">{kicker}</p>}
   <h1 id={id} class="t-title-1">{title}<slot name="title-suffix" /></h1>
   {sub && <p class="sub">{sub}</p>}
-  {lead && <p class="lead">{lead}</p>}
+  {lead && <p class="lead">{sentences.map((t) => <span>{t}</span>)}</p>}
   <slot />
 </header>

@@ -98,6 +98,7 @@
 @layer components {
   /* ---------- 共通 ---------- */
   .wrap {
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
@@ -106,9 +107,6 @@
     .wrap {
       padding: 0 40px;
     }
-  }
-  .wrap[data-width="text"] {
-    max-width: 800px;
   }
   .tnum {
     font-variant-numeric: tabular-nums;
@@ -255,10 +253,16 @@
     color: var(--color-ink-2);
   }
   .page-head .lead {
-    max-width: 38em;
+    max-width: 44em;
     margin-top: 16px;
     font-size: var(--text-callout);
     color: var(--color-ink-2);
+    text-wrap: pretty;
+    word-break: auto-phrase;
+  }
+  /* 文ごとにまとめて折り返す（PageHeader.astro） */
+  .page-head .lead span {
+    display: inline-block;
   }
   @media (min-width: 768px) {
     .page-head {
