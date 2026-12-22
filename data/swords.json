@@ -2474,6 +2474,11 @@
     "aliases": [
       "本作長義"
     ],
+    "search_terms": [
+      "山姥切長義",
+      "やまんばぎりちょうぎ"
+    ],
+    "name_note": "所蔵する徳川美術館は、この刀を「本作長義」と呼んでいます。「山姥切長義」とも呼ばれますが、同館の論文は、尾張徳川家の蔵帳に「山姥切」の号の記載はないとしています。",
     "blade_type": "刀",
     "mei": "本作長義 天正十八年庚刁五月三日ニ九州日向住国広銘打／長尾新五郎平朝臣顕長所持 天正十四年七月廿一日小田原参府之時従 屋形様被下置也",
     "mei_kind": "銘",
@@ -2514,6 +2519,11 @@
         "url": "https://www.city.ashikaga.tochigi.jp/category/000000/p006371.html",
         "title": "足利市「伯仲燦然」に込められた想い。徳川美術館所蔵の刀を「本作長義」と記載",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/kinkososho/",
+        "title": "徳川美術館『金鯱叢書』第47輯（2020年）原史彦「「刀 銘 本作長義（以下、五十八字略）」と山姥切伝承の再検討」（「本作長義」と略称すること、尾張徳川家の蔵帳には「山姥切」号の記載が無いこと）",
+        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"
@@ -2522,9 +2532,7 @@
     "id": "hocho-masamune-tokugawa",
     "go": "庖丁正宗",
     "go_reading": "ほうちょうまさむね",
-    "aliases": [
-      "包丁正宗"
-    ],
+    "aliases": [],
     "blade_type": "短刀",
     "mei": "無銘",
     "mei_kind": "無銘",
@@ -2561,16 +2569,6 @@
         "title": "佐野美術館 「さのび と とくび 名刀のいろは」展覧会ページ",
         "retrieved_at": "2026-10-07",
         "quote": "国宝 短刀 無銘 正宗 〈名物 庖丁正宗〉 鎌倉時代 徳川美術館蔵"
-      },
-      {
-        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/361",
-        "title": "国指定文化財等データベース（別の1口の解説）。「享保名物所載包丁正宗三口」と記載",
-        "retrieved_at": "2026-12-22"
-      },
-      {
-        "url": "https://intojapanwaraku.com/rock/art-rock/1802/",
-        "title": "和樂web。同じ名で呼ばれる三口に徳川美術館の短刀を含めて記載（本文の表記は「庖丁正宗」）",
-        "retrieved_at": "2026-12-22"
       }
     ],
     "confidence": "confirmed"

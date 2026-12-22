@@ -8,12 +8,25 @@ import { ATTRIBUTION_LEGEND } from "../../components/ui/AttributionMark.tsx";
 import { catalogSwordName, smithDisplayName } from "../../lib/display-name";
 import famous from "../../../data/famous-swords.json";
 import { todayJst } from "../../lib/date";
+import { normalizeForSearch } from "../../lib/normalize";
 import { compareSwordsForIndex } from "../../lib/listing";
 import { toNowExhibitions } from "../../lib/now-exhibitions";
 
 const swords = (await getCollection("swords")).map((e) => e.data);
 const smiths = (await getCollection("smiths")).map((e) => e.data);
 const smithById = new Map(smiths.map((s) => [s.id, s]));
+
+// よく知られた別名（髭切など）を、目録でも分かるようにする。号と表記が違うだけの別名（小竜景光など）は省く
+const aliasNote = (sword: (typeof swords)[number]) => {
+  const shown = new Set([normalizeForSearch(sword.go ?? "")]);
+  const names = sword.aliases.filter((a) => {
+    const key = normalizeForSearch(a);
+    if (shown.has(key) || !/\p{Script=Han}/u.test(a)) return false;
+    shown.add(key);
+    return true;
+  });
+  return names.length > 0 ? `別名 ${names.slice(0, 2).join("・")}` : "";
+};
 
 const buildToday = todayJst();
 const exhibitions = toNowExhibitions(
@@ -29,7 +42,7 @@ const rows: IndexSword[] = [...swords]
     return {
       id: sword.id,
       heading: name.heading,
-      subtitle: name.subtitle,
+      subtitle: [name.subtitle, aliasNote(sword)].filter(Boolean).join("　"),
       designation: sword.designation,
       nbthkRank: sword.nbthk_rank,
       smiths: sword.attributions.flatMap((a) => {

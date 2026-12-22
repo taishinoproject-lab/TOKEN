@@ -39,17 +39,23 @@ function SwordHolder({ hit }: { hit: SwordHit }) {
   return hit.sword.holder ? <span className="search-meta">所蔵：{hit.sword.holder}</span> : null;
 }
 
+/** 検索でだけ使う呼び名（D-035）で見つかったときに添える、所蔵館での呼び名などの説明 */
+function NameNote({ hit }: { hit: SwordHit }) {
+  return hit.viaTerm && hit.sword.nameNote ? <span className="search-meta">{hit.sword.nameNote}</span> : null;
+}
+
 export function SwordItem({ hit, featured = false }: { hit: SwordHit; featured?: boolean }) {
   if (featured) {
     return (
       <li className="search-featured">
-        <p className="search-featured-label">号・別名が一致した刀</p>
+        <p className="search-featured-label">{hit.viaTerm ? "この呼び名で探されることのある刀" : "号・別名が一致した刀"}</p>
         <a href={`/swords/${hit.sword.id}`} className="search-featured-name">
           {hit.sword.heading}
         </a>
         {hit.sword.subtitle && <span className="search-sub">{hit.sword.subtitle}</span>}
         <SwordAttributions hit={hit} />
         <SwordHolder hit={hit} />
+        <NameNote hit={hit} />
       </li>
     );
   }
@@ -61,6 +67,7 @@ export function SwordItem({ hit, featured = false }: { hit: SwordHit; featured?:
       {hit.sword.subtitle && <span className="search-sub">{hit.sword.subtitle}</span>}
       <SwordAttributions hit={hit} />
       <SwordHolder hit={hit} />
+      <NameNote hit={hit} />
     </li>
   );
 }

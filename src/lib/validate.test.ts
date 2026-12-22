@@ -370,3 +370,15 @@ describe("館のお知らせ（D-033）", () => {
     expect(messages(run({ start_date: "2026-09-01", end_date: "2026-10-06" }).warnings)).toContain("消してかまいません");
   });
 });
+
+describe("検索でだけ使う呼び名（D-035）", () => {
+  it("search_terms には name_note が必要", () => {
+    const run = (extra: Record<string, unknown>) => {
+      const data = validData();
+      Object.assign(data.swords[0], { search_terms: ["架空切"], ...extra });
+      return validateData(data as RawData, today).errors;
+    };
+    expect(run({}).map((e) => e.message).join()).toContain("name_note");
+    expect(run({ name_note: "所蔵館の呼び名は「架空」です。" })).toEqual([]);
+  });
+});

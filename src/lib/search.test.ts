@@ -7,7 +7,7 @@ import { MatchLevel, attributionLabels, buildSearchIndex, searchIndex } from "./
 type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
 type SwordFixture = Pick<
   Sword,
-  "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text"
+  "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"
 >;
 
 const smith = (id: string, name: string, reading: string, extra: Partial<SmithFixture> = {}): SmithFixture => ({
@@ -239,5 +239,22 @@ describe("流派単位の刀匠（D-012）", () => {
     expect(r.featured).toBeNull();
     expect(r.swords.map((h) => h.sword.holder).sort()).toEqual(["架空文庫", "架空美術館"]);
     expect(twins.swords.find((x) => x.id === "unknown")).not.toHaveProperty("holder");
+  });
+});
+
+describe("検索でだけ使う呼び名（D-035）", () => {
+  const list = [
+    ...swords,
+    sword("fx-term", { mei: "本作架空", aliases: ["本作架空"], search_terms: ["架空切長義"], name_note: "所蔵館の呼び名は「本作架空」です。" }),
+  ];
+  const index = buildSearchIndex(list, smiths);
+
+  it("完全一致なら先頭に出し、呼び名で見つかったことと説明を渡す", () => {
+    const r = searchIndex(index, "架空切長義");
+    expect(r.featured).toMatchObject({ viaTerm: true, sword: { id: "fx-term", nameNote: "所蔵館の呼び名は「本作架空」です。" } });
+  });
+
+  it("別名で見つかったときは、呼び名の扱いにしない", () => {
+    expect(searchIndex(index, "本作架空").featured).toMatchObject({ viaTerm: false, sword: { id: "fx-term" } });
   });
 });
