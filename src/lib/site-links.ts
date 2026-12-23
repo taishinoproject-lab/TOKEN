@@ -1,5 +1,5 @@
 // フッターに置く、外部のフォームなどへのリンク。
-// URL はオーナーが決めて入れる。null の間は、リンクにせず「（準備中）」を付けた文字だけを表示する。
+// URL はオーナーが決めて入れる。null の間は、画面に何も出さない（押せない項目を見せないため。D-057）。
 // 例: url: "https://forms.gle/xxxxxxxx"
 
 export interface FooterLink {
@@ -14,7 +14,6 @@ export const footerLinks: readonly FooterLink[] = [
   { label: "運営を応援したい方へ", url: null },
 ];
 
-/** 表示する文字。URL が未設定なら「（準備中）」を付ける。 */
-export function footerLinkText(link: FooterLink): string {
-  return link.url ? link.label : `${link.label}（準備中）`;
-}
+/** 画面に出すリンク。URL が決まっているものだけ */
+export const openLinks = (links: readonly FooterLink[]) =>
+  links.flatMap(({ label, url }) => (url ? [{ label, url }] : []));
