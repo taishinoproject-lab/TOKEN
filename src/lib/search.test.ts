@@ -10,7 +10,8 @@ type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" |
 type SwordFixture = Pick<
   Sword,
   "id" | "go" | "go_reading" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"
->;
+> &
+  Partial<Pick<Sword, "sources">>;
 
 const smith = (id: string, name: string, reading: string, extra: Partial<SmithFixture> = {}): SmithFixture => ({
   id,
@@ -244,16 +245,22 @@ describe("流派単位の刀匠（D-012）", () => {
     expect(result.swords.map((h) => attributionLabels(h.sword))).toEqual([["架空一文字派（流派）（在銘）"]]);
   });
 
-  it("号が同じ別の刀は、所蔵先で見分けられる。所蔵先が不明なら出さない", () => {
+  it("名前も銘も同じ別の刀は、所蔵先で見分けられる。見分けられる刀や、所蔵先が不明の刀には入れない", () => {
     const go = { go: "庖丁正宗", go_reading: "ほうちょうまさむね" };
     const twins = buildSearchIndex(
-      [sword("twin-a", { ...go, holder_text: "架空美術館" }), sword("twin-b", { ...go, holder_text: "架空文庫" }), sword("unknown", {})],
+      [
+        sword("twin-a", { ...go, holder_text: "架空美術館" }),
+        sword("twin-b", { ...go, holder_text: "架空文庫" }),
+        sword("unknown", {}),
+        sword("unknown-2", {}),
+        sword("single", { go: "架空丸", holder_text: "架空美術館" }),
+      ],
       [],
     );
     const r = searchIndex(twins, "庖丁正宗");
     expect(r.featured).toBeNull();
     expect(r.swords.map((h) => h.sword.holder).sort()).toEqual(["架空文庫", "架空美術館"]);
-    expect(twins.swords.find((x) => x.id === "unknown")).not.toHaveProperty("holder");
+    for (const id of ["unknown", "unknown-2", "single"]) expect(twins.swords.find((x) => x.id === id)).not.toHaveProperty("holder");
   });
 });
 
@@ -271,6 +278,63 @@ describe("検索でだけ使う呼び名（D-035）", () => {
 
   it("別名で見つかったときは、呼び名の扱いにしない", () => {
     expect(searchIndex(index, "本作架空").featured).toMatchObject({ viaTerm: false, sword: { id: "fx-term" } });
+  });
+});
+
+describe("別名で見つかったときに、どの別名かを示す", () => {
+  const url = "https://example.com/yomi";
+  const reading = (kana: string, source_text = kana, source_url = url) => ({ reading: kana, source_url, source_text, retrieved_at: "2026-12-23" });
+  const source = (title: string) => ({ url, title, retrieved_at: "2026-12-23" });
+  const alias = (fields: Partial<SwordFixture>, query: string) => {
+    const r = searchIndex(buildSearchIndex([sword("fx", fields)], smiths), query);
+    return (r.featured ?? r.swords[0]).alias;
+  };
+  const go = { go: "鬼切丸", go_reading: "おにきりまる", aliases: ["髭切", "鬼切"] };
+
+  it("別名そのもの・別名の一部で見つかったとき", () => {
+    expect(alias(go, "髭切")).toBe("髭切");
+    expect(alias(go, "髭")).toBe("髭切");
+    expect(alias(go, "鬼切")).toBe("鬼切");
+  });
+
+  it("名前（号・銘とその読み）でも同じように見つかるとき、号の表記が違うだけのときは出さない", () => {
+    for (const query of ["鬼切丸", "鬼", "おにきりまる", "切"]) expect(alias(go, query), query).toBeUndefined();
+    expect(alias({ go: "小龍景光", aliases: ["小竜景光"] }, "小竜景光")).toBeUndefined();
+    expect(alias({ go: "庖丁正宗", aliases: ["包丁正宗"] }, "包丁正宗")).toBeUndefined();
+  });
+
+  it("刀匠名でも同じように見つかるときは、刀匠を示すので出さない", () => {
+    const fields = { aliases: ["架空正宗"], attributions: [{ smith_id: "fx-masamune", basis: "極め" as const }] };
+    expect(alias(fields, "正宗")).toBeUndefined();
+    expect(alias(fields, "架空正宗")).toBe("架空正宗");
+  });
+
+  it("かな：読みの根拠の表記に、別名が書いてあるとき", () => {
+    expect(alias({ ...go, search_readings: [reading("ひげきり", "髭切（ひげきり）")] }, "ひげきり")).toBe("髭切");
+    // 号と重なるときは、長いほうの呼び名とみる
+    const odenta = { go: "大典太", go_reading: "おおでんた", aliases: ["大典太光世"] };
+    expect(alias({ ...odenta, search_readings: [reading("おおでんたみつよ", "「大典太光世」（おおでんたみつよ）")] }, "おおでんたみつよ")).toBe("大典太光世");
+    // 号の読みなら、別名は出さない
+    expect(alias({ ...go, search_readings: [reading("おにぎりまる", "鬼切丸 おにぎりまる")] }, "おにぎりまる")).toBeUndefined();
+  });
+
+  it("かな：同じページの出典の題名に、別名の読みだと書いてあるとき", () => {
+    const search_readings = [reading("ひげきり")];
+    expect(alias({ ...go, search_readings, sources: [source("架空の案内（別名「髭切」の読み「ひげきり」）")] }, "ヒゲキリ")).toBe("髭切");
+  });
+
+  it("かな：号のない刀で、呼び名が別名1つだけのとき", () => {
+    expect(alias({ aliases: ["菊一文字"], search_readings: [reading("きくいちもんじ")] }, "きくいちもんじ")).toBe("菊一文字");
+  });
+
+  it("かな：どの別名の読みか、データから確かに分からないときは出さない", () => {
+    const search_readings = [reading("ひげきり")];
+    // 書いていない／別のページの題名にある／どちらの別名の読みとも書いてある
+    expect(alias({ ...go, search_readings }, "ひげきり")).toBeUndefined();
+    expect(alias({ ...go, search_readings: [reading("ひげきり", "ひげきり", "https://example.com/other")], sources: [source("別名「髭切」の読み")] }, "ひげきり")).toBeUndefined();
+    expect(alias({ ...go, search_readings, sources: [source("別名「髭切」の読み、別名「鬼切」の読み")] }, "ひげきり")).toBeUndefined();
+    expect(alias({ go: "膝丸", aliases: ["薄緑"], search_readings: [reading("うすみどり")] }, "うすみどり")).toBeUndefined();
+    expect(alias({ aliases: ["本作架空"], search_terms: ["架空切"], search_readings: [reading("ほんさくかくう")] }, "ほんさくかくう")).toBeUndefined();
   });
 });
 
@@ -315,6 +379,39 @@ describe("公開データでの検索", () => {
     ["さぶろうくにむね", "bizen-kunimune-tachi-3"],
   ])("「%s」で %s を強調表示する", (query, id) => {
     expect(searchIndex(real, query).featured?.sword.id).toBe(id);
+  });
+
+  it.each([
+    ["髭切", "髭切"],
+    ["ひげきり", "髭切"],
+    ["うすみどり", "薄緑"],
+    ["そうざさもんじ", "宗三左文字"],
+    ["そうさんさもんじ", "宗三左文字"],
+    ["おおでんたみつよ", "大典太光世"],
+    ["おおくりから", "大倶利伽羅"],
+    ["きくいちもんじ", "菊一文字"],
+    ["さんちょうもう", "さんちょうもう"],
+    // 号そのもの、号の読みちがい、表記ちがい
+    ["鬼切丸", undefined],
+    ["へしきり", undefined],
+    ["よしもとさもんじ", undefined],
+    ["にっかりあおえ", undefined],
+    ["小竜景光", undefined],
+  ])("「%s」で見つかった刀に添える別名は %s", (query, alias) => {
+    const r = searchIndex(real, query);
+    expect((r.featured ?? r.swords[0]).alias).toBe(alias);
+  });
+
+  it("名前の横の添え書きが同じ刀には、見分けるための所蔵先が入っている", () => {
+    const groups = new Map<string, string[]>();
+    for (const s of real.swords) {
+      const look = JSON.stringify([s.heading, s.subtitle, attributionLabels(s)]);
+      groups.set(look, [...(groups.get(look) ?? []), s.holder ?? ""]);
+    }
+    for (const [look, holders] of groups) {
+      if (holders.length > 1) expect(holders, look).not.toContain("");
+      else expect(holders, look).toEqual([""]);
+    }
   });
 
   it("検索用の読み（search_readings）は、すべてその刀を返す。2口以上に当たる読みは強調表示しない", () => {

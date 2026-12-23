@@ -36,7 +36,10 @@ const visitOptions: VisitExhibitionOption[] = exhibitions.flatMap((ex) => {
     <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title="訪剣帖" lead="訪れた展覧会と、会えた刀を記録できます。記録は、この端末のブラウザの中にだけ保存します。" />
     <ExhibitionTabs current="visits" />
     <VisitNotebook client:only="react" exhibitions={visitOptions} buildToday={buildToday}>
-      <p slot="fallback" class="note-line">訪剣帖を読み込んでいます…</p>
+      {/* 中身が入るまで画面1つ分の高さを取り、フッターが動いて見えないようにする。中身が入ると、この要素ごと消える */}
+      <div slot="fallback" class="min-h-svh">
+        <p class="note-line">訪剣帖を読み込んでいます…</p>
+      </div>
     </VisitNotebook>
   </div>
 </BaseLayout>
