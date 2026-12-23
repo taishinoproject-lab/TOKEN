@@ -27,13 +27,15 @@
 - 文字と地の組み合わせは WCAG AA（4.5:1 以上）を満たす値にしている。色を変えるときは確かめ直す。
 - 状態は色だけで示さず、必ず文字でも示す。
 - 黒い舞台（`.stage`）の中は、OS の設定にかかわらず暗い表示の色になる。刀の写真は、舞台の中にだけ置く。
+- 地図のピンも白黒だけで描く。黒は開催中、灰色は開催予定だけ、数字は近くの館の数（D-059）。
 
 ## 2. 書体
 
 1種類のゴシック体だけを使い、太さの差で段をつける。
 
 - Apple の端末: 端末の書体（SF Pro、ヒラギノ角ゴ）
-- ほかの端末: Inter（英字・数字）と Noto Sans JP（日本語）。どちらも SIL Open Font License 1.1。npm の `@fontsource-variable/*` から読み込み、サイトの中に置く（外部には取りに行かない）
+- ほかの端末: Inter（英字・数字）と Noto Sans JP（日本語）。どちらも SIL Open Font License 1.1。npm の `@fontsource-variable/*` をもとに、サイトで使う字だけのファイルをビルドの最後に作り（`src/lib/site-fonts.mjs`、D-060）、サイトの中に置く（外部には取りに行かない）。`npm run dev` では、もとの書体をそのまま使う
+- 作った書体には、縦書き用の情報を入れていない。縦書きを使うときは、`site-fonts.mjs` の `UNUSED_TABLES` を見直す
 - 数字が縦にそろう場所（日付、会期、刃長）は `font-variant-numeric: tabular-nums`
 
 ## 3. 文字の大きさと太さ
@@ -99,6 +101,8 @@
 | 刀剣の目録（`/swords`）。`layout="index"`。スマホでは、どの刀も「名前と指定／種別・銘・別名／日付と館（なければ所蔵）」の3段 | `.cat[data-layout="index"]` | `SwordIndex.tsx` |
 | トップの刀の欄（いま会える刀〔10件まで〕 → これから会える刀〔6件まで〕 → 写真で見る刀〔3件〕 → 展覧会への入口の1行）。刀の単位でまとめ、展覧会の一覧は置かない（D-054） | `.cat` `.photo-cards` | `TopSwords.tsx` `NowOnDisplay.tsx` `display-row.tsx` |
 | 展覧会の一覧（左に日付、下の線が残りの日数） | `.ex-list` | `ui/ExList.tsx` |
+| 刀のページの先頭の結論。「状態／日付／館（県名）」の3行（D-058） | `.sword-lead` | `SwordLead.tsx` |
+| 地図と、地方ごとの館の一覧（D-059） | `.map-box` `.map-legend` `.map-areas` `.map-venues` | `map/ExhibitionMap.tsx` `map/VenueList.tsx` |
 | 項目名と値の表 | `.exhibit` `.spec` | `ui/ExhibitTable.tsx` `ui/SpecTable.tsx` |
 | 状態 | `.status-badge` | `ui/StatusBadge.tsx` |
 | 指定の印、要確認、帰属 | `.mark` `.kakunin` `.attr-box` | `ui/` |
@@ -111,9 +115,9 @@
   - 刀のページは黒い地。写真（D-047）がある刀は、刀身の全体と出典を入れる。写真がなければ文字だけにする。
   - 刀匠・展覧会のページは白い地に文字だけ。
   - 書体は Noto Sans JP（`@fontsource/noto-sans-jp`）。ビルドのときに外部から取りに行かない。
+  - 訪剣帖の「その年に会えた刀」の画像（`src/lib/year-card-draw.ts`）も、刀のページと同じ黒い地にし、名を1行ずつ細い線で区切って並べる。
   - 見た目を変えたら `src/lib/og/meta.ts` の `OG_VERSION` を上げる（SNS が前の画像を覚えているため）。
 
 ## 11. 残っていること
 
-- 訪剣帖の「会えた刀の画像」は、前のデザイン（明朝体・生成りの地）のまま
 - `docs/design/proposal-*.html` は、前のデザイン案の記録
