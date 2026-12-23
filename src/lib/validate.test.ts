@@ -113,6 +113,17 @@ describe("validateData（data-model.md §12）", () => {
       expect(messages(reading("title", ["https://example.com/w"]).errors)).toEqual([]);
     });
 
+    it("公開についての案内（D-056）：60字まで。根拠は sources にある URL だけで、1つ以上必要", () => {
+      const note = (text: string, urls: string[]) =>
+        messages(run((d) => Object.assign(d.swords[0], { access_note: { text, source_urls: urls } })).errors);
+      expect(note("常設展示はありません。", ["https://example.com/w"])).toEqual([]);
+      expect(note("あ".repeat(60), ["https://example.com/w"])).toEqual([]);
+      expect(note("あ".repeat(61), ["https://example.com/w"]).join()).toContain("60字まで");
+      expect(note("常設展示はありません。", ["https://example.net/none"]).join()).toContain("sources にありません（D-056）");
+      expect(note("常設展示はありません。", [])).toHaveLength(1);
+      expect(note(" ", ["https://example.com/w"])).toHaveLength(1);
+    });
+
     it("参照切れ（venue_id・smith_id・sword_id・period_ids・teacher_ids・holder_venue_id）", () => {
       const { errors } = run((d) => {
         d.exhibitions[0].venue_id = "no-venue";

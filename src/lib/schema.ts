@@ -148,6 +148,12 @@ export const reputationSchema = z.strictObject({
   source_urls: sourceUrls,
 });
 
+/** 公開についての短い案内（D-056）。展示の予定がないときだけ、「次に会える」の行に出す */
+export const accessNoteSchema = z.strictObject({
+  text: z.string().trim().min(1).max(60, { error: "公開についての案内（access_note）は60字までにしてください（D-056）" }),
+  source_urls: sourceUrls,
+});
+
 /**
  * 検索でだけ使う読み（D-055）。画面には出さない。
  * 根拠は、画面に出る sources に混ぜず、読みごとに持つ（刀剣の専門サイトなども根拠にしてよいため）
@@ -195,6 +201,7 @@ export const swordSchema = z.strictObject({
   highlights: z.array(highlightSchema).min(1).max(3).optional(),
   episodes: z.array(episodeSchema).min(1).max(2).optional(),
   reputation: reputationSchema.optional(),
+  access_note: accessNoteSchema.optional(),
   official_image_url: httpUrl.optional(),
   image: swordImageSchema.optional(),
   sources: z.array(sourceSchema),

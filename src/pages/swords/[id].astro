@@ -21,7 +21,7 @@ import { catalogSwordName, swordDisplayName } from "../../lib/display-name";
 import { todayJst } from "../../lib/date";
 import type { SwordShareInput } from "../../lib/share-text";
 import { swordCalendarEvents } from "../../lib/ics";
-import { hasDesignationMark, latestRetrievedAt } from "../../lib/ui-format";
+import { hasDesignationMark, latestRetrievedAt, sourceNumbers } from "../../lib/ui-format";
 
 export const getStaticPaths = (async () => {
   const swords = await getCollection("swords");
@@ -90,6 +90,11 @@ const holder = {
   href: holderVenue ? `/venues/${holderVenue.id}` : undefined,
   prefecture: holderVenue?.prefecture,
   infoUrl: holderVenue && (holderVenue.exhibitions_page_url ?? holderVenue.official_url),
+};
+// 公開についての案内（D-056）。出典の欄は刀の出典から始まるので、番号は読み物（D-051）と同じ数え方になる
+const accessNote = sword.access_note && {
+  text: sword.access_note.text,
+  refs: sourceNumbers(sword.sources, sword.access_note.source_urls),
 };
 const firstSmith = sword.attributions.map((a) => smiths.find((s) => s.id === a.smith_id)).find((s) => s !== undefined);
 
@@ -208,7 +213,7 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
         <div class="stack">
           <section aria-labelledby="h-exhibit">
             <h2 id="h-exhibit" class="cap">展示<span>この刀に会える場所と期間</span></h2>
-            <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} exhibitions={exhibitionViews} buildToday={todayJst()} />
+            <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} accessNote={accessNote} exhibitions={exhibitionViews} buildToday={todayJst()} />
           </section>
 
           <CalendarLinks swordId={sword.id} events={calendarEvents} />

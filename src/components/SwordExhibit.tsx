@@ -1,7 +1,7 @@
 // 刀剣詳細の「展示」欄（data-model.md §9、docs/design/system.md §4.1）。
 // 展示情報の表（いま・次に会える・前回の公開・展覧会・この刀の展示・観覧料）と、要確認の注意欄。
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って判定し直す。
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { formatFullDate, formatMonthDayWeek, todayJst, type IsoDate } from "../lib/date";
 import type { Confidence } from "../lib/schema";
 import { exhibitionStatus, lastDisplay, nextDisplay, swordStatus, type ExhibitionForStatus } from "../lib/status";
@@ -28,6 +28,8 @@ interface Props {
   holder: { text: string; href?: string; prefecture?: string; infoUrl?: string };
   /** 所蔵館の閉室・休館のお知らせ（D-033）。展示の予定がないときに出す */
   holderNotices?: VenueNoticeGroup;
+  /** 公開についての短い案内（D-056）。展示の予定がないときに出す。refs は、出典の欄の番号 */
+  accessNote?: { text: string; refs: number[] };
   /** この刀が出品される展覧会（exhibits はこの刀の行だけ） */
   exhibitions: SwordExhibitionView[];
   /** ビルド時の今日の日付（日本時間） */
@@ -53,11 +55,28 @@ function Place({ exhibition }: { exhibition: SwordExhibitionView }) {
   );
 }
 
+/** 公開についての案内。文の終わりの番号は、SourceRefs.astro と同じ形（React の中では .astro の部品を使えないため） */
+function AccessNote({ text, refs }: { text: string; refs: number[] }) {
+  return (
+    <span className="block">
+      {text}
+      {refs.map((n) => (
+        <Fragment key={n}>
+          {"\u2060"}
+          <a className="ref" href={`#src-${n}`} aria-label={`出典${n}`}>
+            {n}
+          </a>
+        </Fragment>
+      ))}
+    </span>
+  );
+}
+
 /** 「1月8日（金）」。今年でなければ年を付ける */
 const dateWithYear = (date: IsoDate, today: IsoDate) =>
   `${date.slice(0, 4) === today.slice(0, 4) ? "" : `${date.slice(0, 4)}年`}${formatMonthDayWeek(date)}`;
 
-export function SwordExhibitView({ swordId, holder, holderNotices, exhibitions, today }: Omit<Props, "buildToday"> & { today: string }) {
+export function SwordExhibitView({ swordId, holder, holderNotices, accessNote, exhibitions, today }: Omit<Props, "buildToday"> & { today: string }) {
   const status = swordStatus(swordId, exhibitions, today);
   const view = swordStatusView(status);
   const byId = (id: string) => exhibitions.find((e) => e.id === id);
@@ -118,6 +137,7 @@ export function SwordExhibitView({ swordId, holder, holderNotices, exhibitions, 
       value: (
         <>
           まだ予定が見つかっていません
+          {status.kind === "none" && accessNote && <AccessNote {...accessNote} />}
           <span className="sub">公式サイトで発表が確認できたら載せます。</span>
         </>
       ),

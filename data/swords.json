@@ -360,6 +360,12 @@
     "holder_text": "皇室（御物・宮内庁侍従職管理）",
     "story": "「鶴丸」の由来ははっきりしない。拵（外装）に鶴丸の文様が使われていたからではないか、と推測されている。ほとんど公開されない皇室の御物で、2009年に東京国立博物館の展覧会に出品されたことがある。",
     "provenance": "北条家→織田信長→三枝勘兵衛→伊達家→明治天皇（明治34年に献上）→宮内庁",
+    "access_note": {
+      "text": "皇室の御物です。2009年に、東京国立博物館の特別展「皇室の名宝」に出品されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_free_page/index.php?id=77"
+      ]
+    },
     "sources": [
       {
         "url": "https://renote.net/articles/165025",
@@ -369,7 +375,7 @@
       {
         "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=77",
         "title": "東京国立博物館 特別展「皇室の名宝－日本美の華」作品リスト（2009年。「91 太刀 銘 国永（名物鶴丸) 五条国永作 平安時代・12世紀 御物」）",
-        "retrieved_at": "2026-12-22"
+        "retrieved_at": "2026-12-23"
       },
       {
         "url": "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000281359",
@@ -462,6 +468,12 @@
     "holder_text": "公益財団法人足利市民文化財団",
     "story": "「山姥切」と呼ばれるようになったいわれは、分かっていない。足利の城主だった長尾顕長が、北条氏直から与えられた長義の刀を、刀工・国広に写させたものと伝えられる。2024年に、寄付の支えを受けて足利に戻った。",
     "provenance": "長尾顕長→井伊家→個人→足利市民文化財団",
+    "access_note": {
+      "text": "足利市では、2017年・2022年・2025年に展示されました。",
+      "source_urls": [
+        "https://ashikaga-bunkazaidan.com/wordpress/wp-content/uploads/2025/09/%E8%B2%A1%E5%9B%A3%E5%A0%B1%E7%AC%AC43%E5%8F%B7.pdf"
+      ]
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/db/heritages/detail/184252",
@@ -478,6 +490,11 @@
         "url": "https://www.atpress.ne.jp/releases/386917/att_386917_1.pdf",
         "title": "足利市 プレスリリース 2024-03-07（クラウドファンディングやふるさと納税の支援を受け、足利市民文化財団が山姥切国広を取得したとの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://ashikaga-bunkazaidan.com/wordpress/wp-content/uploads/2025/09/%E8%B2%A1%E5%9B%A3%E5%A0%B1%E7%AC%AC43%E5%8F%B7.pdf",
+        "title": "足利市民文化財団 財団報 第43号（足利での山姥切国広の展示は2017年・2022年に続き、2025年が3回目との記載）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -3918,6 +3935,12 @@
     "holder_venue_id": "ishikiri-tsurugiya-jinja",
     "holder_text": "石切劔箭神社",
     "story": "平安時代の刀工・三条有成の作と伝わる、石切劔箭神社の太刀。源頼朝の兄・源義平の太刀も「石切丸」と呼ばれたが、同じ刀かどうかは定かでないと、神社は説明している。",
+    "access_note": {
+      "text": "石切劔箭神社の宝物館は、毎年4月15・16日と10月21・22日に一般公開されます。",
+      "source_urls": [
+        "https://www.ishikiri.or.jp/faq/"
+      ]
+    },
     "official_image_url": "https://www.ishikiri.or.jp/treasure/",
     "sources": [
       {
@@ -3929,6 +3952,11 @@
         "url": "https://www.ishikiri.or.jp/information/detail/336/",
         "title": "石切劔箭神社「改元奉祝事業のご案内」（号の読み、「石切丸(いしきりまる)」）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.ishikiri.or.jp/faq/",
+        "title": "石切劔箭神社「よくあるご質問」（宝物館の一般公開は、毎年、春季大祭の4月15日・16日と秋季大祭の10月21日・22日との記載）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -3952,6 +3980,12 @@
     "holder_venue_id": "ishikiri-tsurugiya-jinja",
     "holder_text": "石切劔箭神社",
     "story": "稲荷明神の助けで鍛えられたという名剣「小狐丸」の伝承をもつ、石切劔箭神社の太刀。",
+    "access_note": {
+      "text": "石切劔箭神社の宝物館は、毎年4月15・16日と10月21・22日に一般公開されます。",
+      "source_urls": [
+        "https://www.ishikiri.or.jp/faq/"
+      ]
+    },
     "official_image_url": "https://www.ishikiri.or.jp/treasure/",
     "sources": [
       {
@@ -3963,6 +3997,11 @@
         "url": "https://intojapanwaraku.com/culture/278273/",
         "title": "和樂web。能『小鍛冶』の紹介で「小狐丸（こぎつねまる）」と記載（読みの根拠。石切劔箭神社の刀を指した記事ではない）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.ishikiri.or.jp/faq/",
+        "title": "石切劔箭神社「よくあるご質問」（宝物館の一般公開は、毎年、春季大祭の4月15日・16日と秋季大祭の10月21日・22日との記載）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -5847,6 +5886,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "常設展示はなく、備前長船刀剣博物館で年に1回ほど公開されます。",
+      "source_urls": [
+        "https://www.city.setouchi.lg.jp/site/token/109319.html"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/125727",
     "sources": [
       {
@@ -5868,8 +5913,8 @@
       },
       {
         "url": "https://www.city.setouchi.lg.jp/site/token/109319.html",
-        "title": "瀬戸内市公式サイト「国宝『太刀 無銘 一文字（山鳥毛）』について」（令和2年3月22日から瀬戸内市の所有）",
-        "retrieved_at": "2026-12-20"
+        "title": "瀬戸内市公式サイト「国宝『太刀 無銘 一文字（山鳥毛）』について」（令和2年3月22日から瀬戸内市の所有。常設展示はなく、年1回程度の公開との記載）",
+        "retrieved_at": "2026-12-23"
       },
       {
         "url": "https://www.okayama-kanko.jp/okatabi/detail_1723.html",
@@ -6997,6 +7042,12 @@
     "holder_text": "丸亀市立資料館",
     "story": "にっかりと笑う女の幽霊を斬り、翌朝見に行くと石塔が真っ二つになっていた、という言い伝えが号の由来。備中の青江派の作。",
     "provenance": "柴田勝家→丹羽長秀→豊臣秀吉→豊臣秀頼→京極家（讃岐丸亀藩）→丸亀市立資料館",
+    "access_note": {
+      "text": "丸亀市の案内では、令和8年度（2027年3月まで）の展示の予定はありません。",
+      "source_urls": [
+        "https://www.city.marugame.lg.jp/page/2857.html"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.museum.or.jp/report/985",
@@ -7012,6 +7063,11 @@
         "url": "https://www.nihontou.or.jp/yakushiji2016_7.html",
         "title": "一般財団法人 日本刀剣博物技術研究財団の解説（「にっかり青江」の表記、南北朝期の作）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.marugame.lg.jp/page/2857.html",
+        "title": "丸亀市公式ホームページ 丸亀市立資料館の案内（ニッカリ青江脇指について、令和8年度の展示予定はないとの記載）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -7131,6 +7187,12 @@
     "holder_text": "建勲神社",
     "story": "今川義元が持っていた刀。義元が討たれたとき織田信長が手に入れ、短く磨り上げて、そのいきさつを金象嵌で入れた。",
     "provenance": "三好正長（宗三）→武田信虎→今川義元→織田信長→松尾社の神官→豊臣秀吉→豊臣秀頼→徳川家康→（徳川家達の寄進）→建勲神社",
+    "access_note": {
+      "text": "2026年2月〜3月に、京都国立博物館の特集展示に出品されました。",
+      "source_urls": [
+        "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2026_sword/"
+      ]
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/165145",
@@ -7146,6 +7208,11 @@
       {
         "url": "https://kenkun-jinja.org/en/charm/",
         "title": "建勲神社の英語ページ（お守り・御朱印）。「Sōza Samonji」と記載（別名「宗三左文字」の読みの根拠）",
+        "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2026_sword/",
+        "title": "京都国立博物館 特集展示「縁を結ぶかたな—国宝・重要文化財で学ぶ刀剣鑑賞—」（会期は2026年2月4日〜3月22日。作品一覧に「名物義元左文字」京都・建勲神社）",
         "retrieved_at": "2026-12-23"
       }
     ],
@@ -7322,12 +7389,18 @@
     "holder_text": "土方歳三資料館",
     "story": "新選組副長・土方歳三の最後の佩刀。刀身は、命日（5月11日）の前後など期間を限って公開される。日野市の指定有形文化財。",
     "provenance": "松平家（会津藩主）→土方歳三→土方家（土方歳三資料館）",
+    "access_note": {
+      "text": "刀身は、土方歳三の命日（5月11日）の前後など、年に1〜2回の期間だけ公開されます。",
+      "source_urls": [
+        "https://www.hijikata-toshizo.jp/exhibition"
+      ]
+    },
     "official_image_url": "https://www.hijikata-toshizo.jp/exhibition",
     "sources": [
       {
         "url": "https://www.hijikata-toshizo.jp/exhibition",
-        "title": "土方歳三資料館「展示」（十一代和泉守兼定、会津藩主松平公から授かった最期の佩刀、「和泉守兼定（刀身）日野市指定有形文化財」、期間限定の公開）",
-        "retrieved_at": "2026-12-22"
+        "title": "土方歳三資料館「展示」（十一代和泉守兼定、会津藩主松平公から授かった最期の佩刀、「和泉守兼定（刀身）日野市指定有形文化財」、刀身の公開は命日の前後など、年1〜2度の期間限定との記載）",
+        "retrieved_at": "2026-12-23"
       },
       {
         "url": "https://www.tobunken.go.jp/materials/nenki/1026156.html",
@@ -8145,11 +8218,17 @@
     "designation": "御物",
     "era": "鎌倉時代・13世紀",
     "holder_text": "皇室（御物）",
+    "access_note": {
+      "text": "皇室の御物です。2009年に、東京国立博物館の特別展「皇室の名宝」に出品されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_free_page/index.php?id=77&lang=ja"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=77&lang=ja",
         "title": "東京国立博物館 特別展「皇室の名宝－日本美の華」作品リスト（2009年）（「94 太刀 銘 一（名物道誉一文字） 福岡一文字作 鎌倉時代・13世紀 御物」）",
-        "retrieved_at": "2026-12-22"
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"

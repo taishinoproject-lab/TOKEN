@@ -248,6 +248,10 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
     for (const url of new Set(cited.flatMap((c) => c.source_urls))) {
       if (!sourceUrlSet.has(url)) errors.push({ ...at, message: `読み物の source_urls "${url}" が、sources にありません（D-051）` });
     }
+    // 公開についての案内（D-056）：根拠の URL は sources にあるものだけ
+    for (const url of new Set(sword.access_note?.source_urls)) {
+      if (!sourceUrlSet.has(url)) errors.push({ ...at, message: `公開についての案内（access_note）の source_urls "${url}" が、sources にありません（D-056）` });
+    }
     if (sword.reputation?.kind === "praise" && new Set(sword.reputation.source_urls.map((u) => new URL(u).hostname)).size < 2) {
       errors.push({ ...at, message: "出来ばえの評価（reputation の praise）には、2つ以上のサイトの出典が必要です（D-051）" });
     }
