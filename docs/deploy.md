@@ -26,6 +26,10 @@ Cloudflare Pages の **Git 連携**（GitHub のリポジトリを Cloudflare �
    - Hobby プランでは、1か月あたり 50,000 件まで集計され、見られる期間は直近1か月。独自のイベント（`track()`）は Pro 以上でないと集計されない。そのため、カレンダー購読のリンクが押された回数は、`/_events/calendar-webcal/<刀のID>` 、`/_events/calendar-https/<刀のID>`、`/_events/calendar-google/<刀のID>`（Google カレンダーに追加）、`/_events/calendar-google-sub/<刀のID>` というページの閲覧としても記録している（**Pages** の欄で見られる。合計の閲覧数には、この分が含まれる）。
    - 出典: <https://vercel.com/docs/analytics/quickstart>、<https://vercel.com/docs/analytics/custom-events>、<https://vercel.com/docs/analytics/limits-and-pricing>、<https://vercel.com/docs/analytics/privacy-policy>（2026-11-17 確認）
 
+### 検索エンジンへの登録（Google Search Console）
+
+所有者の確認は「HTML タグ」の方法で行う。確認用の値は `src/lib/site.ts` の `GOOGLE_SITE_VERIFICATION` に置き、トップページの head に出している。**確認が終わったあとも消さない**（消すと、所有者の確認が外れることがある）。独自ドメインに変えたときは、新しい URL で登録し直し、値が変わった場合は差し替える。
+
 ### 毎日の再ビルド（Deploy Hook）
 
 「開催中・開催予定・終了」の区分や「あと○日」は、ビルドした日の日付（日本時間）で HTML に書き込まれる部分がある。データに変更がない日が続くと、終わった展示が「開催中」のまま残るため、GitHub Actions（`.github/workflows/daily-deploy.yml`）から、毎日 00:13（日本時間）に Vercel の Deploy Hook を呼んで、本番を作り直す。
