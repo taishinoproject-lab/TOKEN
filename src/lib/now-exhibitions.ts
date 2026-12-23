@@ -12,7 +12,7 @@ export function toNowExhibitions(
   exhibitions: readonly Exhibition[],
   venues: readonly Venue[],
   buildToday: IsoDate,
-): NowExhibition[] {
+): (NowExhibition & { prefecture?: string })[] {
   const venueById = new Map(venues.map((v) => [v.id, v]));
   return exhibitions
     .filter((ex) => {

@@ -1,0 +1,145 @@
+// 検索結果に添える「会えるかどうか」の1行（data-model.md §10.4）。
+// 判定は status.ts の swordStatus をそのまま使い、刀のページやトップの「いま会える刀」と同じ結果にする。
+// 判定に必要な項目だけを /search-index.json に入れ、ブラウザで今日の日付（日本時間）を使って判定する。
+import { formatMonthDayWeek, openEndLabel, type IsoDate } from "./date";
+import type { Exhibition, Venue } from "./schema";
+import { exhibitionStatus, swordStatus, type ExhibitionForStatus, type SwordStatus } from "./status";
+import { compareStatus } from "./sword-filter";
+
+export interface SearchExhibition extends ExhibitionForStatus {
+  venue_id: string;
+  /** 未確認（confidence: "unverified"）の展覧会だけに付ける */
+  unverified?: true;
+}
+
+export type SearchVenue = Pick<Venue, "id" | "name" | "prefecture">;
+
+export interface SearchDisplayData {
+  exhibitions: SearchExhibition[];
+  /** 登録されているすべての館（都道府県名で探したときに、その県の館を出す） */
+  venues: SearchVenue[];
+}
+
+export const NO_DISPLAY_DATA: SearchDisplayData = { exhibitions: [], venues: [] };
+
+type ExhibitionSource = Pick<
+  Exhibition,
+  "id" | "venue_id" | "start_date" | "end_date" | "permanent" | "status" | "periods" | "exhibits" | "confidence"
+>;
+
+/**
+ * 検索用のインデックスに入れる、展覧会と館のデータ。
+ * ビルドの時点で開催中・開催予定で、刀剣データに結び付いた出品物がある展覧会だけにする。館はすべて入れる。
+ * 展示期間の区分は、刀の行が使っているものだけを残す。
+ */
+export function toSearchDisplay(
+  exhibitions: readonly ExhibitionSource[],
+  venues: readonly SearchVenue[],
+  buildToday: IsoDate,
+): SearchDisplayData {
+  const list = exhibitions.flatMap((ex): SearchExhibition[] => {
+    const status = exhibitionStatus(ex, buildToday);
+    const exhibits = ex.exhibits.filter((e) => e.sword_id);
+    if ((status !== "ongoing" && status !== "upcoming") || exhibits.length === 0) return [];
+    const usedPeriods = new Set(exhibits.flatMap((e) => e.period_ids ?? []));
+    return [
+      {
+        id: ex.id,
+        venue_id: ex.venue_id,
+        start_date: ex.start_date,
+        end_date: ex.end_date,
+        ...(ex.permanent ? { permanent: true as const } : {}),
+        periods: ex.periods.filter((p) => usedPeriods.has(p.id)),
+        exhibits: exhibits.map((e) => ({
+          sword_id: e.sword_id,
+          ...(e.period_ids ? { period_ids: e.period_ids } : {}),
+          ...(e.dates_unconfirmed ? { dates_unconfirmed: true as const } : {}),
+        })),
+        ...(ex.confidence === "unverified" ? { unverified: true as const } : {}),
+      },
+    ];
+  });
+  return {
+    exhibitions: list,
+    venues: venues.map(({ id, name, prefecture }) => ({ id, name, prefecture })),
+  };
+}
+
+export interface SwordDisplayLine {
+  kind: SwordStatus["kind"];
+  /** 最初に出す言葉（「いま会えます」「1月8日（金）から」など） */
+  lead: string;
+  /** 会場。予定がなければ null */
+  venue: SearchVenue | null;
+  /** 会場の後に出す言葉（いま会える刀の「12月27日（日）まで」「常設展示」）。なければ null */
+  tail: string | null;
+  /** 展示情報が未確認なので「要確認」を付ける */
+  unverified: boolean;
+}
+
+function lineTexts(status: SwordStatus): Pick<SwordDisplayLine, "lead" | "tail"> {
+  switch (status.kind) {
+    case "on_display":
+      return {
+        lead: "いま会えます",
+        tail: status.until === null ? openEndLabel(status.permanent) : `${formatMonthDayWeek(status.until)}まで`,
+      };
+    case "coming_in_ongoing":
+    case "upcoming_exhibition":
+      return { lead: `${formatMonthDayWeek(status.from)}から`, tail: null };
+    case "announced":
+      return { lead: "出品予定（展示日は要確認）", tail: null };
+    case "none":
+      return { lead: "展示の予定は見つかっていません", tail: null };
+  }
+}
+
+/** 刀の状態を、検索結果の1行にする */
+export function displayLine(status: SwordStatus, data: SearchDisplayData): SwordDisplayLine {
+  const ex = status.kind === "none" ? undefined : data.exhibitions.find((e) => e.id === status.exhibitionId);
+  return {
+    kind: status.kind,
+    ...lineTexts(status),
+    venue: data.venues.find((v) => v.id === ex?.venue_id) ?? null,
+    unverified: ex?.unverified === true,
+  };
+}
+
+/** 検索結果の刀に添える1行。today は日本時間の今日 */
+export function swordDisplayLine(swordId: string, data: SearchDisplayData, today: IsoDate): SwordDisplayLine {
+  return displayLine(swordStatus(swordId, data.exhibitions, today), data);
+}
+
+export interface PrefectureSword<S> {
+  sword: S;
+  line: SwordDisplayLine;
+}
+
+export interface PrefectureResult<S> {
+  swords: PrefectureSword<S>[];
+  venues: SearchVenue[];
+}
+
+/**
+ * その都道府県で会える刀と、館（data-model.md §10.5）。
+ * 判定にはその県の展覧会だけを使う（いま別の県で展示中でも、このあとこの県に来る刀を出すため）。
+ * 並びは目録の「展示中・予定だけ」と同じ：展示中（終わりが近い順）→ 開催予定（始まりが近い順）→ 展示日の分からない出品。
+ */
+export function searchPrefecture<S extends { id: string; sortKey: string }>(
+  prefecture: string,
+  swords: readonly S[],
+  data: SearchDisplayData,
+  today: IsoDate,
+): PrefectureResult<S> {
+  const venues = data.venues.filter((v) => v.prefecture === prefecture);
+  const venueIds = new Set(venues.map((v) => v.id));
+  const exhibitions = data.exhibitions.filter((ex) => venueIds.has(ex.venue_id));
+  return {
+    venues,
+    swords: swords
+      .map((sword) => ({ sword, status: swordStatus(sword.id, exhibitions, today) }))
+      .filter(({ status }) => status.kind !== "none")
+      .sort((a, b) => compareStatus(a.status, b.status) || (a.sword.sortKey < b.sword.sortKey ? -1 : a.sword.sortKey > b.sword.sortKey ? 1 : 0))
+      .map(({ sword, status }) => ({ sword, line: displayLine(status, data) })),
+  };
+}

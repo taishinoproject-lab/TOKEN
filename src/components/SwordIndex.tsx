@@ -25,10 +25,13 @@ export interface IndexSword extends NowSword {
   hasPhoto?: boolean;
 }
 
+/** prefecture は会場の都道府県 */
+export type IndexExhibition = NowExhibition & { prefecture?: string };
+
 interface Props {
   /** 五十音順に並べた刀 */
   swords: IndexSword[];
-  exhibitions: NowExhibition[];
+  exhibitions: IndexExhibition[];
   buildToday: string;
   /** 「有名な刀から」の並び（刀の ID） */
   famousIds: string[];
@@ -42,7 +45,8 @@ function announcedSession({ start, end, ongoing }: Extract<SwordStatus, { kind: 
   return end === null ? OPEN_END_LABEL : `${formatMonthDayWeek(end)}まで`;
 }
 
-function DisplayCell({ status, exhibition }: { status: SwordStatus; exhibition?: NowExhibition }) {
+/** 会期・館（都道府県）・展覧会。所蔵先は、展示する館と違うときだけ添える（同じ館名を2回出さない） */
+function DisplayCell({ status, exhibition, holderText }: { status: SwordStatus; exhibition?: IndexExhibition; holderText: string }) {
   if (status.kind === "none" || !exhibition) return "—";
   return (
     <>
@@ -59,8 +63,10 @@ function DisplayCell({ status, exhibition }: { status: SwordStatus; exhibition?:
         <UnverifiedBadge title="この展示情報は、公式サイトでの確認がまだ済んでいません" />
       )}
       <span className="note">
-        {exhibition.venueName} <a href={`/exhibitions/${exhibition.id}`}>{quoteTitle(exhibition.title)}</a>
+        {exhibition.venueName}
+        {exhibition.prefecture && `（${exhibition.prefecture}）`} <a href={`/exhibitions/${exhibition.id}`}>{quoteTitle(exhibition.title)}</a>
       </span>
+      {holderText !== exhibition.venueName && <span className="note holder">所蔵：{holderText}</span>}
     </>
   );
 }
@@ -108,6 +114,7 @@ export function SwordIndexView({
     display: filter.display && (
       <DisplayCell
         status={status}
+        holderText={sword.holderText}
         exhibition={status.kind === "none" ? undefined : exhibitionById.get(status.exhibitionId)}
       />
     ),
@@ -143,7 +150,7 @@ export function SwordIndexView({
       {rows.length > 0 ? (
         <Catalog
           rows={rows}
-          columns={{ venue: "所蔵", display: filter.display ? "展示" : false }}
+          columns={filter.display ? { venue: false } : { venue: "所蔵", display: false }}
           caption="刀剣の目録"
         />
       ) : (
