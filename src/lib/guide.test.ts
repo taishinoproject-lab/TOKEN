@@ -22,6 +22,13 @@ describe("刀の基礎知識（D-038）", () => {
     for (const key of Object.keys(GUIDE_SOURCES)) expect(page, key).toContain(`"${key}"`);
   });
 
+  it("刀の読み物に残している専門用語は、本文で説明している（D-051）", () => {
+    const readings = swords.flatMap((s) => [...(s.highlights ?? []), ...(s.episodes ?? [])].map((r) => r.text)).join("\n");
+    const used = ["小乱れ", "丁子", "互の目", "皆焼", "沸", "棒樋"].filter((w) => readings.includes(w));
+    expect(used.length).toBeGreaterThan(0);
+    for (const word of used) expect(page, word).toContain(`name: "${word}"`);
+  });
+
   it("出典は https で、URLに重複がない", () => {
     const urls = Object.values(GUIDE_SOURCES).map((s) => s.url);
     expect(new Set(urls).size).toBe(urls.length);

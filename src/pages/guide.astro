@@ -36,6 +36,16 @@ const parts = [
   { name: "銘", text: "茎に刻まれた、作者の名前や年など。" },
 ];
 
+// 見どころ（D-051）の文に残している専門用語。刀の読み物に新しい用語を使うときは、ここにも足す
+const words = [
+  { name: "小乱れ", reading: "こみだれ", text: "乱刃の一つ。名前のとおり、小さく乱れた模様。" },
+  { name: "丁子", reading: "ちょうじ", text: "乱刃の一つ。丸くふくらんだ山が並ぶ模様で、名前は、香料の丁子のつぼみに似ていることから。" },
+  { name: "互の目", reading: "ぐのめ", text: "乱刃の一つ。丸い山やとがった山が、互い違いに連なる模様。" },
+  { name: "皆焼", reading: "ひたつら", text: "点が飛び散ったように見える模様。" },
+  { name: "沸", reading: "にえ", text: "刃文のふちなどで、星のように光る粒。目で見える大きさのものをいい、もっと細かくて見えにくいものは匂（におい）という。" },
+  { name: "棒樋", reading: "ぼうひ", text: "棟寄りの面に、刀身に沿って長く彫った溝。溝のことを樋（ひ）という。" },
+];
+
 // 札の読み方の例は、刀剣のデータからそのまま組み立てる
 const sample = (await getEntry("swords", "mikazuki-munechika"))?.data;
 if (!sample) throw new Error("札の読み方の例に使う刀が、データにありません");
@@ -94,6 +104,20 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
       </p>
       <GuideSources keys={["toukenCharm", "toukenHistory", "kyohakuGuide", "bunkaIshida", "tetsuMuseum"]} />
 
+      <h3 id={GUIDE_TERMS.words}>見どころに出てくる言葉</h3>
+      <p>刀のページの「見どころ」で使っている言葉です。上の5つは刃文、最後の1つは彫りものの言葉です。</p>
+      <dl class="g-dl">
+        {
+          words.map((w) => (
+            <div>
+              <dt>{w.name}<small>{w.reading}</small></dt>
+              <dd>{w.text}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <p class="g-exs">例の刀 <ExampleLink id="okanehira" text="大包平（小乱れ・棒樋）" /><ExampleLink id="yamatorige" text="山鳥毛（丁子・沸）" /><ExampleLink id="hizamaru" text="膝丸（丁子・互の目）" /><ExampleLink id="heshikiri-hasebe" text="圧切長谷部（皆焼）" /></p>
+      <GuideSources keys={["kyohakuGuide", "toukenCharm", "fukuokaKanemitsu", "kanumaTerms", "gifuTerms"]} />
     </section>
 
     <section aria-labelledby="label">

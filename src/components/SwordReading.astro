@@ -1,6 +1,7 @@
 ---
 // 刀の読み物（D-051）：評価と見どころ、または言い伝え。文の終わりに、出典の欄の番号を付ける。
 import SourceRefs from "./SourceRefs.astro";
+import { guideHref } from "../lib/guide";
 import type { Sword } from "../lib/schema";
 
 interface Props {
@@ -33,7 +34,7 @@ const { highlights = [], episodes = [], reputation } = sword;
         ))}
       </dl>
       <p class="note-line">
-        姿・刃文・地鉄の見方は、<a href="/guide#points">刀の基礎知識</a>で図と一緒に説明しています。
+        姿・刃文・地鉄の見方は<a href="/guide#points">刀の基礎知識</a>で、専門用語は<a href={guideHref("words")}>見どころに出てくる言葉</a>で説明しています。
       </p>
     </section>
   )
