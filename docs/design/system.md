@@ -34,7 +34,8 @@
 1種類のゴシック体だけを使い、太さの差で段をつける。
 
 - Apple の端末: 端末の書体（SF Pro、ヒラギノ角ゴ）
-- ほかの端末: Inter（英字・数字）と Noto Sans JP（日本語）。どちらも SIL Open Font License 1.1。npm の `@fontsource-variable/*` から読み込み、サイトの中に置く（外部には取りに行かない）
+- ほかの端末: Inter（英字・数字）と Noto Sans JP（日本語）。どちらも SIL Open Font License 1.1。npm の `@fontsource-variable/*` をもとに、サイトで使う字だけのファイルをビルドの最後に作り（`src/lib/site-fonts.mjs`、D-060）、サイトの中に置く（外部には取りに行かない）。`npm run dev` では、もとの書体をそのまま使う
+- 作った書体には、縦書き用の情報を入れていない。縦書きを使うときは、`site-fonts.mjs` の `UNUSED_TABLES` を見直す
 - 数字が縦にそろう場所（日付、会期、刃長）は `font-variant-numeric: tabular-nums`
 
 ## 3. 文字の大きさと太さ
@@ -114,9 +115,9 @@
   - 刀のページは黒い地。写真（D-047）がある刀は、刀身の全体と出典を入れる。写真がなければ文字だけにする。
   - 刀匠・展覧会のページは白い地に文字だけ。
   - 書体は Noto Sans JP（`@fontsource/noto-sans-jp`）。ビルドのときに外部から取りに行かない。
+  - 訪剣帖の「その年に会えた刀」の画像（`src/lib/year-card-draw.ts`）も、刀のページと同じ黒い地にし、名を1行ずつ細い線で区切って並べる。
   - 見た目を変えたら `src/lib/og/meta.ts` の `OG_VERSION` を上げる（SNS が前の画像を覚えているため）。
 
 ## 11. 残っていること
 
-- 訪剣帖の「会えた刀の画像」は、前のデザイン（明朝体・生成りの地）のまま
 - `docs/design/proposal-*.html` は、前のデザイン案の記録
