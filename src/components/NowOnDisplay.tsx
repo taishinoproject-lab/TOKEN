@@ -1,11 +1,14 @@
 // トップの「いま会える刀」（T-207）。目録の形式（docs/design/system.md §9）で、今日展示されている刀を並べる。
-// 終わりが近い順に並べ、30日以内に終わる刀には「あと○日」を添える（D-020）。日付の判定し直しは TopSwords.tsx で行う。
-import { formatMonthDayJa, formatMonthDayWeek, openEndLabel } from "../lib/date";
+// 終わりが近い順に10件まで並べ（D-054）、30日以内に終わる刀には「あと○日」を添える（D-020）。日付の判定し直しは TopSwords.tsx で行う。
+import { formatMonthDayJa, untilLabel } from "../lib/date";
 import type { Confidence, Designation, NbthkRank } from "../lib/schema";
 import type { ExhibitionForStatus } from "../lib/status";
 import { nowOnDisplay, remainingText } from "../lib/top-page";
 import Catalog, { type CatalogRow, type CatalogSmith } from "./ui/Catalog";
 import { displayRow } from "./display-row";
+
+/** 「いま会える刀」の最大件数（D-054）。超える分は、刀剣の目録で見せる */
+export const NOW_LIMIT = 10;
 
 export interface NowSword {
   id: string;
@@ -49,7 +52,7 @@ export function NowOnDisplayView({ swords, exhibitions, today }: Props) {
         sword,
         ex,
         <>
-          <span className="until">{item.until === null ? openEndLabel(item.permanent) : `${formatMonthDayWeek(item.until)}まで`}</span>{" "}
+          <span className="until">{untilLabel(item.until, item.permanent)}</span>{" "}
           {remaining && <span className="remaining">{remaining}</span>}
         </>,
       ),
@@ -67,7 +70,12 @@ export function NowOnDisplayView({ swords, exhibitions, today }: Props) {
       {rows.length === 0 ? (
         <p className="empty">今日、展示されている刀は登録されていません。</p>
       ) : (
-        <Catalog rows={rows} caption="いま会える刀の目録" layout="tiles" />
+        <Catalog rows={rows.slice(0, NOW_LIMIT)} caption="いま会える刀の目録" layout="tiles" />
+      )}
+      {rows.length > NOW_LIMIT && (
+        <p className="more">
+          <a href="/swords?display=1">いま会える刀をすべて見る（{rows.length}件）</a>
+        </p>
       )}
     </>
   );

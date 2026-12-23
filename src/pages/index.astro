@@ -13,6 +13,7 @@ import BladePhoto from "../components/ui/BladePhoto.astro";
 import { catalogSwordName, smithDisplayName } from "../lib/display-name";
 import { todayJst } from "../lib/date";
 import { toNowExhibitions } from "../lib/now-exhibitions";
+import { compareSwordsForIndex } from "../lib/listing";
 import { exhibitionStatus } from "../lib/status";
 import CoverageNote from "../components/CoverageNote.astro";
 import { sortByFame } from "../lib/sword-filter";
@@ -21,7 +22,10 @@ import { swordImageAsset } from "../lib/sword-images";
 // 導入部に写真を出す刀。写真（image）が登録されていなければ、写真なしで組む
 const heroSword = (await getEntry("swords", HERO_SWORD_ID))?.data;
 
-const swords = (await getCollection("swords")).map((e) => e.data);
+// 刀剣の目録と同じ並び（五十音順）にしておく。同じ日に終わる刀の順が、「すべて見る」の先の目録とそろう
+const swords = (await getCollection("swords"))
+  .map((e) => e.data)
+  .sort((a, b) => compareSwordsForIndex(a, b, (s) => catalogSwordName(s).heading));
 const smiths = (await getCollection("smiths")).map((e) => e.data);
 const venues = (await getCollection("venues")).map((e) => e.data);
 const buildToday = todayJst();
@@ -88,7 +92,7 @@ const photos: PhotoSword[] = await Promise.all(
   <section class="stage hero" id="search" aria-labelledby="h-hero">
     <div class="wrap">
       <h1 id="h-hero" class="t-display"><span>推しの刀に、</span><span>会いにゆく。</span></h1>
-      <p class="lead"><span>いま、どこで、いつまで。</span><span>号・銘・刀匠の名から探せます。</span></p>
+      <p class="lead"><span>いま、どこで、いつまで。</span><span>号・銘・刀匠の名や、行きたい県から探せます。</span></p>
       <div class="hero-search">
         <Search client:load />
       </div>

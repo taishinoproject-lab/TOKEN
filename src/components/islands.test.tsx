@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { ComingSwordsView, ExhibitionEntranceView, PhotoSwordsView, type PhotoSword } from "./TopSwords";
 import { ExhibitionIndexView, type IndexExhibition } from "./ExhibitionIndex";
 import { ExhibitionInfoView, type ExhibitionInfoData } from "./ExhibitionInfo";
-import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
+import { NOW_LIMIT, NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
 import { PrefectureSection, SwordItem } from "./Search";
@@ -172,6 +172,29 @@ describe("トップの刀の欄（残り日数・これから会える刀・写�
     expect(now("2026-12-27")).toContain("本日まで");
     expect(now("2026-12-23")).toMatch(/A館(<!-- -->)?（愛知県）/);
     expect(now("2027-01-08")).not.toContain("remaining");
+  });
+
+  it("いま会える刀：10件までは全部を出し、すべて見るリンクは出さない", () => {
+    const ids = Array.from({ length: NOW_LIMIT }, (_, i) => `s${i}`);
+    const out = renderToStaticMarkup(
+      <NowOnDisplayView swords={ids.map((id) => sword(id, id))} exhibitions={[show("C", "2026-12-01", "2027-03-01", ids)]} today="2026-12-23" />,
+    );
+    expect(out.match(/class="c-name"/g)).toHaveLength(10);
+    expect(out).toContain("12月23日現在、10件を展示中");
+    expect(out).not.toContain("すべて見る");
+  });
+
+  it("いま会える刀：10件を超えたら、終わりが近い10件と、全体の件数を書いたリンクを出す", () => {
+    const ids = Array.from({ length: 11 }, (_, i) => `s${i}`);
+    // 常設展示を先に渡しても、最後に並ぶので10件から外れる
+    const shows = [show("P", "2026-01-01", null, ["s0"], { permanent: true }), show("C", "2026-12-01", "2027-03-01", ids.slice(1))];
+    const out = renderToStaticMarkup(
+      <NowOnDisplayView swords={ids.map((id) => sword(id, `${id}丸`))} exhibitions={shows} today="2026-12-23" />,
+    ).replaceAll("<!-- -->", "");
+    expect(out.match(/class="c-name"/g)).toHaveLength(NOW_LIMIT);
+    expect(out).not.toContain("s0丸");
+    expect(out).toContain("12月23日現在、11件を展示中");
+    expect(out).toContain('<a href="/swords?display=1">いま会える刀をすべて見る（11件）</a>');
   });
 
   it("これから会える刀：始まりの日・館・展覧会を出し、いま会える刀は出さない", () => {
