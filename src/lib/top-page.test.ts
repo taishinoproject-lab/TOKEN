@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { endingSoon, nowOnDisplay, remainingDaysLabel } from "./top-page";
+import { comingToDisplay, famousFirstPicks, nowOnDisplay, photoPicks, remainingDaysLabel, remainingText } from "./top-page";
 
 const exhibitions = [
   {
@@ -54,30 +54,86 @@ describe("nowOnDisplay", () => {
   });
 });
 
-describe("endingSoon", () => {
-  it("開催中で、指定の日数以内に終わる展覧会を、終了日の近い順に出す", () => {
-    expect(endingSoon(exhibitions, "2026-10-07")).toEqual([
-      { exhibitionId: "b", end: "2026-10-12", daysLeft: 5, emphasis: true },
-      { exhibitionId: "a", end: "2026-10-25", daysLeft: 18, emphasis: false },
+describe("nowOnDisplay の常設展示", () => {
+  it("会期未定の後ろ、いちばん最後に並べる", () => {
+    const permanent = { id: "p", start_date: "2026-01-01", end_date: null, permanent: true as const, periods: [], exhibits: [{ sword_id: "s-perm" }] };
+    expect(nowOnDisplay(["s-perm", "s-open", "s-short"], [permanent, ...exhibitions], "2026-10-07")).toEqual([
+      { swordId: "s-short", exhibitionId: "b", until: "2026-10-12" },
+      { swordId: "s-open", exhibitionId: "open", until: null },
+      { swordId: "s-perm", exhibitionId: "p", until: null, permanent: true },
+    ]);
+  });
+});
+
+describe("comingToDisplay", () => {
+  const show = (id: string, start_date: string, sword_ids: string[], over = {}) => ({
+    id,
+    start_date,
+    end_date: "2027-12-31",
+    periods: [],
+    exhibits: sword_ids.map((sword_id) => ({ sword_id })),
+    ...over,
+  });
+
+  it("始まりの近い順。同じ日なら渡された順（有名な刀から）", () => {
+    const list = [show("late", "2027-03-01", ["c"]), show("soon", "2027-01-05", ["b", "a"])];
+    expect(comingToDisplay(["a", "b", "c"], list, "2026-12-23")).toEqual([
+      { swordId: "a", exhibitionId: "soon", from: "2027-01-05" },
+      { swordId: "b", exhibitionId: "soon", from: "2027-01-05" },
+      { swordId: "c", exhibitionId: "late", from: "2027-03-01" },
     ]);
   });
 
-  it("終了日が未定・開催前・終了後の展覧会は出さない", () => {
-    expect(endingSoon(exhibitions, "2026-10-26").map((e) => e.exhibitionId)).toEqual([]);
-    expect(endingSoon(exhibitions, "2026-06-30").map((e) => e.exhibitionId)).toEqual([]);
+  it("開催中の展覧会の後期から出る刀も、その刀の展示の初日で出す", () => {
+    expect(comingToDisplay(["s-zenki", "s-koki"], exhibitions, "2026-09-10")).toEqual([
+      { swordId: "s-koki", exhibitionId: "a", from: "2026-10-06" },
+    ]);
   });
 
-  it("日数と件数の上限を守る", () => {
-    expect(endingSoon(exhibitions, "2026-10-07", { withinDays: 10, limit: 8 }).map((e) => e.exhibitionId)).toEqual(["b"]);
-    expect(endingSoon(exhibitions, "2026-10-07", { withinDays: 30, limit: 1 }).map((e) => e.exhibitionId)).toEqual(["b"]);
+  it("同じ刀は、いちばん早い展示だけを出す", () => {
+    const list = [show("late", "2027-03-01", ["a"]), show("soon", "2027-01-05", ["a"])];
+    expect(comingToDisplay(["a"], list, "2026-12-23")).toEqual([{ swordId: "a", exhibitionId: "soon", from: "2027-01-05" }]);
   });
 
-  it("終了日の当日は残り0日で、強調する", () => {
-    expect(endingSoon(exhibitions, "2026-10-12")[0]).toEqual({ exhibitionId: "b", end: "2026-10-12", daysLeft: 0, emphasis: true });
+  it("いま展示されている刀は、次の展示があっても出さない。展示が終われば出す", () => {
+    const list = [show("now", "2026-12-01", ["a"], { end_date: "2026-12-27" }), show("next", "2027-01-05", ["a"])];
+    expect(comingToDisplay(["a"], list, "2026-12-27")).toEqual([]);
+    expect(comingToDisplay(["a"], list, "2026-12-28")).toEqual([{ swordId: "a", exhibitionId: "next", from: "2027-01-05" }]);
   });
 
-  it("中止の展覧会は出さない", () => {
-    expect(endingSoon([{ ...exhibitions[1], status: "cancelled" as const }], "2026-10-07")).toEqual([]);
+  it("展示日の分からない刀（D-032）と、中止・延期の展覧会の刀は出さない", () => {
+    const unknown = show("u", "2027-01-05", [], { exhibits: [{ sword_id: "a", dates_unconfirmed: true }] });
+    const cancelled = show("x", "2027-01-05", ["b"], { status: "cancelled" as const });
+    const postponed = show("y", "2027-01-05", ["c"], { status: "postponed" as const });
+    expect(comingToDisplay(["a", "b", "c"], [unknown, cancelled, postponed], "2026-12-23")).toEqual([]);
+  });
+});
+
+describe("photoPicks", () => {
+  it("展示中 → 始まりの近い順 → 残りは渡された順で、件数まで出す", () => {
+    const ids = ["s-none", "s-future", "s-all", "s-none2"];
+    const pick = (today: string, limit: number) => photoPicks(ids, exhibitions, today, limit).map((p) => [p.swordId, p.display?.kind ?? null]);
+    expect(pick("2026-10-07", 3)).toEqual([
+      ["s-all", "now"],
+      ["s-future", "coming"],
+      ["s-none", null],
+    ]);
+    // 会期が終われば、有名な刀の順に戻る
+    expect(pick("2027-02-01", 3)).toEqual([
+      ["s-none", null],
+      ["s-future", null],
+      ["s-all", null],
+    ]);
+  });
+});
+
+describe("remainingText（D-020）", () => {
+  it("30日以内に終わるときだけ出す。最終日が未定なら出さない", () => {
+    expect(remainingText("2026-12-27", "2026-12-23")).toBe("あと4日");
+    expect(remainingText("2026-12-27", "2026-12-27")).toBe("本日まで");
+    expect(remainingText("2027-01-22", "2026-12-23")).toBe("あと30日");
+    expect(remainingText("2027-01-23", "2026-12-23")).toBeNull();
+    expect(remainingText(null, "2026-12-23")).toBeNull();
   });
 });
 
@@ -87,5 +143,24 @@ describe("remainingDaysLabel（D-020）", () => {
     expect(remainingDaysLabel(1)).toBe("明日まで");
     expect(remainingDaysLabel(5)).toBe("あと5日");
     expect(remainingDaysLabel(30)).toBe("あと30日");
+  });
+});
+
+describe("famousFirstPicks（いま会える刀・これから会える刀に出す分）", () => {
+  const items = [
+    { swordId: "a", exhibitionId: "x", from: "2026-12-25" },
+    { swordId: "b", exhibitionId: "x", from: "2026-12-25" },
+    { swordId: "famous-1", exhibitionId: "y", from: "2027-01-05" },
+    { swordId: "famous-2", exhibitionId: "z", from: "2027-01-08" },
+  ];
+  const famous = new Set(["famous-1", "famous-2"]);
+
+  it("有名な刀を先に選ぶ", () => {
+    expect(famousFirstPicks(items, famous, 2).map((i) => i.swordId)).toEqual(["famous-1", "famous-2"]);
+  });
+
+  it("足りない分はほかの刀で埋め、並びは始まりの近い順のままにする", () => {
+    expect(famousFirstPicks(items, famous, 3).map((i) => i.swordId)).toEqual(["a", "famous-1", "famous-2"]);
+    expect(famousFirstPicks(items, famous, 9)).toEqual(items);
   });
 });

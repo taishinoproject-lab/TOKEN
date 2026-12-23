@@ -1,30 +1,31 @@
 ---
-// トップ（T-207、D-046）。黒い舞台の導入部（見出し・検索窓・刀の写真）、いま会える刀、まもなく終わる展覧会、新着の展覧会（D-039）。
+// トップ（T-207、D-046）。黒い舞台の導入部（見出し・検索窓・刀の写真）、いま会える刀、これから会える刀、写真で見る刀、展覧会への入口。
 // 「いま会える刀」以降の欄は、ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { HERO_SWORD_ID } from "../lib/site";
 import { getCollection, getEntry } from "astro:content";
-import { Picture } from "astro:assets";
+import { getImage } from "astro:assets";
 import famous from "../../data/famous-swords.json";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Search from "../components/Search.tsx";
-import NowOnDisplay, { type NowSword } from "../components/NowOnDisplay.tsx";
-import EndingSoon, { type EndingExhibition } from "../components/EndingSoon.tsx";
+import type { NowSword } from "../components/NowOnDisplay.tsx";
+import TopSwords, { PHOTO_LIMIT, type PhotoSword } from "../components/TopSwords.tsx";
 import BladePhoto from "../components/ui/BladePhoto.astro";
 import { catalogSwordName, smithDisplayName } from "../lib/display-name";
 import { todayJst } from "../lib/date";
 import { toNowExhibitions } from "../lib/now-exhibitions";
+import { compareSwordsForIndex } from "../lib/listing";
 import { exhibitionStatus } from "../lib/status";
 import CoverageNote from "../components/CoverageNote.astro";
-import NewsList from "../components/news/NewsList.tsx";
-import { loadNews } from "../lib/news-collection";
 import { sortByFame } from "../lib/sword-filter";
 import { swordImageAsset } from "../lib/sword-images";
-import DesignationMark from "../components/ui/DesignationMark.tsx";
 
 // 導入部に写真を出す刀。写真（image）が登録されていなければ、写真なしで組む
 const heroSword = (await getEntry("swords", HERO_SWORD_ID))?.data;
 
-const swords = (await getCollection("swords")).map((e) => e.data);
+// 刀剣の目録と同じ並び（五十音順）にしておく。同じ日に終わる刀の順が、「すべて見る」の先の目録とそろう
+const swords = (await getCollection("swords"))
+  .map((e) => e.data)
+  .sort((a, b) => compareSwordsForIndex(a, b, (s) => catalogSwordName(s).heading));
 const smiths = (await getCollection("smiths")).map((e) => e.data);
 const venues = (await getCollection("venues")).map((e) => e.data);
 const buildToday = todayJst();
@@ -36,59 +37,62 @@ const exhibitions = (await getCollection("exhibitions"))
     const status = exhibitionStatus(ex, buildToday);
     return status === "ongoing" || status === "upcoming";
   });
-const venueById = new Map(venues.map((v) => [v.id, v]));
 
 const nowExhibitions = toNowExhibitions(exhibitions, venues, buildToday);
 const exhibitedSwordIds = new Set(nowExhibitions.flatMap((ex) => ex.exhibits.map((e) => e.sword_id)));
-const nowSwords: NowSword[] = swords
-  .filter((s) => exhibitedSwordIds.has(s.id))
-  .map((s) => {
-    // 号がない刀は、見出しを「種別＋銘の先頭の部分」にする（銘の全文は刀剣詳細で出す）
-    const name = catalogSwordName(s);
-    return {
-      id: s.id,
-      heading: name.heading,
-      subtitle: name.subtitle,
-      designation: s.designation,
-      nbthkRank: s.nbthk_rank,
-      smiths: s.attributions.flatMap((a) => {
-        const smith = smiths.find((sm) => sm.id === a.smith_id);
-        return smith ? [{ name: smithDisplayName(smith), href: `/smiths/${smith.id}`, basis: a.basis }] : [];
-      }),
-    };
-  });
+// 有名な刀から順に渡す（同じ日に終わる刀・始まる刀は、この順に並ぶ）
+const nowSwords: NowSword[] = sortByFame(
+  swords.filter((s) => exhibitedSwordIds.has(s.id)),
+  famous.sword_ids,
+).map((s) => {
+  // 号がない刀は、見出しを「種別＋銘の先頭の部分」にする（銘の全文は刀剣詳細で出す）
+  const name = catalogSwordName(s);
+  return {
+    id: s.id,
+    heading: name.heading,
+    subtitle: name.subtitle,
+    designation: s.designation,
+    nbthkRank: s.nbthk_rank,
+    smiths: s.attributions.flatMap((a) => {
+      const smith = smiths.find((sm) => sm.id === a.smith_id);
+      return smith ? [{ name: smithDisplayName(smith), href: `/smiths/${smith.id}`, basis: a.basis }] : [];
+    }),
+  };
+});
 
-const endingExhibitions: EndingExhibition[] = exhibitions
-  .filter((ex) => ex.end_date !== null)
-  .map((ex) => {
-    const venue = venueById.get(ex.venue_id);
-    return {
-      id: ex.id,
-      start_date: ex.start_date,
-      end_date: ex.end_date,
-      status: ex.status,
-      title: ex.title,
-      venueText: venue ? `${venue.name}${ex.room ? ` ${ex.room}` : ""}　${venue.prefecture}${venue.city}` : ex.venue_id,
-      confidence: ex.confidence,
-    };
-  });
+// 入口の件数を数えるための日付だけ。刀が結び付いていない展覧会も含む
+const currentExhibitions = exhibitions.map(({ start_date, end_date, permanent, status }) => ({ start_date, end_date, permanent, status }));
 
-const newsExhibitions = await loadNews(buildToday);
-
-// 写真で見る刀（D-047）。写真のある刀を、有名な刀から6件（導入部の刀は除く）
-const PHOTO_CARDS = 6;
+// 写真で見る刀（D-047）。写真のある刀を、有名な刀から順に並べる（導入部の刀は除く）
 const photoSwords = sortByFame(
   swords.filter((s) => s.image !== undefined),
   famous.sword_ids,
 );
-const photoCards = photoSwords.filter((s) => s.id !== HERO_SWORD_ID).slice(0, PHOTO_CARDS);
+// 今日の日付で選び直しても足りるように、展示の予定がある刀のすべてと、予定のない刀の先頭の分だけを渡す
+const photoRest = photoSwords.filter((s) => s.id !== HERO_SWORD_ID && !exhibitedSwordIds.has(s.id)).slice(0, PHOTO_LIMIT);
+const photos: PhotoSword[] = await Promise.all(
+  photoSwords
+    .filter((s) => s.id !== HERO_SWORD_ID && (exhibitedSwordIds.has(s.id) || photoRest.includes(s)))
+    .map(async (s) => {
+      const image = await getImage({ src: swordImageAsset(s.image!), format: "webp", widths: [640, 1100] });
+      const name = catalogSwordName(s);
+      return {
+        id: s.id,
+        heading: name.heading,
+        subtitle: name.subtitle,
+        designation: s.designation,
+        holderText: s.holder_text,
+        image: { src: image.src, srcSet: image.srcSet.attribute, width: image.attributes.width, height: image.attributes.height },
+      };
+    }),
+);
 ---
 
 <BaseLayout seoTitle="推しの刀に、会いにゆく。日本刀の展示情報" width="full" current="home" darkTop>
   <section class="stage hero" id="search" aria-labelledby="h-hero">
     <div class="wrap">
       <h1 id="h-hero" class="t-display"><span>推しの刀に、</span><span>会いにゆく。</span></h1>
-      <p class="lead"><span>いま、どこで、いつまで。</span><span>号・銘・刀匠の名から探せます。</span></p>
+      <p class="lead"><span>いま、どこで、いつまで。</span><span>号・銘・刀匠の名や、行きたい県から探せます。</span></p>
       <div class="hero-search">
         <Search client:load />
       </div>
@@ -106,70 +110,17 @@ const photoCards = photoSwords.filter((s) => s.id !== HERO_SWORD_ID).slice(0, PH
     }
   </section>
 
-    <section class="sec" aria-labelledby="h-now">
-      <div class="wrap">
-        <NowOnDisplay client:load swords={nowSwords} exhibitions={nowExhibitions} buildToday={buildToday} />
-        <p class="more"><a href="/swords">すべての刀剣を見る</a></p>
-      </div>
-    </section>
-
-    <section class="sec" id="exhibitions" aria-labelledby="h-ending">
-      <div class="wrap">
-        <EndingSoon client:load exhibitions={endingExhibitions} buildToday={buildToday} />
-        <p class="more"><a href="/exhibitions">すべての展覧会を見る</a></p>
-      </div>
-    </section>
-
-  {
-    photoCards.length > 0 && (
-      <section class="stage photo-band" aria-labelledby="h-photos">
-        <div class="wrap">
-          <div class="sec-h">
-            <h2 id="h-photos">写真で見る刀</h2>
-            <span class="aside">写真のある刀は{photoSwords.length}件</span>
-          </div>
-          <ul class="photo-cards">
-            {photoCards.map((s) => {
-              const name = catalogSwordName(s);
-              return (
-                <li>
-                  <a href={`/swords/${s.id}`}>
-                    <Picture
-                      src={swordImageAsset(s.image!)}
-                      alt={`${name.heading}の刀身の全体`}
-                      formats={["webp"]}
-                      widths={[640, 1100]}
-                      sizes="(min-width: 768px) 520px, 78vw"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <span class="name">{name.heading}</span>
-                    <span class="meta">
-                      <DesignationMark designation={s.designation} />
-                      {[name.subtitle, s.holder_text].filter(Boolean).join("　")}
-                    </span>
-                  </a>
-                </li>
-              );
-            })}
-          </ul>
-          <p class="more"><a href="/swords?photo=1">写真のある刀をすべて見る</a></p>
-          <p class="photo-credit">
-            写真の<a href="https://colbase.nich.go.jp/" rel="noopener noreferrer" target="_blank">出典：ColBase（https://colbase.nich.go.jp/）</a
-            >を加工して作成。写真ごとのもとのページは、それぞれの刀のページに載せています。
-          </p>
-        </div>
-      </section>
-    )
-  }
-
-    <!-- 新着がないときに欄ごと消せるように、section は部品の中で出す -->
-    <NewsList client:load exhibitions={newsExhibitions} buildToday={buildToday} variant="top" />
-
-    <section class="sec" aria-label="載っている館について">
-      <div class="wrap">
-        <CoverageNote />
-        <p class="note-line"><a href="/guide">刀の基礎知識（部分の名前・見どころ・札の読み方）</a></p>
-      </div>
-    </section>
+    <TopSwords
+      client:load
+      swords={nowSwords}
+      famousIds={famous.sword_ids.filter((id) => exhibitedSwordIds.has(id))}
+      exhibitions={nowExhibitions}
+      photos={photos}
+      photoTotal={photoSwords.length}
+      allExhibitions={currentExhibitions}
+      buildToday={buildToday}
+    >
+      <CoverageNote />
+      <p class="note-line"><a href="/guide">刀の基礎知識（部分の名前・見どころ・札の読み方）</a></p>
+    </TopSwords>
 </BaseLayout>
