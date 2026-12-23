@@ -1,6 +1,5 @@
 // 「その年に会えた刀」の画像（D-037）に載せる内容の組み立てと、刀の名の並べ方。
 // 描画（year-card-draw.ts）からは切り離し、ここで単体テストする。画像は文字だけで組み、刀の写真は使わない（D-003）。
-import { columnHeight, splitColumns, verticalChars } from "./vertical";
 import type { Visit, VisitSword } from "./visits";
 
 /** 記録のある年（新しい順） */
@@ -36,16 +35,10 @@ export function yearSummary(visits: readonly Visit[], year: string): YearSummary
   };
 }
 
-export interface YearCardName {
-  text: string;
-  /** 筆の書体で書く候補（号）か */
-  isGo: boolean;
-}
-
 export interface YearCardContent {
   title: string;
-  /** 縦書きで並べる名 */
-  names: YearCardName[];
+  /** 並べる名（刀、または館） */
+  names: string[];
   /** 入りきらない名を数えるときの単位（「ほか○口」） */
   unit: string;
   stats: { label: string; value: number; unit: string }[];
@@ -60,123 +53,84 @@ export function yearCardContent({ year, swords, venues, exhibitionCount }: YearS
   return swords.length > 0
     ? {
         title: `${year}年に会えた刀`,
-        names: swords.map((s) => ({ text: s.heading, isGo: s.isGo })),
+        names: swords.map((s) => s.heading),
         unit: "口",
         stats: [{ label: "会えた刀", value: swords.length, unit: "口" }, ...visited],
       }
     : {
         title: `${year}年に訪れた館`,
-        names: venues.map((text) => ({ text, isGo: false })),
+        names: venues,
         unit: "館",
         stats: visited,
       };
 }
 
-// ---------- 刀の名の並べ方（縦書き、右から左へ。入りきらなければ下の段へ） ----------
+// ---------- 名の並べ方（横書き、上から下へ。1列に入りきらなければ列を増やす） ----------
 
-/** 文字の送り（文字の大きさに対する比） */
-export const NAME_LINE_HEIGHT = 1.12;
-const SIZE_MAX = 120;
+/** 1行の高さ（文字の大きさに対する比）。行の間に細い線を引く */
+export const NAME_ROW_HEIGHT = 1.8;
+/** 列の間（px） */
+export const NAME_COLUMN_GAP = 48;
+const SIZE_MAX = 84;
 /** スマホの画面（幅 375px）で読める大きさの下限 */
 const SIZE_MIN = 32;
 const SIZE_STEP = 4;
-const ROWS_MAX = 3;
-/** この文字数までの名・語は、途中で行を分けない（号は、いちばん長いもので7文字） */
-const ONE_COLUMN_CHARS = 8;
-/** 名の最大の文字数。超えた分は「…」にする */
-const NAME_MAX = 24;
-/** 名どうしの間と、2行に分けたときの行の間（文字の大きさに対する比） */
-const NAME_GAP = 0.7;
-const COLUMN_GAP = 0.12;
-const ROW_GAP = 0.8;
-
-export interface PlacedName {
-  /** names の何番目か */
-  index: number;
-  /** 右から順の行。null は空白 */
-  columns: (string | null)[][];
-  /** 各行の中心の横の位置 */
-  xs: number[];
-  /** 上端 */
-  y: number;
-}
+const COLUMNS_MAX = 2;
 
 export interface NameLayout {
   size: number;
-  placed: PlacedName[];
+  columns: number;
+  /** 並べる名。長すぎる名は「…」で切る */
+  placed: { text: string; x: number; y: number; width: number }[];
   /** 入りきらなかった数 */
   rest: number;
 }
 
-function nameColumns(text: string, size: number, height: number): (string | null)[][] | null {
-  const all = [...text];
-  const chars = verticalChars(all.length > NAME_MAX ? `${all.slice(0, NAME_MAX - 1).join("")}…` : text);
-  const fits = (columns: (string | null)[][]) => columns.every((c) => columnHeight(c, size, NAME_LINE_HEIGHT) <= height);
-  if (fits([chars])) return [chars];
-  // 空白の位置（「太刀 銘」と銘の間など）で2行に分ける。分けた行が収まらず、短い語だけなら、銘の途中では切らずに文字を小さくする
-  const spaces = chars.flatMap((c, i) => (c === null ? [i] : []));
-  const atSpace = spaces.map((i) => [chars.slice(0, i), chars.slice(i + 1)]).filter(fits).pop();
-  const longestWord = Math.max(...[...spaces, chars.length].map((end, i) => end - (i === 0 ? 0 : spaces[i - 1] + 1)));
-  if (chars.length <= ONE_COLUMN_CHARS || (!atSpace && longestWord <= ONE_COLUMN_CHARS)) return null;
-  const two = atSpace ?? splitColumns(chars, 2);
-  return fits(two) ? two : null;
-}
-
-/** 決めた大きさと段の数で、先頭から入るだけ並べる。段の高さに収まらない名があれば null */
-function placeNames(names: readonly string[], size: number, rows: number, width: number, height: number): NameLayout | null {
-  const rowHeight = (height - size * ROW_GAP * (rows - 1)) / rows;
-  const placed: PlacedName[] = [];
-  let row = 0;
-  let used = 0;
-  let widest = 0;
-  for (const [index, name] of names.entries()) {
-    const columns = nameColumns(name, size, rowHeight);
-    if (!columns) return null;
-    const blockWidth = size * (columns.length + COLUMN_GAP * (columns.length - 1));
-    if (used > 0 && used + size * NAME_GAP + blockWidth > width) {
-      row++;
-      used = 0;
-      if (row >= rows) break;
-    }
-    const start = used > 0 ? used + size * NAME_GAP : 0;
-    used = start + blockWidth;
-    widest = Math.max(widest, used);
-    placed.push({
-      index,
-      columns,
-      xs: columns.map((_, i) => width - start - size * (0.5 + i * (1 + COLUMN_GAP))),
-      y: row * (rowHeight + size * ROW_GAP),
-    });
-  }
-  // 全体を枠の中央に寄せる（横は、いちばん長い段に合わせる）
-  const bottom = Math.max(0, ...placed.map((p) => p.y + Math.max(...p.columns.map((c) => columnHeight(c, size, NAME_LINE_HEIGHT)))));
-  const dx = (width - widest) / 2;
-  const dy = (height - bottom) / 2;
-  return {
-    size,
-    placed: placed.map((p) => ({ ...p, xs: p.xs.map((x) => x - dx), y: p.y + dy })),
-    rest: names.length - placed.length,
-  };
-}
-
 /**
  * 名を枠に並べる。すべて入るうちで、いちばん大きな文字にする。
- * 最小の文字でも入りきらなければ、「ほか○口」の場所（restHeight）を空けて、入る分だけを並べる。
+ * 最小の文字でも入りきらなければ、最後の1つ分を「ほか○口」のために空けて、入る分だけを並べる。
+ * @param measure 文字の大きさを1としたときの、名の幅
  */
 export function layoutNames(
   names: readonly string[],
-  box: { width: number; height: number; restHeight: number },
+  box: { width: number; height: number },
+  measure: (text: string) => number,
 ): NameLayout {
+  const widest = Math.max(0, ...names.map(measure));
+  const columnWidth = (columns: number) => (box.width - NAME_COLUMN_GAP * (columns - 1)) / columns;
+  const rowsOf = (size: number) => Math.floor(box.height / (size * NAME_ROW_HEIGHT));
+
+  const place = (size: number, columns: number, count: number): NameLayout => {
+    const width = columnWidth(columns);
+    const rows = rowsOf(size);
+    return {
+      size,
+      columns,
+      placed: names.slice(0, count).map((name, i) => ({
+        text: cutToWidth(name, width / size, measure),
+        x: Math.floor(i / rows) * (width + NAME_COLUMN_GAP),
+        y: (i % rows) * size * NAME_ROW_HEIGHT,
+        width,
+      })),
+      rest: names.length - count,
+    };
+  };
+
   for (let size = SIZE_MAX; size >= SIZE_MIN; size -= SIZE_STEP) {
-    for (let rows = 1; rows <= ROWS_MAX; rows++) {
-      const layout = placeNames(names, size, rows, box.width, box.height);
-      if (layout?.rest === 0) return layout;
+    for (let columns = 1; columns <= COLUMNS_MAX; columns++) {
+      if (names.length <= rowsOf(size) * columns && widest * size <= columnWidth(columns)) return place(size, columns, names.length);
     }
   }
-  let best: NameLayout = { size: SIZE_MIN, placed: [], rest: names.length };
-  for (let rows = 1; rows <= ROWS_MAX; rows++) {
-    const layout = placeNames(names, SIZE_MIN, rows, box.width, box.height - box.restHeight);
-    if (layout && layout.rest < best.rest) best = layout;
+  // 名が長いか、数が多い。最小の文字で並べ、長い名は切る
+  for (let columns = 1; columns <= COLUMNS_MAX; columns++) {
+    if (names.length <= rowsOf(SIZE_MIN) * columns) return place(SIZE_MIN, columns, names.length);
   }
-  return best;
+  return place(SIZE_MIN, COLUMNS_MAX, rowsOf(SIZE_MIN) * COLUMNS_MAX - 1);
+}
+
+function cutToWidth(text: string, width: number, measure: (text: string) => number): string {
+  if (measure(text) <= width) return text;
+  const chars = [...text];
+  while (chars.length > 1 && measure(`${chars.join("")}…`) > width) chars.pop();
+  return `${chars.join("")}…`;
 }

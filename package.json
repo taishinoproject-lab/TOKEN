@@ -19,9 +19,7 @@
     "links:check": "tsx scripts/links/check.ts",
     "watch:due": "tsx scripts/watch/due.ts",
     "astro": "astro",
-    "icons": "tsx scripts/icons/build.ts",
-    "fonts:fude-glyphs": "tsx scripts/fonts/fude-glyphs.ts",
-    "fonts:fude-report": "tsx scripts/fonts/fude-report.ts"
+    "icons": "tsx scripts/icons/build.ts"
   },
   "dependencies": {
     "@astrojs/react": "^7.0.1",

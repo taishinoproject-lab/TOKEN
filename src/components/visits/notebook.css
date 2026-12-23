@@ -1,7 +1,4 @@
 /* 訪剣帖（T-210）。色と書体は docs/design/system.md。 */
-.nb-form {
-  margin-top: 8px;
-}
 .nb-form fieldset {
   border: 0;
   margin: 0;
@@ -10,10 +7,6 @@
 }
 .nb-form fieldset:disabled {
   opacity: 0.6;
-}
-.nb-form legend {
-  width: 100%;
-  margin-bottom: 0;
 }
 .nb-label {
   display: block;
@@ -31,9 +24,13 @@
   font-size: var(--text-caption);
   color: var(--color-ink-2);
 }
+.nb-form fieldset > .nb-label:first-of-type {
+  margin-top: 12px;
+}
 .nb-options {
-  margin-top: 10px;
-  border-top: 1px solid var(--color-line);
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
 }
 .nb-option {
   display: flex;
@@ -42,6 +39,35 @@
   padding: 12px 0;
   border-bottom: 1px solid var(--color-line);
   cursor: pointer;
+}
+/* 押すと選ぶ展覧会の行 */
+button.nb-option {
+  display: block;
+  width: 100%;
+  border-width: 0 0 1px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+}
+button.nb-option:hover .t {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+/* 選んだ展覧会 */
+.nb-chosen {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 0 14px;
+  border-bottom: 1px solid var(--color-line);
+}
+.nb-chosen p {
+  margin: 0;
+}
+.nb-chosen .nb-delete {
+  flex: none;
 }
 .nb-option[data-checked] {
   box-shadow: inset 2px 0 0 var(--color-ink);
@@ -54,13 +80,15 @@
   margin-top: 5px;
   accent-color: var(--color-ink);
 }
-.nb-option .t {
+.nb-option .t,
+.nb-chosen .t {
   display: block;
   font-size: var(--text-callout);
   font-weight: 600;
   line-height: 1.5;
 }
-.nb-option .v {
+.nb-option .v,
+.nb-chosen .v {
   display: block;
   font-size: var(--text-caption);
   color: var(--color-ink-2);
@@ -109,18 +137,35 @@
   }
 }
 .nb-message {
-  margin: 10px 0 0;
-  min-height: 1.6em;
+  margin: 0 0 12px;
   font-size: var(--text-footnote);
-  color: var(--color-live);
-}
-.nb-list-h {
-  margin-top: 56px;
-}
-.nb-empty {
-  padding: 14px 0;
-  font-size: var(--text-callout);
   color: var(--color-ink-2);
+}
+.nb-message:empty {
+  margin: 0;
+}
+/* 記録を追加する欄（記録があるときは畳む） */
+.nb-add {
+  margin-top: 8px;
+}
+.nb-add summary {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  font-size: var(--text-callout);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.nb-add summary::-webkit-details-marker {
+  display: none;
+}
+.nb-add summary::before {
+  content: "＋";
+  margin-right: 6px;
+}
+.nb-add[open] summary::before {
+  content: "－";
 }
 .nb-list {
   margin: 0;
@@ -203,7 +248,7 @@
   font-weight: 400;
   color: var(--color-ink-2);
 }
-.nb-delete:hover {
+.nb-list .nb-delete:hover {
   border-color: var(--color-alert);
   color: var(--color-alert);
 }

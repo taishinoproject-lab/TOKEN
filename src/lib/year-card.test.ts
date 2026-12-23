@@ -1,7 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { columnHeight } from "./vertical";
 import type { Visit, VisitSword } from "./visits";
-import { layoutNames, NAME_LINE_HEIGHT, visitYears, yearCardContent, yearSummary } from "./year-card";
+import { layoutNames, NAME_ROW_HEIGHT, visitYears, yearCardContent, yearSummary } from "./year-card";
 
 const sword = (id: string, heading = id): VisitSword => ({ id, heading, isGo: true });
 const visit = (over: Partial<Visit>): Visit => ({
@@ -47,29 +46,26 @@ describe("yearCardContent", () => {
   it("会えた刀の記録がない年は、訪れた館の名を載せる", () => {
     const c = yearCardContent(yearSummary([visit({})], "2026"));
     expect(c.title).toBe("2026年に訪れた館");
-    expect(c.names).toEqual([{ text: "東京国立博物館", isGo: false }]);
+    expect(c.names).toEqual(["東京国立博物館"]);
     expect(c.stats.map((s) => s.label)).toEqual(["訪れた館", "展覧会"]);
   });
 });
 
 describe("layoutNames", () => {
-  const box = { width: 824, height: 672, restHeight: 64 };
+  const box = { width: 936, height: 790 };
   const names = (n: number) => Array.from({ length: n }, (_, i) => ["鬼切丸", "三日月宗近", "古今伝授の太刀", "太刀 銘 国行"][i % 4]);
+  const measure = (text: string) => [...text].length;
 
   /** 枠からはみ出さず、名どうしが重ならないこと */
   const check = (list: string[]) => {
-    const layout = layoutNames(list, box);
-    const half = layout.size / 2;
-    const cells = layout.placed.flatMap((p) =>
-      p.columns.map((c, i) => ({ x: p.xs[i], top: p.y, bottom: p.y + columnHeight(c, layout.size, NAME_LINE_HEIGHT) })),
-    );
-    for (const [i, c] of cells.entries()) {
-      expect(c.x - half).toBeGreaterThanOrEqual(-0.01);
-      expect(c.x + half).toBeLessThanOrEqual(box.width + 0.01);
-      expect(c.top).toBeGreaterThanOrEqual(-0.01);
-      expect(c.bottom).toBeLessThanOrEqual(box.height + 0.01);
-      for (const d of cells.slice(i + 1)) {
-        expect(Math.abs(c.x - d.x) >= layout.size - 0.01 || c.bottom <= d.top + 0.01 || d.bottom <= c.top + 0.01).toBe(true);
+    const layout = layoutNames(list, box, measure);
+    const row = layout.size * NAME_ROW_HEIGHT;
+    for (const [i, p] of layout.placed.entries()) {
+      expect(measure(p.text) * layout.size).toBeLessThanOrEqual(p.width + 0.01);
+      expect(p.x + p.width).toBeLessThanOrEqual(box.width + 0.01);
+      expect(p.y + row).toBeLessThanOrEqual(box.height + 0.01);
+      for (const q of layout.placed.slice(i + 1)) {
+        expect(q.x >= p.x + p.width || Math.abs(q.y - p.y) >= row - 0.01).toBe(true);
       }
     }
     return layout;
@@ -82,23 +78,22 @@ describe("layoutNames", () => {
       return layout.size;
     });
     expect(sizes).toEqual([...sizes].sort((a, b) => b - a));
-    expect(sizes[0]).toBe(120);
+    expect(sizes[0]).toBe(84);
   });
 
-  it("入りきらないときは、先頭から入る分だけを並べ、残りの数を返す", () => {
+  it("入りきらないときは、「ほか○口」の場所を残して、先頭から入る分だけを並べる", () => {
     const layout = check(names(100));
     expect(layout.placed.length).toBeGreaterThan(20);
     expect(layout.placed.length + layout.rest).toBe(100);
-    expect(layout.placed.map((p) => p.index)).toEqual(layout.placed.map((_, i) => i));
+    const row = layout.size * NAME_ROW_HEIGHT;
+    expect(layout.placed.at(-1)!.y + row * 2).toBeLessThanOrEqual(box.height);
   });
 
-  it("長い名は、空白の位置を優先して2行に分け、長すぎる名は「…」で切る", () => {
-    const layout = check(Array.from({ length: 12 }, () => "太刀 銘 信濃守国広造"));
-    expect(layout.placed[0].columns.map((c) => c.map((x) => x ?? " ").join(""))).toEqual(["太刀 銘", "信濃守国広造"]);
-    expect(check(["あ".repeat(80)]).placed[0].columns.flat().at(-1)).toBe("︙");
+  it("長すぎる名は「…」で切る", () => {
+    expect(check(["あ".repeat(80)]).placed[0].text).toMatch(/^あ+…$/);
   });
 
   it("名がなければ空", () => {
-    expect(layoutNames([], box).placed).toEqual([]);
+    expect(layoutNames([], box, measure).placed).toEqual([]);
   });
 });
