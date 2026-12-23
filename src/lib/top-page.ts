@@ -67,10 +67,10 @@ export function comingToDisplay(
 }
 
 /**
- * 「これから会える刀」に出す分を選ぶ。同じ展覧会の刀だけで枠が埋まらないように、有名な刀を先に選び、
- * 足りない分をほかの刀で埋める。並びは、選んだあとも始まりの近い順のまま。
+ * 「いま会える刀」「これから会える刀」に出す分を選ぶ（D-054）。同じ展覧会の刀だけで枠が埋まらないように、
+ * 有名な刀を先に選び、足りない分をほかの刀で埋める。並びは、選んだあとも、渡された順（日付の近い順）のまま。
  */
-export function comingPicks(items: readonly ComingItem[], famousIds: ReadonlySet<string>, limit: number): ComingItem[] {
+export function famousFirstPicks<T extends { swordId: string }>(items: readonly T[], famousIds: ReadonlySet<string>, limit: number): T[] {
   const chosen = new Set(
     [...items.filter((i) => famousIds.has(i.swordId)), ...items.filter((i) => !famousIds.has(i.swordId))].slice(0, limit),
   );

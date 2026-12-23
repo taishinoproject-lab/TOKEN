@@ -5,7 +5,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { formatMonthDayWeek, todayJst, untilLabel } from "../lib/date";
 import type { Designation, Exhibition } from "../lib/schema";
 import { exhibitionStatus } from "../lib/status";
-import { comingPicks, comingToDisplay, photoPicks, type PhotoDisplay } from "../lib/top-page";
+import { comingToDisplay, famousFirstPicks, photoPicks, type PhotoDisplay } from "../lib/top-page";
 import { venueWithPrefecture } from "../lib/ui-format";
 import { displayRow } from "./display-row";
 import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
@@ -31,7 +31,7 @@ type ExhibitionDates = Pick<Exhibition, "start_date" | "end_date" | "permanent" 
 interface Props {
   /** 展示の予定がある刀。有名な刀から順に並べて渡す（同じ日の中の並びになる） */
   swords: NowSword[];
-  /** 有名な刀（data/famous-swords.json）のうち、swords にあるもの。「これから会える刀」で先に選ぶ */
+  /** 有名な刀（data/famous-swords.json）のうち、swords にあるもの。「いま会える刀」「これから会える刀」で先に選ぶ */
   famousIds: string[];
   /** 刀が結び付いている、開催中・開催予定の展覧会 */
   exhibitions: NowExhibition[];
@@ -54,7 +54,7 @@ export function ComingSwordsView({ swords, famousIds, exhibitions, today }: Pick
     exhibitions,
     today,
   );
-  const rows = comingPicks(coming, new Set(famousIds), COMING_LIMIT).flatMap((item) => {
+  const rows = famousFirstPicks(coming, new Set(famousIds), COMING_LIMIT).flatMap((item) => {
     const sword = swordById.get(item.swordId);
     const ex = exhibitionById.get(item.exhibitionId);
     return sword && ex ? [displayRow(sword, ex, <span className="from">{formatMonthDayWeek(item.from)}から</span>)] : [];
@@ -154,7 +154,7 @@ export default function TopSwords({ swords, famousIds, exhibitions, photos, phot
     <>
       <section className="sec" aria-labelledby="h-now">
         <div className="wrap">
-          <NowOnDisplayView swords={swords} exhibitions={exhibitions} today={today} />
+          <NowOnDisplayView swords={swords} famousIds={famousIds} exhibitions={exhibitions} today={today} />
         </div>
       </section>
 

@@ -134,7 +134,7 @@ describe("NowOnDisplayView（いま会える刀）", () => {
   ];
 
   it("今日の日付で、展示中の刀だけを目録に出す", () => {
-    const out = renderToStaticMarkup(<NowOnDisplayView swords={swords} exhibitions={nowExhibitions} today="2026-10-07" />);
+    const out = renderToStaticMarkup(<NowOnDisplayView famousIds={[]} swords={swords} exhibitions={nowExhibitions} today="2026-10-07" />);
     expect(out).toContain("10月7日現在、1件を展示中");
     expect(out).toContain("三日月宗近");
     expect(out).not.toContain("童子切安綱");
@@ -142,7 +142,7 @@ describe("NowOnDisplayView（いま会える刀）", () => {
   });
 
   it("展示中の刀がなければ、そう書く", () => {
-    const out = renderToStaticMarkup(<NowOnDisplayView swords={swords} exhibitions={nowExhibitions} today="2027-01-01" />);
+    const out = renderToStaticMarkup(<NowOnDisplayView famousIds={[]} swords={swords} exhibitions={nowExhibitions} today="2027-01-01" />);
     expect(out).toContain("0件");
     expect(out).toContain("今日、展示されている刀は登録されていません。");
   });
@@ -166,7 +166,7 @@ describe("トップの刀の欄（残り日数・これから会える刀・写�
   const list = [show("A", "2026-12-01", "2026-12-27", ["now"]), show("B", "2027-01-08", "2027-03-18", ["next", "now"], { room: "展示室1" })];
 
   it("いま会える刀：30日以内に終わる刀にだけ残りの日数を付け、館に都道府県を添える", () => {
-    const now = (today: string) => renderToStaticMarkup(<NowOnDisplayView swords={swords} exhibitions={list} today={today} />);
+    const now = (today: string) => renderToStaticMarkup(<NowOnDisplayView famousIds={[]} swords={swords} exhibitions={list} today={today} />);
     expect(now("2026-12-23")).toContain('<span class="remaining">あと4日</span>');
     expect(now("2026-12-26")).toContain("明日まで");
     expect(now("2026-12-27")).toContain("本日まで");
@@ -177,7 +177,7 @@ describe("トップの刀の欄（残り日数・これから会える刀・写�
   it("いま会える刀：10件までは全部を出し、すべて見るリンクは出さない", () => {
     const ids = Array.from({ length: NOW_LIMIT }, (_, i) => `s${i}`);
     const out = renderToStaticMarkup(
-      <NowOnDisplayView swords={ids.map((id) => sword(id, id))} exhibitions={[show("C", "2026-12-01", "2027-03-01", ids)]} today="2026-12-23" />,
+      <NowOnDisplayView famousIds={[]} swords={ids.map((id) => sword(id, id))} exhibitions={[show("C", "2026-12-01", "2027-03-01", ids)]} today="2026-12-23" />,
     );
     expect(out.match(/class="c-name"/g)).toHaveLength(10);
     expect(out).toContain("12月23日現在、10件を展示中");
@@ -189,12 +189,21 @@ describe("トップの刀の欄（残り日数・これから会える刀・写�
     // 常設展示を先に渡しても、最後に並ぶので10件から外れる
     const shows = [show("P", "2026-01-01", null, ["s0"], { permanent: true }), show("C", "2026-12-01", "2027-03-01", ids.slice(1))];
     const out = renderToStaticMarkup(
-      <NowOnDisplayView swords={ids.map((id) => sword(id, `${id}丸`))} exhibitions={shows} today="2026-12-23" />,
+      <NowOnDisplayView famousIds={[]} swords={ids.map((id) => sword(id, `${id}丸`))} exhibitions={shows} today="2026-12-23" />,
     ).replaceAll("<!-- -->", "");
     expect(out.match(/class="c-name"/g)).toHaveLength(NOW_LIMIT);
     expect(out).not.toContain("s0丸");
     expect(out).toContain("12月23日現在、11件を展示中");
     expect(out).toContain('<a href="/swords?display=1">いま会える刀をすべて見る（11件）</a>');
+
+    // 有名な刀は、終わりが遠くても（常設展示でも）10件に入り、並びは終わりが近い順のまま
+    const withFamous = renderToStaticMarkup(
+      <NowOnDisplayView famousIds={["s0"]} swords={ids.map((id) => sword(id, `${id}丸`))} exhibitions={shows} today="2026-12-23" />,
+    ).replaceAll("<!-- -->", "");
+    expect(withFamous.match(/class="c-name"/g)).toHaveLength(NOW_LIMIT);
+    expect(withFamous.indexOf("s0丸")).toBeGreaterThan(withFamous.indexOf("s9丸"));
+    expect(withFamous).not.toContain("s10丸");
+    expect(withFamous).toContain("11件を展示中。有名な刀を中心に、終わりが近い順");
   });
 
   it("これから会える刀：始まりの日・館・展覧会を出し、いま会える刀は出さない", () => {
@@ -480,7 +489,7 @@ describe("展示日の分からない出品の表示（D-032）", () => {
   });
 
   it("トップの「いま会える刀」には出さない", () => {
-    const out = renderToStaticMarkup(<NowOnDisplayView swords={swords} exhibitions={list} today="2026-12-22" />);
+    const out = renderToStaticMarkup(<NowOnDisplayView famousIds={[]} swords={swords} exhibitions={list} today="2026-12-22" />);
     expect(out).not.toContain("架空丸");
   });
 });
