@@ -201,6 +201,20 @@
     "holder_text": "北野天満宮",
     "story": "源氏の宝刀「髭切」が、鬼女の片腕を切り落としたことで「鬼切丸」と呼ばれるようになったという（『平家物語』の伝説）。最上家にあった江戸時代には、入れた箱の下をくぐると病をよけられるといわれ、参勤交代の道中に人が集まったという逸話も残る。",
     "provenance": "源頼朝ら源氏→新田義貞→斯波高経→大崎斯波家→最上家→北野天満宮（有志により奉納）",
+    "episodes": [
+      {
+        "text": "名高い刀として、享保17年（1732）には8代将軍の徳川吉宗が、明治3年（1870）には明治天皇が、実物を見たと伝わる。",
+        "source_urls": [
+          "https://kitanotenmangu.or.jp/story/%E5%8C%97%E9%87%8E%E5%A4%A9%E6%BA%80%E5%AE%AE%E3%81%A8%E5%AE%9D%E5%88%80/"
+        ]
+      },
+      {
+        "text": "最上家を離れるとき、家宝が散り散りになるのを惜しんだ滋賀県令の籠手田安定が呼びかけ、有志が北野の神社に納めた。持ち主の夢に、刀が「最上に帰ろう」と叫んで現れた、という話も残る。",
+        "source_urls": [
+          "https://kitanotenmangu.or.jp/story/%E5%8C%97%E9%87%8E%E5%A4%A9%E6%BA%80%E5%AE%AE%E3%81%A8%E5%AE%9D%E5%88%80/"
+        ]
+      }
+    ],
     "official_image_url": "https://kitanotenmangu.or.jp/story/%E5%8C%97%E9%87%8E%E5%A4%A9%E6%BA%80%E5%AE%AE%E3%81%A8%E5%AE%9D%E5%88%80/",
     "sources": [
       {
@@ -5456,7 +5470,7 @@
         ]
       },
       {
-        "part": "外装",
+        "part": "鎖",
         "text": "腰に下げる部分に、武具用の鎖を使っている。刀身と外装が同じころに作られ、そろって残る例は少ない。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100181&content_part_id=0&content_pict_id=0"
@@ -5467,15 +5481,6 @@
         "text": "丁子の刃文に、沸がつく。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159215"
-        ]
-      }
-    ],
-    "episodes": [
-      {
-        "text": "上杉家が静岡の三嶋大社に納め、長く神社に伝わった。明治20年（1887）に、明治天皇へ献上された。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/tnm/F-147",
-          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100181&content_part_id=0&content_pict_id=0"
         ]
       }
     ],
@@ -8086,12 +8091,34 @@
     "holder_text": "公益財団法人徳川ミュージアム",
     "story": "大正12年（1923）の関東大震災で被災し、焼けた刀として今に伝わる。",
     "provenance": "伊達政宗→徳川光圀（水戸徳川家2代。譲られたという逸話がある）→徳川ミュージアム",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "関東大震災で焼け、もとの輝きは失われている。水戸徳川家は、焼けあとから刀を集め、守り伝えてきた。",
+        "source_urls": [
+          "https://www.tokugawa.gr.jp/study/research/token/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "2016年に、震災で焼けた刀を今の刀匠が再現する取り組みが始まり、2018年に燭台切光忠の写しが完成した。",
+        "source_urls": [
+          "https://www.tokugawa.gr.jp/study/research/token/"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/238448",
         "title": "文化遺産オンライン「刀 銘 無銘（燭台切光忠）」（徳川ミュージアム）",
         "retrieved_at": "2026-12-22",
         "quote": "刀 銘 無銘 （燭台切光忠）"
+      },
+      {
+        "url": "https://www.tokugawa.gr.jp/study/research/token/",
+        "title": "徳川ミュージアム「刀剣プロジェクト」（関東大震災での被災、2018年に写しが完成したこと）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -8200,6 +8227,23 @@
     "holder_text": "徳川美術館",
     "story": "長巻を脇指に直した姿が、鯰の尾に似ることが号の由来。大坂城の落城で焼け、初代越前康継が焼き直した。",
     "provenance": "織田信雄→豊臣秀吉→豊臣秀頼→徳川家康→徳川義直（尾張徳川家初代）→徳川美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い刃文（直刃）。作者の吉光が属した、粟田口派の得意な形。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "織田信雄の家老、岡田重孝を斬った脇指だという言い伝えもある。のちに豊臣秀吉から秀頼へ受け継がれ、豊臣家の名刀となった。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/"
+        ]
+      }
+    ],
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/",
     "sources": [
       {
@@ -8406,6 +8450,22 @@
     "holder_text": "建勲神社",
     "story": "今川義元が持っていた刀。義元が討たれたとき織田信長が手に入れ、短く磨り上げて、そのいきさつを金象嵌で入れた。",
     "provenance": "三好正長（宗三）→武田信虎→今川義元→織田信長→松尾社の神官→豊臣秀吉→豊臣秀頼→徳川家康→（徳川家達の寄進）→建勲神社",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い線に、乱れが交じる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165145"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "溝（棒樋）が、表と裏の両方に通る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165145"
+        ]
+      }
+    ],
     "access_note": {
       "text": "2026年2月〜3月に、京都国立博物館の特集展示に出品されました。",
       "source_urls": [
@@ -8565,6 +8625,23 @@
     "holder_text": "京都国立博物館",
     "story": "坂本龍馬の佩刀。龍馬が京都の近江屋で襲われたとき、鞘に入ったままこの刀で敵の刀を受け止めようとしたという。",
     "provenance": "坂本家→坂本龍馬→坂本家→京都国立博物館（昭和6年に寄贈）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "いまは、反りがほとんどない。大正2年（1913）の釧路の大火で焼けた影響と考えられている。",
+        "source_urls": [
+          "https://ryoma-kinenkan.jp/document/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "兄の権平から贈られた刀。慶応3年（1867）6月、龍馬は兄への手紙に、いつも身に帯びていて、人からもほめられると、お礼を書いた。",
+        "source_urls": [
+          "https://ryoma-kinenkan.jp/document/"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/509187",
     "sources": [
       {
@@ -8587,6 +8664,11 @@
         "url": "https://www.kochi-johaku.jp/lp/nankai-taro-choson/assets/pdf/1_Sakamoto-Ryoma-Memorial-Museum-Kochi.pdf",
         "title": "高知県立坂本龍馬記念館の展示解説（龍馬の佩刀「吉行」は坂本家の家宝で、兄の権平から贈られた。同館蔵の「陸奥守吉行」はその兄弟刀）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://ryoma-kinenkan.jp/document/",
+        "title": "高知県立坂本龍馬記念館「所蔵品」（龍馬の「吉行」が釧路の大火にあい、反りがほとんどないこと。慶応3年6月24日の手紙）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -8624,6 +8706,30 @@
     "holder_text": "土方歳三資料館",
     "story": "新選組副長・土方歳三の最後の佩刀。刀身は、命日（5月11日）の前後など期間を限って公開される。日野市の指定有形文化財。",
     "provenance": "松平家（会津藩主）→土方歳三→土方家（土方歳三資料館）",
+    "highlights": [
+      {
+        "part": "刃",
+        "text": "京都の見回りや戊辰戦争で使われた跡が、刃に残っている。",
+        "source_urls": [
+          "https://www.city.hino.lg.jp/shisei/keywords/1014655/1014763.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "赤い鞘に、鳳凰と牡丹が描かれている。",
+        "source_urls": [
+          "https://www.city.hino.lg.jp/shisei/keywords/1014655/1014763.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "会津藩主の松平家から授かった刀で、土方歳三の最後の差料となった。かつては刃こぼれが見られ、戦いの様子を伝えていたという。",
+        "source_urls": [
+          "https://www.hijikata-toshizo.jp/exhibition"
+        ]
+      }
+    ],
     "access_note": {
       "text": "刀身は、土方歳三の命日（5月11日）の前後など、年に1〜2回の期間だけ公開されます。",
       "source_urls": [
@@ -8646,6 +8752,11 @@
         "url": "https://www.city.hino.lg.jp/bunka/bunka/bunkazai/1003232.html",
         "title": "日野市「指定文化財一覧」（「刀 銘和泉守兼定 附打刀拵」、昭和40年6月9日指定）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.hino.lg.jp/shisei/keywords/1014655/1014763.html",
+        "title": "日野市「和泉守兼定」（1867年に作られたこと、刃に残る形跡、赤い鞘の鳳凰と牡丹）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
