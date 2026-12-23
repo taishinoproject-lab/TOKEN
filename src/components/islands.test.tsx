@@ -10,6 +10,7 @@ import { VenueNoticesView } from "./VenueNotices";
 import { PrefectureSection, SwordItem } from "./Search";
 import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
+import { SwordLeadView } from "./SwordLead";
 
 const base = {
   room: "本館13室",
@@ -50,57 +51,80 @@ const holder = { text: "東京国立博物館", href: "/venues/tnm" };
 const render = (today: string, list = exhibitions) =>
   renderToStaticMarkup(<SwordExhibitView swordId="s" holder={holder} exhibitions={list} today={today} />);
 
+const text = (html: string) => html.replace(/<!-- -->/g, "").replace(/<[^>]*>/g, " ").replace(/ +/g, " ").trim();
+const lead = (today: string, list = exhibitions) =>
+  renderToStaticMarkup(<SwordLeadView swordId="s" exhibitions={list} today={today} />);
+
+describe("SwordLeadView（刀のページの先頭の結論。D-058）", () => {
+  const inPrefecture = exhibitions.map((e) => ({ ...e, venue: { name: "東京国立博物館", prefecture: "東京都" } }));
+
+  it("いま会える刀：状態・終わりの日・館を、この順に出す", () => {
+    expect(text(lead("2026-10-07", inPrefecture))).toBe("いま会えます 10月25日（日）まで 東京国立博物館（東京都）");
+  });
+
+  it("これから会える刀：始まりの日を出す。来年なら年を付け、未確認なら要確認と出す", () => {
+    expect(text(lead("2026-09-10", inPrefecture))).toBe("次に会える 10月6日（火）から 東京国立博物館（東京都）");
+    expect(text(lead("2026-11-01", inPrefecture))).toBe("次に会える 要確認 2027年2月3日（水）から 東京国立博物館（東京都）");
+  });
+
+  it("予定がない刀：会えないとは言い切らず、見つかっていないと書く", () => {
+    for (const out of [lead("2027-04-01"), lead("2026-10-07", [])]) {
+      expect(out).toContain('data-status="none"');
+      expect(text(out)).toBe("展示の予定は見つかっていません 公式サイトで発表が確認できたら載せます。");
+    }
+  });
+
+  it("終了日が未定（D-012）、常設展示（D-041）", () => {
+    const open = { ...inPrefecture[1], start_date: "2026-07-01", end_date: null, confidence: "confirmed" as const };
+    expect(text(lead("2026-10-07", [open]))).toContain("いま会えます 会期未定（公式サイトで確認）");
+    expect(text(lead("2026-10-07", [{ ...open, permanent: true }]))).toContain("いま会えます 常設展示");
+  });
+});
+
 describe("SwordExhibitView（刀剣詳細の展示欄）", () => {
-  it("1. いま会えます：終了日・会場・展覧会・この刀の展示・観覧料を表に出す", () => {
+  it("いま会える刀：会場・展覧会・この刀の展示・観覧料・次に会える展示を出し、先頭の結論は繰り返さない", () => {
     const out = render("2026-10-07");
     expect(out).toContain('data-status="on_display"');
-    expect(out).toContain("いま会えます");
-    expect(out).toContain("10月25日（日）まで");
     expect(out).toContain("本館13室");
     expect(out).toContain("2026年9月1日（火）〜10月25日（日）");
     expect(out).toContain("後期（10月6日〜10月25日）");
     expect(out).toContain("一般 1,000円");
     expect(out).toContain("展示情報の最終確認日：2026年10月7日");
-    // 判定に使わなかった開催予定の展覧会は「ほかの展示の予定」に出す
-    expect(out).toContain("ほかの展示の予定");
-    expect(out).toContain("特別展");
+    expect(text(out)).toMatch(/次に会える 2027年2月3日（水）から 要確認 3月14日（日）まで 特別展/);
+    expect(out).not.toContain("いま会えます");
+    expect(out).not.toContain("前回の公開");
+    // 「次に会える」に出した展覧会は、「ほかの展示の予定」では繰り返さない
+    expect(out).not.toContain("ほかの展示の予定");
+    expect(out.match(/特別展/g)).toHaveLength(1);
   });
 
-  it("2. 展覧会は開催中だが、この刀はこれから", () => {
+  it("次より後の展示は「ほかの展示の予定」に出す", () => {
+    const later = { ...exhibitions[1], id: "later", title: "春の展示", start_date: "2027-04-01", end_date: "2027-05-30" };
+    const out = render("2026-10-07", [...exhibitions, later]);
+    expect(out).toContain("ほかの展示の予定");
+    expect(out.match(/春の展示/g)).toHaveLength(1);
+  });
+
+  it("展覧会は開催中だが、この刀はこれから：展示される期間を書く", () => {
     const out = render("2026-09-10");
     expect(out).toContain('data-status="coming_in_ongoing"');
-    expect(out).toContain("10月6日から展示");
+    expect(out).toContain("後期（10月6日〜10月25日）");
   });
 
-  it("3. 開催予定：未確認の展示情報には要確認の注意欄を出す。観覧料がなければ行を出さない", () => {
+  it("開催予定：未確認の展示情報には要確認の注意欄を出す。観覧料と、会期と同じ展示期間は、行を出さない", () => {
     const out = render("2026-11-01");
     expect(out).toContain('data-status="upcoming_exhibition"');
-    expect(out).toContain("開催予定");
-    expect(out).toContain("2月3日（水）から展示");
     expect(out).toContain('class="warn"');
     expect(out).toContain("要確認");
     expect(out).not.toContain("観覧料");
+    expect(out).not.toContain("この刀の展示</th>");
   });
 
-  it("4. どれでもない：所蔵先を出す", () => {
+  it("予定がない刀：所蔵先と、前回の公開（終わった展示のうち最も新しいもの）を出す", () => {
     const out = render("2027-04-01");
     expect(out).toContain('data-status="none"');
-    expect(out).toContain("展示中の情報はありません");
-    expect(out).toContain("所蔵先");
     expect(out).toContain('<a href="/venues/tnm">東京国立博物館</a>');
-    expect(out).toContain("まだ予定が見つかっていません");
-    // 前回の公開：終わった展示のうち、最も新しいもの
-    expect(out).toContain("前回の公開");
-    expect(out).toContain("2027年3月14日まで");
-    expect(out).toContain("特別展");
-  });
-
-  it("いま展示中の刀には、次に会える展示も並べる。次がなければ、まだ見つかっていないと書く", () => {
-    const out = render("2026-10-07");
-    expect(out).toContain("次に会える");
-    expect(out).toContain("2027年2月3日（水）");
-    expect(out).not.toContain("前回の公開");
-    expect(render("2026-10-07", [exhibitions[0]])).toContain("まだ予定が見つかっていません");
+    expect(text(out)).toMatch(/前回の公開 2027年3月14日まで 特別展/);
   });
 
   it("予定がないときは、所蔵館の展示案内へのリンクを出す", () => {
@@ -131,7 +155,7 @@ describe("SwordExhibitView（刀剣詳細の展示欄）", () => {
       );
     // 予定がない（終わった展示だけ・展示の登録なし）
     for (const out of [view("2027-04-01"), view("2026-10-07", [])]) {
-      expect(out).toMatch(/まだ予定が見つかっていません.*常設展示はありません。.*公式サイトで発表が確認できたら載せます。/s);
+      expect(out).toContain("常設展示はありません。");
       expect(out).toContain('href="#src-2" aria-label="出典2"');
       expect(out).toContain('href="#src-4" aria-label="出典4"');
     }
@@ -142,12 +166,6 @@ describe("SwordExhibitView（刀剣詳細の展示欄）", () => {
     }
     // 案内のない刀
     expect(render("2027-04-01")).not.toContain('class="ref"');
-  });
-
-  it("会期未定（D-012）の展示は「いま会えます・会期未定」", () => {
-    const out = render("2026-10-07", [{ ...exhibitions[1], id: "open", start_date: "2026-07-01", end_date: null }]);
-    expect(out).toContain("会期未定（公式サイトで確認）");
-    expect(out).not.toContain("あと");
   });
 });
 
@@ -636,8 +654,8 @@ describe("展示日の分からない出品の表示（D-032）", () => {
   it("刀のページ：「出品予定」と表示し、「いま会えます」とは出さない", () => {
     const out = render("2026-12-22", [announced]);
     expect(out).toContain('data-status="announced"');
-    expect(out).toContain("出品予定");
-    expect(out).toContain("展示日は公式サイトで確認してください");
+    expect(text(lead("2026-12-22", [announced]))).toMatch(/^出品予定 展示日は 要確認 /);
+    expect(lead("2026-12-22", [announced])).toContain("会期 ");
     expect(out).toContain("展示替えがあり、この刀の展示日は公式ページに記載がありません");
     expect(out).toContain("観覧料");
     expect(out).not.toContain("いま会えます");
