@@ -109,6 +109,7 @@ const photos: PhotoSword[] = await Promise.all(
     <TopSwords
       client:load
       swords={nowSwords}
+      famousIds={famous.sword_ids.filter((id) => exhibitedSwordIds.has(id))}
       exhibitions={nowExhibitions}
       photos={photos}
       photoTotal={photoSwords.length}

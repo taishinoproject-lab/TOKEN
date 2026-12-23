@@ -66,6 +66,17 @@ export function comingToDisplay(
     .sort((a, b) => (a.from < b.from ? -1 : a.from > b.from ? 1 : 0));
 }
 
+/**
+ * 「これから会える刀」に出す分を選ぶ。同じ展覧会の刀だけで枠が埋まらないように、有名な刀を先に選び、
+ * 足りない分をほかの刀で埋める。並びは、選んだあとも始まりの近い順のまま。
+ */
+export function comingPicks(items: readonly ComingItem[], famousIds: ReadonlySet<string>, limit: number): ComingItem[] {
+  const chosen = new Set(
+    [...items.filter((i) => famousIds.has(i.swordId)), ...items.filter((i) => !famousIds.has(i.swordId))].slice(0, limit),
+  );
+  return items.filter((i) => chosen.has(i));
+}
+
 /** 写真の下に出す、いま会える期限か、次に会える日。どちらもなければ null */
 export type PhotoDisplay = ({ kind: "now" } & NowOnDisplayItem) | ({ kind: "coming" } & ComingItem) | null;
 

@@ -5,7 +5,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { formatMonthDayWeek, openEndLabel, todayJst } from "../lib/date";
 import type { Designation, Exhibition } from "../lib/schema";
 import { exhibitionStatus } from "../lib/status";
-import { comingToDisplay, photoPicks, type PhotoDisplay } from "../lib/top-page";
+import { comingPicks, comingToDisplay, photoPicks, type PhotoDisplay } from "../lib/top-page";
 import { displayRow, venueWithPrefecture } from "./display-row";
 import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import Catalog from "./ui/Catalog";
@@ -30,6 +30,8 @@ type ExhibitionDates = Pick<Exhibition, "start_date" | "end_date" | "permanent" 
 interface Props {
   /** 展示の予定がある刀。有名な刀から順に並べて渡す（同じ日の中の並びになる） */
   swords: NowSword[];
+  /** 有名な刀（data/famous-swords.json）のうち、swords にあるもの。「これから会える刀」で先に選ぶ */
+  famousIds: string[];
   /** 刀が結び付いている、開催中・開催予定の展覧会 */
   exhibitions: NowExhibition[];
   /** 写真のある刀のうち、欄に出る可能性のあるもの。有名な刀から順に並べて渡す */
@@ -43,15 +45,15 @@ interface Props {
   children?: ReactNode;
 }
 
-export function ComingSwordsView({ swords, exhibitions, today }: Pick<Props, "swords" | "exhibitions"> & { today: string }) {
+export function ComingSwordsView({ swords, famousIds, exhibitions, today }: Pick<Props, "swords" | "famousIds" | "exhibitions"> & { today: string }) {
   const swordById = new Map(swords.map((s) => [s.id, s]));
   const exhibitionById = new Map(exhibitions.map((e) => [e.id, e]));
-  const items = comingToDisplay(
+  const coming = comingToDisplay(
     swords.map((s) => s.id),
     exhibitions,
     today,
   );
-  const rows = items.slice(0, COMING_LIMIT).flatMap((item) => {
+  const rows = comingPicks(coming, new Set(famousIds), COMING_LIMIT).flatMap((item) => {
     const sword = swordById.get(item.swordId);
     const ex = exhibitionById.get(item.exhibitionId);
     return sword && ex ? [displayRow(sword, ex, <span className="from">{formatMonthDayWeek(item.from)}から</span>)] : [];
@@ -61,7 +63,7 @@ export function ComingSwordsView({ swords, exhibitions, today }: Pick<Props, "sw
     <>
       <div className="sec-h">
         <h2 id="h-coming">これから会える刀</h2>
-        <span className="aside">始まりが近い順</span>
+        <span className="aside">有名な刀を中心に、始まりが近い順</span>
       </div>
       {rows.length === 0 ? (
         <p className="empty">これから展示が始まる刀は、登録されていません。</p>
@@ -147,7 +149,7 @@ export function ExhibitionEntranceView({ exhibitions, today }: { exhibitions: re
   );
 }
 
-export default function TopSwords({ swords, exhibitions, photos, photoTotal, allExhibitions, buildToday, children }: Props) {
+export default function TopSwords({ swords, famousIds, exhibitions, photos, photoTotal, allExhibitions, buildToday, children }: Props) {
   const [today, setToday] = useState(buildToday);
   useEffect(() => {
     setToday(todayJst());
@@ -162,7 +164,7 @@ export default function TopSwords({ swords, exhibitions, photos, photoTotal, all
 
       <section className="sec" aria-labelledby="h-coming">
         <div className="wrap">
-          <ComingSwordsView swords={swords} exhibitions={exhibitions} today={today} />
+          <ComingSwordsView swords={swords} famousIds={famousIds} exhibitions={exhibitions} today={today} />
         </div>
       </section>
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { comingToDisplay, nowOnDisplay, photoPicks, remainingDaysLabel, remainingText } from "./top-page";
+import { comingPicks, comingToDisplay, nowOnDisplay, photoPicks, remainingDaysLabel, remainingText } from "./top-page";
 
 const exhibitions = [
   {
@@ -143,5 +143,24 @@ describe("remainingDaysLabel（D-020）", () => {
     expect(remainingDaysLabel(1)).toBe("明日まで");
     expect(remainingDaysLabel(5)).toBe("あと5日");
     expect(remainingDaysLabel(30)).toBe("あと30日");
+  });
+});
+
+describe("comingPicks（これから会える刀に出す分）", () => {
+  const items = [
+    { swordId: "a", exhibitionId: "x", from: "2026-12-25" },
+    { swordId: "b", exhibitionId: "x", from: "2026-12-25" },
+    { swordId: "famous-1", exhibitionId: "y", from: "2027-01-05" },
+    { swordId: "famous-2", exhibitionId: "z", from: "2027-01-08" },
+  ];
+  const famous = new Set(["famous-1", "famous-2"]);
+
+  it("有名な刀を先に選ぶ", () => {
+    expect(comingPicks(items, famous, 2).map((i) => i.swordId)).toEqual(["famous-1", "famous-2"]);
+  });
+
+  it("足りない分はほかの刀で埋め、並びは始まりの近い順のままにする", () => {
+    expect(comingPicks(items, famous, 3).map((i) => i.swordId)).toEqual(["a", "famous-1", "famous-2"]);
+    expect(comingPicks(items, famous, 9)).toEqual(items);
   });
 });

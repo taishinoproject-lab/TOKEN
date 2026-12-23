@@ -174,7 +174,7 @@ describe("トップの刀の欄（残り日数・これから会える刀・写�
   });
 
   it("これから会える刀：始まりの日・館・展覧会を出し、いま会える刀は出さない", () => {
-    const out = renderToStaticMarkup(<ComingSwordsView swords={swords} exhibitions={list} today="2026-12-23" />);
+    const out = renderToStaticMarkup(<ComingSwordsView famousIds={[]} swords={swords} exhibitions={list} today="2026-12-23" />);
     expect(out).toContain("次丸");
     expect(out).toContain("1月8日（金）から");
     expect(out).toMatch(/B館(<!-- -->)?（愛知県）/);
@@ -188,7 +188,7 @@ describe("トップの刀の欄（残り日数・これから会える刀・写�
     const ids = Array.from({ length: 8 }, (_, i) => `s${i}`);
     const view = (today: string) =>
       renderToStaticMarkup(
-        <ComingSwordsView swords={ids.map((id) => sword(id, id))} exhibitions={[show("C", "2027-02-01", "2027-03-01", ids)]} today={today} />,
+        <ComingSwordsView famousIds={[]} swords={ids.map((id) => sword(id, id))} exhibitions={[show("C", "2027-02-01", "2027-03-01", ids)]} today={today} />,
       );
     expect(view("2026-12-23").match(/class="c-name"/g)).toHaveLength(6);
     expect(view("2027-02-01")).toContain("これから展示が始まる刀は、登録されていません。");
