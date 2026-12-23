@@ -220,9 +220,9 @@ export default function VisitNotebook({ exhibitions, buildToday }: Props) {
         {message}
       </p>
 
-      <h3 className="cap nb-list-h">
+      <h2 className="cap nb-list-h">
         記録<span>{ready ? `${visits.length}件・訪問日の新しい順` : "読み込んでいます…"}</span>
-      </h3>
+      </h2>
       {ready && visits.length === 0 && <p className="nb-empty">まだ記録はありません。</p>}
       {visits.length > 0 && (
         <ul className="nb-list">

@@ -66,9 +66,9 @@ export default function YearCard({ visits }: { visits: Visit[] }) {
 
   return (
     <div className="yc">
-      <h3 className="cap">
+      <h2 className="cap">
         会えた刀の画像<span>その年の記録を、文字だけの画像にします</span>
-      </h3>
+      </h2>
       <p className="note-line">画像は、この端末の中で作ります。サーバーには送りません。</p>
       {!hasSwords && (
         <p className="yc-empty">

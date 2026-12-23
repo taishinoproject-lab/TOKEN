@@ -1,7 +1,7 @@
 // 検索窓（data-model.md §10）。ビルド時に生成した /search-index.json を読み込み、ブラウザ側で検索する。
 // 都道府県名を入れたときは、その県で会える刀と館を先に出す（§10.5）。
 // 見た目は案A（墨の枠の検索窓）。号・別名の完全一致で1振りに決まる刀は、最上位に強調表示する（D-013）。
-import { useDeferredValue, useEffect, useId, useState, type SubmitEvent } from "react";
+import { useDeferredValue, useEffect, useId, useState, type MouseEvent, type SubmitEvent } from "react";
 import { todayJst } from "../lib/date";
 import { smithDisplayName } from "../lib/display-name";
 import { matchPrefecture } from "../lib/regions";
@@ -25,29 +25,49 @@ const EXAMPLES = ["三日月宗近", "正宗", "國廣", "髭切", "京都"];
 
 type LoadState = { kind: "idle" } | { kind: "loading" } | { kind: "ready"; index: SearchIndex } | { kind: "error" };
 
-function SwordAttributions({ hit }: { hit: SwordHit }) {
-  const { attributions } = hit.sword;
-  if (attributions.length === 0) return null;
+/** 刀匠の名前。帰属の区別（在銘・極め・伝）を必ず付ける */
+function smithsWithBasis({ attributions }: SwordIndexEntry) {
+  return attributions.map((a, i) => (
+    <span key={a.smith_id}>
+      {i > 0 && "・"}
+      {a.smith_name ?? a.smith_id}
+      <AttributionMark basis={a.basis} variant="bracket" />
+    </span>
+  ));
+}
+
+/**
+ * 名前の横の短い添え書き。号がある刀は「種別＋銘」（長い銘は末尾を省く）、号がない刀は刀匠。
+ * 別名で見つかった刀には、その別名を先に添える（強調表示では札に出すので、alias を渡さない）。
+ */
+function SwordSub({ sword, alias }: { sword: SwordIndexEntry; alias?: string }) {
+  const aliasText = alias ? `別名 ${alias}` : "";
+  if (sword.subtitle) {
+    return <span className="search-sub search-mei">{[aliasText, sword.subtitle].filter(Boolean).join("　")}</span>;
+  }
+  if (!aliasText && sword.attributions.length === 0) return null;
   return (
-    <span className="search-meta">
-      刀匠：
-      {attributions.map((a, i) => (
-        <span key={a.smith_id}>
-          {i > 0 && "・"}
-          {a.smith_name ?? a.smith_id}
-          <AttributionMark basis={a.basis} variant="bracket" />
-        </span>
-      ))}
+    <span className="search-sub">
+      {aliasText && `${aliasText}　`}
+      {smithsWithBasis(sword)}
     </span>
   );
 }
 
-function SwordHolder({ hit }: { hit: SwordHit }) {
-  return hit.sword.holder ? <span className="search-meta">所蔵：{hit.sword.holder}</span> : null;
+/** 刀匠名で探して見つかった刀に、出てきた理由として添える。号がない刀は、名前の横に刀匠を出しているので添えない */
+function SmithLine({ hit }: { hit: SwordHit }) {
+  if (!hit.viaSmith || !hit.sword.subtitle) return null;
+  return <span className="search-meta">刀匠：{smithsWithBasis(hit.sword)}</span>;
 }
 
-/** いま会えるか、いつ会えるか。色だけに頼らず、必ず言葉でも書く */
-function DisplayLine({ line }: { line: SwordDisplayLine }) {
+/** 所蔵先。展示の予定が分からない刀には、次の手がかりとして出す。見分けの付かない刀（twin）には、いつも出す */
+function HolderLine({ sword, line }: { sword: SwordIndexEntry; line: SwordDisplayLine }) {
+  if (!sword.holder || (line.kind !== "none" && !sword.twin)) return null;
+  return <span className="search-meta">所蔵：{sword.holder}</span>;
+}
+
+/** いま会えるか、いつ会えるか。色だけに頼らず、必ず言葉でも書く。inPrefecture は、見出しに都道府県名があるとき */
+function DisplayLine({ line, inPrefecture = false }: { line: SwordDisplayLine; inPrefecture?: boolean }) {
   const { kind, lead, venue, tail, unverified } = line;
   return (
     <span className="search-display" data-kind={kind}>
@@ -55,7 +75,7 @@ function DisplayLine({ line }: { line: SwordDisplayLine }) {
       {venue && (
         <>
           {" "}
-          <span>{venueWithPrefecture(venue.name, venue.prefecture)}</span>
+          <span>{inPrefecture ? venue.name : venueWithPrefecture(venue.name, venue.prefecture)}</span>
         </>
       )}
       {tail && (
@@ -79,31 +99,43 @@ function NameNote({ hit }: { hit: SwordHit }) {
   return hit.viaTerm && hit.sword.nameNote ? <span className="search-meta">{hit.sword.nameNote}</span> : null;
 }
 
-export function SwordItem({ hit, line, featured = false }: { hit: SwordHit; line: SwordDisplayLine; featured?: boolean }) {
+interface SwordItemProps {
+  hit: SwordHit;
+  line: SwordDisplayLine;
+  featured?: boolean;
+  inPrefecture?: boolean;
+}
+
+/** 検索結果の刀。どの刀も、名前と添え書き、会えるかどうか（予定がなければ所蔵先も）の順にそろえる。刀匠などは刀のページにある */
+export function SwordItem({ hit, line, featured = false, inPrefecture = false }: SwordItemProps) {
+  const { sword, alias, viaTerm } = hit;
   if (featured) {
+    const label = viaTerm ? "この呼び名で探されることのある刀" : alias ? `別名 ${alias}` : "号・別名が一致した刀";
     return (
       <li className="search-featured">
-        <p className="search-featured-label">{hit.viaTerm ? "この呼び名で探されることのある刀" : "号・別名が一致した刀"}</p>
-        <a href={`/swords/${hit.sword.id}`} className="search-featured-name">
-          {hit.sword.heading}
+        <p className="search-featured-label">{label}</p>
+        <a href={`/swords/${sword.id}`} className="search-featured-name">
+          {sword.heading}
         </a>
-        {hit.sword.subtitle && <span className="search-sub">{hit.sword.subtitle}</span>}
+        <SwordSub sword={sword} />
         <DisplayLine line={line} />
-        <SwordAttributions hit={hit} />
-        <SwordHolder hit={hit} />
+        <HolderLine sword={sword} line={line} />
+        <SmithLine hit={hit} />
         <NameNote hit={hit} />
       </li>
     );
   }
   return (
     <li>
-      <a href={`/swords/${hit.sword.id}`} className="search-name">
-        {hit.sword.heading}
-      </a>
-      {hit.sword.subtitle && <span className="search-sub">{hit.sword.subtitle}</span>}
-      <DisplayLine line={line} />
-      <SwordAttributions hit={hit} />
-      <SwordHolder hit={hit} />
+      <div className="search-row">
+        <a href={`/swords/${sword.id}`} className="search-name">
+          {sword.heading}
+        </a>
+        <SwordSub sword={sword} alias={alias} />
+      </div>
+      <DisplayLine line={line} inPrefecture={inPrefecture} />
+      <HolderLine sword={sword} line={line} />
+      <SmithLine hit={hit} />
       <NameNote hit={hit} />
     </li>
   );
@@ -120,7 +152,7 @@ export function PrefectureSection({ name, result }: { name: string; result: Pref
       {swords.length > 0 ? (
         <ul>
           {swords.slice(0, MAX_RESULTS).map(({ sword, line }) => (
-            <SwordItem key={sword.id} hit={{ sword, level: 0, viaSmith: false, viaTerm: false }} line={line} />
+            <SwordItem key={sword.id} hit={{ sword, level: 0, viaSmith: false, viaTerm: false }} line={line} inPrefecture />
           ))}
         </ul>
       ) : (
@@ -195,6 +227,12 @@ export default function Search() {
     input?.blur();
   };
 
+  // 押した入力例は消えるので、キーボードで押したとき（detail が 0）は入力欄に移す。指やマウスでは移さない（スマホのキーボードが開くため）
+  const chooseExample = (example: string, e: MouseEvent<HTMLButtonElement>) => {
+    setQuery(example);
+    if (e.detail === 0) document.getElementById(inputId)?.focus();
+  };
+
   const smithSection = result && result.smiths.length > 0 && (
     <section key="smiths" className="search-group">
       <h3>刀匠（{result.smiths.length}件）</h3>
@@ -236,15 +274,18 @@ export default function Search() {
         />
         <button type="submit">探す</button>
       </form>
-      <p className="search-hint">
-        例：
-        {EXAMPLES.map((ex) => (
-          <button key={ex} type="button" onClick={() => setQuery(ex)}>
-            {ex}
-          </button>
-        ))}
-        <span>旧字体・かな・県名でも探せます</span>
-      </p>
+      {/* 検索語が入っているあいだは出さず、結果を窓のすぐ下に出す（スマホで結果がキーボードに隠れないように） */}
+      {query.trim() === "" && (
+        <p className="search-hint">
+          例：
+          {EXAMPLES.map((ex) => (
+            <button key={ex} type="button" onClick={(e) => chooseExample(ex, e)}>
+              {ex}
+            </button>
+          ))}
+          <span>旧字体・かな・県名でも探せます</span>
+        </p>
+      )}
 
       <div aria-live="polite" className={prefectureResult || total > 0 ? "search-results" : undefined}>
         {state.kind === "loading" && <p className="search-note">読み込み中…</p>}

@@ -21,7 +21,10 @@ const mapData = toMapData(venues, exhibitions, buildToday);
     <ExhibitionTabs current="map" />
     <section class="sec" data-first aria-labelledby="h-map">
       <ExhibitionMap client:only="react" data={mapData} buildToday={buildToday}>
-        <p slot="fallback" class="empty">地図を読み込んでいます…</p>
+        {/* 地図と一覧が入るまで画面1つ分の高さを取り、下の文章とフッターが動いて見えないようにする。地図が入ると、この要素ごと消える */}
+        <div slot="fallback" class="min-h-svh">
+          <p class="empty">地図を読み込んでいます…</p>
+        </div>
       </ExhibitionMap>
       <CoverageNote />
     </section>

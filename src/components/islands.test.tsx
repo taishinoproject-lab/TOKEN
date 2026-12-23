@@ -532,7 +532,15 @@ describe("SwordIndexView", () => {
 
 describe("SwordItem（検索結果の刀）", () => {
   const hit = {
-    sword: { id: "s", heading: "架空丸", subtitle: "太刀", holder: "架空寺", attributions: [], goKeys: [], keys: [], sortKey: "" },
+    sword: {
+      id: "s",
+      heading: "架空丸",
+      subtitle: "太刀 銘 架空",
+      attributions: [{ smith_id: "a", smith_name: "架空", basis: "極め" as const }],
+      goKeys: [],
+      keys: [],
+      sortKey: "",
+    },
     level: 0 as const,
     viaSmith: false,
     viaTerm: false,
@@ -557,7 +565,37 @@ describe("SwordItem（検索結果の刀）", () => {
 
   it("予定がなければ、館を出さない", () => {
     const line = { kind: "none" as const, lead: "展示の予定は見つかっていません", venue: null, tail: null, unverified: false };
-    expect(text(renderToStaticMarkup(<SwordItem hit={hit} line={line} />))).toContain("展示の予定は見つかっていません所蔵");
+    expect(text(renderToStaticMarkup(<SwordItem hit={hit} line={line} />))).toBe("架空丸太刀 銘 架空展示の予定は見つかっていません");
+  });
+
+  const none = { kind: "none" as const, lead: "予定なし", venue: null, tail: null, unverified: false };
+  const show = (over: Partial<typeof hit> & { alias?: string }, featured = false) =>
+    text(renderToStaticMarkup(<SwordItem hit={{ ...hit, ...over }} line={none} featured={featured} />));
+
+  it("刀匠は、刀匠名で探して見つかったときだけ、帰属の区別を付けて出す", () => {
+    expect(show({})).not.toContain("刀匠");
+    expect(show({ viaSmith: true })).toBe("架空丸太刀 銘 架空予定なし刀匠：架空〔極め〕");
+  });
+
+  it("号がない刀は、名前の横に刀匠を出す（刀匠名で探しても、行を足さない）", () => {
+    const sword = { ...hit.sword, heading: "刀 無銘", subtitle: "" };
+    for (const viaSmith of [false, true]) expect(show({ sword, viaSmith })).toBe("刀 無銘架空〔極め〕予定なし");
+    expect(show({ sword: { ...sword, attributions: [] } })).toBe("刀 無銘予定なし");
+  });
+
+  it("別名で見つかったときは、強調表示では札に、一覧では名前の横に、その別名を出す", () => {
+    expect(show({}, true)).toContain("号・別名が一致した刀架空丸");
+    expect(show({ alias: "髭架空" }, true)).toBe("別名 髭架空架空丸太刀 銘 架空予定なし");
+    expect(show({ alias: "髭架空" })).toBe("架空丸別名 髭架空　太刀 銘 架空予定なし");
+  });
+
+  it("所蔵先は、予定の分からない刀にだけ出す。見分けの付かない刀には、予定があっても出す", () => {
+    const sword = { ...hit.sword, holder: "架空寺" } as typeof hit.sword;
+    expect(show({ sword })).toBe("架空丸太刀 銘 架空予定なし所蔵：架空寺");
+    const soon = { kind: "upcoming_exhibition" as const, lead: "1月8日（金）から", venue, tail: null, unverified: false };
+    const at = (over: object) => text(renderToStaticMarkup(<SwordItem hit={{ ...hit, sword: { ...sword, ...over } }} line={soon} />));
+    expect(at({})).not.toContain("所蔵");
+    expect(at({ twin: true })).toContain("所蔵：架空寺");
   });
 });
 
@@ -573,6 +611,8 @@ describe("PrefectureSection（都道府県名で探した結果）", () => {
     expect(out.replace(/<[^>]*>/g, "")).toContain("福岡県で会える刀（1件）");
     expect(out).toContain('href="/swords/s"');
     expect(out).toContain('<a href="/venues/a">架空博物館</a>');
+    // 都道府県名は見出しにあるので、刀の行では繰り返さない
+    expect(out).not.toContain("（福岡県）");
   });
 
   it("会える刀や館がなければ、そう書く", () => {
