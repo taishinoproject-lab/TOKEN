@@ -1,4 +1,4 @@
-// 新しく載せた展示の一覧（D-039）。/news、トップの小さな欄、/feed.xml で使う。
+// 新しく載せた展示の一覧（D-039）。/news と /feed.xml で使う。
 // 今日の日付（日本時間）を引数で受け取り、ビルド時とブラウザ側の両方で同じ関数を使う。
 import { daysBetween, formatMonthDayJa, type IsoDate } from "./date";
 import { catalogSwordName } from "./display-name";
@@ -13,8 +13,6 @@ export interface NewsOptions {
 }
 
 export const NEWS_DEFAULTS: NewsOptions = { withinDays: 60, limit: 30 };
-/** トップの小さな欄 */
-export const NEWS_TOP_OPTIONS: NewsOptions = { ...NEWS_DEFAULTS, limit: 3 };
 
 /** 一覧に出す展覧会。ブラウザに渡すので、必要な項目だけを持つ */
 export interface NewsExhibition

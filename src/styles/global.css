@@ -601,6 +601,16 @@
     color: var(--color-live);
     white-space: nowrap;
   }
+  /* これから始まる日（緑は「いま会える」だけに使う）と、残りの日数（D-020） */
+  .cat .from,
+  .cat .remaining {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .cat .remaining {
+    margin-left: 8px;
+    color: var(--color-alert);
+  }
   .cat .note {
     display: block;
     font-size: var(--text-footnote);
@@ -658,7 +668,7 @@
       margin-left: 0;
     }
   }
-  /* 掲示の形（トップの「いま会える刀」）。号を細く大きく、右に会場と期限を置く */
+  /* 掲示の形（トップの「いま会える刀」「これから会える刀」）。号を細く大きく、右に会場と期限を置く */
   .cat[data-layout="tiles"],
   .cat[data-layout="tiles"] tbody {
     display: block;
@@ -778,13 +788,7 @@
     font-size: var(--text-caption);
     color: var(--color-ink-2);
   }
-  .ex-list .date .remaining {
-    margin-top: 4px;
-    font-weight: 700;
-    color: var(--color-ink);
-  }
-  .ex-list .date[data-soon] b,
-  .ex-list .date[data-soon] .remaining {
+  .ex-list .date[data-soon] b {
     color: var(--color-alert);
   }
   .ex-list .t {
@@ -818,9 +822,6 @@
       flex-wrap: wrap;
       align-items: baseline;
       gap: 0 8px;
-    }
-    .ex-list .date .remaining {
-      flex-basis: 100%;
     }
   }
 
@@ -1191,13 +1192,10 @@
     padding: 28px 0 22px;
     text-decoration: none;
   }
-  .photo-cards picture,
   .photo-cards img {
     display: block;
     width: 100%;
     height: auto;
-  }
-  .photo-cards img {
     transition: filter 0.3s;
   }
   .photo-cards a:hover img {
@@ -1219,13 +1217,25 @@
     font-size: var(--text-footnote);
     color: var(--color-ink-2);
   }
+  /* 会える日が分かっている刀にだけ添える */
+  .photo-cards .when {
+    display: block;
+    margin-top: 6px;
+    font-size: var(--text-callout);
+    font-weight: 600;
+  }
   .photo-band + .sec {
     padding-top: 96px;
   }
   @media (min-width: 768px) {
     .photo-cards {
-      grid-template-columns: 1fr 1fr;
-      column-gap: 72px;
+      grid-template-columns: repeat(3, 1fr);
+      column-gap: 48px;
+    }
+    /* 刀の反りで写真の高さが違っても、名前の行をそろえる */
+    .photo-cards img {
+      aspect-ratio: 6 / 1;
+      object-fit: contain;
     }
   }
 

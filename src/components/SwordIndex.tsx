@@ -1,7 +1,7 @@
 // 刀剣の目録（/swords）と、その絞り込み（D-030）・並び替え（D-031）。
 // ビルド時は全件を描画し、ブラウザで今日の日付（日本時間）と URL の指定を使って描画し直す。
 import { useEffect, useState } from "react";
-import { formatMonthDayWeek, OPEN_END_LABEL, openEndLabel, todayJst } from "../lib/date";
+import { formatMonthDayWeek, todayJst, untilLabel } from "../lib/date";
 import { quoteTitle } from "../lib/quote-title";
 import type { SwordStatus } from "../lib/status";
 import {
@@ -15,6 +15,7 @@ import {
   type SwordFilter,
   type SwordSort,
 } from "../lib/sword-filter";
+import { venueWithPrefecture } from "../lib/ui-format";
 import type { NowExhibition, NowSword } from "./NowOnDisplay";
 import Catalog, { type CatalogRow } from "./ui/Catalog";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
@@ -42,7 +43,7 @@ interface Props {
 /** 展示日の分からない刀に添える会期。開催中は終わり、開催前は始まりを出す */
 function announcedSession({ start, end, ongoing }: Extract<SwordStatus, { kind: "announced" }>): string {
   if (!ongoing) return `${formatMonthDayWeek(start)}から`;
-  return end === null ? OPEN_END_LABEL : `${formatMonthDayWeek(end)}まで`;
+  return untilLabel(end);
 }
 
 /** 会期・館（都道府県）・展覧会。所蔵先は、展示する館と違うときだけ添える（同じ館名を2回出さない） */
@@ -55,7 +56,7 @@ function DisplayCell({ status, exhibition, holderText }: { status: SwordStatus; 
           展示日は要確認<span className="note">会期は{announcedSession(status)}</span>
         </>
       ) : status.kind === "on_display" ? (
-        <span className="until">{status.until === null ? openEndLabel(status.permanent) : `${formatMonthDayWeek(status.until)}まで`}</span>
+        <span className="until">{untilLabel(status.until, status.permanent)}</span>
       ) : (
         `${formatMonthDayWeek(status.from)}から`
       )}{" "}
@@ -63,8 +64,7 @@ function DisplayCell({ status, exhibition, holderText }: { status: SwordStatus; 
         <UnverifiedBadge title="この展示情報は、公式サイトでの確認がまだ済んでいません" />
       )}
       <span className="note">
-        {exhibition.venueName}
-        {exhibition.prefecture && `（${exhibition.prefecture}）`} <a href={`/exhibitions/${exhibition.id}`}>{quoteTitle(exhibition.title)}</a>
+        {venueWithPrefecture(exhibition.venueName, exhibition.prefecture)} <a href={`/exhibitions/${exhibition.id}`}>{quoteTitle(exhibition.title)}</a>
       </span>
       {holderText !== exhibition.venueName && <span className="note holder">所蔵：{holderText}</span>}
     </>

@@ -1,6 +1,6 @@
 // 状態の表示（札の文言と色の種類）。判定そのものは status.ts で行い、ここでは画面に出す形にするだけ。
 // 状態は色だけで示さず、必ず文字でも示す（docs/design/system.md §1）。
-import { formatFullDate, formatMonthDayJa, formatMonthDayWeek, OPEN_END_LABEL, openEndLabel, PERMANENT_SESSION_LABEL, weekdayJa, type IsoDate } from "./date";
+import { formatFullDate, formatMonthDayJa, formatMonthDayWeek, OPEN_END_LABEL, PERMANENT_SESSION_LABEL, untilLabel, weekdayJa, type IsoDate } from "./date";
 import type { Exhibit, Exhibition } from "./schema";
 import { exhibitionStatusLabel, type ExhibitionStatus, type SwordStatus } from "./status";
 
@@ -22,7 +22,7 @@ export function swordStatusView(status: SwordStatus): SwordStatusView {
       return {
         tone: "ok",
         badge: "いま会えます",
-        detail: status.until === null ? openEndLabel(status.permanent) : `${formatMonthDayWeek(status.until)}まで`,
+        detail: untilLabel(status.until, status.permanent),
       };
     case "coming_in_ongoing":
       return { tone: "soon", badge: `${formatMonthDayJa(status.from)}から展示`, detail: "展覧会は開催中です" };
@@ -89,7 +89,7 @@ export function formatSession(start: IsoDate, end: IsoDate | null, permanent?: b
 export function exhibitionStatusDetail(ex: Pick<Exhibition, "start_date" | "end_date" | "permanent">, status: ExhibitionStatus): string {
   switch (status) {
     case "ongoing":
-      return ex.end_date === null ? openEndLabel(ex.permanent) : `${formatMonthDayWeek(ex.end_date)}まで`;
+      return untilLabel(ex.end_date, ex.permanent);
     case "upcoming":
       return `${formatMonthDayWeek(ex.start_date)}から`;
     case "ended":
