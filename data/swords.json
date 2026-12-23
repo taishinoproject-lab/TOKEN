@@ -500,7 +500,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/db/heritages/detail/184252",
-        "title": "文化遺産オンライン 刀〈銘九州日向住国広作／天正十八年庚（刁）弐月吉日平顕長（山姥切）〉",
+        "title": "文化遺産データベース 刀〈銘九州日向住国広作／天正十八年庚（刁）弐月吉日平顕長（山姥切）〉",
         "retrieved_at": "2026-10-07"
       },
       {
@@ -917,21 +917,21 @@
         "part": "姿",
         "text": "幅が広く、厚みは薄い。切先は短くつまり、反りは手元に集まる。",
         "source_urls": [
-          "https://online.bunka.go.jp/db/heritages/detail/189036"
+          "https://online.bunka.go.jp/heritages/detail/189036"
         ]
       },
       {
         "part": "彫刻",
         "text": "表と裏に、幅が広く浅い溝（棒樋）。表には、細い溝も添えられている。",
         "source_urls": [
-          "https://online.bunka.go.jp/db/heritages/detail/189036"
+          "https://online.bunka.go.jp/heritages/detail/189036"
         ]
       },
       {
         "part": "刃文",
         "text": "まっすぐに近い、細い刃文。先のほうでは、二重になったように見えるところがある。",
         "source_urls": [
-          "https://online.bunka.go.jp/db/heritages/detail/189036"
+          "https://online.bunka.go.jp/heritages/detail/189036"
         ]
       }
     ],
@@ -939,7 +939,7 @@
       "kind": "title",
       "text": "「天下五剣」の一つ。",
       "source_urls": [
-        "https://online.bunka.go.jp/db/heritages/detail/189036"
+        "https://online.bunka.go.jp/heritages/detail/189036"
       ]
     },
     "sources": [
@@ -954,8 +954,8 @@
         "retrieved_at": "2026-12-22"
       },
       {
-        "url": "https://online.bunka.go.jp/db/heritages/detail/189036",
-        "title": "文化遺産データベース「太刀〈銘光世作（名物大典太）〉」（姿、彫物、「天下五剣」の一つであること）",
+        "url": "https://online.bunka.go.jp/heritages/detail/189036",
+        "title": "文化遺産オンライン「太刀〈銘光世作（名物大典太）〉」（姿、彫物、「天下五剣」の一つであること）",
         "retrieved_at": "2026-12-23"
       }
     ],
@@ -1428,7 +1428,7 @@
         "text": "大きくふくらんだ丁子が、形を変えながら続く。華やかさは、同じ長光の「大般若長光」に並ぶとされる。",
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/tsuda/",
-          "https://online.bunka.go.jp/db/heritages/detail/188976"
+          "https://online.bunka.go.jp/heritages/detail/188976"
         ]
       },
       {
@@ -1455,7 +1455,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/188976",
-        "title": "文化遺産オンライン「太刀〈銘長光（名物遠江長光）〉」",
+        "title": "文化遺産オンライン「太刀〈銘長光（名物遠江長光）〉」（刃文、大般若長光との比較）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀〈銘長光（名物遠江長光）／〉"
       },
@@ -1476,11 +1476,6 @@
         "title": "文化遺産オンライン（徳川美術館の登録）「太刀 銘 長光 名物 津田遠江長光」（寸法）",
         "retrieved_at": "2026-12-20",
         "quote": "身長72.4 中心長21.5"
-      },
-      {
-        "url": "https://online.bunka.go.jp/db/heritages/detail/188976",
-        "title": "文化遺産データベース「太刀〈銘長光（名物遠江長光）〉」（刃文、大般若長光との比較）",
-        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -7666,7 +7661,7 @@
       "kind": "praise",
       "text": "郷義弘の作のなかで、最高の出来の一つと評される。",
       "source_urls": [
-        "https://online.bunka.go.jp/db/heritages/detail/197520",
+        "https://online.bunka.go.jp/heritages/detail/197520",
         "https://yamaguchi-tourism.jp/event/detail_19438.html"
       ]
     },
@@ -7692,8 +7687,8 @@
         "retrieved_at": "2026-12-22"
       },
       {
-        "url": "https://online.bunka.go.jp/db/heritages/detail/197520",
-        "title": "文化遺産データベース「刀〈無銘義弘（名物富田江）〉」（稲葉江と並ぶ出来、「江戸第一」の称）",
+        "url": "https://online.bunka.go.jp/heritages/detail/197520",
+        "title": "文化遺産オンライン「刀〈無銘義弘（名物富田江）〉」（稲葉江と並ぶ出来、「江戸第一」の称）",
         "retrieved_at": "2026-12-23"
       },
       {
@@ -8529,14 +8524,14 @@
         "part": "切先",
         "text": "切先の刃文がとがり、棟の側へ強く返る。",
         "source_urls": [
-          "https://online.bunka.go.jp/db/heritages/detail/154498"
+          "https://online.bunka.go.jp/heritages/detail/154498"
         ]
       },
       {
         "part": "刃文",
         "text": "ゆるやかな波に、丸い山（互の目）が交じる。",
         "source_urls": [
-          "https://online.bunka.go.jp/db/heritages/detail/154498"
+          "https://online.bunka.go.jp/heritages/detail/154498"
         ]
       }
     ],
@@ -8547,8 +8542,8 @@
         "retrieved_at": "2026-12-22"
       },
       {
-        "url": "https://online.bunka.go.jp/db/heritages/detail/154498",
-        "title": "文化遺産データベース「短刀〈銘左／筑州住〉（名物小夜左文字）」（寸法、刃文、切先）",
+        "url": "https://online.bunka.go.jp/heritages/detail/154498",
+        "title": "文化遺産オンライン「短刀〈銘左／筑州住〉（名物小夜左文字）」（寸法、刃文、切先）",
         "retrieved_at": "2026-12-23"
       }
     ],
@@ -9642,13 +9637,13 @@
       "kind": "title",
       "text": "江戸時代には「江戸第一」とたたえられた。",
       "source_urls": [
-        "https://online.bunka.go.jp/db/heritages/detail/197520"
+        "https://online.bunka.go.jp/heritages/detail/197520"
       ]
     },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/197520",
-        "title": "文化遺産オンライン「刀〈無銘義弘（名物富田江）／〉」（号の読み、寸法、所有者、号の由来と伝来）",
+        "title": "文化遺産オンライン「刀〈無銘義弘（名物富田江）／〉」（号の読み、寸法、所有者、号の由来と伝来、稲葉江と並ぶ出来、「江戸第一」の称）",
         "retrieved_at": "2026-12-22",
         "quote": "刀〈無銘義弘（名物富田江）／〉"
       },
@@ -9656,11 +9651,6 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/475",
         "title": "国指定文化財等データベース「刀〈無銘義弘（名物富田江）／〉」（国宝）",
         "retrieved_at": "2026-12-22"
-      },
-      {
-        "url": "https://online.bunka.go.jp/db/heritages/detail/197520",
-        "title": "文化遺産データベース「刀〈無銘義弘（名物富田江）〉」（稲葉江と並ぶ出来、「江戸第一」の称）",
-        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
