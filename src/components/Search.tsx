@@ -1,6 +1,7 @@
 // 検索窓（data-model.md §10）。ビルド時に生成した /search-index.json を読み込み、ブラウザ側で検索する。
 // 見た目は案A（墨の枠の検索窓）。号・別名の完全一致で1振りに決まる刀は、最上位に強調表示する（D-013）。
 import { useDeferredValue, useEffect, useId, useState, type SubmitEvent } from "react";
+import { todayJst } from "../lib/date";
 import { smithDisplayName } from "../lib/display-name";
 import {
   SEARCH_INDEX_VERSION,
@@ -9,7 +10,9 @@ import {
   type SmithHit,
   type SwordHit,
 } from "../lib/search";
+import { NO_DISPLAY_DATA, swordDisplayLine, type SwordDisplayLine } from "../lib/search-display";
 import AttributionMark from "./ui/AttributionMark";
+import UnverifiedBadge from "./ui/UnverifiedBadge";
 
 const MAX_RESULTS = 30;
 
@@ -39,12 +42,42 @@ function SwordHolder({ hit }: { hit: SwordHit }) {
   return hit.sword.holder ? <span className="search-meta">所蔵：{hit.sword.holder}</span> : null;
 }
 
+/** いま会えるか、いつ会えるか。色だけに頼らず、必ず言葉でも書く */
+function DisplayLine({ line }: { line: SwordDisplayLine }) {
+  const { kind, lead, venue, tail, unverified } = line;
+  return (
+    <span className="search-display" data-kind={kind}>
+      <span className="search-lead">{lead}</span>
+      {venue && (
+        <>
+          {" "}
+          <span>
+            {venue.name}（{venue.prefecture}）
+          </span>
+        </>
+      )}
+      {tail && (
+        <>
+          {" "}
+          <span>{tail}</span>
+        </>
+      )}
+      {unverified && (
+        <>
+          {" "}
+          <UnverifiedBadge title="この展示情報は、公式サイトでの確認がまだ済んでいません" />
+        </>
+      )}
+    </span>
+  );
+}
+
 /** 検索でだけ使う呼び名（D-035）で見つかったときに添える、所蔵館での呼び名などの説明 */
 function NameNote({ hit }: { hit: SwordHit }) {
   return hit.viaTerm && hit.sword.nameNote ? <span className="search-meta">{hit.sword.nameNote}</span> : null;
 }
 
-export function SwordItem({ hit, featured = false }: { hit: SwordHit; featured?: boolean }) {
+export function SwordItem({ hit, line, featured = false }: { hit: SwordHit; line: SwordDisplayLine; featured?: boolean }) {
   if (featured) {
     return (
       <li className="search-featured">
@@ -53,6 +86,7 @@ export function SwordItem({ hit, featured = false }: { hit: SwordHit; featured?:
           {hit.sword.heading}
         </a>
         {hit.sword.subtitle && <span className="search-sub">{hit.sword.subtitle}</span>}
+        <DisplayLine line={line} />
         <SwordAttributions hit={hit} />
         <SwordHolder hit={hit} />
         <NameNote hit={hit} />
@@ -65,6 +99,7 @@ export function SwordItem({ hit, featured = false }: { hit: SwordHit; featured?:
         {hit.sword.heading}
       </a>
       {hit.sword.subtitle && <span className="search-sub">{hit.sword.subtitle}</span>}
+      <DisplayLine line={line} />
       <SwordAttributions hit={hit} />
       <SwordHolder hit={hit} />
       <NameNote hit={hit} />
@@ -111,7 +146,11 @@ export default function Search() {
       .catch(() => setState({ kind: "error" }));
   }, [query, state.kind]);
 
-  const result = state.kind === "ready" && deferredQuery.trim() !== "" ? searchIndex(state.index, deferredQuery) : null;
+  const index = state.kind === "ready" ? state.index : null;
+  const result = index && deferredQuery.trim() !== "" ? searchIndex(index, deferredQuery) : null;
+  // 会えるかどうかは、開いた日の日付（日本時間）で判定する
+  const today = todayJst();
+  const lineOf = (hit: SwordHit) => swordDisplayLine(hit.sword.id, index?.display ?? NO_DISPLAY_DATA, today);
   const total = result ? result.smiths.length + result.swords.length + (result.featured ? 1 : 0) : 0;
 
   // 結果はその場で出るので、送信ではページを移動しない（スマホのキーボードを閉じるだけ）
@@ -136,7 +175,7 @@ export default function Search() {
       <h3>刀剣（{result.swords.length}件）</h3>
       <ul>
         {result.swords.slice(0, MAX_RESULTS).map((hit) => (
-          <SwordItem key={hit.sword.id} hit={hit} />
+          <SwordItem key={hit.sword.id} hit={hit} line={lineOf(hit)} />
         ))}
       </ul>
       {result.swords.length > MAX_RESULTS && (
@@ -180,7 +219,7 @@ export default function Search() {
         {result && total === 0 && <p className="search-note">「{query.trim()}」に一致する刀・刀匠は見つかりませんでした。</p>}
         {result?.featured && (
           <ul className="search-list">
-            <SwordItem hit={result.featured} featured />
+            <SwordItem hit={result.featured} line={lineOf(result.featured)} featured />
           </ul>
         )}
         {result && (result.smithsFirst ? [smithSection, swordSection] : [swordSection, smithSection])}

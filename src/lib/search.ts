@@ -4,8 +4,9 @@
 import { MEI_UNKNOWN, bladeAndMei, catalogSwordName, smithDisplayName, swordDisplayName } from "./display-name";
 import { normalizeForSearch } from "./normalize";
 import type { AttributionBasis, Smith, Sword } from "./schema";
+import { NO_DISPLAY_DATA, type SearchDisplayData } from "./search-display";
 
-export const SEARCH_INDEX_VERSION = 4;
+export const SEARCH_INDEX_VERSION = 5;
 
 export interface SmithIndexEntry {
   id: string;
@@ -42,6 +43,8 @@ export interface SearchIndex {
   version: typeof SEARCH_INDEX_VERSION;
   smiths: SmithIndexEntry[];
   swords: SwordIndexEntry[];
+  /** 会えるかどうかの判定に使う、開催中・開催予定の展覧会と館（search-display.ts） */
+  display: SearchDisplayData;
 }
 
 /** 所蔵先が分からないことを表すデータ上の値。画面には出さない。 */
@@ -87,7 +90,11 @@ const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[
 type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
 type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note">;
 
-export function buildSearchIndex(swords: readonly SwordForIndex[], smiths: readonly SmithForIndex[]): SearchIndex {
+export function buildSearchIndex(
+  swords: readonly SwordForIndex[],
+  smiths: readonly SmithForIndex[],
+  display: SearchDisplayData = NO_DISPLAY_DATA,
+): SearchIndex {
   const smithNameById = new Map(smiths.map((s) => [s.id, smithDisplayName(s)]));
   return {
     version: SEARCH_INDEX_VERSION,
@@ -121,6 +128,7 @@ export function buildSearchIndex(swords: readonly SwordForIndex[], smiths: reado
         sortKey: normalizeForSearch(sw.go_reading ?? name.heading),
       };
     }),
+    display,
   };
 }
 
