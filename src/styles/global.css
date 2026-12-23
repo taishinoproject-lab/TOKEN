@@ -1569,6 +1569,8 @@
     font-size: var(--text-caption);
     line-height: 1;
     vertical-align: super;
+    /* 行の端で番号のあとが折り返され、空の行ができるのを防ぐ */
+    white-space: nowrap;
     color: var(--color-ink-2);
   }
   /* 押せる範囲だけを24px四方に広げる（見た目は変えない） */
