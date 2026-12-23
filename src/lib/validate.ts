@@ -227,8 +227,17 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
       checkRef(smithIds, a.smith_id, at, "attributions の刀匠", errors);
     }
     checkRef(venueIds, sword.holder_venue_id, at, "holder_venue_id の館", errors);
-    if (sword.alias_readings && sword.aliases.length === 0) {
-      errors.push({ ...at, message: "alias_readings（別名の読み）を付けるには、aliases（別名）が必要です（D-013）" });
+    // 検索でだけ使う読み（D-055）
+    const hasName = Boolean(sword.go) || sword.aliases.length > 0 || Boolean(sword.search_terms);
+    const knownReadings = new Set([sword.go_reading]);
+    for (const { reading, identified_by } of sword.search_readings ?? []) {
+      if (!hasName && !identified_by) {
+        errors.push({ ...at, message: `呼び名（go・aliases・search_terms）のない刀の search_readings「${reading}」には、この刀を指すと分かる根拠（identified_by）が必要です（D-055）` });
+      }
+      if (knownReadings.has(reading)) {
+        errors.push({ ...at, message: `search_readings の「${reading}」が、go_reading かほかの読みと重なっています（D-055）` });
+      }
+      knownReadings.add(reading);
     }
     if (sword.search_terms && !sword.name_note) {
       errors.push({ ...at, message: "search_terms を付けるには、呼び名の説明（name_note）が必要です（D-035）" });

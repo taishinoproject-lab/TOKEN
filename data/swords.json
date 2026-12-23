@@ -184,8 +184,13 @@
       "髭切",
       "鬼切"
     ],
-    "alias_readings": [
-      "ひげきり"
+    "search_readings": [
+      {
+        "reading": "ひげきり",
+        "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15855",
+        "source_text": "ひげきり",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "太刀",
     "mei": "不明",
@@ -561,6 +566,14 @@
     "go": "厚藤四郎",
     "go_reading": "あつとうしろう",
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "あつしとうしろう",
+        "source_url": "https://www.toukenranbu.jp/character/033/",
+        "source_text": "厚藤四郎 あつしとうしろう",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "短刀",
     "mei": "吉光",
     "mei_kind": "銘",
@@ -739,6 +752,20 @@
     "go_reading": "おおでんた",
     "aliases": [
       "大典太光世"
+    ],
+    "search_readings": [
+      {
+        "reading": "おおでんたみつよ",
+        "source_url": "https://www.meihaku.jp/sword-basic/tengagoken-odentamitsuyo/",
+        "source_text": "「大典太光世」（おおでんた／おおてんたみつよ）",
+        "retrieved_at": "2026-12-23"
+      },
+      {
+        "reading": "おおてんたみつよ",
+        "source_url": "https://www.meihaku.jp/sword-basic/tengagoken-odentamitsuyo/",
+        "source_text": "「大典太光世」（おおでんた／おおてんたみつよ）",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "太刀",
     "mei": "光世作",
@@ -1013,6 +1040,18 @@
     "go": null,
     "go_reading": null,
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "こびぜんのぶふさ",
+        "source_url": "https://www.toukenranbu.jp/character/244/",
+        "source_text": "古備前信房 こびぜんのぶふさ",
+        "retrieved_at": "2026-12-23",
+        "identified_by": {
+          "text": "酒井忠次が徳川家康から拝領したと伝わる、致道博物館の「信房作」。",
+          "source_url": "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1002"
+        }
+      }
+    ],
     "blade_type": "太刀",
     "mei": "信房作",
     "mei_kind": "銘",
@@ -3005,8 +3044,13 @@
     "aliases": [
       "本作長義"
     ],
-    "alias_readings": [
-      "ほんさくながよし"
+    "search_readings": [
+      {
+        "reading": "ほんさくながよし",
+        "source_url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e9%8a%98-%e6%9c%ac%e4%bd%9c%e9%95%b7%e7%be%a9%e5%a4%a9%e6%ad%a3%e5%8d%81%e5%85%ab%e5%b9%b4%e5%ba%9a%e5%88%81%e4%ba%94%e6%9c%88%e4%b8%89%e6%97%a5%e3%83%8b%e4%b9%9d%e5%b7%9e%e6%97%a5/",
+        "source_text": "作品名ふりがな かたな めい ほんさくながよし",
+        "retrieved_at": "2026-12-20"
+      }
     ],
     "search_terms": [
       "山姥切長義",
@@ -3341,8 +3385,13 @@
     "aliases": [
       "菊一文字"
     ],
-    "alias_readings": [
-      "きくいちもんじ"
+    "search_readings": [
+      {
+        "reading": "きくいちもんじ",
+        "source_url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e8%8f%8a%e7%b4%8b%e3%80%80%ef%bc%88%e8%8f%8a%e4%b8%80%e6%96%87%e5%ad%97%ef%bc%89/",
+        "source_text": "作品名ふりがな たち めい きくもん きくいちもんじ",
+        "retrieved_at": "2026-12-20"
+      }
     ],
     "blade_type": "太刀",
     "mei": "（菊紋）",
@@ -5986,6 +6035,14 @@
     "go": "狐ヶ崎",
     "go_reading": "きつねがさき",
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "きつねがさきためつぐ",
+        "source_url": "https://www.toukenranbu.jp/character/260/",
+        "source_text": "狐ヶ崎為次 きつねがさきためつぐ",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "太刀",
     "mei": "為次",
     "mei_kind": "銘",
@@ -6107,6 +6164,18 @@
     "go": null,
     "go_reading": null,
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "さぶろうくにむね",
+        "source_url": "https://www.toukenranbu.jp/character/248/",
+        "source_text": "三郎国宗 さぶろうくにむね",
+        "retrieved_at": "2026-12-23",
+        "identified_by": {
+          "text": "備前三郎国宗の作で、徳川家康の愛刀となり東照宮（日光市）に伝わった「国宗」。",
+          "source_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%9B%BD%E5%AE%97%E3%80%80%E9%99%84%E3%80%80%E7%B5%B2%E5%B7%BB%E5%A4%AA%E5%88%80%E6%8B%B5%E3%80%91/"
+        }
+      }
+    ],
     "blade_type": "太刀",
     "mei": "国宗",
     "mei_kind": "銘",
@@ -6718,6 +6787,14 @@
     "go": "後家兼光",
     "go_reading": null,
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "ごけかねみつ",
+        "source_url": "https://www.toukenranbu.jp/character/226/",
+        "source_text": "後家兼光 ごけかねみつ",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "刀",
     "mei": "大磨り上げ無銘",
     "mei_kind": "無銘",
@@ -6781,6 +6858,14 @@
     "go_reading": "おおくりからひろみつ",
     "aliases": [
       "大倶利伽羅"
+    ],
+    "search_readings": [
+      {
+        "reading": "おおくりから",
+        "source_url": "https://www.toukenranbu.jp/character/116/",
+        "source_text": "大倶利伽羅 おおくりから",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "刀",
     "mei": "不明",
@@ -6894,6 +6979,14 @@
     "aliases": [
       "にっかり青江"
     ],
+    "search_readings": [
+      {
+        "reading": "にっかりあおえ",
+        "source_url": "https://intojapanwaraku.com/rock/craft-rock/94434/",
+        "source_text": "にっかり青江（あおえ）",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "脇指",
     "mei": "羽柴五郎左衛門尉長",
     "mei_kind": "金象嵌銘",
@@ -6930,8 +7023,13 @@
     "aliases": [
       "薄緑"
     ],
-    "alias_readings": [
-      "うすみどり"
+    "search_readings": [
+      {
+        "reading": "うすみどり",
+        "source_url": "https://www.daikakuji.or.jp/usumidori-hizamaru-official/",
+        "source_text": "Usumidori (Hizamaru)",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "太刀",
     "mei": "□忠",
@@ -6997,8 +7095,25 @@
     "aliases": [
       "宗三左文字"
     ],
-    "alias_readings": [
-      "そうざさもんじ"
+    "search_readings": [
+      {
+        "reading": "そうざさもんじ",
+        "source_url": "https://kenkun-jinja.org/en/charm/",
+        "source_text": "Sōza Samonji",
+        "retrieved_at": "2026-12-23"
+      },
+      {
+        "reading": "よしもとさもんじ",
+        "source_url": "https://intojapanwaraku.com/rock/craft-rock/95514/",
+        "source_text": "義元左文字（よしもとさもんじ）",
+        "retrieved_at": "2026-12-23"
+      },
+      {
+        "reading": "そうさんさもんじ",
+        "source_url": "https://intojapanwaraku.com/rock/craft-rock/95514/",
+        "source_text": "宗三左文字（そうさんさもんじ・そうざさもんじ）",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "刀",
     "mei": "永禄三年五月十九日義元討捕刻彼所持刀／織田尾張守信長",
@@ -7041,6 +7156,14 @@
     "go": "小夜左文字",
     "go_reading": "さよさもじ",
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "さよさもんじ",
+        "source_url": "https://www.toukenranbu.jp/character/083/",
+        "source_text": "小夜左文字 さよさもんじ",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "短刀",
     "mei": "左／筑州住",
     "mei_kind": "銘",
@@ -7113,6 +7236,18 @@
     "go": null,
     "go_reading": null,
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "むつのかみよしゆき",
+        "source_url": "https://www.toukenranbu.jp/character/093/",
+        "source_text": "陸奥守吉行 むつのかみよしゆき",
+        "retrieved_at": "2026-12-23",
+        "identified_by": {
+          "text": "坂本龍馬の佩刀として登録している、京都国立博物館の「吉行」。",
+          "source_url": "https://online.bunka.go.jp/heritages/detail/509187"
+        }
+      }
+    ],
     "blade_type": "刀",
     "mei": "吉行",
     "mei_kind": "銘",
@@ -7159,6 +7294,18 @@
     "go": null,
     "go_reading": null,
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "いずみのかみかねさだ",
+        "source_url": "https://www.toukenranbu.jp/character/091/",
+        "source_text": "和泉守兼定 いずみのかみかねさだ",
+        "retrieved_at": "2026-12-23",
+        "identified_by": {
+          "text": "土方歳三の佩刀として登録している、土方歳三資料館の「和泉守兼定」。",
+          "source_url": "https://www.hijikata-toshizo.jp/exhibition"
+        }
+      }
+    ],
     "blade_type": "刀",
     "mei": "和泉守兼定／慶応三年二月日",
     "mei_kind": "銘",
@@ -7244,6 +7391,14 @@
     "go": "前田藤四郎",
     "go_reading": null,
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "まえだとうしろう",
+        "source_url": "https://www.toukenranbu.jp/character/039/",
+        "source_text": "前田藤四郎 まえだとうしろう",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "短刀",
     "mei": "吉光",
     "mei_kind": "銘",
@@ -7627,6 +7782,14 @@
     "go": "治金丸",
     "go_reading": "じがねまる",
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "ちがねまる",
+        "source_url": "https://www.toukenranbu.jp/character/186/",
+        "source_text": "治金丸 ちがねまる",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "脇指",
     "mei": "無銘",
     "mei_kind": "無銘",
@@ -7658,6 +7821,14 @@
     "go": "北谷菜切",
     "go_reading": "ちゃたんなーちりー",
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "ちゃたんなきり",
+        "source_url": "https://www.toukenranbu.jp/character/170/",
+        "source_text": "北谷菜切 ちゃたんなきり",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "短刀",
     "mei": "不明",
     "attributions": [],
@@ -7786,6 +7957,14 @@
     "go": "ソハヤノツルキ",
     "go_reading": "そはやのつるき",
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "そはやのつるぎ",
+        "source_url": "https://www.toukenranbu.jp/character/015/",
+        "source_text": "ソハヤノツルキ そはやのつるぎ",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "太刀",
     "mei": "無銘",
     "mei_kind": "無銘",
@@ -7946,6 +8125,14 @@
     "go": "道誉一文字",
     "go_reading": null,
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "どうよいちもんじ",
+        "source_url": "https://www.toukenranbu.jp/character/238/",
+        "source_text": "道誉一文字 どうよいちもんじ",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "太刀",
     "mei": "一",
     "mei_kind": "銘",
@@ -8004,6 +8191,14 @@
     "go": "太郎太刀",
     "go_reading": "たろうだち",
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "たろうたち",
+        "source_url": "https://www.toukenranbu.jp/character/132/",
+        "source_text": "太郎太刀 たろうたち",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "大太刀",
     "mei": "末之青江",
     "mei_kind": "銘",
@@ -8041,6 +8236,14 @@
     "go": "次郎太刀",
     "go_reading": "じろうだち",
     "aliases": [],
+    "search_readings": [
+      {
+        "reading": "じろうたち",
+        "source_url": "https://www.toukenranbu.jp/character/134/",
+        "source_text": "次郎太刀 じろうたち",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "大太刀",
     "mei": "千代鶴国安／木屋□研之",
     "mei_kind": "朱銘",
@@ -8086,9 +8289,19 @@
       "祢々切丸太刀",
       "山金造波文蛭巻大太刀"
     ],
-    "alias_readings": [
-      "ねねきりまるたち",
-      "やまがねづくりなみもんひるまきおおだち"
+    "search_readings": [
+      {
+        "reading": "ねねきりまるたち",
+        "source_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/",
+        "source_text": "ねねきりまるたち",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "reading": "やまがねづくりなみもんひるまきおおだち",
+        "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6671",
+        "source_text": "やまがねづくりなみもんひるまきおおだち",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "大太刀",
     "mei": "無銘",
@@ -8123,8 +8336,19 @@
     "aliases": [
       "山金造黒漆蛭巻大太刀"
     ],
-    "alias_readings": [
-      "やまがねづくりくろうるしひるまきおおだち"
+    "search_readings": [
+      {
+        "reading": "やまがねづくりくろうるしひるまきおおだち",
+        "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6672",
+        "source_text": "やまがねづくりくろうるしひるまきおおだち",
+        "retrieved_at": "2026-12-23"
+      },
+      {
+        "reading": "かしわだち",
+        "source_url": "https://www.toukenranbu.jp/character/256/",
+        "source_text": "柏太刀 かしわだち",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "大太刀",
     "mei": "無銘",
