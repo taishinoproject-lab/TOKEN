@@ -1,7 +1,8 @@
 // 目録（一覧）。案Bの .cat の形式を、案Aの色と書体で使う（docs/design/system.md §4.2）。
 // 列：No.／指定／名称（号を大きく、その下に種別と銘）／刀匠〔帰属〕／会場／展示。
 // スマホ（767px 以下）では、CSS で2段組のカードに組み替える（項目名は data-label から行頭に付ける）。
-// トップの「いま会える刀」「これから会える刀」、刀匠ページの作品一覧、展覧会ページの出品リストで使う。
+// 値のない欄は空にする。スマホでは、空の欄の行ごと出さない。
+// トップの「いま会える刀」「これから会える刀」、刀剣の目録、刀匠ページの作品一覧、展覧会ページの出品リストで使う。
 import type { ReactNode } from "react";
 import type { AttributionBasis, Designation, NbthkRank } from "../../lib/schema";
 import { catalogNumber } from "../../lib/ui-format";
@@ -73,6 +74,8 @@ function SmithList({ smiths }: { smiths: CatalogSmith[] }) {
 
 export default function Catalog({ rows, columns, caption, layout = "table" }: Props) {
   const cols = { ...DEFAULT_COLUMNS, ...columns };
+  // どの行にも刀匠がない表では、空の列を出さない
+  if (!rows.some((row) => row.smiths && row.smiths.length > 0)) cols.smith = false;
   return (
     <table className="cat" data-layout={layout === "tiles" ? "tiles" : undefined}>
       {caption && <caption className="sr-only">{caption}</caption>}
@@ -107,17 +110,17 @@ export default function Catalog({ rows, columns, caption, layout = "table" }: Pr
             </td>
             {cols.smith && (
               <td className="c-smith" data-label={cols.smith}>
-                {row.smiths && row.smiths.length > 0 ? <SmithList smiths={row.smiths} /> : "—"}
+                {row.smiths && row.smiths.length > 0 && <SmithList smiths={row.smiths} />}
               </td>
             )}
             {cols.venue && (
               <td className="c-venue" data-label={cols.venue}>
-                {row.venue ?? "—"}
+                {row.venue}
               </td>
             )}
             {cols.display && (
               <td className="c-display" data-label={cols.display}>
-                {row.display ?? "—"}
+                {row.display}
                 {row.displayNote && <span className="note">{row.displayNote}</span>}
               </td>
             )}
