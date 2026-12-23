@@ -384,3 +384,4 @@ interface Exhibit {
 - 終了日を過ぎた館のお知らせ（消してよい）
 - 出品リストのうち、`sword_id` も `smith_id` もない行の割合が高い展覧会
 - `confidence: "unverified"` のデータ
+- 見直しの予定表（`crawl/watch.json`、D-052）: ID・日付・分類の誤りはエラー。次の予定がなく、予定表にも載っていない有名な刀は警告

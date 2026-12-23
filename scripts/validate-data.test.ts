@@ -16,9 +16,9 @@ function copyData(): string {
   return workDir;
 }
 
-function runScript(dataDir?: string) {
+function runScript(dataDir?: string, watchPath?: string) {
   // Windows でも動くように、.bin/tsx ではなく node に tsx を読み込ませて実行する
-  const args = ["--import", "tsx", script, ...(dataDir ? [dataDir] : [])];
+  const args = ["--import", "tsx", script, ...(dataDir ? [dataDir] : []), ...(watchPath ? [watchPath] : [])];
   const result = spawnSync(process.execPath, args, { cwd: root, encoding: "utf-8" });
   return { status: result.status, output: `${result.stdout}${result.stderr}` };
 }
@@ -61,5 +61,22 @@ describe("scripts/validate-data.ts", () => {
     const { status, output } = runScript(dir);
     expect(status).toBe(1);
     expect(output).toContain("swords.json を読み込めませんでした");
+  });
+
+  it("見直しの予定表に存在しないIDがあると失敗し、有名な刀が載っていないと警告する（D-052）", () => {
+    const dir = copyData();
+    const path = join(dir, "watch.json");
+    const watch = JSON.parse(readFileSync(join(root, "crawl", "watch.json"), "utf-8"));
+
+    writeFileSync(path, JSON.stringify({ items: [{ ...watch.items[0], sword_ids: ["no-such-sword"] }] }));
+    const broken = runScript(dir, path);
+    expect(broken.status).toBe(1);
+    expect(broken.output).toContain('sword_ids の刀剣 "no-such-sword" が存在しません');
+
+    writeFileSync(join(dir, "exhibitions.json"), "[]");
+    writeFileSync(path, JSON.stringify({ items: [] }));
+    const empty = runScript(dir, path);
+    expect(empty.status).toBe(0);
+    expect(empty.output).toContain("次の予定のない有名な刀が、見直しの予定表に載っていません");
   });
 });
