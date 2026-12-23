@@ -1,159 +1,155 @@
 // 全国地図（/map）。開催中・開催予定の展覧会がある館すべてにピンを立てる。Astro では client:only="react" で読み込む。
-// ビルド時に埋め込んだデータを、ブラウザで今日の日付（日本時間）を使って判定し直す。
+// ビルド時に埋め込んだデータを、ブラウザで今日の日付（日本時間）を使って判定し直す。館の一覧は VenueList.tsx。
 import { useEffect, useMemo, useRef, useState } from "react";
 import L from "leaflet";
-import { formatDateRange, PERMANENT_LABEL, todayJst, type IsoDate } from "../../lib/date";
-import { mapPins, type MapData, type MapPin } from "../../lib/map-data";
+import { todayJst, type IsoDate } from "../../lib/date";
+import { groupNearby, mapPins, sessionLines, type MapData, type MapPin, type PinExhibition } from "../../lib/map-data";
 import { exhibitionStatusLabel } from "../../lib/status";
-import { exhibitionStatusView, formatSession } from "../../lib/status-view";
-import StatusBadge from "../ui/StatusBadge";
-import UnverifiedBadge from "../ui/UnverifiedBadge";
+import { venueWithPrefecture } from "../../lib/ui-format";
 import { visitedVenueIds } from "../../lib/visits";
 import { useVisits } from "../visits/useVisits";
-import { createBaseMap, el, isTouchFirst, JAPAN_CENTER, JAPAN_ZOOM, pinIcon } from "./leaflet-setup";
+import { createBaseMap, el, GROUP_DISTANCE, JAPAN_CENTER, JAPAN_ZOOM, nationalPinIcon } from "./leaflet-setup";
 
 interface Props {
   data: MapData;
-  buildToday: IsoDate;
 }
 
-const period = (ex: { start_date: IsoDate; end_date: IsoDate | null; permanent?: true }) =>
-  ex.permanent ? PERMANENT_LABEL : formatDateRange(ex.start_date, ex.end_date);
+/** 「開催中　12.27（日）まで」 */
+function whenText(ex: PinExhibition, today: IsoDate): string {
+  const { lines, note } = sessionLines(ex, today);
+  return `${exhibitionStatusLabel[ex.status]}　${lines.join(" ")}${note ? `（${note}）` : ""}`;
+}
 
-function popupContent(pin: MapPin, visited: boolean): HTMLElement {
+function venueName(pin: MapPin, visited: boolean): HTMLElement {
+  return el(
+    "p",
+    { class: "token-venue" },
+    el("a", { href: `/venues/${pin.venue.id}` }, venueWithPrefecture(pin.venue.name, pin.venue.prefecture)),
+    // 訪剣帖（T-210）に記録がある館
+    ...(visited ? [" ", el("span", { class: "token-visited" }, "訪問済み")] : []),
+    ...(pin.venue.unverified ? [" ", el("span", { class: "token-unverified" }, "位置は要確認")] : []),
+  );
+}
+
+/** 館が1つのピン。その館の展覧会をすべて出す */
+function venuePopup(pin: MapPin, visited: boolean, today: IsoDate): HTMLElement {
   return el(
     "div",
     {},
-    el("a", { href: `/venues/${pin.venue.id}` }, el("strong", {}, pin.venue.name)),
-    // 訪剣帖（T-210）に記録がある館
-    ...(visited ? [" ", el("span", { class: "token-visited" }, "訪問済み")] : []),
-    ...(pin.venue.unverified ? [el("br"), el("span", { class: "token-unverified" }, "位置は要確認")] : []),
+    venueName(pin, visited),
     el(
       "ul",
-      { class: "mt-1 list-disc pl-4" },
+      {},
       ...pin.exhibitions.map((ex) =>
         el(
           "li",
           {},
-          `［${exhibitionStatusLabel[ex.status]}］`,
+          el("small", {}, whenText(ex, today)),
           el("a", { href: `/exhibitions/${ex.id}` }, ex.title),
-          `（${period(ex)}）`,
+          ...(ex.unverified ? [" ", el("span", { class: "token-unverified" }, "要確認")] : []),
         ),
       ),
     ),
   );
 }
 
-export default function ExhibitionMap({ data, buildToday }: Props) {
+/** 近くの館をまとめたピン。館の名前と、いちばん先の会期だけを並べ、続きは館のページで見せる */
+function groupPopup(pins: MapPin[], visited: ReadonlySet<string>, today: IsoDate): HTMLElement {
+  return el(
+    "div",
+    {},
+    el("p", { class: "token-count" }, `この近くの${pins.length}館`),
+    el(
+      "ul",
+      {},
+      ...pins.map((pin) => {
+        const rest = pin.exhibitions.length - 1;
+        return el(
+          "li",
+          {},
+          venueName(pin, visited.has(pin.venue.id)),
+          el("small", {}, `${whenText(pin.exhibitions[0], today)}${rest > 0 ? `　ほか${rest}件` : ""}`),
+        );
+      }),
+    ),
+  );
+}
+
+function pinLabel(pins: MapPin[], status: MapPin["status"], visited: ReadonlySet<string>): string {
+  if (pins.length > 1) {
+    return `近くの${pins.length}館（${status === "ongoing" ? "開催中の館あり" : exhibitionStatusLabel.upcoming}）：${pins.map((p) => p.venue.name).join("、")}`;
+  }
+  const { venue } = pins[0];
+  return `${venue.name}（${exhibitionStatusLabel[status]}${visited.has(venue.id) ? "・訪問済み" : ""}${venue.unverified ? "・位置は要確認" : ""}）`;
+}
+
+export default function ExhibitionMap({ data }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<L.Map | null>(null);
-  const layerRef = useRef<L.LayerGroup | null>(null);
-  const [today, setToday] = useState(buildToday);
-  const [touchFirst, setTouchFirst] = useState(false);
+  // ブラウザでだけ動く部品なので、はじめから今日の日付を使える
+  const [today] = useState(() => todayJst());
   const pins = useMemo(() => mapPins(data, today), [data, today]);
   const { visits } = useVisits();
   const visited = useMemo(() => visitedVenueIds(visits), [visits]);
-  // 訪剣帖の記録が変わっただけのときは、地図の表示範囲を動かさない
-  const fittedPinsRef = useRef<MapPin[] | null>(null);
 
-  useEffect(() => {
-    setToday(todayJst());
-    setTouchFirst(isTouchFirst());
-  }, []);
-
-  // 地図は1回だけ作る
+  // 地図は1回だけ作り、ピンのある範囲に合わせる
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
-    const map = createBaseMap(container);
+    // 沖縄や北海道に館が増えても、スマホの幅に全部が入る縮尺まで許す。
+    // 縮尺を細かく刻み、海ばかりにならないように、ピンのある範囲いっぱいに合わせる
+    const map = createBaseMap(container, { minZoom: 3, zoomSnap: 0.25 });
     mapRef.current = map;
-    layerRef.current = L.layerGroup().addTo(map);
-    return () => {
-      map.remove();
-      mapRef.current = null;
-      layerRef.current = null;
-    };
-  }, []);
-
-  // ピンは、今日の日付が決まったときと、訪剣帖の記録が変わったときに置き直す
-  useEffect(() => {
-    const map = mapRef.current;
-    const layer = layerRef.current;
-    if (!map || !layer) return;
-    layer.clearLayers();
-    for (const pin of pins) {
-      const isVisited = visited.has(pin.venue.id);
-      const label = `${pin.venue.name}（${exhibitionStatusLabel[pin.status]}${isVisited ? "・訪問済み" : ""}${pin.venue.unverified ? "・位置は要確認" : ""}）`;
-      L.marker([pin.venue.lat, pin.venue.lng], {
-        icon: pinIcon(pin.status),
-        title: label,
-        alt: label,
-        // 開催中のピンを開催予定のピンより手前に出す
-        zIndexOffset: pin.status === "ongoing" ? 1000 : 0,
-      })
-        .bindPopup(popupContent(pin, isVisited), { maxWidth: 260, autoPanPadding: [16, 16] })
-        .addTo(layer);
-    }
-    if (fittedPinsRef.current === pins) return;
-    fittedPinsRef.current = pins;
     if (pins.length > 0) {
-      map.fitBounds(L.latLngBounds(pins.map((p) => [p.venue.lat, p.venue.lng])), { padding: [24, 24], maxZoom: 12 });
+      const padding = GROUP_DISTANCE / 2 + 6;
+      map.fitBounds(L.latLngBounds(pins.map((p) => [p.venue.lat, p.venue.lng])), { padding: [padding, padding], maxZoom: 12, animate: false });
     } else {
       map.setView(JAPAN_CENTER, JAPAN_ZOOM);
     }
-  }, [pins, visited]);
+    // ピンのない海の外まで縮めても、見るものがない
+    map.setMinZoom(Math.min(JAPAN_ZOOM, map.getZoom()));
+    return () => {
+      map.remove();
+      mapRef.current = null;
+    };
+  }, [pins]);
+
+  // ピンは、縮尺が変わるたびに、近いものどうしをまとめ直して置く
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+    const layer = L.layerGroup().addTo(map);
+    const draw = () => {
+      layer.clearLayers();
+      const points = pins.map((pin) => {
+        const { x, y } = map.project([pin.venue.lat, pin.venue.lng]);
+        return { x, y, item: pin };
+      });
+      for (const { x, y, items } of groupNearby(points, GROUP_DISTANCE)) {
+        const status = items.some((pin) => pin.status === "ongoing") ? "ongoing" : "upcoming";
+        const label = pinLabel(items, status, visited);
+        const marker = L.marker(map.unproject([x, y]), { icon: nationalPinIcon(status, items.length), title: label })
+          .bindPopup(items.length > 1 ? groupPopup(items, visited, today) : venuePopup(items[0], visited.has(items[0].venue.id), today), {
+            maxWidth: 260,
+            // 低い地図でも吹き出しが収まるようにし、入らない分は吹き出しの中で送る
+            maxHeight: Math.max(150, map.getSize().y - 110),
+            autoPanPadding: [12, 12],
+          })
+          .addTo(layer);
+        marker.getElement()?.setAttribute("aria-label", label);
+      }
+    };
+    draw();
+    map.on("zoomend", draw);
+    return () => {
+      map.off("zoomend", draw);
+      layer.remove();
+    };
+  }, [pins, visited, today]);
 
   return (
     <div className="token-map">
-      <div
-        ref={containerRef}
-        className="h-[70vh] max-h-[640px] min-h-80 w-full border border-line"
-        role="region"
-        aria-label="開催中・開催予定の展覧会がある館の地図"
-      />
-      <ul className="map-legend" aria-label="ピンの凡例">
-        <li>
-          <span className="token-pin-swatch token-pin--ongoing" aria-hidden="true" /> 開催中の展覧会がある館
-        </li>
-        <li>
-          <span className="token-pin-swatch token-pin--upcoming" aria-hidden="true" /> 開催予定の展覧会だけがある館
-        </li>
-      </ul>
-      {touchFirst && <p className="note-line">地図は2本の指で動かせます。ピンを押すと展覧会が表示されます。</p>}
-
-      <section className="sec" aria-labelledby="h-map-venues">
-        <div className="sec-h">
-          <h2 id="h-map-venues">館の一覧</h2>
-          <span className="aside">
-            {pins.length}館 ／ 開催中・開催予定の展覧会
-          </span>
-        </div>
-        {pins.length === 0 ? (
-          <p className="empty">開催中・開催予定の展覧会はありません。</p>
-        ) : (
-          <ul className="map-venues">
-            {pins.map((pin) => (
-              <li key={pin.venue.id}>
-                <h3>
-                  <a href={`/venues/${pin.venue.id}`}>{pin.venue.name}</a>
-                  {pin.venue.unverified && <UnverifiedBadge title="館の位置は、出典での確認がまだ済んでいません" />}
-                </h3>
-                <ul>
-                  {pin.exhibitions.map((ex) => (
-                    <li key={ex.id} data-status={ex.status}>
-                      <StatusBadge tone={exhibitionStatusView(ex.status).tone} size="sm">
-                        {exhibitionStatusLabel[ex.status]}
-                      </StatusBadge>{" "}
-                      <a href={`/exhibitions/${ex.id}`}>{ex.title}</a>
-                      <span className="map-session">{formatSession(ex.start_date, ex.end_date, ex.permanent)}</span>
-                    </li>
-                  ))}
-                </ul>
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
+      <div ref={containerRef} className="map-box" role="region" aria-label="開催中・開催予定の展覧会がある館の地図" />
     </div>
   );
 }
