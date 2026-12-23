@@ -117,6 +117,32 @@ describe("SwordExhibitView（刀剣詳細の展示欄）", () => {
     expect(view("2026-10-07")).not.toContain("所蔵先の展示案内を見る");
   });
 
+  it("公開についての案内（D-056）は、予定がないときだけ、出典の番号を付けて出す", () => {
+    const view = (today: string, list = exhibitions) =>
+      renderToStaticMarkup(
+        <SwordExhibitView
+          swordId="s"
+          holder={holder}
+          accessNote={{ text: "常設展示はありません。", refs: [2, 4] }}
+          exhibitions={list}
+          today={today}
+        />,
+      );
+    // 予定がない（終わった展示だけ・展示の登録なし）
+    for (const out of [view("2027-04-01"), view("2026-10-07", [])]) {
+      expect(out).toMatch(/まだ予定が見つかっていません.*常設展示はありません。.*公式サイトで発表が確認できたら載せます。/s);
+      expect(out).toContain('href="#src-2" aria-label="出典2"');
+      expect(out).toContain('href="#src-4" aria-label="出典4"');
+    }
+    // 展示中（次の予定がない場合も含む）・これから展示・開催予定・出品予定（展示日は要確認）
+    const announced = [{ ...exhibitions[1], exhibits: [{ sword_id: "s", dates_unconfirmed: true as const }] }];
+    for (const out of [view("2026-10-07"), view("2026-10-07", [exhibitions[0]]), view("2026-09-10"), view("2026-11-01"), view("2026-11-01", announced)]) {
+      expect(out).not.toContain("常設展示はありません。");
+    }
+    // 案内のない刀
+    expect(render("2027-04-01")).not.toContain('class="ref"');
+  });
+
   it("会期未定（D-012）の展示は「いま会えます・会期未定」", () => {
     const out = render("2026-10-07", [{ ...exhibitions[1], id: "open", start_date: "2026-07-01", end_date: null }]);
     expect(out).toContain("会期未定（公式サイトで確認）");
