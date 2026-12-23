@@ -1,0 +1,13 @@
+---
+// 文の終わりに付ける、出典の欄の番号（D-051）。番号だけが次の行に落ちないよう、改行しない文字（U+2060）でつなぐ。
+import { sourceNumbers } from "../lib/ui-format";
+import type { Sword } from "../lib/schema";
+
+interface Props {
+  sources: Sword["sources"];
+  urls: readonly string[];
+}
+const { sources, urls } = Astro.props;
+---
+
+{sourceNumbers(sources, urls).map((n) => <Fragment>{"\u2060"}<a class="ref" href={`#src-${n}`} aria-label={`出典${n}`}>{n}</a></Fragment>)}

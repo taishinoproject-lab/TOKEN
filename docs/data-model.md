@@ -170,6 +170,9 @@ interface Sword {
   holder_text: string;          // 所蔵者の表示用文字列: "東京国立博物館", "個人蔵"
   story?: string;               // 号の由来など
   provenance?: string;          // 伝来
+  highlights?: { part: string; text: string; source_urls: string[] }[];  // 見どころ（D-051）。1〜3項目、各90字まで
+  episodes?: { text: string; source_urls: string[] }[];                   // 言い伝え（D-051）。2つまで、各200字まで
+  reputation?: { kind: "title" | "praise"; text: string; source_urls: string[] };  // 呼ばれ方か評価（D-051）。praise は2サイト以上の出典が必要
   official_image_url?: string;  // 公式の画像ページへの外部リンク（ColBase、文化遺産オンラインなど）
   image?: {                     // 刀の写真（D-047）。利用条件を確かめた画像だけ
     file: string;               //   src/assets/swords/ の中のファイル名

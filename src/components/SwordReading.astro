@@ -1,0 +1,52 @@
+---
+// 刀の読み物（D-051）：評価と見どころ、または言い伝え。文の終わりに、出典の欄の番号を付ける。
+import SourceRefs from "./SourceRefs.astro";
+import type { Sword } from "../lib/schema";
+
+interface Props {
+  sword: Pick<Sword, "highlights" | "episodes" | "reputation" | "sources">;
+  part: "highlights" | "episodes";
+}
+const { sword, part } = Astro.props;
+const { highlights = [], episodes = [], reputation } = sword;
+---
+
+{
+  part === "highlights" && (highlights.length > 0 || reputation) && (
+    <section aria-labelledby="h-highlights">
+      <h2 id="h-highlights" class="cap">
+        見どころ<span>会場で見てほしいところ</span>
+      </h2>
+      {reputation && (
+        <p class="reputation">
+          {reputation.text}<SourceRefs sources={sword.sources} urls={reputation.source_urls} />
+        </p>
+      )}
+      <dl class="highlights">
+        {highlights.map((h) => (
+          <div>
+            <dt>{h.part}</dt>
+            <dd>
+              {h.text}<SourceRefs sources={sword.sources} urls={h.source_urls} />
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p class="note-line">
+        姿・刃文・地鉄の見方は、<a href="/guide#points">刀の基礎知識</a>で図と一緒に説明しています。
+      </p>
+    </section>
+  )
+}
+{
+  part === "episodes" && episodes.length > 0 && (
+    <>
+      <h2>言い伝え</h2>
+      {episodes.map((e) => (
+        <p>
+          {e.text}<SourceRefs sources={sword.sources} urls={e.source_urls} />
+        </p>
+      ))}
+    </>
+  )
+}

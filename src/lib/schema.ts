@@ -131,6 +131,23 @@ export const swordImageSchema = z.strictObject({
 });
 export type SwordImage = z.infer<typeof swordImageSchema>;
 
+// 刀の読み物（D-051）。source_urls は、同じ刀の sources にある URL で書く
+const sourceUrls = z.array(httpUrl).min(1);
+/** 会場での見どころ。part は「刃文」「姿」「彫刻」など */
+export const highlightSchema = z.strictObject({
+  part: z.string().min(1).max(8),
+  text: z.string().min(1).max(90),
+  source_urls: sourceUrls,
+});
+/** 言い伝え・持ち主との話。史実と分けて「〜と伝わる」と書く */
+export const episodeSchema = z.strictObject({ text: z.string().min(1).max(200), source_urls: sourceUrls });
+/** 昔からの呼ばれ方（title。「天下五剣」など）か、出来ばえの評価（praise。2つ以上のサイトの出典が必要） */
+export const reputationSchema = z.strictObject({
+  kind: z.enum(["title", "praise"]),
+  text: z.string().min(1).max(60),
+  source_urls: sourceUrls,
+});
+
 export const swordSchema = z.strictObject({
   id: idSchema,
   go: z.string().min(1).nullable(),
@@ -158,6 +175,9 @@ export const swordSchema = z.strictObject({
   holder_text: z.string().min(1),
   story: z.string().optional(),
   provenance: z.string().optional(),
+  highlights: z.array(highlightSchema).min(1).max(3).optional(),
+  episodes: z.array(episodeSchema).min(1).max(2).optional(),
+  reputation: reputationSchema.optional(),
   official_image_url: httpUrl.optional(),
   image: swordImageSchema.optional(),
   sources: z.array(sourceSchema),

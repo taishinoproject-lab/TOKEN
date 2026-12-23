@@ -47,3 +47,14 @@ export function uniqueSources<T extends Pick<Source, "url" | "title" | "retrieve
   }
   return [...byKey.values()];
 }
+
+/** 出典の欄に出す出典（仮の URL を除き、同じものを1つにまとめる） */
+export function listedSources<T extends Pick<Source, "url" | "title" | "retrieved_at">>(sources: readonly T[]): T[] {
+  return uniqueSources(sources.filter((s) => !isLegacyPlaceholderSource(s)));
+}
+
+/** 読み物の根拠（D-051）が、出典の欄の何番目か。1から数え、小さい順に返す。 */
+export function sourceNumbers(sources: readonly Pick<Source, "url" | "title" | "retrieved_at">[], urls: readonly string[]): number[] {
+  const listed = listedSources(sources);
+  return urls.map((u) => listed.findIndex((s) => s.url === u) + 1).filter((n) => n > 0).sort((a, b) => a - b);
+}
