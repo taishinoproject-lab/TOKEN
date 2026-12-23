@@ -3319,10 +3319,28 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 54.0,
+    "sori_cm": 1.5,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "「鳴狐」の号がなぜ付いたのかは、分かっていない。短刀をそのまま大きくしたような形で、鎌倉時代の打刀（刃を上に向けて腰に差す刀）と考えられている。",
     "provenance": "秋元家（山形）→東京国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）。小さな沸がついて、すっきりと見える。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100503&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "肌がよくつみ、冴えて見えるとされる。京都の粟田口派の刀工・国吉の作。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100503&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20111?locale=ja",
     "image": {
       "file": "nakigitsune.jpg",
@@ -3345,6 +3363,11 @@
         "title": "文化遺産オンライン「刀（号 鳴狐）」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 銘文：銘 左兵衛尉藤原国吉 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20111?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100503&content_part_id=0&content_pict_id=0&langId=ja",
+        "title": "e国宝「刀 銘左兵衛尉藤原国吉（号鳴狐）」（東京国立博物館。寸法、地鉄、刃文）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -4191,6 +4214,13 @@
     "blade_length_cm": 43.6,
     "holder_text": "個人蔵",
     "story": "徳川家康に仕えた本多忠勝の槍。立ててあった穂先に飛んできたトンボが触れ、真っ二つになったことから名づけられたという。槍の名手の忠勝が振ればトンボも斬り落とす、という意味だとする説もある。",
+    "reputation": {
+      "kind": "title",
+      "text": "「天下三名槍」の一つに数えられる。",
+      "source_urls": [
+        "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html"
+      ]
+    },
     "sources": [
       {
         "url": "https://sanobi.or.jp/exhibition/japaneseswords_2026/",
@@ -4212,6 +4242,11 @@
         "url": "https://intojapanwaraku.com/craft/95321/",
         "title": "和樂web「天下三名槍のひとつ、蜻蛉切。」（本多忠勝の槍、穂先に触れたトンボが切れた話と、槍を振るとトンボを斬り落とすという別の説の記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html",
+        "title": "桑名市観光サイト「刀剣をめぐる桑名旅」（「天下三名槍」の一つであること）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -4334,7 +4369,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "切先は小さくつまり、反りは手元で深い。姿の美しさがたたえられてきた太刀。",
+        "text": "切先は小さくつまり、反りは手元で深い。姿の美しい太刀とされる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/203609"
         ]
@@ -4464,9 +4499,20 @@
     ],
     "designation": "重要美術品",
     "era": "平安時代",
+    "blade_length_cm": 76.1,
+    "sori_cm": 2.5,
     "holder_venue_id": "ishikiri-tsurugiya-jinja",
     "holder_text": "石切劔箭神社",
     "story": "平安時代の刀工・三条有成の作と伝わる、石切劔箭神社の太刀。源頼朝の兄・源義平の太刀も「石切丸」と呼ばれたが、同じ刀かどうかは定かでないと、神社は説明している。",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "三条有成の作と認められて残っている刀は、この太刀だけといわれる。",
+        "source_urls": [
+          "https://www.ishikiri.or.jp/information/detail/336/"
+        ]
+      }
+    ],
     "access_note": {
       "text": "石切劔箭神社の宝物館は、毎年4月15・16日と10月21・22日に一般公開されます。",
       "source_urls": [
@@ -5120,6 +5166,22 @@
     "sori_cm": 2.4,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "反りが強い。日本刀の基本の形ができあがった、12世紀ごろの特徴がよく表れている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/468166"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れた「小乱れ」。平安時代の終わりごろの刀に見られる刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/468166"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20188?locale=ja",
     "image": {
       "file": "ko-bizen-tomonari-tachi-1.jpg",
@@ -5243,9 +5305,28 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 69.1,
+    "sori_cm": 2.1,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "織田信雄が、家臣の岡田重孝をこの太刀で斬ったことから、この名で呼ばれる。",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大小の丁子が、形を変えながら続く。作者の吉房の作のなかでも、いちばん華やかとされる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100179",
+          "https://online.bunka.go.jp/heritages/detail/549725"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、反りはやや高い。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100179"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-141-1?locale=ja",
     "image": {
       "file": "okada-giri.jpg",
@@ -5280,6 +5361,11 @@
         "title": "文化遺産オンライン「太刀 銘 吉房（岡田切）」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-141?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100179",
+        "title": "e国宝「太刀 銘吉房（号岡田切）」（東京国立博物館。寸法、姿、吉房の作でもっとも華やかな作風）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -5360,6 +5446,39 @@
     "holder_text": "東京国立博物館",
     "story": "上杉氏が三嶋大社に奉納したことから、この名で呼ばれる（東京国立博物館の解説による）。",
     "provenance": "上杉氏→三嶋大社→明治20年（1887）明治天皇に献上→東京国立博物館",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "金の粉をまいた鞘に、鳥の模様が浮き上がる。金具に表された鳥は、一羽ごとに姿が違う。",
+        "source_urls": [
+          "https://colbase.nich.go.jp/collection_items/tnm/F-147",
+          "https://online.bunka.go.jp/heritages/detail/159215"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "腰に下げる部分に、武具用の鎖を使っている。刀身と外装が同じころに作られ、そろって残る例は少ない。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100181&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子の刃文に、沸がつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159215"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "上杉家が静岡の三嶋大社に納め、長く神社に伝わった。明治20年（1887）に、明治天皇へ献上された。",
+        "source_urls": [
+          "https://colbase.nich.go.jp/collection_items/tnm/F-147",
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100181&content_part_id=0&content_pict_id=0"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-147-1?locale=ja",
     "image": {
       "file": "uesugi-tachi.jpg",
@@ -5406,6 +5525,16 @@
         "title": "文化遺産オンライン「兵庫鎖太刀〈刀身銘一〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "総長113.0 刀身長77.8 反り2.9 元幅2.9 先幅2.1 鋒長2.7 （㎝） 1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19490530 国宝指定年月日:19510609 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-147",
+        "title": "ColBase「群鳥文兵庫鎖太刀 刀身銘 一（上杉太刀）」（鳥の模様の拵、三嶋大社から明治天皇への献上）",
+        "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100181&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「群鳥文兵庫鎖太刀（号上杉太刀）」（鎖の付いた拵、刀身と拵がほぼ同じ時代であること）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -5723,6 +5852,22 @@
     "sori_cm": 2.1,
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "細く、まっすぐに近い刃文。沸がよくつき、品格の高い出来とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178072"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "則国の銘が入った確かな作は、ごくわずかしか残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178072"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2204?locale=ja",
     "image": {
       "file": "awataguchi-norikuni-tachi-1.jpg",
@@ -5776,6 +5921,29 @@
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
     "provenance": "黒田家伝来",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "細かく乱れた「小乱れ」に、丁子が交じる。先のほうほど、模様が盛んになる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/150011"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で深く反り、切先は小さい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/150011"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "童子切の作者・安綱の一族とされる刀工、安家の作。残っている作は、とても少ない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/150011"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2208?locale=ja",
     "image": {
       "file": "yasuie-tachi-1.jpg",
@@ -5905,6 +6073,22 @@
     "blade_length_cm": 23.6,
     "holder_venue_id": "fukuyama-museum-of-art",
     "holder_text": "ふくやま美術館",
+    "highlights": [
+      {
+        "part": "切先",
+        "text": "切先の刃文が、鋭く突き上げるようにとがる。左文字らしい見どころ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203679"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波に、丸い山（互の目）が交じる。とくに明るく冴えて見えるとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203679"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/203679",
     "sources": [
       {
@@ -5969,6 +6153,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "蒲生氏郷のあと、前田利常に渡り、5代将軍の徳川綱吉に献上された。宝永4年（1707）には、綱吉が、徳川家宣の子の生まれて7日目の祝いに贈ったことが、鞘の文字から分かる。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/148378",
     "sources": [
       {
@@ -5986,6 +6178,11 @@
       {
         "url": "https://online.bunka.go.jp/heritages/detail/549208",
         "title": "文化遺産オンライン「短刀 銘 国光」（新藤五国光が、吉光と並ぶ短刀の名手とされること）",
+        "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（会津新藤五の伝来。徳川綱吉への献上と、宝永4年の贈り物）",
         "retrieved_at": "2026-12-23"
       }
     ],
@@ -6049,6 +6246,22 @@
     "sori_cm": 3.5,
     "holder_venue_id": "fukuyama-museum-of-art",
     "holder_text": "ふくやま美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大ぶりの丁子が、花びらのように重なり合う。華やかな刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197500"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、厚みもある。手元で深く反り、切先は短くつまる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197500"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/197500",
     "sources": [
       {
@@ -6821,6 +7034,22 @@
     "blade_length_cm": 23.5,
     "holder_venue_id": "tsuchiura-city-museum",
     "holder_text": "土浦市立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "観応元年（1350）の年が刻まれている。行弘の作で年の分かるものは、この短刀だけとみられている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148588"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波に、丸い山（互の目）が交じる。刃のふちが、明るく冴える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148588"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/148588",
     "sources": [
       {
@@ -8012,6 +8241,21 @@
     "holder_text": "丸亀市立資料館",
     "story": "にっかりと笑う女の幽霊を斬り、翌朝見に行くと石塔が真っ二つになっていた、という言い伝えが号の由来。備中の青江派の作。",
     "provenance": "柴田勝家→丹羽長秀→豊臣秀吉→豊臣秀頼→京極家（讃岐丸亀藩）→丸亀市立資料館",
+    "episodes": [
+      {
+        "text": "慶長19年（1614）、大坂の陣のときに、京極忠高が豊臣秀頼から授かった。享保17年（1732）には、京極家の宝の一つとして、8代将軍の徳川吉宗に披露されている。",
+        "source_urls": [
+          "https://www.city.marugame.lg.jp/page/2857.html"
+        ]
+      }
+    ],
+    "reputation": {
+      "kind": "title",
+      "text": "京極家の家宝として、狂歌にもうたわれた。",
+      "source_urls": [
+        "https://www.museum.or.jp/event/89259"
+      ]
+    },
     "access_note": {
       "text": "丸亀市の案内では、令和8年度（2027年3月まで）の展示の予定はありません。",
       "source_urls": [
@@ -8037,6 +8281,11 @@
       {
         "url": "https://www.city.marugame.lg.jp/page/2857.html",
         "title": "丸亀市公式ホームページ 丸亀市立資料館の案内（ニッカリ青江脇指について、令和8年度の展示予定はないとの記載）",
+        "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.museum.or.jp/event/89259",
+        "title": "インターネットミュージアム「武士の装い展 －ニッカリ青江特別公開－」（丸亀市立資料館。京極家の家宝としてうたわれた狂歌）",
         "retrieved_at": "2026-12-23"
       }
     ],
@@ -8575,6 +8824,22 @@
     "holder_text": "東京国立博物館",
     "story": "毛利輝元の愛刀で、輝元から徳川家康に贈られたと伝わる。",
     "provenance": "毛利輝元→徳川家康→池田光政→池田家→皇室（明治14年に献上）→東京国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "細く、まっすぐに近い刃文（直刃）。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/542352"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "護摩箸と呼ばれる、2本の細い溝が彫られている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/542352"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-5?locale=ja",
     "sources": [
       {
@@ -9085,6 +9350,30 @@
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
     "story": "薩摩国の波平に住んだ行安の初期の作で、作例は少ない。「笹貫」の号で、古くから薩摩に伝わった。",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "全体に深く反る。切先は短くつまり、その先端も反っている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/587609"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）に、小さな沸がつく。大和（奈良）の刀と共通する作風とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/587609"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "黒い漆塗りの太刀拵が付く。金具には、島津家の古い「十」の字の紋が入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/132047",
+          "https://online.bunka.go.jp/heritages/detail/587609"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2186?locale=ja",
     "image": {
       "file": "sasanuki.jpg",
@@ -9106,6 +9395,11 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6681",
         "title": "国指定文化財等データベース「太刀〈銘波平行安／〉」（重要文化財、京都国立博物館。解説文は「平安時代後期のもの」とする）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/132047",
+        "title": "文化遺産オンライン「太刀〈銘波平行安〉」（姿、刃文、島津家の紋が入る拵）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -9289,12 +9583,25 @@
     "holder_text": "皇室（御物）",
     "story": "古くから天国の作とされ、平家の重宝として伝わったといわれる。平貞盛が藤原純友を討った功で授かったという。",
     "provenance": "平貞盛（伝承）→平家（伝承）→伊勢家→対馬宗家→明治天皇→皇室（御物）",
+    "episodes": [
+      {
+        "text": "壇ノ浦の戦いで失われたと思われていたが、江戸時代になって、平家の子孫の家にあることが分かったという。のちに明治天皇へ献上された。",
+        "source_urls": [
+          "https://www.ishikiri.or.jp/treasure/"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/526457",
         "title": "文化遺産オンライン「太刀 銘 小烏丸模／天保十四年氷心子秀世」（九州国立博物館所蔵の写しの解説にある、本歌の小烏丸の時代・伝来・御物であること。号の読み「こがらすまる」）",
         "retrieved_at": "2026-12-22",
         "quote": "太刀 銘 小烏丸模／天保十四年氷心子秀世"
+      },
+      {
+        "url": "https://www.ishikiri.or.jp/treasure/",
+        "title": "石切劔箭神社「宝物館」（石切丸、小狐丸、小烏丸の説明）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
