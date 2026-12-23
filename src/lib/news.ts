@@ -21,6 +21,12 @@ export interface NewsExhibition
   venueName: string;
   /** 都道府県と市区町村 */
   area: string;
+  exhibits: FamousExhibits["exhibits"];
+  famousSwords: FamousExhibits["famousSwords"];
+}
+
+/** 展覧会に出品される有名な刀。/news と展覧会の一覧（/exhibitions）で、同じ選び方・同じ順にする */
+export interface FamousExhibits {
   /** 有名な刀（famous-swords.json）の出品の行だけ */
   exhibits: Pick<Exhibit, "sword_id" | "period_ids" | "dates_unconfirmed">[];
   /** 出品される有名な刀。famous-swords.json の順 */
@@ -32,6 +38,25 @@ export interface NewsItem {
   status: ExhibitionStatus;
   /** これから会える有名な刀の名（展示日が展覧会の会期と違うときは、日付を添える） */
   swords: string[];
+}
+
+export function famousExhibits(
+  ex: Pick<Exhibition, "exhibits">,
+  swordById: ReadonlyMap<string, Sword>,
+  famousIds: readonly string[],
+): FamousExhibits {
+  const shown = new Set(ex.exhibits.map((e) => e.sword_id));
+  const famousSwords = famousIds.flatMap((id) => {
+    const sword = shown.has(id) ? swordById.get(id) : undefined;
+    return sword ? [{ id, name: catalogSwordName(sword).heading }] : [];
+  });
+  const famousInExhibition = new Set(famousSwords.map((s) => s.id));
+  return {
+    exhibits: ex.exhibits
+      .filter((e) => e.sword_id !== undefined && famousInExhibition.has(e.sword_id))
+      .map((e) => ({ sword_id: e.sword_id, period_ids: e.period_ids, dates_unconfirmed: e.dates_unconfirmed })),
+    famousSwords,
+  };
 }
 
 /** データを一覧用の形にする。載せた日がないものと、ビルドの時点で古いもの・終わったものは渡さない。 */
@@ -47,12 +72,6 @@ export function toNewsExhibitions(
   return exhibitions.flatMap((ex) => {
     if (ex.added_at === undefined || !isListed(ex, ex.added_at, buildToday, NEWS_DEFAULTS.withinDays)) return [];
     const venue = venueById.get(ex.venue_id);
-    const shown = new Set(ex.exhibits.map((e) => e.sword_id));
-    const famousSwords = famousIds.flatMap((id) => {
-      const sword = shown.has(id) ? swordById.get(id) : undefined;
-      return sword ? [{ id, name: catalogSwordName(sword).heading }] : [];
-    });
-    const famousInExhibition = new Set(famousSwords.map((s) => s.id));
     return [
       {
         id: ex.id,
@@ -66,10 +85,7 @@ export function toNewsExhibitions(
         added_at: ex.added_at,
         venueName: venue ? `${venue.name}${ex.room ? ` ${ex.room}` : ""}` : ex.venue_id,
         area: venue ? `${venue.prefecture}${venue.city}` : "",
-        exhibits: ex.exhibits
-          .filter((e) => e.sword_id !== undefined && famousInExhibition.has(e.sword_id))
-          .map((e) => ({ sword_id: e.sword_id, period_ids: e.period_ids, dates_unconfirmed: e.dates_unconfirmed })),
-        famousSwords,
+        ...famousExhibits(ex, swordById, famousIds),
       },
     ];
   });
@@ -87,7 +103,10 @@ function isListed(
 }
 
 /** これから会える有名な刀の名。前期で展示を終えた刀などは含めない（判定は data-model.md §9）。 */
-function meetableSwords(ex: NewsExhibition, today: IsoDate): string[] {
+export function meetableSwords(
+  ex: FamousExhibits & Pick<Exhibition, "id" | "start_date" | "end_date" | "permanent" | "status" | "periods">,
+  today: IsoDate,
+): string[] {
   return ex.famousSwords.flatMap(({ id, name }) => {
     const status = swordStatus(id, [ex], today);
     switch (status.kind) {
@@ -155,4 +174,13 @@ export function swordNamesText(names: readonly string[], max: number = NEWS_SWOR
   if (names.length === 0) return null;
   const rest = names.length - max;
   return `${names.slice(0, max).join("、")}${rest > 0 ? ` ほか${rest}口` : ""}`;
+}
+
+/** 展覧会の一覧（/exhibitions）で、1行に並べる刀の名の数 */
+export const INDEX_SWORDS_MAX = 3;
+
+/** 「日本号、へし切長谷部、安宅切 ほか」。ひと目で読めるように、残りの数は書かない。刀がなければ null */
+export function shortSwordNamesText(names: readonly string[], max: number = INDEX_SWORDS_MAX): string | null {
+  if (names.length === 0) return null;
+  return `${names.slice(0, max).join("、")}${names.length > max ? " ほか" : ""}`;
 }

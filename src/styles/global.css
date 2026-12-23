@@ -810,6 +810,17 @@
     line-height: 1.7;
     color: var(--color-ink-2);
   }
+  .ex-list .swords {
+    display: block;
+    color: var(--color-ink);
+  }
+  /* 短い一覧（/exhibitions）。題名は最後の1文字だけが次の行に落ちないように、会場と刀は県名や刀の名の途中で割れないようにする */
+  .ex-list[data-brief] .t {
+    text-wrap: balance;
+  }
+  .ex-list[data-brief] .v {
+    word-break: keep-all;
+  }
   @media (min-width: 860px) {
     .ex-list li {
       grid-template-columns: 9em minmax(0, 1.2fr) minmax(0, 1fr);
@@ -918,6 +929,21 @@
   }
   .notice li + li {
     margin-top: 10px;
+  }
+  /* 1行に畳んだお知らせ（展覧会の一覧）。すぐ下の区分の線と重なるので、線は引かない。押せる高さは行の全体で取る */
+  details.notice {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  details.notice summary {
+    padding: 11px 0;
+    font-weight: 400;
+    color: var(--color-ink-2);
+    cursor: pointer;
+  }
+  details.notice ul {
+    padding: 4px 0 20px;
   }
   .notice-meta {
     display: flex;

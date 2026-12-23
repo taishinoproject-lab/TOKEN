@@ -5,6 +5,7 @@
 import { useEffect, useState } from "react";
 import { daysBetween, todayJst } from "../lib/date";
 import { groupExhibitions, type ExhibitionGroupKey } from "../lib/listing";
+import { meetableSwords, shortSwordNamesText, type FamousExhibits } from "../lib/news";
 import type { Confidence, Exhibition } from "../lib/schema";
 import { exhibitionStatusView, formatSession } from "../lib/status-view";
 import { ENDING_SOON_EMPHASIS_DAYS } from "../lib/top-page";
@@ -19,6 +20,8 @@ export interface IndexExhibition extends Pick<Exhibition, "id" | "start_date" | 
   confidence: Confidence;
   /** 会期の下に添える行（刀匠ページでの出品物など） */
   notes?: string[];
+  /** 「会える刀」の行に使う、有名な刀の出品（brief のとき。有名な刀がなければ省く） */
+  famous?: FamousExhibits & Pick<Exhibition, "periods">;
 }
 
 interface Props {
@@ -28,10 +31,15 @@ interface Props {
   groups?: ExhibitionGroupKey[];
   /** 終了した展覧会を何件まで出すか（終了日の新しい順）。省略時はすべて */
   endedLimit?: number;
-  /** 区分の見出しの id の接頭辞（同じページに2つ置くとき用） */
   /** 見出しの段。すぐ上の見出しがページの見出し（h1）なら 2 */
   headingLevel?: 2 | 3;
+  /** 区分の見出しの id の接頭辞（同じページに2つ置くとき用） */
   idPrefix?: string;
+  /**
+   * 展覧会の一覧（/exhibitions）の短い形。1件を、題名・会場・会える刀の3段までにする。
+   * 会期は左の日付と重なるので出さない（全体は展覧会のページにある）。
+   */
+  brief?: boolean;
 }
 
 const GROUP_LABELS: Record<ExhibitionGroupKey, string> = {
@@ -41,26 +49,56 @@ const GROUP_LABELS: Record<ExhibitionGroupKey, string> = {
   ended: "終了",
 };
 
-function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: ExhibitionGroupKey, today: string): ExListItem {
-  const notes = [formatSession(ex.start_date, ex.end_date, ex.permanent), ...(ex.notes ?? [])];
-  const badge =
-    status === "postponed" || status === "cancelled" ? (
-      <StatusBadge tone={exhibitionStatusView(status).tone} size="sm">
-        {exhibitionStatusView(status).badge}
+/**
+ * 短い形で、見出しの横に添える言葉。会期の行をなくした分、行の下の線の意味と、
+ * 常設展示でも見られない日があること（D-041）を、区分ごとに1回だけ書く。
+ */
+const BRIEF_ASIDE: Partial<Record<ExhibitionGroupKey, string>> = {
+  ongoing: "下の線は残りの日数",
+  permanent: "見られない日もあります",
+};
+
+function groupAside(key: ExhibitionGroupKey, count: number, brief: boolean, limited: boolean): string {
+  if (!brief) return `${count}件${limited ? "（終了日の新しいものから）" : ""}`;
+  if (limited) return `直近の${count}件`;
+  const note = count > 0 ? BRIEF_ASIDE[key] : undefined;
+  return note ? `${note}　${count}件` : `${count}件`;
+}
+
+/** 題名の後ろに付ける札。会期未定（D-012）は、会期の行がない短い形のときだけ札で示す */
+function badgeOf(ex: IndexExhibition, status: ExhibitionStatus, brief: boolean) {
+  if (status === "postponed" || status === "cancelled") {
+    const view = exhibitionStatusView(status);
+    return (
+      <StatusBadge tone={view.tone} size="sm">
+        {view.badge}
       </StatusBadge>
-    ) : undefined;
+    );
+  }
+  if (brief && ex.end_date === null && !ex.permanent) {
+    return (
+      <StatusBadge tone="hold" size="sm">
+        会期未定
+      </StatusBadge>
+    );
+  }
+  return undefined;
+}
+
+function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: ExhibitionGroupKey, today: string, brief: boolean): ExListItem {
   const base = {
     key: ex.id,
     title: ex.title,
     href: `/exhibitions/${ex.id}`,
     venue: ex.venueText,
-    notes,
-    badge,
+    notes: brief ? ex.notes : [formatSession(ex.start_date, ex.end_date, ex.permanent), ...(ex.notes ?? [])],
+    swords: (brief && ex.famous && shortSwordNamesText(meetableSwords({ ...ex, ...ex.famous }, today))) || undefined,
+    badge: badgeOf(ex, status, brief),
     unverified: ex.confidence === "unverified",
   };
   if (group === "permanent") return { ...base, end: ex.start_date, dateLabel: "常設" };
   if (group === "ongoing") {
-    // 終了日が未定（D-012）なら開始日を出す。会期の行に「会期未定（公式サイトで確認）」が入る
+    // 終了日が未定（D-012）なら開始日を出す。会期の行か札に「会期未定」が入る
     if (ex.end_date === null) return { ...base, end: ex.start_date, dateSuffix: "から" };
     const daysLeft = daysBetween(today, ex.end_date);
     return { ...base, end: ex.end_date, emphasis: daysLeft <= ENDING_SOON_EMPHASIS_DAYS, daysLeft };
@@ -76,6 +114,7 @@ export function ExhibitionIndexView({
   endedLimit,
   idPrefix = "ex",
   headingLevel = 3,
+  brief = false,
 }: Omit<Props, "buildToday"> & { today: string }) {
   const grouped = groupExhibitions(exhibitions, today, { endedLimit });
   return (
@@ -89,14 +128,12 @@ export function ExhibitionIndexView({
           <section key={key} className="ex-group" aria-labelledby={headingId} data-group={key}>
             <Heading id={headingId} className="cap">
               {GROUP_LABELS[key]}
-              <span>
-                {list.length}件{key === "ended" && endedLimit !== undefined && "（終了日の新しいものから）"}
-              </span>
+              <span>{groupAside(key, list.length, brief, key === "ended" && endedLimit !== undefined)}</span>
             </Heading>
             {list.length === 0 ? (
               <p className="empty">{GROUP_LABELS[key]}の展覧会は登録されていません。</p>
             ) : (
-              <ExList items={list.map(({ exhibition, status }) => toItem(exhibition, status, key, today))} />
+              <ExList items={list.map(({ exhibition, status }) => toItem(exhibition, status, key, today, brief))} brief={brief} />
             )}
           </section>
         );

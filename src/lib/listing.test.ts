@@ -7,6 +7,7 @@ import {
   smithExhibitLabels,
   smithStudents,
   smithWorks,
+  sortExhibits,
 } from "./listing";
 
 const swords = [
@@ -121,5 +122,31 @@ describe("展示替えの日程が分からない展覧会の出品リスト（D
     const exhibition = { periods: [], exhibits: [{ dates_unconfirmed: true as const }, {}] };
     expect(exhibitRowPeriod(exhibition, {})).toBe("展示日は要確認");
     expect(exhibitRowPeriod({ periods: [], exhibits: [{}] }, {})).toBe("全期間");
+  });
+});
+
+describe("sortExhibits（出品リストの並び）", () => {
+  const exhibits = [
+    { label: "名のみ1" },
+    { label: "刀匠1", smith_id: "x" },
+    { label: "刀1", sword_id: "plain" },
+    { label: "有名2", sword_id: "f2" },
+    { label: "名のみ2" },
+    { label: "有名1（前期）", sword_id: "f1" },
+    { label: "刀2", sword_id: "other", smith_id: "x" },
+    { label: "刀匠2", smith_id: "y" },
+    { label: "有名1（後期）", sword_id: "f1" },
+  ];
+
+  it("有名な刀 → 刀のページがある刀 → 刀匠のページだけ → それ以外。同じ組の中は元の順", () => {
+    expect(sortExhibits(exhibits, ["f1", "f2"]).map((e) => e.label)).toEqual([
+      "有名1（前期）", "有名1（後期）", "有名2", "刀1", "刀2", "刀匠1", "刀匠2", "名のみ1", "名のみ2",
+    ]);
+  });
+
+  it("もとの配列は変えない（構造化データは元の順のまま使う）", () => {
+    const before = exhibits.map((e) => e.label);
+    sortExhibits(exhibits, ["f1"]);
+    expect(exhibits.map((e) => e.label)).toEqual(before);
   });
 });

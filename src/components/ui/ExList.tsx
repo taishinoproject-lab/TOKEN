@@ -22,14 +22,22 @@ export interface ExListItem {
   venue: string;
   /** 会場の下に添える行（会期、出品物など） */
   notes?: string[];
+  /** 会える刀の名（短い一覧で使う）。補足ではなく本文の色で出す */
+  swords?: string;
   /** 展覧会名の後ろに付ける札（延期・中止など） */
   badge?: ReactNode;
   unverified?: boolean;
 }
 
-export default function ExList({ items }: { items: ExListItem[] }) {
+interface Props {
+  items: ExListItem[];
+  /** 展覧会の一覧（/exhibitions）で使う、題名・会場・会える刀だけの短い形 */
+  brief?: boolean;
+}
+
+export default function ExList({ items, brief }: Props) {
   return (
-    <ul className="ex-list">
+    <ul className="ex-list" data-brief={brief || undefined}>
       {items.map((item) => (
         <li
           key={item.key}
@@ -59,6 +67,7 @@ export default function ExList({ items }: { items: ExListItem[] }) {
                 {note}
               </span>
             ))}
+            {item.swords && <span className="swords">会える刀：{item.swords}</span>}
           </div>
         </li>
       ))}
