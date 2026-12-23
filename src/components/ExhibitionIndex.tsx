@@ -3,7 +3,7 @@
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って分け直す。
 // 「あと○日」の表示は未決定のため出さない（system.md §5）。
 import { useEffect, useState } from "react";
-import { daysBetween, todayJst } from "../lib/date";
+import { daysBetween, formatDotDate, todayJst, weekdayJa } from "../lib/date";
 import { groupExhibitions, type ExhibitionGroupKey } from "../lib/listing";
 import { meetableSwords, shortSwordNamesText, type FamousExhibits } from "../lib/news";
 import type { Confidence, Exhibition } from "../lib/schema";
@@ -20,7 +20,7 @@ export interface IndexExhibition extends Pick<Exhibition, "id" | "start_date" | 
   confidence: Confidence;
   /** 会期の下に添える行（刀匠ページでの出品物など） */
   notes?: string[];
-  /** 「会える刀」の行に使う、有名な刀の出品（brief のとき。有名な刀がなければ省く） */
+  /** 「会える有名な刀」の行に使う、有名な刀の出品（brief のとき。有名な刀がなければ省く） */
   famous?: FamousExhibits & Pick<Exhibition, "periods">;
 }
 
@@ -36,8 +36,8 @@ interface Props {
   /** 区分の見出しの id の接頭辞（同じページに2つ置くとき用） */
   idPrefix?: string;
   /**
-   * 展覧会の一覧（/exhibitions）の短い形。1件を、題名・会場・会える刀の3段までにする。
-   * 会期は左の日付と重なるので出さない（全体は展覧会のページにある）。
+   * 展覧会の一覧（/exhibitions）の短い形。1件を、題名・会場・会える有名な刀の3段までにする。
+   * 日付は左の1列にまとめる（開催中は終わりの日、開催予定は始まりの日と終わりの日）。会期の行は、それと重なるので出さない。
    */
   brief?: boolean;
 }
@@ -54,7 +54,7 @@ const GROUP_LABELS: Record<ExhibitionGroupKey, string> = {
  * 常設展示でも見られない日があること（D-041）を、区分ごとに1回だけ書く。
  */
 const BRIEF_ASIDE: Partial<Record<ExhibitionGroupKey, string>> = {
-  ongoing: "下の線は残りの日数",
+  ongoing: "下の線は残りの日数（30日で端まで）",
   permanent: "見られない日もあります",
 };
 
@@ -85,6 +85,16 @@ function badgeOf(ex: IndexExhibition, status: ExhibitionStatus, brief: boolean) 
   return undefined;
 }
 
+/** 1年以上離れた日付は、月日だけでは年を取り違えるので、年を添える */
+const isFar = (date: string, today: string): boolean => Math.abs(daysBetween(today, date)) >= 365;
+
+/** 開催予定の行に添える、いつまでか。延期の展覧会は、もとの終わりの日が当てにならないので出さない */
+function untilText(ex: IndexExhibition, status: ExhibitionStatus, today: string): string | undefined {
+  if (ex.end_date === null || status === "postponed") return undefined;
+  const year = isFar(ex.end_date, today) ? `${ex.end_date.slice(0, 4)}.` : "";
+  return `${year}${formatDotDate(ex.end_date)}（${weekdayJa(ex.end_date)}）まで`;
+}
+
 function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: ExhibitionGroupKey, today: string, brief: boolean): ExListItem {
   const base = {
     key: ex.id,
@@ -96,15 +106,21 @@ function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: Exhibition
     badge: badgeOf(ex, status, brief),
     unverified: ex.confidence === "unverified",
   };
+  // 会期の行がない短い形では、左の日付だけで年まで分かるようにする
+  const year = (date: string) => (brief && isFar(date, today) ? `${date.slice(0, 4)}年` : undefined);
   if (group === "permanent") return { ...base, end: ex.start_date, dateLabel: "常設" };
   if (group === "ongoing") {
     // 終了日が未定（D-012）なら開始日を出す。会期の行か札に「会期未定」が入る
-    if (ex.end_date === null) return { ...base, end: ex.start_date, dateSuffix: "から" };
+    if (ex.end_date === null) return { ...base, end: ex.start_date, dateSuffix: "から", dateYear: year(ex.start_date) };
     const daysLeft = daysBetween(today, ex.end_date);
-    return { ...base, end: ex.end_date, emphasis: daysLeft <= ENDING_SOON_EMPHASIS_DAYS, daysLeft };
+    return { ...base, end: ex.end_date, emphasis: daysLeft <= ENDING_SOON_EMPHASIS_DAYS, daysLeft, dateYear: year(ex.end_date) };
   }
-  if (group === "upcoming") return { ...base, end: ex.start_date, dateSuffix: "から" };
-  return { ...base, end: ex.end_date ?? ex.start_date, dateSuffix: ex.end_date ? "まで" : "から" };
+  if (group === "upcoming") {
+    const until = brief ? untilText(ex, status, today) : undefined;
+    return { ...base, end: ex.start_date, dateSuffix: "から", dateYear: year(ex.start_date), until };
+  }
+  const end = ex.end_date ?? ex.start_date;
+  return { ...base, end, dateSuffix: ex.end_date ? "まで" : "から", dateYear: year(end) };
 }
 
 export function ExhibitionIndexView({

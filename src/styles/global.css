@@ -814,12 +814,23 @@
     display: block;
     color: var(--color-ink);
   }
+  .ex-list .date .until {
+    flex-basis: 100%;
+    color: var(--color-ink);
+    white-space: nowrap;
+  }
   /* 短い一覧（/exhibitions）。題名は最後の1文字だけが次の行に落ちないように、会場と刀は県名や刀の名の途中で割れないようにする */
   .ex-list[data-brief] .t {
     text-wrap: balance;
   }
   .ex-list[data-brief] .v {
     word-break: keep-all;
+  }
+  /* 左の日付が高くても、会場はいつも題名のすぐ下に置く */
+  @media (max-width: 859px) {
+    .ex-list[data-brief] li {
+      grid-template-rows: auto 1fr;
+    }
   }
   @media (min-width: 860px) {
     .ex-list li {

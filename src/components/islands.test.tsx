@@ -331,16 +331,43 @@ describe("ExhibitionIndexView（展覧会の一覧）", () => {
       expect(out).toContain("直近の1件");
     });
 
+    it("開催予定は、左の日付の下に終わりの日も出す。延期と会期未定には出さない", () => {
+      const out = brief([
+        list[2],
+        { id: "late", title: "延びた展", start_date: "2026-11-01", end_date: "2026-11-30", status: "postponed", venueText: "館F", confidence: "confirmed" },
+        { id: "open-up", title: "終わりが未定の展", start_date: "2026-11-03", end_date: null, venueText: "館H", confidence: "confirmed" },
+      ]);
+      expect(out).toContain('<b>10.24</b><small>（土）から</small><small class="until">12.20（日）まで</small>');
+      expect(out.match(/class="until"/g)).toHaveLength(1);
+      expect(out).toMatch(/終わりが未定の展<\/a> <span[^>]*>会期未定<\/span>/);
+    });
+
+    it("1年以上先の日付には、年を添える", () => {
+      const out = brief([
+        { ...list[0], end_date: "2028-03-31" },
+        { ...list[2], end_date: "2027-10-07" },
+        { ...list[2], id: "near", end_date: "2027-10-06" },
+      ]);
+      expect(out).toContain("<b>3.31</b><small>2028年（金）まで</small>");
+      expect(out).toContain('<small class="until">2027.10.07（木）まで</small>');
+      expect(out).toContain('<small class="until">10.06（水）まで</small>');
+    });
+
     it("会える有名な刀を3つまで出し、残りは「ほか」。終わった展覧会と、刀のない展覧会には出さない", () => {
       const out = brief([{ ...list[0], famous }, { ...list[3], famous }, list[2]]);
-      expect(out.match(/会える刀：/g)).toHaveLength(1);
-      expect(out).toContain("会える刀：膝丸、髭切、鬼丸国綱 ほか</span>");
+      expect(out.match(/会える有名な刀：/g)).toHaveLength(1);
+      expect(out).toContain("会える有名な刀：膝丸、髭切、鬼丸国綱 ほか</span>");
     });
 
     it("ほかのページの形では、会期の行を出し、刀の行は出さない", () => {
       const out = renderToStaticMarkup(<ExhibitionIndexView exhibitions={[{ ...list[0], famous }]} today="2026-10-07" />);
       expect(out).toContain("2026年9月1日（火）〜10月10日（土）");
-      expect(out).not.toContain("会える刀");
+      expect(out).not.toContain("会える有名な刀");
+    });
+
+    it("ほかのページの形では、開催予定の左の日付は始まりの日だけ（終わりの日は会期の行にある）", () => {
+      const out = renderToStaticMarkup(<ExhibitionIndexView exhibitions={[list[2]]} today="2026-10-07" />);
+      expect(out).toContain("<b>10.24</b><small>（土）から</small></div>");
     });
   });
 });

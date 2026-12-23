@@ -133,7 +133,7 @@ const hostOf = (url: string) => new URL(url).hostname;
       <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title={ex.title} sub={venue?.name}>
         <p class="tnum mt-3 text-callout">
           <ExhibitionStatusLabel client:load exhibition={ex} buildToday={buildToday} />
-          <span class="inline-block">{formatSession(ex.start_date, ex.end_date, ex.permanent)}</span>
+          <span class="inline-block font-semibold">{formatSession(ex.start_date, ex.end_date, ex.permanent)}</span>
           {ex.confidence === "unverified" && <UnverifiedBadge title="この展覧会の情報は、公式サイトでの確認がまだ済んでいません" />}
         </p>
       </PageHeader>
