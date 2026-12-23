@@ -8524,11 +8524,32 @@
     "blade_length_cm": 24.5,
     "holder_text": "株式会社ブレストシーブ",
     "story": "享保名物帳に「小夜左文字」として載る短刀。",
+    "highlights": [
+      {
+        "part": "切先",
+        "text": "切先の刃文がとがり、棟の側へ強く返る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/db/heritages/detail/154498"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波に、丸い山（互の目）が交じる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/db/heritages/detail/154498"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6442",
         "title": "国指定文化財等データベース「短刀〈銘左／筑州住〉（名物小夜左文字）」（読み、重要文化財、鎌倉時代、身長24.5cm、所有者 株式会社ブレストシーブ、享保名物帳所載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://online.bunka.go.jp/db/heritages/detail/154498",
+        "title": "文化遺産データベース「短刀〈銘左／筑州住〉（名物小夜左文字）」（寸法、刃文、切先）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -8724,7 +8745,7 @@
     ],
     "episodes": [
       {
-        "text": "会津藩主の松平家から授かった刀で、土方歳三の最後の差料となった。かつては刃こぼれが見られ、戦いの様子を伝えていたという。",
+        "text": "会津藩主の松平家から授かった刀で、土方歳三が最後まで身に着けた。かつては刃こぼれが見られ、戦いの様子を伝えていたという。",
         "source_urls": [
           "https://www.hijikata-toshizo.jp/exhibition"
         ]
@@ -8893,6 +8914,22 @@
     "blade_length_cm": 24.6,
     "holder_text": "文化庁",
     "provenance": "黒田忠之→小笠原忠真→小倉藩小笠原家",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "幅の広い、まっすぐに近い刃文。よく見ると、わずかに波打っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6399"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表には護摩箸と呼ばれる2本の細い溝、裏には短い溝が彫られている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6399"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/165295",
     "sources": [
       {
@@ -9544,6 +9581,14 @@
     "holder_text": "久能山東照宮",
     "story": "刀身に切り付けられた「妙純傳持ソハヤノツルキ」「ウツスナリ」の文字が、呼び名のもとになった。文字の正確な意味は分かっていない。",
     "provenance": "徳川家康→久能山東照宮",
+    "episodes": [
+      {
+        "text": "徳川家康の愛刀。江戸時代には、久能山東照宮で、ご神体と同じように扱われていたという。",
+        "source_urls": [
+          "https://www.toshogu.or.jp/kt_museum/exhibi/"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6185",
@@ -9554,6 +9599,11 @@
         "url": "https://www.mlit.go.jp/tagengo-db/R3-00058.html",
         "title": "国土交通省サイト 地域観光資源の多言語解説文データベース「久能山東照宮 重要文化財 太刀 無銘光世作」（種別を太刀とすること、呼び名の由来、徳川家康が晩年に枕元に置いたこと）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.toshogu.or.jp/kt_museum/exhibi/",
+        "title": "久能山東照宮博物館「展示の紹介」（ソハヤノツルキが、江戸時代に御神体と同等に扱われたこと）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
