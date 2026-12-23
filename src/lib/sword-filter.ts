@@ -70,7 +70,7 @@ const STATUS_ORDER: Record<SwordStatus["kind"], number> = {
  * いま会える刀（終わりが近い順）→ これから展示される刀（始まりが近い順）→ 展示日の分からない刀（D-032）。
  * 展示日の分からない刀は、開催中（会期の終わりが近い順）→ 開催予定（会期の始まりが近い順）
  */
-function compareStatus(a: SwordStatus, b: SwordStatus): number {
+export function compareStatus(a: SwordStatus, b: SwordStatus): number {
   if (a.kind === "on_display" && b.kind === "on_display") return compareEndDates(a.until, b.until);
   if (a.kind === "announced" && b.kind === "announced") {
     if (a.ongoing !== b.ongoing) return a.ongoing ? -1 : 1;

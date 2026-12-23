@@ -1,23 +1,26 @@
 // 検索窓（data-model.md §10）。ビルド時に生成した /search-index.json を読み込み、ブラウザ側で検索する。
+// 都道府県名を入れたときは、その県で会える刀と館を先に出す（§10.5）。
 // 見た目は案A（墨の枠の検索窓）。号・別名の完全一致で1振りに決まる刀は、最上位に強調表示する（D-013）。
 import { useDeferredValue, useEffect, useId, useState, type SubmitEvent } from "react";
 import { todayJst } from "../lib/date";
 import { smithDisplayName } from "../lib/display-name";
+import { matchPrefecture } from "../lib/regions";
 import {
   SEARCH_INDEX_VERSION,
   searchIndex,
   type SearchIndex,
   type SmithHit,
   type SwordHit,
+  type SwordIndexEntry,
 } from "../lib/search";
-import { NO_DISPLAY_DATA, swordDisplayLine, type SwordDisplayLine } from "../lib/search-display";
+import { NO_DISPLAY_DATA, searchPrefecture, swordDisplayLine, type PrefectureResult, type SwordDisplayLine } from "../lib/search-display";
 import AttributionMark from "./ui/AttributionMark";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
 
 const MAX_RESULTS = 30;
 
 /** 検索窓の下に出す入力例。押すと検索語に入る */
-const EXAMPLES = ["三日月宗近", "正宗", "國廣", "髭切"];
+const EXAMPLES = ["三日月宗近", "正宗", "國廣", "髭切", "京都"];
 
 type LoadState = { kind: "idle" } | { kind: "loading" } | { kind: "ready"; index: SearchIndex } | { kind: "error" };
 
@@ -107,6 +110,36 @@ export function SwordItem({ hit, line, featured = false }: { hit: SwordHit; line
   );
 }
 
+/** 都道府県名で探したときの結果。会える刀と、その県の館 */
+export function PrefectureSection({ name, result }: { name: string; result: PrefectureResult<SwordIndexEntry> }) {
+  const { swords, venues } = result;
+  return (
+    <section className="search-group">
+      <h3>
+        {name}で会える刀{swords.length > 0 && `（${swords.length}件）`}
+      </h3>
+      {swords.length > 0 ? (
+        <ul>
+          {swords.slice(0, MAX_RESULTS).map(({ sword, line }) => (
+            <SwordItem key={sword.id} hit={{ sword, level: 0, viaSmith: false, viaTerm: false }} line={line} />
+          ))}
+        </ul>
+      ) : (
+        <p className="search-note">{name}で会える刀は、いまのところ見つかっていません。</p>
+      )}
+      {swords.length > MAX_RESULTS && <p className="search-note">ほか {swords.length - MAX_RESULTS} 件</p>}
+      <p className="search-venues">
+        {venues.length > 0 ? `${name}の館：` : `${name}の館は、まだ登録がありません。`}
+        {venues.map((v) => (
+          <a key={v.id} href={`/venues/${v.id}`}>
+            {v.name}
+          </a>
+        ))}
+      </p>
+    </section>
+  );
+}
+
 function SmithItem({ hit }: { hit: SmithHit }) {
   const { smith } = hit;
   // 流派単位の登録では、流派名は名前と重なるので出さない
@@ -153,6 +186,9 @@ export default function Search() {
   const lineOf = (hit: SwordHit) => swordDisplayLine(hit.sword.id, index?.display ?? NO_DISPLAY_DATA, today);
   const total = result ? result.smiths.length + result.swords.length + (result.featured ? 1 : 0) : 0;
 
+  const prefecture = index ? matchPrefecture(deferredQuery) : undefined;
+  const prefectureResult = index && prefecture ? searchPrefecture(prefecture.name, index.swords, index.display, today) : null;
+
   // 結果はその場で出るので、送信ではページを移動しない（スマホのキーボードを閉じるだけ）
   const onSubmit = (e: SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -188,14 +224,14 @@ export default function Search() {
     <div>
       <form className="search-box" role="search" onSubmit={onSubmit}>
         <label htmlFor={inputId} className="sr-only">
-          刀の号・銘・刀匠名で探す
+          刀の号・銘・刀匠名か、都道府県名で探す
         </label>
         <input
           id={inputId}
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="号・銘・刀匠名で探す"
+          placeholder="号・銘・刀匠・県名で探す"
           autoComplete="off"
           enterKeyHint="search"
         />
@@ -208,15 +244,16 @@ export default function Search() {
             {ex}
           </button>
         ))}
-        <span>旧字体・かなでも探せます</span>
+        <span>旧字体・かな・県名でも探せます</span>
       </p>
 
-      <div aria-live="polite" className={result && total > 0 ? "search-results" : undefined}>
+      <div aria-live="polite" className={prefectureResult || total > 0 ? "search-results" : undefined}>
         {state.kind === "loading" && <p className="search-note">読み込み中…</p>}
         {state.kind === "error" && (
           <p className="search-note text-alert">検索の準備に失敗しました。ページを再読み込みしてください。</p>
         )}
-        {result && total === 0 && <p className="search-note">「{query.trim()}」に一致する刀・刀匠は見つかりませんでした。</p>}
+        {prefecture && prefectureResult && <PrefectureSection name={prefecture.name} result={prefectureResult} />}
+        {result && total === 0 && !prefectureResult && <p className="search-note">「{query.trim()}」に一致する刀・刀匠は見つかりませんでした。</p>}
         {result?.featured && (
           <ul className="search-list">
             <SwordItem hit={result.featured} line={lineOf(result.featured)} featured />
