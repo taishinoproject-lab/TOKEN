@@ -6,6 +6,7 @@ import { ExhibitionInfoView, type ExhibitionInfoData } from "./ExhibitionInfo";
 import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
+import { SwordItem } from "./Search";
 import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
 
@@ -279,6 +280,37 @@ describe("SwordIndexView", () => {
   });
   it("当てはまる刀がないとき", () => {
     expect(render({ display: true, designated: true })).toContain("当てはまる刀はありません");
+  });
+});
+
+describe("SwordItem（検索結果の刀）", () => {
+  const hit = {
+    sword: { id: "s", heading: "架空丸", subtitle: "太刀", holder: "架空寺", attributions: [], goKeys: [], keys: [], sortKey: "" },
+    level: 0 as const,
+    viaSmith: false,
+    viaTerm: false,
+  };
+  const venue = { id: "a", name: "架空博物館", prefecture: "福岡県" };
+  const text = (html: string) => html.replace(/<[^>]*>/g, "");
+
+  it("一覧でも強調表示でも、会えるかどうかの1行を出す", () => {
+    const line = { kind: "on_display" as const, lead: "いま会えます", venue, tail: "12月27日（日）まで", unverified: false };
+    for (const featured of [false, true]) {
+      const out = renderToStaticMarkup(<SwordItem hit={hit} line={line} featured={featured} />);
+      expect(text(out)).toContain("いま会えます 架空博物館（福岡県） 12月27日（日）まで");
+      expect(out).toContain('data-kind="on_display"');
+      expect(out).not.toContain("要確認");
+    }
+  });
+
+  it("未確認の展示には「要確認」を付ける", () => {
+    const line = { kind: "upcoming_exhibition" as const, lead: "1月8日（金）から", venue, tail: null, unverified: true };
+    expect(text(renderToStaticMarkup(<SwordItem hit={hit} line={line} />))).toContain("1月8日（金）から 架空博物館（福岡県） 要確認");
+  });
+
+  it("予定がなければ、館を出さない", () => {
+    const line = { kind: "none" as const, lead: "展示の予定は見つかっていません", venue: null, tail: null, unverified: false };
+    expect(text(renderToStaticMarkup(<SwordItem hit={hit} line={line} />))).toContain("展示の予定は見つかっていません所蔵");
   });
 });
 

@@ -1374,6 +1374,27 @@
     font-size: var(--text-caption);
     color: var(--color-ink-2);
   }
+  /* いま会えるか、いつ会えるか。言葉のまとまりごとに折り返す */
+  .search-display {
+    display: block;
+    margin-top: 2px;
+    font-size: var(--text-footnote);
+    font-variant-numeric: tabular-nums;
+  }
+  .search-display > span {
+    display: inline-block;
+    margin-right: 0.4em;
+  }
+  .search-display .search-lead {
+    font-weight: 700;
+  }
+  .search-display[data-kind="on_display"] .search-lead {
+    color: var(--color-live);
+  }
+  .search-display[data-kind="none"] .search-lead {
+    font-weight: 400;
+    color: var(--color-ink-2);
+  }
   .search-note {
     margin: 12px 0 0;
     font-size: var(--text-footnote);
