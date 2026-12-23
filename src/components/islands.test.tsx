@@ -337,7 +337,7 @@ describe("ExhibitionIndexView（展覧会の一覧）", () => {
         { id: "late", title: "延びた展", start_date: "2026-11-01", end_date: "2026-11-30", status: "postponed", venueText: "館F", confidence: "confirmed" },
         { id: "open-up", title: "終わりが未定の展", start_date: "2026-11-03", end_date: null, venueText: "館H", confidence: "confirmed" },
       ]);
-      expect(out).toContain('<b>10.24</b><small>（土）から</small><small class="until">12.20（日）まで</small>');
+      expect(out).toContain('<b>10.24</b><small>（土）から</small><small class="until"><span>12.20（日）まで</span></small>');
       expect(out.match(/class="until"/g)).toHaveLength(1);
       expect(out).toMatch(/終わりが未定の展<\/a> <span[^>]*>会期未定<\/span>/);
     });
@@ -349,8 +349,8 @@ describe("ExhibitionIndexView（展覧会の一覧）", () => {
         { ...list[2], id: "near", end_date: "2027-10-06" },
       ]);
       expect(out).toContain("<b>3.31</b><small>2028年（金）まで</small>");
-      expect(out).toContain('<small class="until">2027.10.07（木）まで</small>');
-      expect(out).toContain('<small class="until">10.06（水）まで</small>');
+      expect(out).toContain('<small class="until"><span>2027年</span><span>10.07（木）まで</span></small>');
+      expect(out).toContain('<small class="until"><span>10.06（水）まで</span></small>');
     });
 
     it("会える有名な刀を3つまで出し、残りは「ほか」。終わった展覧会と、刀のない展覧会には出さない", () => {

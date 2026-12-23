@@ -89,10 +89,9 @@ function badgeOf(ex: IndexExhibition, status: ExhibitionStatus, brief: boolean) 
 const isFar = (date: string, today: string): boolean => Math.abs(daysBetween(today, date)) >= 365;
 
 /** 開催予定の行に添える、いつまでか。延期の展覧会は、もとの終わりの日が当てにならないので出さない */
-function untilText(ex: IndexExhibition, status: ExhibitionStatus, today: string): string | undefined {
+function untilText(ex: IndexExhibition, status: ExhibitionStatus): string | undefined {
   if (ex.end_date === null || status === "postponed") return undefined;
-  const year = isFar(ex.end_date, today) ? `${ex.end_date.slice(0, 4)}.` : "";
-  return `${year}${formatDotDate(ex.end_date)}（${weekdayJa(ex.end_date)}）まで`;
+  return `${formatDotDate(ex.end_date)}（${weekdayJa(ex.end_date)}）まで`;
 }
 
 function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: ExhibitionGroupKey, today: string, brief: boolean): ExListItem {
@@ -116,8 +115,9 @@ function toItem(ex: IndexExhibition, status: ExhibitionStatus, group: Exhibition
     return { ...base, end: ex.end_date, emphasis: daysLeft <= ENDING_SOON_EMPHASIS_DAYS, daysLeft, dateYear: year(ex.end_date) };
   }
   if (group === "upcoming") {
-    const until = brief ? untilText(ex, status, today) : undefined;
-    return { ...base, end: ex.start_date, dateSuffix: "から", dateYear: year(ex.start_date), until };
+    const until = brief ? untilText(ex, status) : undefined;
+    const untilYear = until && ex.end_date ? year(ex.end_date) : undefined;
+    return { ...base, end: ex.start_date, dateSuffix: "から", dateYear: year(ex.start_date), until, untilYear };
   }
   const end = ex.end_date ?? ex.start_date;
   return { ...base, end, dateSuffix: ex.end_date ? "まで" : "から", dateYear: year(end) };

@@ -17,6 +17,8 @@ export interface ExListItem {
   dateYear?: string;
   /** 日付の下にもう1段添える、いつまでか（「3.18（木）まで」）。左に始まりの日を出すとき */
   until?: string;
+  /** until の前に添える年（「2027年」）。幅が足りないときは、年のあとで折り返す */
+  untilYear?: string;
   emphasis?: boolean;
   /** 会期の残りの日数。あると、行の下の線の長さで残りを示す（30日で端まで。D-046） */
   daysLeft?: number;
@@ -57,7 +59,12 @@ export default function ExList({ items, brief }: Props) {
                 <small>
                   {item.dateYear}（{weekdayJa(item.end)}）{item.dateSuffix ?? "まで"}
                 </small>
-                {item.until && <small className="until">{item.until}</small>}
+                {item.until && (
+                  <small className="until">
+                    {item.untilYear && <span>{item.untilYear}</span>}
+                    <span>{item.until}</span>
+                  </small>
+                )}
               </>
             )}
           </div>
