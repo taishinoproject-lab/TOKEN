@@ -155,10 +155,10 @@ export function nextDisplay(
   swordId: string,
   exhibitions: readonly ExhibitionForStatus[],
   today: IsoDate,
-): { exhibitionId: string; from: IsoDate } | null {
-  let next: { exhibitionId: string; from: IsoDate } | null = null;
+): { exhibitionId: string; from: IsoDate; until: IsoDate | null } | null {
+  let next: { exhibitionId: string; from: IsoDate; until: IsoDate | null } | null = null;
   for (const r of datedRanges(swordId, exhibitions)) {
-    if (r.start > today && (!next || r.start < next.from)) next = { exhibitionId: r.exhibitionId, from: r.start };
+    if (r.start > today && (!next || r.start < next.from)) next = { exhibitionId: r.exhibitionId, from: r.start, until: r.end };
   }
   return next;
 }

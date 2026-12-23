@@ -3,13 +3,14 @@
 // いつ・どこで会えるかの結論は、ページの先頭（SwordLead.tsx、D-058）に出す。
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { Fragment, useEffect, useState } from "react";
-import { dateWithYear, formatFullDate, todayJst } from "../lib/date";
+import { dateWithYear, formatFullDate, todayJst, untilLabel } from "../lib/date";
 import type { Confidence } from "../lib/schema";
 import { exhibitionStatus, lastDisplay, nextDisplay, swordStatus, type ExhibitionForStatus } from "../lib/status";
 import { exhibitPeriodText, exhibitionStatusView, formatSession } from "../lib/status-view";
 import ExhibitTable, { type InfoRow } from "./ui/ExhibitTable";
 import HoursLink from "./venue-guide/HoursLink";
 import StatusBadge from "./ui/StatusBadge";
+import UnverifiedBadge from "./ui/UnverifiedBadge";
 import Warn from "./ui/Warn";
 import { VenueNoticesView, type VenueNoticeGroup } from "./VenueNotices";
 
@@ -111,6 +112,8 @@ export function SwordExhibitView({ swordId, holder, holderNotices, accessNote, e
       value: (
         <>
           <b className="font-semibold">{dateWithYear(following.from, today)}から</b>
+          {ex?.confidence === "unverified" && <UnverifiedBadge title="この展示情報は、公式サイトでの確認がまだ済んでいません" />}
+          {following.until && <span className="sub">{untilLabel(following.until)}</span>}
           {ex && (
             <span className="sub">
               <a href={exhibitionHref(ex.id)}>{ex.title}</a>

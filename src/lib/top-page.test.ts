@@ -77,7 +77,7 @@ describe("comingToDisplay", () => {
 
   it("始まりの近い順。同じ日なら渡された順（有名な刀から）", () => {
     const list = [show("late", "2027-03-01", ["c"]), show("soon", "2027-01-05", ["b", "a"])];
-    expect(comingToDisplay(["a", "b", "c"], list, "2026-12-23")).toEqual([
+    expect(comingToDisplay(["a", "b", "c"], list, "2026-12-23")).toMatchObject([
       { swordId: "a", exhibitionId: "soon", from: "2027-01-05" },
       { swordId: "b", exhibitionId: "soon", from: "2027-01-05" },
       { swordId: "c", exhibitionId: "late", from: "2027-03-01" },
@@ -85,20 +85,20 @@ describe("comingToDisplay", () => {
   });
 
   it("開催中の展覧会の後期から出る刀も、その刀の展示の初日で出す", () => {
-    expect(comingToDisplay(["s-zenki", "s-koki"], exhibitions, "2026-09-10")).toEqual([
+    expect(comingToDisplay(["s-zenki", "s-koki"], exhibitions, "2026-09-10")).toMatchObject([
       { swordId: "s-koki", exhibitionId: "a", from: "2026-10-06" },
     ]);
   });
 
   it("同じ刀は、いちばん早い展示だけを出す", () => {
     const list = [show("late", "2027-03-01", ["a"]), show("soon", "2027-01-05", ["a"])];
-    expect(comingToDisplay(["a"], list, "2026-12-23")).toEqual([{ swordId: "a", exhibitionId: "soon", from: "2027-01-05" }]);
+    expect(comingToDisplay(["a"], list, "2026-12-23")).toMatchObject([{ swordId: "a", exhibitionId: "soon", from: "2027-01-05" }]);
   });
 
   it("いま展示されている刀は、次の展示があっても出さない。展示が終われば出す", () => {
     const list = [show("now", "2026-12-01", ["a"], { end_date: "2026-12-27" }), show("next", "2027-01-05", ["a"])];
     expect(comingToDisplay(["a"], list, "2026-12-27")).toEqual([]);
-    expect(comingToDisplay(["a"], list, "2026-12-28")).toEqual([{ swordId: "a", exhibitionId: "next", from: "2027-01-05" }]);
+    expect(comingToDisplay(["a"], list, "2026-12-28")).toMatchObject([{ swordId: "a", exhibitionId: "next", from: "2027-01-05" }]);
   });
 
   it("展示日の分からない刀（D-032）と、中止・延期の展覧会の刀は出さない", () => {

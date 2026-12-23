@@ -1313,7 +1313,7 @@
   }
   /* 予定がないときは、目立たせない */
   .sword-lead[data-status="none"] .when {
-    font-size: 1rem;
+    font-size: var(--text-title-3);
   }
   .sword-lead[data-status="none"] .where {
     font-size: var(--text-footnote);

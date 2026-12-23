@@ -90,7 +90,7 @@ describe("SwordExhibitView（刀剣詳細の展示欄）", () => {
     expect(out).toContain("後期（10月6日〜10月25日）");
     expect(out).toContain("一般 1,000円");
     expect(out).toContain("展示情報の最終確認日：2026年10月7日");
-    expect(text(out)).toMatch(/次に会える 2027年2月3日（水）から 特別展/);
+    expect(text(out)).toMatch(/次に会える 2027年2月3日（水）から 要確認 3月14日（日）まで 特別展/);
     expect(out).not.toContain("いま会えます");
     expect(out).not.toContain("前回の公開");
     // 「次に会える」に出した展覧会は、「ほかの展示の予定」では繰り返さない

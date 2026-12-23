@@ -237,8 +237,8 @@ describe("nextDisplay / lastDisplay（D-045）", () => {
   const list = [meitoTen, futureTen];
 
   it("次の展示は、今日より後に始まる最も早いもの。同じ展覧会の後期も含む", () => {
-    expect(nextDisplay("koki-only", list, "2026-10-01")).toEqual({ exhibitionId: meitoTen.id, from: "2026-11-01" });
-    expect(nextDisplay("zenki-only", list, "2026-10-01")).toEqual({ exhibitionId: futureTen.id, from: "2027-01-10" });
+    expect(nextDisplay("koki-only", list, "2026-10-01")).toEqual({ exhibitionId: meitoTen.id, from: "2026-11-01", until: "2026-12-20" });
+    expect(nextDisplay("zenki-only", list, "2026-10-01")).toMatchObject({ exhibitionId: futureTen.id, from: "2027-01-10" });
     expect(nextDisplay("all-period", list, "2026-10-01")).toBeNull();
   });
 
