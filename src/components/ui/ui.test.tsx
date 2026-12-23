@@ -126,7 +126,7 @@ describe("SourceList（出典と最終確認日）", () => {
   });
 });
 
-describe("ExList（会期終了が近い展覧会）", () => {
+describe("ExList（展覧会の一覧）", () => {
   it("終了日と曜日を出し、近いものだけ強調する", () => {
     const out = html(
       <ExList

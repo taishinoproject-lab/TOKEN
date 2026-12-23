@@ -34,7 +34,7 @@ const feedUrl = Astro.site ? new URL(FEED_PATH, Astro.site).href : FEED_PATH;
     />
     <ExhibitionTabs current="news" />
     <section class="sec" data-first aria-labelledby="h-news-page">
-      <NewsList client:load exhibitions={exhibitions} buildToday={buildToday} variant="page" />
+      <NewsList client:load exhibitions={exhibitions} buildToday={buildToday} />
       <section class="news-feed" aria-labelledby="h-feed">
         <h2 id="h-feed" class="cap">更新を受け取る（RSS）</h2>
         <p>
