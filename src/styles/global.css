@@ -501,6 +501,20 @@
   [data-pending] .legend {
     visibility: hidden;
   }
+  /* 目録の続き。「すべて表示する」を押すまで隠す。JavaScript が動かない環境では、はじめから全件を見せる（SwordIndex.tsx） */
+  @media (scripting: enabled) {
+    :not([data-show-all]) > astro-island .cat tr[data-rest] {
+      display: none;
+    }
+    [data-show-all] .show-all {
+      display: none;
+    }
+  }
+  @media (scripting: none) {
+    .actions.show-all {
+      display: none;
+    }
+  }
   /* ボタン。細い線の四角。主ボタンだけ塗る */
   .actions {
     display: grid;

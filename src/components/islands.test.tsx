@@ -464,6 +464,32 @@ describe("SwordIndexView", () => {
     expect(kana.indexOf("号のない刀は後ろです。")).toBeGreaterThan(kana.indexOf("</table>"));
   });
 
+  it("件数が多いときは、はじめの60件だけを見せて「すべて表示する」を出す。残りの刀へのリンクも HTML には入れる", () => {
+    const many = Array.from({ length: 80 }, (_, i) => ({ ...swords[0], id: `n${i}`, heading: `架空丸${i}` }));
+    const view = (count: number, showAll = false) =>
+      renderToStaticMarkup(
+        <SwordIndexView
+          swords={many.slice(0, count)}
+          exhibitions={[]}
+          today="2026-12-22"
+          famousIds={[]}
+          orderNote=""
+          filter={none}
+          sort="kana"
+          showAll={showAll}
+        />,
+      );
+    const cut = view(80);
+    expect(cut.match(/<tr data-rest="">/g)).toHaveLength(20);
+    expect(cut).toMatch(/すべて表示する（(<!-- -->)?80(<!-- -->)?件）/);
+    expect(cut).toContain('href="/swords/n79"');
+    // 残りがわずかなとき、押したあとは、区切らない
+    for (const out of [view(69), view(80, true)]) {
+      expect(out).not.toContain("data-rest");
+      expect(out).not.toContain("すべて表示する");
+    }
+  });
+
   it("絞り込まなくても、展示のある刀にだけ日付と館を出す。展覧会の題名は出さない", () => {
     const out = render(none);
     expect(out).toContain("三日月宗近");
