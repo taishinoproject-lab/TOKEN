@@ -84,6 +84,10 @@ export function formatMonthDayWeek(date: IsoDate): string {
   return `${formatMonthDayJa(date)}（${weekdayJa(date)}）`;
 }
 
+/** 「1月8日（金）」。今年でなければ年を付ける */
+export const dateWithYear = (date: IsoDate, today: IsoDate): string =>
+  `${date.slice(0, 4) === today.slice(0, 4) ? "" : `${date.slice(0, 4)}年`}${formatMonthDayWeek(date)}`;
+
 /** "2026-10-25" → "10.25"（目録の日付欄） */
 export function formatDotDate(date: IsoDate): string {
   const [, m, d] = date.split("-");

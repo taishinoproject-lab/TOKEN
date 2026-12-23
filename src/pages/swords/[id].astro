@@ -5,6 +5,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SwordReading from "../../components/SwordReading.astro";
 import CalendarLinks from "../../components/CalendarLinks.astro";
+import SwordLead from "../../components/SwordLead.tsx";
 import SwordExhibit, { type SwordExhibitionView } from "../../components/SwordExhibit.tsx";
 import BladePhoto from "../../components/ui/BladePhoto.astro";
 import SwordSpec from "../../components/SwordSpec.tsx";
@@ -193,6 +194,7 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
             )
           }
         </ul>
+        <SwordLead client:load swordId={sword.id} exhibitions={exhibitionViews} buildToday={todayJst()} />
       </div>
       {
         sword.image && (
@@ -213,7 +215,7 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
       <div class="sword-body">
         <div class="stack">
           <section aria-labelledby="h-exhibit">
-            <h2 id="h-exhibit" class="cap">展示<span>この刀に会える場所と期間</span></h2>
+            <h2 id="h-exhibit" class="cap">展示</h2>
             <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} accessNote={accessNote} exhibitions={exhibitionViews} buildToday={todayJst()} />
           </section>
 

@@ -984,10 +984,6 @@
   }
   .exhibit .place {
     display: block;
-    margin-top: 4px;
-    font-size: 1.375rem;
-    font-weight: 300;
-    line-height: 1.4;
   }
   .exhibit .place .sub {
     margin-top: 2px;
@@ -1290,6 +1286,37 @@
   .sword-stage .sub {
     margin-top: 4px;
     font-size: var(--text-headline);
+    color: var(--color-ink-2);
+  }
+  /* 結論。いつ・どこで会えるか（SwordLead.tsx） */
+  .sword-lead {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-line);
+    font-variant-numeric: tabular-nums;
+  }
+  .sword-lead .when {
+    font-size: var(--text-title-2);
+    font-weight: 600;
+    line-height: 1.45;
+  }
+  .sword-lead .when .kakunin {
+    font-size: inherit;
+  }
+  .sword-lead .where {
+    font-size: var(--text-callout);
+  }
+  .sword-lead .session {
+    display: block;
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
+  }
+  /* 予定がないときは、目立たせない */
+  .sword-lead[data-status="none"] .when {
+    font-size: 1rem;
+  }
+  .sword-lead[data-status="none"] .where {
+    font-size: var(--text-footnote);
     color: var(--color-ink-2);
   }
   .sword-stage .blade {
