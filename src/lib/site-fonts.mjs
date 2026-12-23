@@ -4,7 +4,7 @@
 //
 // - 使う字は、できあがったページから毎回集める。データが増えて新しい字が出ても、人が直す所はない。
 // - どのページでも使う字と、そうでない字を別のファイルに分ける。ブラウザは unicode-range を見て、そのページに要るファイルだけを読む。
-// - サイトに出てこない字（検索窓に入れた字など）は、端末の書体で出る。
+// - サイトに出てこない字（検索窓に入れた字など）は、端末の書体で出る。訪剣帖だけは、メモを書くので、もとの書体も読む（visits.astro）。
 // - npm run dev では作り直さず、もとの書体をそのまま使う。
 //
 // astro.config.mjs から読むため、TypeScript ではなく .mjs にしている（lastmod.mjs と同じ）。
@@ -120,8 +120,9 @@ export async function buildFonts(chars, tier) {
   /** @type {{ name: string, data: Buffer, chars: string[] }[]} */
   const files = [];
   const css = [];
+  const visible = [...chars].filter((c) => !/\p{C}/u.test(c)).sort(); // 改行など、形のない字は除く
   /** どの書体にもない字。端末の書体で出る */
-  const missing = new Set([...chars].filter((c) => c > "\u0020"));
+  const missing = new Set(visible);
   for (const pkg of FONT_PACKAGES) {
     const cssPath = require.resolve(`${pkg}/wght.css`);
     const faces = parseFaces(await readFile(cssPath, "utf8"), dirname(cssPath));
@@ -131,8 +132,10 @@ export async function buildFonts(chars, tier) {
     };
     /** @type {Map<string, { face: Face, chars: string[] }>} 分割ファイルと組ごとの字 */
     const groups = new Map();
-    for (const char of [...chars].sort()) {
-      const face = faces.findLast((f) => covers(f, char)); // CSS と同じで、範囲が重なる字は後ろに書いたものを使う
+    for (const char of visible) {
+      if (pkg !== FONT_PACKAGES[0] && ASCII.includes(char)) continue; // 英数字は、先に書いてある Inter で出る
+      // 範囲が重なる字は、先に書いてある細かい分割を使う（最後の英字用の分割は、「※」のように字形のない字まで範囲に含めているため）
+      const face = faces.find((f) => covers(f, char));
       if (!face) continue;
       missing.delete(char);
       const key = `${face.file} ${tier(char)}`;
@@ -174,7 +177,7 @@ export default function siteFonts() {
         const pages = [];
         for (const path of paths.filter((p) => /\.(html|js|css|json)$/.test(p))) {
           const text = await readFile(join(dist, path), "utf8");
-          for (const char of path.endsWith(".html") ? decode(text) : text) if (char >= " ") chars.add(char);
+          for (const char of path.endsWith(".html") ? decode(text) : text) chars.add(char);
           if (path.endsWith(".html")) pages.push({ path, html: text, chars: visibleChars(text) });
         }
         const { files, css, missing } = await buildFonts(chars, tierOf(pages));
@@ -191,7 +194,7 @@ export default function siteFonts() {
         }
 
         const kb = Math.round(files.reduce((sum, f) => sum + f.data.length, 0) / 1024);
-        logger.info(`書体を作りました: ${chars.size}字、${files.length}ファイル、合わせて ${kb}KB（${((Date.now() - start) / 1000).toFixed(1)}秒）`);
+        logger.info(`書体を作りました: ${files.length}ファイル、合わせて ${kb}KB（${((Date.now() - start) / 1000).toFixed(1)}秒）`);
         if (missing.length > 0) logger.info(`もとの書体にないので、端末の書体で出る字: ${missing.join(" ")}`);
       },
     },

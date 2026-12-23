@@ -1,6 +1,8 @@
 ---
 // 訪剣帖（T-210、D-048）。訪れた展覧会の記録を、端末のブラウザの中にだけ保存する。展覧会の下の階層に置く。
 import { getCollection } from "astro:content";
+// メモには、サイトに出てこない字も書ける。このページだけは、もとの書体も読めるようにしておく（src/lib/site-fonts.mjs）
+import "@fontsource-variable/noto-sans-jp/wght.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHeader from "../components/ui/PageHeader.astro";
 import ExhibitionTabs from "../components/ui/ExhibitionTabs.astro";
