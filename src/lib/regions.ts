@@ -1,6 +1,7 @@
 // 都道府県と地方（8地方区分）。並び順は都道府県コード（JIS X 0401）の順。
 // 館の一覧の並べ替え（D-024）と、地域ごとのカレンダー（D-023）で使う。
 // slug は URL に使うので、変えない。
+import { normalizeForSearch } from "./normalize";
 
 export interface Region {
   slug: string;
@@ -81,6 +82,19 @@ const byName = new Map(PREFECTURES.map((p, i) => [p.name, { pref: p, order: i }]
 /** 都道府県名（「東京都」など）から都道府県を引く。見つからなければ undefined。 */
 export function findPrefecture(name: string): Prefecture | undefined {
   return byName.get(name)?.pref;
+}
+
+/** 照合用の名前（「京都府」と、「都・府・県」を省いた「京都」）。北海道は省いた形を持たない */
+const bySearchName = new Map(
+  PREFECTURES.flatMap((p) => [p.name, p.name.replace(/[都府県]$/, "")].map((name) => [normalizeForSearch(name), p] as const)),
+);
+
+/**
+ * 検索語が都道府県名（data-model.md §10.5）なら、その都道府県を返す。
+ * 「福岡一文字」のような刀匠・銘と取り違えないよう、完全に一致したときだけにする。
+ */
+export function matchPrefecture(query: string): Prefecture | undefined {
+  return bySearchName.get(normalizeForSearch(query));
 }
 
 /** 都道府県コードの順の番号。一覧にない名前は最後に回す。 */

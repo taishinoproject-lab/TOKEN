@@ -653,6 +653,10 @@
       display: inline;
       margin-left: 0.5em;
     }
+    .cat .note.holder {
+      display: block;
+      margin-left: 0;
+    }
   }
   /* 掲示の形（トップの「いま会える刀」）。号を細く大きく、右に会場と期限を置く */
   .cat[data-layout="tiles"],
@@ -1399,6 +1403,18 @@
     margin: 12px 0 0;
     font-size: var(--text-footnote);
     color: var(--color-ink-2);
+  }
+  /* 都道府県名で探したときの、その県の館 */
+  .search-venues {
+    margin: 10px 0 0;
+    font-size: var(--text-footnote);
+    color: var(--color-ink-2);
+  }
+  .search-venues a {
+    display: inline-block;
+    margin-right: 1.2em;
+    padding: 6px 0;
+    color: var(--color-ink);
   }
   /* 号・別名の完全一致（D-013）。いちばん上に、細く大きく出す */
   .search-featured {

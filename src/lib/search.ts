@@ -6,7 +6,7 @@ import { normalizeForSearch } from "./normalize";
 import type { AttributionBasis, Smith, Sword } from "./schema";
 import { NO_DISPLAY_DATA, type SearchDisplayData } from "./search-display";
 
-export const SEARCH_INDEX_VERSION = 5;
+export const SEARCH_INDEX_VERSION = 6;
 
 export interface SmithIndexEntry {
   id: string;
@@ -43,7 +43,7 @@ export interface SearchIndex {
   version: typeof SEARCH_INDEX_VERSION;
   smiths: SmithIndexEntry[];
   swords: SwordIndexEntry[];
-  /** 会えるかどうかの判定に使う、開催中・開催予定の展覧会と館（search-display.ts） */
+  /** 会えるかどうかの判定に使う、開催中・開催予定の展覧会と、すべての館（search-display.ts） */
   display: SearchDisplayData;
 }
 

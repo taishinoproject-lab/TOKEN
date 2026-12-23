@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { addDays } from "./date";
 import type { Exhibition, Sword, Venue } from "./schema";
-import { swordDisplayLine, toSearchDisplay } from "./search-display";
+import { searchPrefecture, swordDisplayLine, toSearchDisplay } from "./search-display";
 import { swordStatus } from "./status";
 
 type Source = Parameters<typeof toSearchDisplay>[0][number];
@@ -86,7 +86,7 @@ describe("swordDisplayLine", () => {
 });
 
 describe("toSearchDisplay", () => {
-  it("終了・中止・延期の展覧会、刀に結び付かない展覧会、使わない館と区分は入れない", () => {
+  it("終了・中止・延期の展覧会、刀に結び付かない展覧会、使わない区分は入れない。館はすべて入れる", () => {
     const data = toSearchDisplay(
       [
         exhibition("now", {
@@ -107,7 +107,7 @@ describe("toSearchDisplay", () => {
     expect(data.exhibitions.map((e) => e.id)).toEqual(["now"]);
     expect(data.exhibitions[0].periods.map((p) => p.id)).toEqual(["後期"]);
     expect(data.exhibitions[0].exhibits).toEqual([{ sword_id: "s", period_ids: ["後期"] }]);
-    expect(data.venues.map((v) => v.id)).toEqual(["a"]);
+    expect(data.venues).toEqual(venues);
   });
 
   it("実際のデータで、どの刀も、どの日でも、刀のページと同じ判定になる", () => {
@@ -122,5 +122,41 @@ describe("toSearchDisplay", () => {
         expect(swordStatus(id, data.exhibitions, today), `${id} ${today}`).toEqual(swordStatus(id, exhibitions, today));
       }
     }
+  });
+});
+
+describe("searchPrefecture（都道府県名で探す）", () => {
+  const swords = ["late", "soon", "coming2", "coming1", "unknown", "elsewhere"].map((id) => ({ id, sortKey: id }));
+  const next = { start_date: "2027-02-01", end_date: "2027-03-01" };
+  const list = [
+    exhibition("long", { end_date: "2027-01-31", exhibits: [shows("late")] }),
+    exhibition("short", { exhibits: [shows("soon")] }),
+    exhibition("next2", { ...next, exhibits: [shows("coming2")] }),
+    exhibition("next1", { ...next, start_date: "2027-01-08", exhibits: [shows("coming1")] }),
+    exhibition("announced", { exhibits: [shows("unknown", { dates_unconfirmed: true })] }),
+    exhibition("kyoto", { venue_id: "b", exhibits: [shows("elsewhere"), shows("coming1")] }),
+  ];
+  const search = (prefecture: string, today = "2026-12-23") =>
+    searchPrefecture(prefecture, swords, toSearchDisplay(list, venues, "2026-12-23"), today);
+
+  it("展示中（終わりが近い順）→ 開催予定（始まりが近い順）→ 展示日の分からない出品の順に、その県のものだけを出す", () => {
+    const result = search("福岡県");
+    expect(result.swords.map((s) => s.sword.id)).toEqual(["soon", "late", "coming1", "coming2", "unknown"]);
+    expect(result.swords.every((s) => s.line.venue?.prefecture === "福岡県")).toBe(true);
+    expect(result.venues.map((v) => v.id)).toEqual(["a"]);
+  });
+
+  it("いま別の県で展示中の刀も、この県での予定を出す", () => {
+    expect(search("福岡県").swords.find((s) => s.sword.id === "coming1")?.line.lead).toBe("1月8日（金）から");
+    expect(search("京都府").swords.find((s) => s.sword.id === "coming1")?.line.lead).toBe("いま会えます");
+  });
+
+  it("今日の日付で判定し直す", () => {
+    expect(search("福岡県", "2026-12-28").swords.map((s) => s.sword.id)).toEqual(["late", "coming1", "coming2"]);
+  });
+
+  it("会える刀がない県は館だけ、館もない県は空になる", () => {
+    expect(search("東京都")).toEqual({ swords: [], venues: [venues[2]] });
+    expect(search("北海道")).toEqual({ swords: [], venues: [] });
   });
 });

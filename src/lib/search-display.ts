@@ -4,6 +4,7 @@
 import { formatMonthDayWeek, openEndLabel, type IsoDate } from "./date";
 import type { Exhibition, Venue } from "./schema";
 import { exhibitionStatus, swordStatus, type ExhibitionForStatus, type SwordStatus } from "./status";
+import { compareStatus } from "./sword-filter";
 
 export interface SearchExhibition extends ExhibitionForStatus {
   venue_id: string;
@@ -15,6 +16,7 @@ export type SearchVenue = Pick<Venue, "id" | "name" | "prefecture">;
 
 export interface SearchDisplayData {
   exhibitions: SearchExhibition[];
+  /** 登録されているすべての館（都道府県名で探したときに、その県の館を出す） */
   venues: SearchVenue[];
 }
 
@@ -27,7 +29,7 @@ type ExhibitionSource = Pick<
 
 /**
  * 検索用のインデックスに入れる、展覧会と館のデータ。
- * ビルドの時点で開催中・開催予定で、刀剣データに結び付いた出品物がある展覧会と、その館だけにする。
+ * ビルドの時点で開催中・開催予定で、刀剣データに結び付いた出品物がある展覧会だけにする。館はすべて入れる。
  * 展示期間の区分は、刀の行が使っているものだけを残す。
  */
 export function toSearchDisplay(
@@ -57,10 +59,9 @@ export function toSearchDisplay(
       },
     ];
   });
-  const usedVenues = new Set(list.map((ex) => ex.venue_id));
   return {
     exhibitions: list,
-    venues: venues.filter((v) => usedVenues.has(v.id)).map(({ id, name, prefecture }) => ({ id, name, prefecture })),
+    venues: venues.map(({ id, name, prefecture }) => ({ id, name, prefecture })),
   };
 }
 
@@ -107,4 +108,38 @@ export function displayLine(status: SwordStatus, data: SearchDisplayData): Sword
 /** 検索結果の刀に添える1行。today は日本時間の今日 */
 export function swordDisplayLine(swordId: string, data: SearchDisplayData, today: IsoDate): SwordDisplayLine {
   return displayLine(swordStatus(swordId, data.exhibitions, today), data);
+}
+
+export interface PrefectureSword<S> {
+  sword: S;
+  line: SwordDisplayLine;
+}
+
+export interface PrefectureResult<S> {
+  swords: PrefectureSword<S>[];
+  venues: SearchVenue[];
+}
+
+/**
+ * その都道府県で会える刀と、館（data-model.md §10.5）。
+ * 判定にはその県の展覧会だけを使う（いま別の県で展示中でも、このあとこの県に来る刀を出すため）。
+ * 並びは目録の「展示中・予定だけ」と同じ：展示中（終わりが近い順）→ 開催予定（始まりが近い順）→ 展示日の分からない出品。
+ */
+export function searchPrefecture<S extends { id: string; sortKey: string }>(
+  prefecture: string,
+  swords: readonly S[],
+  data: SearchDisplayData,
+  today: IsoDate,
+): PrefectureResult<S> {
+  const venues = data.venues.filter((v) => v.prefecture === prefecture);
+  const venueIds = new Set(venues.map((v) => v.id));
+  const exhibitions = data.exhibitions.filter((ex) => venueIds.has(ex.venue_id));
+  return {
+    venues,
+    swords: swords
+      .map((sword) => ({ sword, status: swordStatus(sword.id, exhibitions, today) }))
+      .filter(({ status }) => status.kind !== "none")
+      .sort((a, b) => compareStatus(a.status, b.status) || (a.sword.sortKey < b.sword.sortKey ? -1 : a.sword.sortKey > b.sword.sortKey ? 1 : 0))
+      .map(({ sword, status }) => ({ sword, line: displayLine(status, data) })),
+  };
 }

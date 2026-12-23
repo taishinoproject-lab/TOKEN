@@ -6,7 +6,7 @@ import { ExhibitionInfoView, type ExhibitionInfoData } from "./ExhibitionInfo";
 import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
-import { SwordItem } from "./Search";
+import { PrefectureSection, SwordItem } from "./Search";
 import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
 
@@ -239,6 +239,7 @@ describe("SwordIndexView", () => {
       exhibits: [{ sword_id: "t" }],
       title: "名刀展",
       venueName: "館X",
+      prefecture: "福岡県",
       confidence: "confirmed" as const,
     },
   ];
@@ -278,6 +279,23 @@ describe("SwordIndexView", () => {
     expect(out).toContain("館X");
     expect(out).toContain("2件のうち1件");
   });
+  it("展示で絞ると、館に都道府県を添え、所蔵先は館と違うときだけ1回出す", () => {
+    const text = (holderText: string) =>
+      renderToStaticMarkup(
+        <SwordIndexView
+          swords={[{ ...swords[1], holderText }]}
+          exhibitions={exhibitions}
+          today="2026-12-22"
+          famousIds={[]}
+          orderNote=""
+          filter={{ display: true, designated: false }}
+          sort="famous"
+        />,
+      ).replace(/<[^>]*>/g, "");
+    expect(text("立花家史料館")).toContain("館X（福岡県） 「名刀展」所蔵：立花家史料館");
+    expect(text("館X").match(/館X/g)).toHaveLength(1);
+    expect(text("館X")).not.toContain("所蔵");
+  });
   it("当てはまる刀がないとき", () => {
     expect(render({ display: true, designated: true })).toContain("当てはまる刀はありません");
   });
@@ -311,6 +329,27 @@ describe("SwordItem（検索結果の刀）", () => {
   it("予定がなければ、館を出さない", () => {
     const line = { kind: "none" as const, lead: "展示の予定は見つかっていません", venue: null, tail: null, unverified: false };
     expect(text(renderToStaticMarkup(<SwordItem hit={hit} line={line} />))).toContain("展示の予定は見つかっていません所蔵");
+  });
+});
+
+describe("PrefectureSection（都道府県名で探した結果）", () => {
+  const venue = { id: "a", name: "架空博物館", prefecture: "福岡県" };
+  const render = (result: Parameters<typeof PrefectureSection>[0]["result"]) =>
+    renderToStaticMarkup(<PrefectureSection name="福岡県" result={result} />);
+
+  it("会える刀と、館のページへのリンクを出す", () => {
+    const sword = { id: "s", heading: "架空丸", subtitle: "太刀", attributions: [], goKeys: [], keys: [], sortKey: "" };
+    const line = { kind: "on_display" as const, lead: "いま会えます", venue, tail: "12月27日（日）まで", unverified: false };
+    const out = render({ swords: [{ sword, line }], venues: [venue] });
+    expect(out.replace(/<[^>]*>/g, "")).toContain("福岡県で会える刀（1件）");
+    expect(out).toContain('href="/swords/s"');
+    expect(out).toContain('<a href="/venues/a">架空博物館</a>');
+  });
+
+  it("会える刀や館がなければ、そう書く", () => {
+    const text = (html: string) => html.replace(/<[^>]*>/g, "");
+    expect(text(render({ swords: [], venues: [venue] }))).toContain("福岡県で会える刀は、いまのところ見つかっていません。福岡県の館：架空博物館");
+    expect(text(render({ swords: [], venues: [] }))).toContain("福岡県の館は、まだ登録がありません。");
   });
 });
 

@@ -12,7 +12,7 @@ export function toNowExhibitions(
   exhibitions: readonly Exhibition[],
   venues: readonly Venue[],
   buildToday: IsoDate,
-): NowExhibition[] {
+): (NowExhibition & { prefecture?: string })[] {
   const venueById = new Map(venues.map((v) => [v.id, v]));
   return exhibitions
     .filter((ex) => {
@@ -31,6 +31,7 @@ export function toNowExhibitions(
         .map((e) => ({ sword_id: e.sword_id, period_ids: e.period_ids, dates_unconfirmed: e.dates_unconfirmed })),
       title: ex.title,
       venueName: venueById.get(ex.venue_id)?.name ?? ex.venue_id,
+      prefecture: venueById.get(ex.venue_id)?.prefecture,
       room: ex.room,
       confidence: ex.confidence,
     }));
