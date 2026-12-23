@@ -152,6 +152,7 @@ interface Sword {
   go: string | null;            // 号: "庖丁正宗"。号がなければ null
   go_reading: string | null;    // "ほうちょうまさむね"
   aliases: string[];            // 号以外の呼び名: 髭切 → ["鬼切丸", "友切", "獅子ノ子"]
+  alias_readings?: string[];    // 別名の読み（ひらがな）: ["ひげきり"]。検索でだけ使い、画面には出さない（D-013）。根拠は sources に入れる
   search_terms?: string[];      // 検索でだけ使う呼び名（D-035）。画面には出さない。name_note が必要
   name_note?: string;           // 呼び名についての短い説明（根拠は sources に入れる）
   blade_type: BladeType;
@@ -296,7 +297,7 @@ interface Exhibit {
 
 | 対象 | 項目 |
 |---|---|
-| 刀剣 | `go`、`go_reading`、`aliases`、`search_terms`、`mei`、組み立てた表示名 |
+| 刀剣 | `go`、`go_reading`、`aliases`、`alias_readings`、`search_terms`、`mei`、組み立てた表示名 |
 | 刀匠 | `name`、`reading`、`aliases`、`school`（流派単位の登録も、刀匠として検索される） |
 
 ### 10.2 表記ゆれの吸収（正規化）
@@ -318,6 +319,7 @@ interface Exhibit {
 | `正宗` | ①刀匠「正宗」（名前が完全一致）→ ②正宗に帰属する刀剣の一覧（在銘・極め・伝の区別付き）→ ③号に「正宗」を含むその他の刀 |
 | `信房` | ①刀匠「信房」→ ②その刀匠の刀剣（号のない刀も含む） |
 | `髭切` | 別名が完全一致した刀（鬼切丸）を、号と同じく強調表示する |
+| `ひげきり` | 別名の読み（`alias_readings`）が完全一致した刀を、別名と同じく強調表示する |
 | `山姥切長義` | `search_terms` が一致した刀を、`name_note`（所蔵館での呼び名など）を添えて強調表示する（D-035） |
 
 刀剣の結果には、種別・銘・刀匠に加えて所蔵先を表示する。号が同じ別の刀（例：徳川美術館と永青文庫の庖丁正宗）を見分けるため。所蔵先が「不明」なら出さない。
@@ -374,6 +376,7 @@ interface Exhibit {
 - お知らせ（`notices`）の開始日が終了日より後、終了日がない（または代用の値）、出典がない（D-033）
 - 館に `lat` / `lng` がない。展覧会に `official_url` がない
 - `confidence: "confirmed"` なのに `sources` が空になっている
+- 別名（`aliases`）がないのに、別名の読み（`alias_readings`）がある。読みに、ひらがな以外の文字が入っている（D-013）
 
 警告（ビルドは通すが一覧で表示する）:
 

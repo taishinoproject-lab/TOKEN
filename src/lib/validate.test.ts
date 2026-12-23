@@ -413,6 +413,24 @@ describe("館のお知らせ（D-033）", () => {
   });
 });
 
+describe("別名の読み（D-013）", () => {
+  const run = (fields: Record<string, unknown>) => {
+    const data = validData();
+    Object.assign(data.swords[0], fields);
+    return validateData(data as RawData, today).errors.map((e) => e.message).join("\n");
+  };
+
+  it("別名があり、ひらがなの読みなら通る", () => {
+    expect(run({ aliases: ["架空切"], alias_readings: ["かくうぎり"] })).toBe("");
+  });
+
+  it("別名がない、ひらがな以外が混じる、空の配列はエラー", () => {
+    expect(run({ aliases: [], alias_readings: ["かくうぎり"] })).toContain("aliases（別名）が必要です");
+    expect(run({ aliases: ["架空切"], alias_readings: ["カクウ切"] })).toContain("ひらがなだけ");
+    expect(run({ aliases: ["架空切"], alias_readings: [] })).not.toBe("");
+  });
+});
+
 describe("検索でだけ使う呼び名（D-035）", () => {
   it("search_terms には name_note が必要", () => {
     const run = (extra: Record<string, unknown>) => {

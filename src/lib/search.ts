@@ -27,7 +27,7 @@ export interface SwordIndexEntry {
   holder?: string;
   /** smith_name は表示用の名前（流派なら「（流派）」付き） */
   attributions: { smith_id: string; smith_name: string | null; basis: AttributionBasis }[];
-  /** 号・別名の照合用（go、go_reading、aliases を正規化したもの）。強調表示する完全一致の判定に使う（D-013） */
+  /** 号・別名の照合用（go、go_reading、aliases、alias_readings を正規化したもの）。強調表示する完全一致の判定に使う（D-013） */
   goKeys: string[];
   /** 検索でだけ使う呼び名の照合用と、その説明（D-035）。ない刀では省略 */
   termKeys?: string[];
@@ -85,7 +85,7 @@ const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[
 ];
 
 type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
-type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note">;
+type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "alias_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note">;
 
 export function buildSearchIndex(swords: readonly SwordForIndex[], smiths: readonly SmithForIndex[]): SearchIndex {
   const smithNameById = new Map(smiths.map((s) => [s.id, smithDisplayName(s)]));
@@ -114,7 +114,7 @@ export function buildSearchIndex(swords: readonly SwordForIndex[], smiths: reado
           smith_name: smithNameById.get(a.smith_id) ?? null,
           basis: a.basis,
         })),
-        goKeys: uniqueNonEmpty([sw.go, sw.go_reading, ...sw.aliases]),
+        goKeys: uniqueNonEmpty([sw.go, sw.go_reading, ...sw.aliases, ...(sw.alias_readings ?? [])]),
         ...(sw.search_terms ? { termKeys: uniqueNonEmpty(sw.search_terms) } : {}),
         ...(sw.name_note ? { nameNote: sw.name_note } : {}),
         keys: uniqueNonEmpty([...sw.aliases, sw.mei === MEI_UNKNOWN ? "" : sw.mei, name.heading, bladeAndMei(sw)]),
@@ -146,7 +146,7 @@ const compareStrings = (a: string, b: string): number => (a < b ? -1 : a > b ? 1
  * - 順位は 完全一致 ＞ 前方一致 ＞ 部分一致。
  * - 刀匠に一致したときは、その刀匠に帰属する刀剣も、刀匠と同じ順位で結果に入れる。
  *   同じ順位の中では、一致した刀匠に帰属する刀剣を先に、在銘 ＞ 極め ＞ 伝 の順に並べる。
- * - 号または別名の完全一致で刀剣が1件だけのときは、その刀を featured にする（D-013）。
+ * - 号または別名（それぞれの読みを含む）の完全一致で刀剣が1件だけのときは、その刀を featured にする（D-013）。
  *   検索でだけ使う呼び名（D-035）の完全一致も同じ扱いにし、viaTerm で区別する。
  */
 export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult {

@@ -1,13 +1,15 @@
 // 検索のテスト（data-model.md §10.3 の例）。
 // ここで使う刀剣・刀匠は、テスト用の架空データ（fixture）であり、史実を表すものではない。
 import { describe, expect, it } from "vitest";
+import smithsData from "../../data/smiths.json";
+import swordsData from "../../data/swords.json";
 import type { Smith, Sword } from "./schema";
 import { MatchLevel, attributionLabels, buildSearchIndex, searchIndex } from "./search";
 
 type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
 type SwordFixture = Pick<
   Sword,
-  "id" | "go" | "go_reading" | "aliases" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"
+  "id" | "go" | "go_reading" | "aliases" | "alias_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"
 >;
 
 const smith = (id: string, name: string, reading: string, extra: Partial<SmithFixture> = {}): SmithFixture => ({
@@ -84,6 +86,7 @@ const swords: SwordFixture[] = [
     go: "鬼切丸",
     go_reading: "おにきりまる",
     aliases: ["髭切"],
+    alias_readings: ["ひげきり"],
     mei: "安綱",
     attributions: [{ smith_id: "fx-yasutsuna", basis: "伝" }],
   }),
@@ -141,6 +144,14 @@ describe("searchIndex（data-model.md §10.3 の例）", () => {
     expect(r.featured?.level).toBe(MatchLevel.Exact);
     expect(r.featured?.sword.heading).toBe("鬼切丸");
     expect(r.swords).toEqual([]);
+  });
+
+  it("別名の読み（ひげきり）でも、カタカナでも、その刀が強調される", () => {
+    for (const query of ["ひげきり", "ヒゲキリ"]) {
+      const r = searchIndex(index, query);
+      expect(r.featured).toMatchObject({ sword: { id: "fx-onikirimaru" }, level: MatchLevel.Exact, viaTerm: false });
+      expect(r.swords).toEqual([]);
+    }
   });
 });
 
@@ -256,5 +267,24 @@ describe("検索でだけ使う呼び名（D-035）", () => {
 
   it("別名で見つかったときは、呼び名の扱いにしない", () => {
     expect(searchIndex(index, "本作架空").featured).toMatchObject({ viaTerm: false, sword: { id: "fx-term" } });
+  });
+});
+
+describe("公開データでの検索", () => {
+  const real = buildSearchIndex(swordsData as unknown as SwordFixture[], smithsData as unknown as SmithFixture[]);
+
+  // 検索窓の例に「髭切」を出し、「かなでも探せます」と案内しているため、実データでも確かめる
+  it.each([
+    ["ひげきり", "onikirimaru"],
+    ["うすみどり", "hizamaru"],
+    ["そうざさもんじ", "yoshimoto-samonji"],
+    ["ほんさくながよし", "chogi-katana-2"],
+    ["きくいちもんじ", "kiku-ichimonji-tachi-1"],
+    ["たろうだち", "tarotachi"],
+    ["じろうだち", "jirotachi"],
+    ["てんこうまる", "tenkomaru"],
+    ["きょうごくまさむね", "kyogoku-masamune"],
+  ])("「%s」で %s を強調表示する", (query, id) => {
+    expect(searchIndex(real, query).featured?.sword.id).toBe(id);
   });
 });

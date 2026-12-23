@@ -153,6 +153,11 @@ export const swordSchema = z.strictObject({
   go: z.string().min(1).nullable(),
   go_reading: z.string().min(1).nullable(),
   aliases: z.array(z.string()),
+  // 別名の読み（ひらがな）。検索でだけ使い、画面には出さない（D-013）。根拠は sources に入れる
+  alias_readings: z
+    .array(z.string().regex(/^[ぁ-ゖー]+$/, { error: "別名の読みは、ひらがなだけで書いてください" }))
+    .min(1)
+    .optional(),
   // 検索でだけ使う呼び名（D-035）。号・別名としては画面に出さない。name_note が必要
   search_terms: z.array(z.string().min(1)).min(1).optional(),
   // 呼び名についての短い説明。根拠は sources に入れる
