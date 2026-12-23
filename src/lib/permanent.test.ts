@@ -4,7 +4,7 @@ import { swordCalendarEvents } from "./ics";
 import { groupExhibitions } from "./listing";
 import { activeNotices, noticePeriodText } from "./notices";
 import { swordStatus } from "./status";
-import { formatSession, swordStatusView } from "./status-view";
+import { formatSession } from "./status-view";
 import { nowOnDisplay, remainingText } from "./top-page";
 
 const permanent = {
@@ -20,7 +20,6 @@ describe("常設展示", () => {
   it("いま会える刀に数え、「会期未定」ではなく「常設展示」と表示する", () => {
     const status = swordStatus("s", [permanent], "2027-06-01");
     expect(status).toMatchObject({ kind: "on_display", until: null, permanent: true });
-    expect(swordStatusView(status)).toMatchObject({ badge: "いま会えます", detail: "常設展示" });
     expect(nowOnDisplay(["s"], [permanent], "2027-06-01")).toHaveLength(1);
     expect(formatSession(permanent.start_date, null, true)).toContain("常設展示");
     expect(formatSession(permanent.start_date, null, true)).not.toContain("2026年");

@@ -1,43 +1,11 @@
 // 状態の表示（札の文言と色の種類）。判定そのものは status.ts で行い、ここでは画面に出す形にするだけ。
 // 状態は色だけで示さず、必ず文字でも示す（docs/design/system.md §1）。
-import { formatFullDate, formatMonthDayJa, formatMonthDayWeek, OPEN_END_LABEL, PERMANENT_SESSION_LABEL, untilLabel, weekdayJa, type IsoDate } from "./date";
+import { formatFullDate, formatMonthDayJa, formatMonthDayWeek, OPEN_END_LABEL, PERMANENT_SESSION_LABEL, weekdayJa, type IsoDate } from "./date";
 import type { Exhibit, Exhibition } from "./schema";
-import { exhibitionStatusLabel, type ExhibitionStatus, type SwordStatus } from "./status";
+import { exhibitionStatusLabel, type ExhibitionStatus } from "./status";
 
 /** 札の色の種類。ok＝いま会えます、soon＝これから展示、plan＝開催予定、hold＝所蔵先のみ、ended＝終了・中止など */
 export type StatusTone = "ok" | "soon" | "plan" | "hold" | "ended";
-
-export interface SwordStatusView {
-  tone: StatusTone;
-  /** 札の文言 */
-  badge: string;
-  /** 札の横に添える文言（終了日など）。所蔵先のみの状態では null（所蔵先は別に表示する） */
-  detail: string | null;
-}
-
-/** 刀剣の状態（data-model.md §9 の5種類）を、札の文言にする。 */
-export function swordStatusView(status: SwordStatus): SwordStatusView {
-  switch (status.kind) {
-    case "on_display":
-      return {
-        tone: "ok",
-        badge: "いま会えます",
-        detail: untilLabel(status.until, status.permanent),
-      };
-    case "coming_in_ongoing":
-      return { tone: "soon", badge: `${formatMonthDayJa(status.from)}から展示`, detail: "展覧会は開催中です" };
-    case "upcoming_exhibition":
-      return { tone: "plan", badge: "開催予定", detail: `${formatMonthDayWeek(status.from)}から展示` };
-    case "announced":
-      return {
-        tone: status.ongoing ? "soon" : "plan",
-        badge: "出品予定",
-        detail: "展示日は公式サイトで確認してください",
-      };
-    case "none":
-      return { tone: "hold", badge: "所蔵先", detail: null };
-  }
-}
 
 export const exhibitionStatusTone: Record<ExhibitionStatus, StatusTone> = {
   ongoing: "ok",
