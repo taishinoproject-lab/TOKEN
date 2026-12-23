@@ -66,11 +66,20 @@ describe("Catalog（目録）", () => {
     expect(out).toContain('data-label="展示"');
   });
 
-  it("リンク先のない行は文字だけにし、空の欄は「—」にする", () => {
+  it("リンク先のない行は文字だけにし、値のない欄は空にする（スマホでは行ごと出さない）", () => {
     const out = html(<Catalog rows={rows} />);
     expect(out).toContain('<span class="name">新作日本刀</span>');
     expect(out).toContain('<td class="c-desig"></td>');
-    expect(out).toContain('<td class="c-venue" data-label="会場">—</td>');
+    expect(out).toContain('<td class="c-smith" data-label="刀匠"></td>');
+    expect(out).toContain('<td class="c-venue" data-label="会場"></td>');
+    expect(out).toContain('<td class="c-display" data-label="展示"></td>');
+    expect(out).not.toContain("—");
+  });
+
+  it("どの行にも刀匠がなければ、刀匠の列ごと出さない", () => {
+    const out = html(<Catalog rows={[rows[1], { ...rows[1], key: "c", smiths: [] }]} />);
+    expect(out).not.toContain("刀匠");
+    expect(out).toContain('<th scope="col">会場</th>');
   });
 
   it("列の項目名を変えたり、列を外したりできる", () => {
