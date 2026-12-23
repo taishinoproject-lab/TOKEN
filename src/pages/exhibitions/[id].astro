@@ -15,10 +15,11 @@ import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import { catalogSwordName, smithDisplayName } from "../../lib/display-name";
 import { formatFullDate, todayJst } from "../../lib/date";
 import { areaCalendarEvents } from "../../lib/ics";
-import { exhibitRowPeriod } from "../../lib/listing";
+import { exhibitRowPeriod, sortExhibits } from "../../lib/listing";
 import { toMapVenue } from "../../lib/map-data";
 import { distinctTitles, exhibitionDescription, exhibitionLd } from "../../lib/seo";
 import { formatSession } from "../../lib/status-view";
+import famous from "../../../data/famous-swords.json";
 
 export const getStaticPaths = (async () => {
   const exhibitions = await getCollection("exhibitions");
@@ -56,7 +57,10 @@ const info: ExhibitionInfoData = {
 
 // 出品リストの目録。刀剣データがある行は刀名を刀剣ページに、刀匠名を刀匠ページにリンクする。
 // リンク先がない行は、出品リストの表記（label）だけを出す。
-const rows: CatalogRow[] = ex.exhibits.map((exhibit, i) => {
+// 並びは、有名な刀・刀のページがある刀が先。構造化データと説明文は、元の順の ex.exhibits から作る。
+const exhibits = sortExhibits(ex.exhibits, famous.sword_ids);
+const reordered = exhibits.some((e, i) => e !== ex.exhibits[i]);
+const rows: CatalogRow[] = exhibits.map((exhibit, i) => {
   const sword = exhibit.sword_id ? swords.find((s) => s.id === exhibit.sword_id) : undefined;
   // 刀匠は、出品物に直接付いたものを優先し、なければ刀剣の帰属から取る。帰属の区別は刀剣の登録から取る
   const attributions = exhibit.smith_id
@@ -79,7 +83,6 @@ const rows: CatalogRow[] = ex.exhibits.map((exhibit, i) => {
     displayNote: exhibit.note,
   };
 });
-const linkedCount = ex.exhibits.filter((e) => e.sword_id || e.smith_id).length;
 
 const externalLinks = [
   { href: ex.official_url, label: "展覧会の公式ページ" },
@@ -127,16 +130,16 @@ const hostOf = (url: string) => new URL(url).hostname;
 >
   <div class="wrap">
     <article>
-      <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title={ex.title} sub={venue ? `${venue.name}${ex.room ? `　${ex.room}` : ""}` : undefined}>
-        <p class="tnum mt-3 text-[0.9375rem]">
+      <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title={ex.title} sub={venue?.name}>
+        <p class="tnum mt-3 text-callout">
           <ExhibitionStatusLabel client:load exhibition={ex} buildToday={buildToday} />
-          {formatSession(ex.start_date, ex.end_date, ex.permanent)}
+          <span class="inline-block font-semibold">{formatSession(ex.start_date, ex.end_date, ex.permanent)}</span>
           {ex.confidence === "unverified" && <UnverifiedBadge title="この展覧会の情報は、公式サイトでの確認がまだ済んでいません" />}
         </p>
       </PageHeader>
 
       <section class="sec" data-first aria-labelledby="h-info">
-        <h2 id="h-info" class="cap">展示情報<span>会場・会期・展示期間・観覧料</span></h2>
+        <h2 id="h-info" class="cap">展示情報</h2>
         <ExhibitionInfo client:load exhibition={info} buildToday={buildToday} />
       </section>
 
@@ -157,7 +160,7 @@ const hostOf = (url: string) => new URL(url).hostname;
       <section class="sec" aria-labelledby="h-list">
         <div class="sec-h">
           <h2 id="h-list">出品リスト</h2>
-          <span class="aside">{ex.exhibits.length}件 ／ 刀剣・刀匠のページがあるもの {linkedCount}件</span>
+          <span class="aside">{ex.exhibits.length}件</span>
         </div>
         {
           rows.length === 0 ? (
@@ -167,7 +170,7 @@ const hostOf = (url: string) => new URL(url).hostname;
           ) : (
             <>
               <Catalog rows={rows} columns={{ venue: false }} caption="出品リストの目録" />
-              <p class="note-line">刀名は刀剣のページに、刀匠名は刀匠のページにつながります。展示の欄は、その作品が展示される期間の区分です。</p>
+              {reordered && <p class="note-line">刀や刀匠のページがあるものを、先に並べています。</p>}
             </>
           )
         }

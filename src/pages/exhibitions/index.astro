@@ -11,16 +11,21 @@ import VenueNotices from "../../components/VenueNotices.tsx";
 import CoverageNote from "../../components/CoverageNote.astro";
 import ExhibitionIndex, { type IndexExhibition } from "../../components/ExhibitionIndex.tsx";
 import { todayJst } from "../../lib/date";
+import { famousExhibits } from "../../lib/news";
+import { venueWithPrefecture } from "../../lib/ui-format";
+import famous from "../../../data/famous-swords.json";
 
 /** 終了した展覧会を何件まで出すか */
 const ENDED_LIMIT = 6;
 
 const venues = (await getCollection("venues")).map((e) => e.data);
 const venueById = new Map(venues.map((v) => [v.id, v]));
+const swordById = new Map((await getCollection("swords")).map((e) => [e.id, e.data]));
 const exhibitions: IndexExhibition[] = (await getCollection("exhibitions"))
   .map((e) => e.data)
   .map((ex) => {
     const venue = venueById.get(ex.venue_id);
+    const shown = famousExhibits(ex, swordById, famous.sword_ids);
     return {
       id: ex.id,
       title: ex.title,
@@ -28,8 +33,10 @@ const exhibitions: IndexExhibition[] = (await getCollection("exhibitions"))
       end_date: ex.end_date,
       permanent: ex.permanent,
       status: ex.status,
-      venueText: venue ? `${venue.name}${ex.room ? ` ${ex.room}` : ""}　${venue.prefecture}${venue.city}` : ex.venue_id,
+      // 展示室は展覧会のページにあるので、一覧では省く
+      venueText: venue ? venueWithPrefecture(venue.name, venue.prefecture) : ex.venue_id,
       confidence: ex.confidence,
+      famous: shown.famousSwords.length > 0 ? { ...shown, periods: ex.periods } : undefined,
     };
   });
 // 構造化データの一覧には、終わっていない展覧会だけを入れる
@@ -41,15 +48,11 @@ const noticeGroups = venues.flatMap((v) =>
 
 <BaseLayout title="展覧会" seoTitle="刀剣の展覧会の一覧" pageType="CollectionPage" jsonLd={[Astro.site ? itemListLd(current.map((ex) => ({ name: ex.title, path: `/exhibitions/${ex.id}` })), "/exhibitions", Astro.site) : null]} width="full" current="exhibitions" description="刀剣が見られる展覧会の一覧。開催中・開催予定・終了した展覧会。">
   <div class="wrap">
-    <PageHeader
-      title="展覧会"
-      id="h-exhibitions"
-      lead="開催中は会期の終わりが近い順、開催予定は始まりが近い順に並べています。開催中の行の下の濃い線は、会期の残りの長さです（30日で端まで）。"
-    />
+    <PageHeader title="展覧会" id="h-exhibitions" />
     <ExhibitionTabs current="list" />
     <section class="sec" data-first aria-labelledby="h-exhibitions">
       <VenueNotices client:load groups={noticeGroups} heading="館の閉室・休館のお知らせ" compact buildToday={todayJst()} />
-      <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={todayJst()} endedLimit={ENDED_LIMIT} idPrefix="all-ex" headingLevel={2} />
+      <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={todayJst()} endedLimit={ENDED_LIMIT} idPrefix="all-ex" headingLevel={2} brief />
       <CoverageNote />
     </section>
   </div>

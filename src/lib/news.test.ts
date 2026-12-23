@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { groupByAddedDate, newsItems, swordNamesText, toNewsExhibitions, type NewsExhibition } from "./news";
+import { groupByAddedDate, newsItems, shortSwordNamesText, swordNamesText, toNewsExhibitions, type NewsExhibition } from "./news";
 import type { Exhibition, Sword, Venue } from "./schema";
 
 const TODAY = "2026-12-22";
@@ -135,5 +135,13 @@ describe("toNewsExhibitions", () => {
     expect(run({ added_at: undefined })).toEqual([]);
     expect(run({ added_at: "2026-10-07" })).toEqual([]);
     expect(run({ end_date: "2026-12-21" })).toEqual([]);
+  });
+});
+
+describe("shortSwordNamesText（展覧会の一覧）", () => {
+  it("3つまで並べ、残りは「ほか」とだけ書く", () => {
+    expect(shortSwordNamesText([])).toBeNull();
+    expect(shortSwordNamesText(["a", "b", "c"])).toBe("a、b、c");
+    expect(shortSwordNamesText(["a", "b", "c", "d", "e"])).toBe("a、b、c ほか");
   });
 });

@@ -810,6 +810,32 @@
     line-height: 1.7;
     color: var(--color-ink-2);
   }
+  .ex-list .swords {
+    display: block;
+    color: var(--color-ink);
+  }
+  .ex-list .date .until {
+    flex-basis: 100%;
+    color: var(--color-ink);
+  }
+  .ex-list .date .until span {
+    display: inline-block;
+    white-space: nowrap;
+  }
+  /* 短い一覧（/exhibitions）。題名は言葉の途中で割れないように（文節で折り返す）、会場と刀は県名や刀の名の途中で割れないようにする */
+  .ex-list[data-brief] .t {
+    text-wrap: pretty;
+    word-break: auto-phrase;
+  }
+  .ex-list[data-brief] .v {
+    word-break: keep-all;
+  }
+  /* 左の日付が高くても、会場はいつも題名のすぐ下に置く */
+  @media (max-width: 859px) {
+    .ex-list[data-brief] li {
+      grid-template-rows: auto 1fr;
+    }
+  }
   @media (min-width: 860px) {
     .ex-list li {
       grid-template-columns: 9em minmax(0, 1.2fr) minmax(0, 1fr);
@@ -918,6 +944,35 @@
   }
   .notice li + li {
     margin-top: 10px;
+  }
+  /* 1行に畳んだお知らせ（展覧会の一覧）。すぐ下の区分の線と重なるので、線は引かない。押せる高さは行の全体で取る */
+  details.notice {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  details.notice summary {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 400;
+    color: var(--color-ink-2);
+    cursor: pointer;
+    list-style: none;
+  }
+  details.notice summary::-webkit-details-marker {
+    display: none;
+  }
+  /* 畳む欄の印は、出典・カレンダー・基礎知識とそろえる */
+  details.notice summary::before {
+    content: "＋";
+    margin-right: 6px;
+  }
+  details.notice[open] summary::before {
+    content: "－";
+  }
+  details.notice ul {
+    padding: 4px 0 20px;
   }
   .notice-meta {
     display: flex;

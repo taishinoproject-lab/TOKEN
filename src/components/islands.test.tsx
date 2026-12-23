@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { ComingSwordsView, ExhibitionEntranceView, PhotoSwordsView, type PhotoSword } from "./TopSwords";
 import { ExhibitionIndexView, type IndexExhibition } from "./ExhibitionIndex";
 import { ExhibitionInfoView, type ExhibitionInfoData } from "./ExhibitionInfo";
+import ExhibitionStatusLabel from "./ExhibitionStatusLabel";
 import { NOW_LIMIT, NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
@@ -303,6 +304,72 @@ describe("ExhibitionIndexView（展覧会の一覧）", () => {
     expect(out).toContain("会期未定（公式サイトで確認）");
     expect(out).not.toContain("これからの展");
   });
+
+  describe("短い形（/exhibitions）", () => {
+    const brief = (exhibitions: IndexExhibition[], today = "2026-10-07") =>
+      renderToStaticMarkup(<ExhibitionIndexView exhibitions={exhibitions} today={today} endedLimit={1} brief />);
+    const names = ["膝丸", "髭切", "鬼丸国綱", "大典太"];
+    const famous = {
+      periods: [],
+      exhibits: names.map((id) => ({ sword_id: id })),
+      famousSwords: names.map((id) => ({ id, name: id })),
+    };
+
+    it("会期の行を出さない。会期未定・延期・要確認・常設は、短い言葉で示す", () => {
+      const out = brief([
+        ...list,
+        { id: "late", title: "延びた展", start_date: "2026-11-01", end_date: "2026-11-30", status: "postponed", venueText: "館F", confidence: "confirmed" },
+        { id: "always", title: "いつもの展示", start_date: "2026-01-01", end_date: null, permanent: true, venueText: "館G", confidence: "confirmed" },
+      ]);
+      expect(out).not.toMatch(/\d+年\d+月/);
+      expect(out).toMatch(/会期未定の展<\/a> <span[^>]*>会期未定<\/span><span class="kakunin"[^>]*>要確認/);
+      expect(out).toMatch(/延びた展<\/a> <span[^>]*>延期<\/span>/);
+      expect(out).toContain("<b>常設</b>");
+      expect(out.match(/会期未定</g)).toHaveLength(1);
+      expect(out.match(/見られない日もあります/g)).toHaveLength(1);
+      expect(out.match(/下の線は残りの日数/g)).toHaveLength(1);
+      expect(out).toContain("直近の1件");
+    });
+
+    it("開催予定は、左の日付の下に終わりの日も出す。延期と会期未定には出さない", () => {
+      const out = brief([
+        list[2],
+        { id: "late", title: "延びた展", start_date: "2026-11-01", end_date: "2026-11-30", status: "postponed", venueText: "館F", confidence: "confirmed" },
+        { id: "open-up", title: "終わりが未定の展", start_date: "2026-11-03", end_date: null, venueText: "館H", confidence: "confirmed" },
+      ]);
+      expect(out).toContain('<b>10.24</b><small>（土）から</small><small class="until"><span>12.20（日）まで</span></small>');
+      expect(out.match(/class="until"/g)).toHaveLength(1);
+      expect(out).toMatch(/終わりが未定の展<\/a> <span[^>]*>会期未定<\/span>/);
+    });
+
+    it("1年以上先の日付には、年を添える", () => {
+      const out = brief([
+        { ...list[0], end_date: "2028-03-31" },
+        { ...list[2], end_date: "2027-10-07" },
+        { ...list[2], id: "near", end_date: "2027-10-06" },
+      ]);
+      expect(out).toContain("<b>3.31</b><small>2028年（金）まで</small>");
+      expect(out).toContain('<small class="until"><span>2027年</span><span>10.07（木）まで</span></small>');
+      expect(out).toContain('<small class="until"><span>10.06（水）まで</span></small>');
+    });
+
+    it("会える有名な刀を3つまで出し、残りは「ほか」。終わった展覧会と、刀のない展覧会には出さない", () => {
+      const out = brief([{ ...list[0], famous }, { ...list[3], famous }, list[2]]);
+      expect(out.match(/会える有名な刀：/g)).toHaveLength(1);
+      expect(out).toContain("会える有名な刀：膝丸、髭切、鬼丸国綱 ほか</span>");
+    });
+
+    it("ほかのページの形では、会期の行を出し、刀の行は出さない", () => {
+      const out = renderToStaticMarkup(<ExhibitionIndexView exhibitions={[{ ...list[0], famous }]} today="2026-10-07" />);
+      expect(out).toContain("2026年9月1日（火）〜10月10日（土）");
+      expect(out).not.toContain("会える有名な刀");
+    });
+
+    it("ほかのページの形では、開催予定の左の日付は始まりの日だけ（終わりの日は会期の行にある）", () => {
+      const out = renderToStaticMarkup(<ExhibitionIndexView exhibitions={[list[2]]} today="2026-10-07" />);
+      expect(out).toContain("<b>10.24</b><small>（土）から</small></div>");
+    });
+  });
 });
 
 describe("ExhibitionInfoView（展覧会の展示情報）", () => {
@@ -319,19 +386,39 @@ describe("ExhibitionInfoView（展覧会の展示情報）", () => {
     confidence: "confirmed",
   };
 
-  it("状態・会期・展示期間の区分を出す", () => {
+  it("展示期間の区分を出す。見出しの下に出す状態と会期は、くり返さない", () => {
     const out = renderToStaticMarkup(<ExhibitionInfoView exhibition={info} today="2026-10-07" />);
-    expect(out).toContain(">開催予定</span>");
-    expect(out).toContain("1月24日（日）から");
+    expect(out).toContain('data-status="upcoming"');
     expect(out).toContain("<b class=\"font-semibold\">後期</b>　2月23日〜3月22日");
+    expect(out).not.toMatch(/>状態<|>会期<|2027年/);
     expect(out).not.toContain("要確認");
+    expect(out).not.toContain("展示替え");
+  });
+
+  it("区分の登録がなければ行を出さず、展示替えの確認を最終確認日の文にまとめる", () => {
+    const out = renderToStaticMarkup(<ExhibitionInfoView exhibition={{ ...info, periods: [] }} today="2027-02-01" />);
+    expect(out).not.toContain("展示期間の区分");
+    expect(out).toMatch(/最終確認日：.*2026年10月7日.*展示替えの有無は、<a[^>]*>展覧会の公式ページ<\/a>でご確認ください。/);
   });
 
   it("未確認の情報には注意欄を出す", () => {
     const out = renderToStaticMarkup(<ExhibitionInfoView exhibition={{ ...info, confidence: "unverified", periods: [] }} today="2027-02-01" />);
-    expect(out).toContain(">開催中</span>");
-    expect(out).toContain("区分の登録なし");
+    expect(out).toContain('data-status="ongoing"');
     expect(out).toContain('class="warn"');
+  });
+});
+
+describe("ExhibitionStatusLabel（展覧会のページの見出しの下の状態）", () => {
+  it("開催予定・開催中・終了・延期・中止を、どれも言葉で出す", () => {
+    const text = (today: string, status?: "postponed" | "cancelled") =>
+      renderToStaticMarkup(
+        <ExhibitionStatusLabel exhibition={{ start_date: "2027-01-24", end_date: "2027-03-22", status }} buildToday={today} />,
+      ).replace(/<[^>]*>/g, "");
+    expect(text("2027-01-23")).toBe("開催予定");
+    expect(text("2027-01-24")).toBe("開催中");
+    expect(text("2027-03-23")).toBe("終了");
+    expect(text("2027-02-01", "postponed")).toBe("延期");
+    expect(text("2027-02-01", "cancelled")).toBe("中止");
   });
 });
 
@@ -536,6 +623,18 @@ describe("館のお知らせ（D-033）", () => {
     expect(html).toContain("https://example.com/n");
     expect(html).toContain("最終確認日：2026年12月22日");
     expect(renderToStaticMarkup(<VenueNoticesView groups={[{ venue, notices }]} today="2027-04-26" />)).toBe("");
+  });
+
+  it("展覧会の一覧では、有効なものの件数だけを見せて畳む。中身は同じ", () => {
+    const old = { ...notices[0], end_date: "2026-12-20" };
+    const compact = (today: string) =>
+      renderToStaticMarkup(<VenueNoticesView groups={[{ venue, notices: [...notices, old] }]} heading="館のお知らせ" compact today={today} />);
+    const html = compact("2026-12-22");
+    expect(html).toMatch(/^<details class="notice"><summary[^>]*>館のお知らせ（(<!-- -->)?1(<!-- -->)?件）<\/summary>/);
+    expect(html).toContain("期間：2026年12月14日〜2027年4月25日");
+    expect(html).toContain("https://example.com/n");
+    expect(html).toContain("最終確認日：2026年12月22日");
+    expect(compact("2027-04-26")).toBe("");
   });
 
   it("刀剣ページでは、展示の予定がないときだけ所蔵館のお知らせを出す", () => {

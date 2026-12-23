@@ -72,6 +72,21 @@ export function exhibitRowPeriod(
   return periods.map((p) => `${p.id}（${formatMonthDayJa(p.start_date)}〜${formatMonthDayJa(p.end_date)}）`).join("・");
 }
 
+/**
+ * 出品リストの並び。会いたい刀を先に見つけられるように、
+ * 有名な刀（famousIds の順）→ 刀のページがある刀 → 刀匠のページだけがあるもの → それ以外の順にする。
+ * 同じ組の中は、元の順を保つ。
+ */
+export function sortExhibits<E extends Pick<Exhibit, "sword_id" | "smith_id">>(exhibits: readonly E[], famousIds: readonly string[]): E[] {
+  const famousRank = new Map(famousIds.map((id, i) => [id, i]));
+  const rank = (e: E): number => {
+    if (e.sword_id) return famousRank.get(e.sword_id) ?? famousIds.length;
+    return famousIds.length + (e.smith_id ? 1 : 2);
+  };
+  // Array.prototype.sort は安定なので、同じ組の中は元の順を保つ
+  return [...exhibits].sort((a, b) => rank(a) - rank(b));
+}
+
 export type ExhibitionGroupKey = "ongoing" | "permanent" | "upcoming" | "ended";
 
 export interface GroupedExhibition<E> {

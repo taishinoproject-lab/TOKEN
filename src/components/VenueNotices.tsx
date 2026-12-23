@@ -15,7 +15,7 @@ export interface VenueNoticeGroup {
 interface Props {
   groups: VenueNoticeGroup[];
   heading?: string;
-  /** 展覧会の一覧で使う、小さい表示 */
+  /** 展覧会の一覧で使う、1行に畳んだ表示。件数だけを見せ、開くと中身を出す */
   compact?: boolean;
 }
 
@@ -24,34 +24,48 @@ export function VenueNoticesView({ groups, heading = "お知らせ", compact, to
     activeNotices(notices, today).map((notice) => ({ venue, notice })),
   );
   if (items.length === 0) return null;
+  const list = (
+    <ul>
+      {items.map(({ venue, notice }, i) => {
+        const checked = latestRetrievedAt(notice.sources);
+        return (
+          <li key={i}>
+            <p>
+              {venue && (
+                <>
+                  {venue.href ? <a href={venue.href}>{venue.name}</a> : venue.name}
+                  {"："}
+                </>
+              )}
+              {notice.text}
+            </p>
+            <p className="notice-meta">
+              <span>期間：{noticePeriodText(notice, today)}</span>
+              <a href={notice.sources[0].url} rel="noopener noreferrer" target="_blank">
+                公式ページ ↗
+              </a>
+              {checked && <span>最終確認日：{formatFullDate(checked)}</span>}
+            </p>
+          </li>
+        );
+      })}
+    </ul>
+  );
+  if (compact) {
+    // open は渡さない。読み込みの途中で開いても、日付の判定し直しで閉じないようにするため
+    return (
+      <details className="notice">
+        <summary className="notice-h">
+          {heading}（{items.length}件）
+        </summary>
+        {list}
+      </details>
+    );
+  }
   return (
-    <div className="notice" data-compact={compact || undefined} role="note">
+    <div className="notice" role="note">
       <p className="notice-h">{heading}</p>
-      <ul>
-        {items.map(({ venue, notice }, i) => {
-          const checked = latestRetrievedAt(notice.sources);
-          return (
-            <li key={i}>
-              <p>
-                {venue && (
-                  <>
-                    {venue.href ? <a href={venue.href}>{venue.name}</a> : venue.name}
-                    {"："}
-                  </>
-                )}
-                {notice.text}
-              </p>
-              <p className="notice-meta">
-                <span>期間：{noticePeriodText(notice, today)}</span>
-                <a href={notice.sources[0].url} rel="noopener noreferrer" target="_blank">
-                  公式ページ ↗
-                </a>
-                {checked && <span>最終確認日：{formatFullDate(checked)}</span>}
-              </p>
-            </li>
-          );
-        })}
-      </ul>
+      {list}
     </div>
   );
 }

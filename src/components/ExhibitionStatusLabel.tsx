@@ -1,4 +1,4 @@
-// 展覧会の状態（開催中・開催予定・終了など）の札。ブラウザで今日の日付（日本時間）を使って判定し直す。
+// 展覧会のページの見出しの下に出す、状態（開催中・開催予定・終了・延期・中止）の札。ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { useEffect, useState } from "react";
 import { todayJst } from "../lib/date";
 import type { Exhibition } from "../lib/schema";
@@ -20,10 +20,8 @@ export default function ExhibitionStatusLabel({ exhibition, buildToday }: Props)
   const status = exhibitionStatus(exhibition, today);
   const view = exhibitionStatusView(status);
   return (
-    <span data-status={status} className="mr-2">
-      <StatusBadge tone={view.tone} size="sm">
-        {view.badge}
-      </StatusBadge>
+    <span data-status={status} className="mr-3">
+      <StatusBadge tone={view.tone}>{view.badge}</StatusBadge>
     </span>
   );
 }
