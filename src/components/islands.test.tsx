@@ -380,7 +380,7 @@ describe("SwordIndexView", () => {
   it("絞り込まなくても、展示のある刀にだけ日付と館を出す。展覧会の題名は出さない", () => {
     const out = render(none);
     expect(out).toContain("三日月宗近");
-    expect(out).toContain('<span class="until">1/27まで</span>');
+    expect(out).toContain('<span class="until">1月27日まで</span>');
     expect(out).toContain("館X（福岡県）");
     expect(out).not.toContain("名刀展");
     // 予定の分からない刀には何も書かず、意味を一覧の下に1回だけ書く
@@ -390,14 +390,14 @@ describe("SwordIndexView", () => {
 
   it("これから始まる刀は「から」と書き、緑（until）にしない", () => {
     const out = render(none, "2026-12-01");
-    expect(out).toContain('<span class="from">12/22から</span>');
+    expect(out).toContain('<span class="from">12月22日から</span>');
     expect(out).not.toContain('class="until"');
   });
 
   it("展示で絞ると、展示のある刀だけを同じ形で出し、並び順は選べない", () => {
     const out = render({ display: true, designated: false });
     expect(out).not.toContain("三日月宗近");
-    expect(out).toContain("1/27まで");
+    expect(out).toContain("1月27日まで");
     expect(out).toContain("1件");
     expect(out).toContain("展示中は終わりが近い順");
     expect(out).not.toContain("<select");

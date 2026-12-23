@@ -1,7 +1,7 @@
 // 刀剣の目録（/swords）と、その絞り込み（D-030）・並び替え（D-031）。
 // ビルド時は全件を描画し、ブラウザで今日の日付（日本時間）と URL の指定を使って描画し直す。
 import { useEffect, useState } from "react";
-import { formatMonthDay, PERMANENT_LABEL, todayJst } from "../lib/date";
+import { formatMonthDayJa, PERMANENT_LABEL, todayJst } from "../lib/date";
 import type { SwordStatus } from "../lib/status";
 import {
   filterSwords,
@@ -41,7 +41,7 @@ interface Props {
   orderNote: string;
 }
 
-/** いつ見られるか。一覧では短い日付で書き、「まで」（いま会える）と「から」（これから）で見分ける */
+/** いつ見られるか。一覧では曜日を省いて「12月27日」と書き、「まで」（いま会える）と「から」（これから）で見分ける */
 function DisplayDate({ status }: { status: Exclude<SwordStatus, { kind: "none" }> }) {
   if (status.kind === "announced") {
     return (
@@ -51,8 +51,8 @@ function DisplayDate({ status }: { status: Exclude<SwordStatus, { kind: "none" }
       </>
     );
   }
-  if (status.kind !== "on_display") return <span className="from">{formatMonthDay(status.from)}から</span>;
-  if (status.until) return <span className="until">{formatMonthDay(status.until)}まで</span>;
+  if (status.kind !== "on_display") return <span className="from">{formatMonthDayJa(status.from)}から</span>;
+  if (status.until) return <span className="until">{formatMonthDayJa(status.until)}まで</span>;
   return <span className="until">{status.permanent ? PERMANENT_LABEL : "展示中（会期未定）"}</span>;
 }
 

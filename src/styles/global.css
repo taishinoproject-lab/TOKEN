@@ -736,7 +736,7 @@
     }
     .cat[data-layout="index"] small[data-alias] > .alias {
       flex: none;
-      max-width: calc(100% - 4em);
+      max-width: calc(100% - 7em);
     }
     .cat[data-layout="index"] td.c-smith,
     .cat[data-layout="index"] td.c-venue:not([data-keep]),
