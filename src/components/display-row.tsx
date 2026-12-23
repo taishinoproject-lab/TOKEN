@@ -1,12 +1,10 @@
-// トップの「いま会える刀」「これから会える刀」の行と、館の書き方。
+// トップの「いま会える刀」「これから会える刀」の行。
 import type { ReactNode } from "react";
 import { quoteTitle } from "../lib/quote-title";
+import { venueWithPrefecture } from "../lib/ui-format";
 import type { NowExhibition, NowSword } from "./NowOnDisplay";
 import type { CatalogRow } from "./ui/Catalog";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
-
-/** 「徳川美術館（愛知県）」 */
-export const venueWithPrefecture = (ex: NowExhibition): string => `${ex.venueName}${ex.prefecture ? `（${ex.prefecture}）` : ""}`;
 
 /** 掲示の形（Catalog の tiles）の1行。左に刀、右に館と展覧会、端に日付 */
 export function displayRow(sword: NowSword, ex: NowExhibition, date: ReactNode): CatalogRow {
@@ -20,7 +18,7 @@ export function displayRow(sword: NowSword, ex: NowExhibition, date: ReactNode):
     smiths: sword.smiths,
     venue: (
       <>
-        {venueWithPrefecture(ex)}
+        {venueWithPrefecture(ex.venueName, ex.prefecture)}
         {ex.room && ` ${ex.room}`}
         <a className="note" href={`/exhibitions/${ex.id}`}>
           {quoteTitle(ex.title)}

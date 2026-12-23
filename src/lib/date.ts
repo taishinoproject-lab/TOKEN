@@ -50,6 +50,10 @@ export const PERMANENT_SESSION_LABEL = "常設展示（見られない日もあ�
 /** 終了日のない展示の表示。常設展示か、会期未定か */
 export const openEndLabel = (permanent?: boolean): string => (permanent ? PERMANENT_LABEL : OPEN_END_LABEL);
 
+/** いつまで見られるか。「12月27日（日）まで」。終了日がなければ「常設展示」か「会期未定（公式サイトで確認）」 */
+export const untilLabel = (until: IsoDate | null, permanent?: boolean): string =>
+  until === null ? openEndLabel(permanent) : `${formatMonthDayWeek(until)}まで`;
+
 /**
  * 期間の表示。終了日が null（未定）なら「開始日〜 会期未定（公式サイトで確認）」にする。
  * 日付の書式は format で変えられる（既定は「2026年10月7日」）。

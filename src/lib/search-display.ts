@@ -1,7 +1,7 @@
 // 検索結果に添える「会えるかどうか」の1行（data-model.md §10.4）。
 // 判定は status.ts の swordStatus をそのまま使い、刀のページやトップの「いま会える刀」と同じ結果にする。
 // 判定に必要な項目だけを /search-index.json に入れ、ブラウザで今日の日付（日本時間）を使って判定する。
-import { formatMonthDayWeek, openEndLabel, type IsoDate } from "./date";
+import { formatMonthDayWeek, untilLabel, type IsoDate } from "./date";
 import type { Exhibition, Venue } from "./schema";
 import { exhibitionStatus, swordStatus, type ExhibitionForStatus, type SwordStatus } from "./status";
 import { compareStatus } from "./sword-filter";
@@ -82,7 +82,7 @@ function lineTexts(status: SwordStatus): Pick<SwordDisplayLine, "lead" | "tail">
     case "on_display":
       return {
         lead: "いま会えます",
-        tail: status.until === null ? openEndLabel(status.permanent) : `${formatMonthDayWeek(status.until)}まで`,
+        tail: untilLabel(status.until, status.permanent),
       };
     case "coming_in_ongoing":
     case "upcoming_exhibition":

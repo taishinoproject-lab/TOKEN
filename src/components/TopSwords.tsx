@@ -2,18 +2,19 @@
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って判定し直す。
 // どの欄も同じ刀・同じ展覧会のデータを使うので、1つの部品にまとめて、ページに1度だけ渡す。
 import { useEffect, useState, type ReactNode } from "react";
-import { formatMonthDayWeek, openEndLabel, todayJst } from "../lib/date";
+import { formatMonthDayWeek, todayJst, untilLabel } from "../lib/date";
 import type { Designation, Exhibition } from "../lib/schema";
 import { exhibitionStatus } from "../lib/status";
 import { comingPicks, comingToDisplay, photoPicks, type PhotoDisplay } from "../lib/top-page";
-import { displayRow, venueWithPrefecture } from "./display-row";
+import { venueWithPrefecture } from "../lib/ui-format";
+import { displayRow } from "./display-row";
 import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import Catalog from "./ui/Catalog";
 import DesignationMark from "./ui/DesignationMark";
 
-/** 「これから会える刀」の最大件数 */
+/** 「これから会える刀」の最大件数（D-054） */
 const COMING_LIMIT = 6;
-/** 「写真で見る刀」の件数 */
+/** 「写真で見る刀」の件数（D-054） */
 export const PHOTO_LIMIT = 3;
 
 export interface PhotoSword {
@@ -81,13 +82,8 @@ export function ComingSwordsView({ swords, famousIds, exhibitions, today }: Pick
 function photoWhen(display: PhotoDisplay, exhibitions: readonly NowExhibition[]): string | null {
   const ex = display && exhibitions.find((e) => e.id === display.exhibitionId);
   if (!display || !ex) return null;
-  const date =
-    display.kind === "coming"
-      ? `${formatMonthDayWeek(display.from)}から`
-      : display.until === null
-        ? openEndLabel(display.permanent)
-        : `${formatMonthDayWeek(display.until)}まで`;
-  return `${date}　${venueWithPrefecture(ex)}`;
+  const date = display.kind === "coming" ? `${formatMonthDayWeek(display.from)}から` : untilLabel(display.until, display.permanent);
+  return `${date}　${venueWithPrefecture(ex.venueName, ex.prefecture)}`;
 }
 
 export function PhotoSwordsView({
