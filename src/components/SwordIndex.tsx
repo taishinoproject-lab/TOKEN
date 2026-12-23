@@ -123,7 +123,8 @@ export function SwordIndexView({
   const exhibitionById = new Map(exhibitions.map((e) => [e.id, e]));
   const sorted = sort === "famous" ? sortByFame(swords, famousIds) : swords;
   const items = filterSwords(sorted, exhibitions, filter, today);
-  const cut = !showAll && items.length >= FIRST_ROWS + REST_MIN;
+  // 展示・写真で絞ったときは、もう短くなっているので区切らない
+  const cut = !showAll && !filter.display && !filter.photo && items.length >= FIRST_ROWS + REST_MIN;
   const rows: CatalogRow[] = items.map(({ sword, status }, i) => ({
     key: sword.id,
     rest: cut && i >= FIRST_ROWS,
