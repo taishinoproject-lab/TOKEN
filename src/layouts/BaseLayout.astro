@@ -4,7 +4,7 @@ import { GOOGLE_SITE_VERIFICATION } from "../lib/site";
 import "@fontsource-variable/inter/wght.css";
 import "@fontsource-variable/noto-sans-jp/wght.css";
 import "../styles/global.css";
-import { footerLinks, footerLinkText } from "../lib/site-links";
+import { footerLinks, openLinks } from "../lib/site-links";
 import JsonLd from "../components/JsonLd.astro";
 import { ogUrls } from "../lib/og/meta";
 import { pageGraph, SITE_DESCRIPTION, SITE_NAME, type JsonLd as JsonLdData, type PageType } from "../lib/seo";
@@ -133,15 +133,11 @@ const navItems = [
           <li><a href="/about">このサイトについて</a></li>
           <li><a href="/privacy">プライバシー</a></li>
           {
-            footerLinks.map((link) => (
+            openLinks(footerLinks).map(({ label, url }) => (
               <li>
-                {link.url ? (
-                  <a href={link.url} rel="noopener noreferrer" target="_blank">
-                    {footerLinkText(link)}
-                  </a>
-                ) : (
-                  <span>{footerLinkText(link)}</span>
-                )}
+                <a href={url} rel="noopener noreferrer" target="_blank">
+                  {label}
+                </a>
               </li>
             ))
           }
