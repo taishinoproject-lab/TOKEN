@@ -62,12 +62,18 @@ export const GUIDE_SOURCES = {
     label: "福岡市博物館「弓・鑓・鉄砲」",
     url: "https://museum.city.fukuoka.jp/archives/leaflet/228/index.html",
   },
+  kanumaTerms: {
+    label: "鹿沼市「刀剣用語解説」",
+    url: "https://www.city.kanuma.tochigi.jp/0297/info-0000001795-4.html",
+  },
+  gifuTerms: { label: "岐阜県「刀剣用語」", url: "https://www.pref.gifu.lg.jp/page/4048.html" },
 } as const satisfies Record<string, { label: string; url: string }>;
 
 export type GuideSourceKey = keyof typeof GUIDE_SOURCES;
 
 /** 用語の説明の見出しのID。刀のページの「作品データ」からもリンクするので、変えない */
 export const GUIDE_TERMS = {
+  words: "term-words",
   tachi: "term-tachi",
   mei: "term-mei",
   attribution: "term-attribution",
@@ -89,6 +95,9 @@ export const GUIDE_EXAMPLES = {
   "jo-izumi-masamune": { go: "城和泉正宗", mei_kind: "金象嵌銘", basis: "極め", designation: "国宝" },
   "kii-kanemitsu": { go: "城井兼光", mei_kind: "無銘", basis: "伝" },
   "heshikiri-hasebe": { go: "圧切長谷部", blade_type: "刀" },
+  okanehira: { go: "大包平" },
+  yamatorige: { go: "山鳥毛" },
+  hizamaru: { go: "膝丸" },
   "monoyoshi-sadamune": { go: "物吉貞宗", blade_type: "脇指" },
   "atsu-toshiro": { go: "厚藤四郎", blade_type: "短刀" },
   "mumei-ken-1": { go: null, blade_type: "剣", mei_kind: "無銘", designation: "国宝" },
