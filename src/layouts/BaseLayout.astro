@@ -1,5 +1,6 @@
 ---
 // 共通レイアウト（docs/design/system.md）。上の帯（ロゴ・ナビ）とフッター（免責文）。
+import { GOOGLE_SITE_VERIFICATION } from "../lib/site";
 import "@fontsource-variable/inter/wght.css";
 import "@fontsource-variable/noto-sans-jp/wght.css";
 import "../styles/global.css";
@@ -95,6 +96,7 @@ const navItems = [
     {og.url && <meta property="og:url" content={og.url} />}
     {og.url && !noindex && <link rel="canonical" href={og.url} />}
     <meta name="robots" content={noindex ? "noindex" : "max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
+    {isHome && <meta name="google-site-verification" content={GOOGLE_SITE_VERIFICATION} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/rss+xml" title={`${siteName}　新着の展覧会`} href={Astro.site ? new URL("/feed.xml", Astro.site).href : "/feed.xml"} />
     <meta property="og:image" content={og.image} />
