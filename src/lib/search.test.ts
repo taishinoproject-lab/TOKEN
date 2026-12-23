@@ -293,6 +293,26 @@ describe("公開データでの検索", () => {
     ["ニッカリアオエ", "nikkari-aoe"],
     ["おおでんたみつよ", "odenta"],
     ["おおてんたみつよ", "odenta"],
+    ["まえだとうしろう", "maeda-toshiro"],
+    ["ごけかねみつ", "goke-kanemitsu"],
+    ["どうよいちもんじ", "doyo-ichimonji"],
+    ["あつしとうしろう", "atsu-toshiro"],
+    ["そはやのつるぎ", "sohaya-no-tsuruki"],
+    ["さよさもんじ", "sayo-samonji"],
+    ["よしもとさもんじ", "yoshimoto-samonji"],
+    ["そうさんさもんじ", "yoshimoto-samonji"],
+    ["おおくりから", "okurikara-hiromitsu"],
+    ["たろうたち", "tarotachi"],
+    ["じろうたち", "jirotachi"],
+    ["ちゃたんなきり", "chatan-nakiri"],
+    ["ちがねまる", "jiganemaru"],
+    ["かしわだち", "kashiwatachi"],
+    ["きつねがさきためつぐ", "kitsunegasaki"],
+    // 号も別名もない刀。どの1口を指すかを確かめたものだけ（identified_by）
+    ["むつのかみよしゆき", "mutsunokami-yoshiyuki-katana-1"],
+    ["いずみのかみかねさだ", "aizu-kanesada-katana-1"],
+    ["こびぜんのぶふさ", "nobufusa-tachi-1"],
+    ["さぶろうくにむね", "bizen-kunimune-tachi-3"],
   ])("「%s」で %s を強調表示する", (query, id) => {
     expect(searchIndex(real, query).featured?.sword.id).toBe(id);
   });

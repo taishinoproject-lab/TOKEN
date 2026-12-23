@@ -28,7 +28,7 @@ export interface SwordIndexEntry {
   holder?: string;
   /** smith_name は表示用の名前（流派なら「（流派）」付き） */
   attributions: { smith_id: string; smith_name: string | null; basis: AttributionBasis }[];
-  /** 号・別名の照合用（go、go_reading、aliases、search_readings を正規化したもの）。強調表示する完全一致の判定に使う（D-013） */
+  /** 号・別名などの照合用（go、go_reading、aliases、search_readings を正規化したもの）。強調表示する完全一致の判定に使う（D-013） */
   goKeys: string[];
   /** 検索でだけ使う呼び名の照合用と、その説明（D-035）。ない刀では省略 */
   termKeys?: string[];

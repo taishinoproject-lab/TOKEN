@@ -159,6 +159,8 @@ export const searchReadingSchema = z.strictObject({
   /** そのページでの読みの表記（例:「髭切（ひげきり）」「Sōza Samonji」） */
   source_text: z.string().min(1),
   retrieved_at: isoDateSchema,
+  /** 号・別名などの呼び名を持たない刀に付けるときに必要。読みがこの1口を指すと分かる根拠と、それを確かめた公的なページ */
+  identified_by: z.strictObject({ text: z.string().min(1), source_url: httpUrl }).optional(),
 });
 
 export const swordSchema = z.strictObject({
@@ -166,7 +168,7 @@ export const swordSchema = z.strictObject({
   go: z.string().min(1).nullable(),
   go_reading: z.string().min(1).nullable(),
   aliases: z.array(z.string()),
-  // 検索でだけ使う、号・別名の読み（D-055）。画面に出す号の読みは go_reading に入れる
+  // 検索でだけ使う、号・別名などの読み（D-055）。画面に出す号の読みは go_reading に入れる
   search_readings: z.array(searchReadingSchema).min(1).optional(),
   // 検索でだけ使う呼び名（D-035）。号・別名としては画面に出さない。name_note が必要
   search_terms: z.array(z.string().min(1)).min(1).optional(),

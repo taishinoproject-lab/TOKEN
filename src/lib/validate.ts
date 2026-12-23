@@ -228,11 +228,12 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
     }
     checkRef(venueIds, sword.holder_venue_id, at, "holder_venue_id の館", errors);
     // 検索でだけ使う読み（D-055）
-    if (sword.search_readings && !sword.go && sword.aliases.length === 0) {
-      errors.push({ ...at, message: "search_readings（検索用の読み）を付けるには、号（go）か別名（aliases）が必要です（D-055）" });
-    }
+    const hasName = Boolean(sword.go) || sword.aliases.length > 0 || Boolean(sword.search_terms);
     const knownReadings = new Set([sword.go_reading]);
-    for (const { reading } of sword.search_readings ?? []) {
+    for (const { reading, identified_by } of sword.search_readings ?? []) {
+      if (!hasName && !identified_by) {
+        errors.push({ ...at, message: `呼び名（go・aliases・search_terms）のない刀の search_readings「${reading}」には、この刀を指すと分かる根拠（identified_by）が必要です（D-055）` });
+      }
       if (knownReadings.has(reading)) {
         errors.push({ ...at, message: `search_readings の「${reading}」が、go_reading かほかの読みと重なっています（D-055）` });
       }

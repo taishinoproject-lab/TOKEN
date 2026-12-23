@@ -152,11 +152,12 @@ interface Sword {
   go: string | null;            // 号: "庖丁正宗"。号がなければ null
   go_reading: string | null;    // "ほうちょうまさむね"。画面に出すので、公的なページなど sources で確かめたものだけ
   aliases: string[];            // 号以外の呼び名: 髭切 → ["鬼切丸", "友切", "獅子ノ子"]
-  search_readings?: {           // 検索でだけ使う、号・別名の読み（D-055）。画面には出さない
+  search_readings?: {           // 検索でだけ使う、号・別名などの読み（D-055）。画面には出さない
     reading: string;            //   ひらがな: "ひげきり"
     source_url: string;         //   読みを確かめたページ。画面に出る sources には混ぜない
     source_text: string;        //   そのページでの読みの表記: "髭切（ひげきり）"、"Sōza Samonji"
     retrieved_at: string;       //   確かめた日
+    identified_by?: { text: string; source_url: string };  // 呼び名（go・aliases・search_terms）のない刀では必須。この1口を指すと分かる根拠と、公的なページ
   }[];
   search_terms?: string[];      // 検索でだけ使う呼び名（D-035）。画面には出さない。name_note が必要
   name_note?: string;           // 呼び名についての短い説明（根拠は sources に入れる）
@@ -404,7 +405,7 @@ interface Exhibit {
 - お知らせ（`notices`）の開始日が終了日より後、終了日がない（または代用の値）、出典がない（D-033）
 - 館に `lat` / `lng` がない。展覧会に `official_url` がない
 - `confidence: "confirmed"` なのに `sources` が空になっている
-- 号（`go`）も別名（`aliases`）もないのに、検索用の読み（`search_readings`）がある。読みに、ひらがな以外の文字が入っている。根拠（`source_url` など）がない。`go_reading` やほかの読みと重なっている（D-055）
+- 呼び名（`go`・`aliases`・`search_terms`）のない刀の検索用の読み（`search_readings`）に、その刀を指すと分かる根拠（`identified_by`）がない。読みに、ひらがな以外の文字が入っている。根拠（`source_url` など）がない。`go_reading` やほかの読みと重なっている（D-055）
 
 警告（ビルドは通すが一覧で表示する）:
 
