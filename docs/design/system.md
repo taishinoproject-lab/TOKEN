@@ -27,6 +27,7 @@
 - 文字と地の組み合わせは WCAG AA（4.5:1 以上）を満たす値にしている。色を変えるときは確かめ直す。
 - 状態は色だけで示さず、必ず文字でも示す。
 - 黒い舞台（`.stage`）の中は、OS の設定にかかわらず暗い表示の色になる。刀の写真は、舞台の中にだけ置く。
+- 地図のピンも白黒だけで描く。黒は開催中、灰色は開催予定だけ、数字は近くの館の数（D-059）。
 
 ## 2. 書体
 
@@ -99,6 +100,8 @@
 | 刀剣の目録（`/swords`）。`layout="index"`。スマホでは、どの刀も「名前と指定／種別・銘・別名／日付と館（なければ所蔵）」の3段 | `.cat[data-layout="index"]` | `SwordIndex.tsx` |
 | トップの刀の欄（いま会える刀〔10件まで〕 → これから会える刀〔6件まで〕 → 写真で見る刀〔3件〕 → 展覧会への入口の1行）。刀の単位でまとめ、展覧会の一覧は置かない（D-054） | `.cat` `.photo-cards` | `TopSwords.tsx` `NowOnDisplay.tsx` `display-row.tsx` |
 | 展覧会の一覧（左に日付、下の線が残りの日数） | `.ex-list` | `ui/ExList.tsx` |
+| 刀のページの先頭の結論。「状態／日付／館（県名）」の3行（D-058） | `.sword-lead` | `SwordLead.tsx` |
+| 地図と、地方ごとの館の一覧（D-059） | `.map-box` `.map-legend` `.map-areas` `.map-venues` | `map/ExhibitionMap.tsx` `map/VenueList.tsx` |
 | 項目名と値の表 | `.exhibit` `.spec` | `ui/ExhibitTable.tsx` `ui/SpecTable.tsx` |
 | 状態 | `.status-badge` | `ui/StatusBadge.tsx` |
 | 指定の印、要確認、帰属 | `.mark` `.kakunin` `.attr-box` | `ui/` |
