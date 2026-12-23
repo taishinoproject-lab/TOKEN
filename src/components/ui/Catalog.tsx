@@ -36,6 +36,8 @@ export interface CatalogRow {
   display?: ReactNode;
   /** 展示の列の下に添える注記（出品物の備考など） */
   displayNote?: string;
+  /** 「すべて表示」を押すまで隠しておく行。JavaScript が動かない環境では、はじめから見える（global.css） */
+  rest?: boolean;
 }
 
 export interface CatalogColumns {
@@ -99,7 +101,7 @@ export default function Catalog({ rows, columns, caption, layout = "table" }: Pr
       </thead>
       <tbody>
         {rows.map((row, i) => (
-          <tr key={row.key}>
+          <tr key={row.key} data-rest={row.rest ? "" : undefined}>
             <td className="c-no">{catalogNumber(i)}</td>
             {cols.designation && (
               <td className="c-desig">

@@ -1,6 +1,6 @@
 // 刀剣の目録（/swords）と、その絞り込み（D-030）・並び替え（D-031）。
 // ビルド時は全件を描画し、ブラウザで今日の日付（日本時間）と URL の指定を使って描画し直す。
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { formatMonthDayJa, PERMANENT_LABEL, todayJst } from "../lib/date";
 import type { SwordStatus } from "../lib/status";
 import {
@@ -94,6 +94,10 @@ const SORTS: { key: SwordSort; label: string }[] = [
   { key: "kana", label: "五十音順" },
 ];
 
+/** はじめに見せる件数。スマホで8画面ほど。残りがわずか（REST_MIN 未満）なら、区切らずに全部見せる */
+const FIRST_ROWS = 60;
+const REST_MIN = 10;
+
 export function SwordIndexView({
   swords,
   exhibitions,
@@ -102,20 +106,28 @@ export function SwordIndexView({
   orderNote,
   filter,
   sort,
+  showAll = false,
   onToggle,
   onSort,
+  onShowAll,
 }: Omit<Props, "buildToday"> & {
   today: string;
   filter: SwordFilter;
   sort: SwordSort;
   onToggle?: (key: keyof SwordFilter) => void;
   onSort?: (sort: SwordSort) => void;
+  /** 区切らずに、すべての行を見せる */
+  showAll?: boolean;
+  onShowAll?: () => void;
 }) {
   const exhibitionById = new Map(exhibitions.map((e) => [e.id, e]));
   const sorted = sort === "famous" ? sortByFame(swords, famousIds) : swords;
   const items = filterSwords(sorted, exhibitions, filter, today);
-  const rows: CatalogRow[] = items.map(({ sword, status }) => ({
+  // 展示・写真で絞ったときは、もう短くなっているので区切らない
+  const cut = !showAll && !filter.display && !filter.photo && items.length >= FIRST_ROWS + REST_MIN;
+  const rows: CatalogRow[] = items.map(({ sword, status }, i) => ({
     key: sword.id,
+    rest: cut && i >= FIRST_ROWS,
     heading: sword.heading,
     subtitle: sword.subtitle,
     alias: sword.alias,
@@ -173,6 +185,13 @@ export function SwordIndexView({
       {rows.length > 0 ? (
         <>
           <Catalog rows={rows} columns={{ venue: "所蔵" }} caption="刀剣の目録" layout="index" />
+          {cut && (
+            <div className="actions show-all">
+              <button type="button" className="btn" onClick={onShowAll}>
+                すべて表示する（{items.length}件）
+              </button>
+            </div>
+          )}
           <p className="legend">{legend}</p>
         </>
       ) : (
@@ -182,15 +201,21 @@ export function SwordIndexView({
   );
 }
 
+/** 「すべて表示する」を押したことを、ブラウザの履歴に覚えておく名前（src/pages/swords/index.astro でも使う） */
+const SHOW_ALL_KEY = "showAllSwords";
+
 export default function SwordIndex({ buildToday, ...props }: Props) {
   const [today, setToday] = useState(buildToday);
   const [filter, setFilter] = useState(NO_FILTER);
   const [sort, setSort] = useState<SwordSort>("famous");
   const [ready, setReady] = useState(false);
+  const [showAll, setShowAll] = useState(false);
+  const listRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     setToday(todayJst());
     setSort(parseSwordSort(window.location.search));
     setFilter(parseSwordFilter(window.location.search));
+    setShowAll(window.history.state?.[SHOW_ALL_KEY] === true);
     setReady(true);
   }, []);
   // URL の指定どおりに並べ直したら、隠しておいた一覧を見せる（src/pages/swords/index.astro）
@@ -212,5 +237,27 @@ export default function SwordIndex({ buildToday, ...props }: Props) {
     replaceSearch((search) => swordSortSearch(next, search));
   };
 
-  return <SwordIndexView {...props} today={today} filter={filter} sort={sort} onToggle={onToggle} onSort={onSort} />;
+  const onShowAll = () => {
+    // 刀のページから戻ったときも、全件を見せたままにする
+    window.history.replaceState({ ...window.history.state, [SHOW_ALL_KEY]: true }, "");
+    const next = listRef.current?.querySelector<HTMLAnchorElement>("tr[data-rest] a.name");
+    setShowAll(true);
+    // 押したボタンは消えるので、焦点を、続きの1件目に移す
+    requestAnimationFrame(() => next?.focus({ preventScroll: true }));
+  };
+
+  return (
+    <div ref={listRef}>
+      <SwordIndexView
+        {...props}
+        today={today}
+        filter={filter}
+        sort={sort}
+        showAll={showAll}
+        onToggle={onToggle}
+        onSort={onSort}
+        onShowAll={onShowAll}
+      />
+    </div>
+  );
 }

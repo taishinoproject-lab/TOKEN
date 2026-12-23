@@ -66,7 +66,9 @@ const orderNote =
 
 // 絞り込みや並び順が URL にあるときは、ブラウザで並べ直すまで一覧を隠し、がたつきを防ぐ。
 // 隠すのは JavaScript なので、動かない環境では一覧がそのまま見える。並べ直しに失敗しても、3秒で見せる。
+// 「すべて表示する」を押したあとで戻ってきたときは、はじめから全件を見せ、もとの位置に戻れるようにする。
 const hideUntilReady = `(() => {
+  if (history.state?.showAllSwords) document.currentScript.parentElement.setAttribute("data-show-all", "");
   if (!/[?&](display=1|designated=1|photo=1|sort=kana)(&|$)/.test(location.search)) return;
   const list = document.currentScript.parentElement;
   list.setAttribute("data-pending", "");
