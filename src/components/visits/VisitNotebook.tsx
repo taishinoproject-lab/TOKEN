@@ -103,7 +103,8 @@ export function NotebookView({
       return;
     }
     setMessage(`「${title}」の記録を削除しました。`);
-    focusRef.current = "list";
+    // 最後の1件を消すと記録の見出しもなくなるので、追加の欄に移す
+    focusRef.current = visits.length > 1 ? "list" : selected ? "chosen" : "search";
   };
 
   // 記録を読み込むまでは、並びが決まらない。高さだけを取っておく（visits.astro の読み込み中と同じ）
