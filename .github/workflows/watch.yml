@@ -1,0 +1,58 @@
+# 毎週月曜に、見直しの予定表（crawl/watch.json）を見て、その週に人が見るものがあれば Issue「今週、人が見るもの」で知らせる（D-052）。
+# 巡回（crawl.yml）は、ページの変化がない週や失敗した週には PR を作らないため、別に動かしている。片方が止まっても、もう片方は動く。
+# AI は使わない。外のサイトも開かない（予定表と日付を比べるだけ）。
+name: 今週見るもの
+
+on:
+  schedule:
+    # 毎週月曜 08:17（日本時間）。cron は UTC で書く
+    - cron: "17 23 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  due:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - run: npm ci
+
+      - name: 今週見るものを選ぶ
+        id: watch
+        # 月曜から日曜までの分
+        run: npm run watch:due -- --within 6 --out-md "$RUNNER_TEMP/watch.md"
+
+      - name: Issue に書く
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DUE: ${{ steps.watch.outputs.due }}
+          TITLE: 今週、人が見るもの
+        run: |
+          existing=$(gh issue list --state open --limit 200 --json number,title \
+            --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n 1)
+          if [ "${DUE:-0}" -gt 0 ]; then
+            if [ -n "$existing" ]; then
+              gh issue edit "$existing" --body-file "$RUNNER_TEMP/watch.md"
+              gh issue comment "$existing" --body "$(TZ=Asia/Tokyo date +%F) の時点で、見るものが ${DUE}件あります。本文を更新しました。"
+            else
+              gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/watch.md"
+            fi
+          elif [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$(TZ=Asia/Tokyo date +%F) の時点で、見るものはありません。閉じます。"
+            gh issue close "$existing"
+          fi
+          cat "$RUNNER_TEMP/watch.md" >> "$GITHUB_STEP_SUMMARY"

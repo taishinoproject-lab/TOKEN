@@ -8,6 +8,7 @@
 1. `docs/decisions.md` — 決定事項。「提案」の状態の項目は、オーナーの了承なしに実装しない。
 2. `docs/data-model.md` — データ構造、検索、表示、検証の仕様。
 3. `docs/roadmap.md` — タスクの一覧と完了条件。作業はタスクIDの単位で行う。
+4. 展示を調べる作業では、先に `docs/research-playbook.md` と見直しの予定表（`crawl/watch.json`、`npm run watch:due`）を見る。次に見る日が来ていない館・刀は調べない。
 
 ## 絶対に守ること
 
