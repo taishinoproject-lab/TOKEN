@@ -1,5 +1,6 @@
 // 刀剣詳細の「展示」欄（data-model.md §9、docs/design/system.md §4.1）。
-// 展示情報の表（いま・次に会える・前回の公開・展覧会・この刀の展示・観覧料）と、要確認の注意欄。
+// 展示情報の表（会場・展覧会・この刀の展示・観覧料・次に会える・前回の公開）と、要確認の注意欄。
+// いつ・どこで会えるかの結論は、ページの先頭（SwordLead.tsx、D-058）に出す。
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { Fragment, useEffect, useState } from "react";
 import { dateWithYear, formatFullDate, todayJst } from "../lib/date";
