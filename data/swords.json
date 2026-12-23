@@ -184,8 +184,13 @@
       "髭切",
       "鬼切"
     ],
-    "alias_readings": [
-      "ひげきり"
+    "search_readings": [
+      {
+        "reading": "ひげきり",
+        "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15855",
+        "source_text": "ひげきり",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "太刀",
     "mei": "不明",
@@ -739,6 +744,20 @@
     "go_reading": "おおでんた",
     "aliases": [
       "大典太光世"
+    ],
+    "search_readings": [
+      {
+        "reading": "おおでんたみつよ",
+        "source_url": "https://www.meihaku.jp/sword-basic/tengagoken-odentamitsuyo/",
+        "source_text": "「大典太光世」（おおでんた／おおてんたみつよ）",
+        "retrieved_at": "2026-12-23"
+      },
+      {
+        "reading": "おおてんたみつよ",
+        "source_url": "https://www.meihaku.jp/sword-basic/tengagoken-odentamitsuyo/",
+        "source_text": "「大典太光世」（おおでんた／おおてんたみつよ）",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "太刀",
     "mei": "光世作",
@@ -3005,8 +3024,13 @@
     "aliases": [
       "本作長義"
     ],
-    "alias_readings": [
-      "ほんさくながよし"
+    "search_readings": [
+      {
+        "reading": "ほんさくながよし",
+        "source_url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e9%8a%98-%e6%9c%ac%e4%bd%9c%e9%95%b7%e7%be%a9%e5%a4%a9%e6%ad%a3%e5%8d%81%e5%85%ab%e5%b9%b4%e5%ba%9a%e5%88%81%e4%ba%94%e6%9c%88%e4%b8%89%e6%97%a5%e3%83%8b%e4%b9%9d%e5%b7%9e%e6%97%a5/",
+        "source_text": "作品名ふりがな かたな めい ほんさくながよし",
+        "retrieved_at": "2026-12-20"
+      }
     ],
     "search_terms": [
       "山姥切長義",
@@ -3341,8 +3365,13 @@
     "aliases": [
       "菊一文字"
     ],
-    "alias_readings": [
-      "きくいちもんじ"
+    "search_readings": [
+      {
+        "reading": "きくいちもんじ",
+        "source_url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e8%8f%8a%e7%b4%8b%e3%80%80%ef%bc%88%e8%8f%8a%e4%b8%80%e6%96%87%e5%ad%97%ef%bc%89/",
+        "source_text": "作品名ふりがな たち めい きくもん きくいちもんじ",
+        "retrieved_at": "2026-12-20"
+      }
     ],
     "blade_type": "太刀",
     "mei": "（菊紋）",
@@ -6894,6 +6923,14 @@
     "aliases": [
       "にっかり青江"
     ],
+    "search_readings": [
+      {
+        "reading": "にっかりあおえ",
+        "source_url": "https://intojapanwaraku.com/rock/craft-rock/94434/",
+        "source_text": "にっかり青江（あおえ）",
+        "retrieved_at": "2026-12-23"
+      }
+    ],
     "blade_type": "脇指",
     "mei": "羽柴五郎左衛門尉長",
     "mei_kind": "金象嵌銘",
@@ -6930,8 +6967,13 @@
     "aliases": [
       "薄緑"
     ],
-    "alias_readings": [
-      "うすみどり"
+    "search_readings": [
+      {
+        "reading": "うすみどり",
+        "source_url": "https://www.daikakuji.or.jp/usumidori-hizamaru-official/",
+        "source_text": "Usumidori (Hizamaru)",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "太刀",
     "mei": "□忠",
@@ -6997,8 +7039,13 @@
     "aliases": [
       "宗三左文字"
     ],
-    "alias_readings": [
-      "そうざさもんじ"
+    "search_readings": [
+      {
+        "reading": "そうざさもんじ",
+        "source_url": "https://kenkun-jinja.org/en/charm/",
+        "source_text": "Sōza Samonji",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "刀",
     "mei": "永禄三年五月十九日義元討捕刻彼所持刀／織田尾張守信長",
@@ -8086,9 +8133,19 @@
       "祢々切丸太刀",
       "山金造波文蛭巻大太刀"
     ],
-    "alias_readings": [
-      "ねねきりまるたち",
-      "やまがねづくりなみもんひるまきおおだち"
+    "search_readings": [
+      {
+        "reading": "ねねきりまるたち",
+        "source_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/",
+        "source_text": "ねねきりまるたち",
+        "retrieved_at": "2026-12-22"
+      },
+      {
+        "reading": "やまがねづくりなみもんひるまきおおだち",
+        "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6671",
+        "source_text": "やまがねづくりなみもんひるまきおおだち",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "大太刀",
     "mei": "無銘",
@@ -8123,8 +8180,13 @@
     "aliases": [
       "山金造黒漆蛭巻大太刀"
     ],
-    "alias_readings": [
-      "やまがねづくりくろうるしひるまきおおだち"
+    "search_readings": [
+      {
+        "reading": "やまがねづくりくろうるしひるまきおおだち",
+        "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6672",
+        "source_text": "やまがねづくりくろうるしひるまきおおだち",
+        "retrieved_at": "2026-12-23"
+      }
     ],
     "blade_type": "大太刀",
     "mei": "無銘",
