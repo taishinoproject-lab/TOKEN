@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { mapPins, toMapData, toMapVenue } from "./map-data";
+import { groupNearby, mapPins, pinsByRegion, sessionLines, toMapData, toMapVenue } from "./map-data";
 import type { Exhibition, Venue } from "./schema";
 
 const venue = (id: string, confidence: Venue["confidence"] = "confirmed"): Venue => ({
@@ -54,6 +54,7 @@ describe("toMapVenue", () => {
     expect(toMapVenue(venue("b", "unverified"))).toEqual({
       id: "b",
       name: "b館",
+      prefecture: "東京都",
       lat: 35.7,
       lng: 139.7,
       unverified: true,
@@ -95,7 +96,7 @@ describe("mapPins", () => {
     ]);
   });
 
-  it("ピンの展覧会は、開催中を先に、開始日の早い順に並べる", () => {
+  it("ピンの展覧会は、開催中（終わりが近い順）を先に、開催予定（始まりが早い順）を後に並べる", () => {
     const [pinA] = mapPins(data, buildToday);
     expect(pinA.exhibitions.map((ex) => [ex.id, ex.status])).toEqual([
       ["a-now", "ongoing"],
@@ -152,5 +153,67 @@ describe("終了日が未定の展覧会（D-012）", () => {
       ["e", "ongoing"],
       ["f", "ongoing"],
     ]);
+  });
+});
+
+describe("pinsByRegion（館の一覧の地方ごとの欄）", () => {
+  const at = (id: string, prefecture: string): Venue => ({ ...venue(id), prefecture });
+  const list = [at("kyoto", "京都府"), at("tokyo-late", "東京都"), at("tokyo-now", "東京都"), at("miyagi", "宮城県"), at("okinawa", "沖縄県")];
+  const data = toMapData(
+    list,
+    [
+      exhibition("k", "kyoto", "2026-10-01", "2026-12-31"),
+      exhibition("t1", "tokyo-late", "2026-11-01", "2026-12-31"),
+      exhibition("t2", "tokyo-now", "2026-10-01", "2026-12-31"),
+      exhibition("m", "miyagi", "2026-11-01", "2026-12-31"),
+      exhibition("o", "okinawa", "2026-10-01", "2026-12-31"),
+    ],
+    buildToday,
+  );
+
+  it("北から南の順に分け、館のない地方は出さない。同じ県の中は開催中を先にする", () => {
+    const groups = pinsByRegion(mapPins(data, buildToday));
+    expect(groups.map((g) => [g.region.name, g.pins.map((p) => p.venue.id)])).toEqual([
+      ["東北地方", ["miyagi"]],
+      ["関東地方", ["tokyo-now", "tokyo-late"]],
+      ["近畿地方", ["kyoto"]],
+      ["九州・沖縄地方", ["okinawa"]],
+    ]);
+  });
+
+  it("分けたあとも、館の数は変わらない", () => {
+    const pins = mapPins(data, buildToday);
+    expect(pinsByRegion(pins).flatMap((g) => g.pins)).toHaveLength(pins.length);
+  });
+});
+
+describe("sessionLines（一覧と吹き出しの会期）", () => {
+  const base = { start_date: "2026-10-01", end_date: "2026-11-30" };
+  it("開催中は終わりの日、開催予定は始まりの日と終わりの日", () => {
+    expect(sessionLines({ ...base, status: "ongoing" }, buildToday).lines).toEqual(["11.30（月）まで"]);
+    expect(sessionLines({ ...base, start_date: "2026-11-01", status: "upcoming" }, buildToday).lines).toEqual(["11.01（日）から", "11.30（月）まで"]);
+  });
+  it("1年以上先の日付には年を添える。会期未定と常設展示は、その意味を書く", () => {
+    expect(sessionLines({ ...base, end_date: "2028-03-31", status: "ongoing" }, buildToday).lines).toEqual(["2028年3.31（金）まで"]);
+    expect(sessionLines({ ...base, end_date: null, status: "ongoing" }, buildToday)).toEqual({ lines: ["10.01（木）から"], note: "会期未定（公式サイトで確認）" });
+    expect(sessionLines({ ...base, end_date: null, permanent: true, status: "ongoing" }, buildToday)).toEqual({ lines: ["常設"], note: "見られない日もあります" });
+  });
+});
+
+describe("groupNearby（近すぎるピンをまとめる）", () => {
+  const points = [0, 10, 100, 125, 300].map((x) => ({ x, y: 0, item: x }));
+  it("distance より近いものだけをまとめ、真ん中に置く。1つも減らさない", () => {
+    const groups = groupNearby(points, 28);
+    expect(groups.map((g) => [g.x, g.items])).toEqual([
+      [5, [0, 10]],
+      [112.5, [100, 125]],
+      [300, [300]],
+    ]);
+  });
+  it("まとめたあとの組どうしは、distance 以上離れている", () => {
+    const many = Array.from({ length: 40 }, (_, i) => ({ x: (i * 37) % 200, y: (i * 53) % 150, item: i }));
+    const groups = groupNearby(many, 28);
+    expect(groups.flatMap((g) => g.items)).toHaveLength(40);
+    for (const a of groups) for (const b of groups) if (a !== b) expect(Math.hypot(a.x - b.x, a.y - b.y)).toBeGreaterThanOrEqual(28);
   });
 });

@@ -32,7 +32,7 @@ const mapData = toMapData(venues, exhibitions, buildToday);
         <li><span class="token-pin-swatch token-pin--upcoming" aria-hidden="true"></span>灰色は開催予定だけ</li>
         <li><span class="token-pin-swatch" data-count aria-hidden="true">3</span>数字は近くの館の数</li>
       </ul>
-      <p class="note-line">丸を押すと、館と会期が出ます。<span class="map-touch">地図は2本の指で動かせます。</span></p>
+      <p class="note-line">丸を押すと、館と会期が出ます。<span class="map-touch">地図は2本指で動きます。</span></p>
       <VenueList client:load data={mapData} buildToday={buildToday} />
       <CoverageNote />
     </section>

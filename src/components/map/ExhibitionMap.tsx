@@ -108,6 +108,18 @@ export default function ExhibitionMap({ data }: Props) {
     }
     // ピンのない海の外まで縮めても、見るものがない
     map.setMinZoom(Math.min(JAPAN_ZOOM, map.getZoom()));
+    // 吹き出しを出すと地図がずれ、低い地図ではほかのピンが見えなくなる。閉じたら、出す前の位置に戻す（自分で動かしたときは戻さない）
+    let before: L.LatLng | null = null;
+    map.on("autopanstart", () => {
+      before ??= map.getCenter();
+    });
+    map.on("zoomstart dragstart", () => {
+      before = null;
+    });
+    map.on("popupclose", () => {
+      if (before) map.panTo(before);
+      before = null;
+    });
     return () => {
       map.remove();
       mapRef.current = null;
@@ -130,10 +142,12 @@ export default function ExhibitionMap({ data }: Props) {
         const label = pinLabel(items, status, visited);
         const marker = L.marker(map.unproject([x, y]), { icon: nationalPinIcon(status, items.length), title: label })
           .bindPopup(items.length > 1 ? groupPopup(items, visited, today) : venuePopup(items[0], visited.has(items[0].venue.id), today), {
-            maxWidth: 260,
+            maxWidth: 240,
             // 低い地図でも吹き出しが収まるようにし、入らない分は吹き出しの中で送る
             maxHeight: Math.max(150, map.getSize().y - 110),
-            autoPanPadding: [12, 12],
+            // 左上の＋−ボタンに、吹き出しの文字が隠れないようにする
+            autoPanPaddingTopLeft: [50, 10],
+            autoPanPaddingBottomRight: [8, 10],
           })
           .addTo(layer);
         marker.getElement()?.setAttribute("aria-label", label);

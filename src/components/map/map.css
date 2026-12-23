@@ -90,6 +90,13 @@
   font-weight: 700;
   color: #c8200e;
 }
+/* 全国地図は縮尺を細かく刻むので、地図の画像の継ぎ目に細い線が見える。画像を少しだけ大きくして重ね、線を消す
+   （Leaflet は継ぎ目対策に明るさを足し合わせるが、重ねると逆に白い線になるので、ふつうの重ね方に戻す） */
+.token-map .leaflet-tile {
+  width: 256.6px !important;
+  height: 256.6px !important;
+  mix-blend-mode: normal !important;
+}
 /* 全国地図の吹き出し。館名を太く、会期はその上か下に小さく出す */
 .token-map .leaflet-popup-content p {
   margin: 0;
