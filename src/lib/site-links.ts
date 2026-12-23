@@ -8,8 +8,11 @@ export interface FooterLink {
 }
 
 export const footerLinks: readonly FooterLink[] = [
-  // 展示情報の提供・誤りの報告の受付先（フォームなど）
-  { label: "展示情報の提供・誤りの報告", url: null },
+  // 展示情報の提供・誤りの報告の受付先（Google フォーム）
+  {
+    label: "展示情報の提供・誤りの報告",
+    url: "https://docs.google.com/forms/d/e/1FAIpQLSeHQmBhJWTY5kSchtXlZmOX8IhOnqSQVbrJ5kT7GqGh-jWs9g/viewform",
+  },
   // 運営の応援の受付先
   { label: "運営を応援したい方へ", url: null },
 ];
