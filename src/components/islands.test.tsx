@@ -360,52 +360,84 @@ describe("SwordIndexView", () => {
         exhibitions={exhibitions}
         today={today}
         famousIds={["t"]}
-        orderNote="号の読みの五十音順"
+        orderNote="号のない刀は後ろです。"
         filter={filter}
         sort={sort}
       />,
     );
 
-  it("「有名な刀から」は指定の順、「五十音順」は渡された順", () => {
-    const none = { display: false, designated: false };
+  const none = { display: false, designated: false };
+
+  it("「有名な刀から」は指定の順、「五十音順」は渡された順。説明は一覧の下に置く", () => {
     const famous = render(none);
     expect(famous.indexOf("雷切丸")).toBeLessThan(famous.indexOf("三日月宗近"));
-    expect(famous).toContain("有名な刀から（運営者の選定");
+    expect(famous.indexOf("「有名な刀から」は、運営者の選定です。")).toBeGreaterThan(famous.indexOf("</table>"));
     const kana = render(none, "2026-12-22", "kana");
     expect(kana.indexOf("三日月宗近")).toBeLessThan(kana.indexOf("雷切丸"));
-    expect(kana).toContain("号の読みの五十音順");
+    expect(kana.indexOf("号のない刀は後ろです。")).toBeGreaterThan(kana.indexOf("</table>"));
   });
 
-  it("絞り込まなければ全件を出し、展示の列は出さない", () => {
-    const out = render({ display: false, designated: false });
+  it("絞り込まなくても、展示のある刀にだけ日付と館を出す。展覧会の題名は出さない", () => {
+    const out = render(none);
     expect(out).toContain("三日月宗近");
-    expect(out).toContain("雷切丸");
+    expect(out).toContain('<span class="until">1/27まで</span>');
+    expect(out).toContain("館X（福岡県）");
     expect(out).not.toContain("名刀展");
+    // 予定の分からない刀には何も書かず、意味を一覧の下に1回だけ書く
+    expect(out.match(/<td class="c-display" data-label="展示"><\/td>/g)).toHaveLength(1);
+    expect(out.match(/日付のない刀は、分かっている展示の予定がありません。/g)).toHaveLength(1);
   });
-  it("展示で絞ると、会期と館を出す", () => {
+
+  it("これから始まる刀は「から」と書き、緑（until）にしない", () => {
+    const out = render(none, "2026-12-01");
+    expect(out).toContain('<span class="from">12/22から</span>');
+    expect(out).not.toContain('class="until"');
+  });
+
+  it("展示で絞ると、展示のある刀だけを同じ形で出し、並び順は選べない", () => {
     const out = render({ display: true, designated: false });
     expect(out).not.toContain("三日月宗近");
-    expect(out).toContain("1月27日（水）まで");
-    expect(out).toContain("館X");
-    expect(out).toContain("2件のうち1件");
+    expect(out).toContain("1/27まで");
+    expect(out).toContain("1件");
+    expect(out).toContain("展示中は終わりが近い順");
+    expect(out).not.toContain("<select");
+    expect(render(none)).toContain('<select aria-label="並び順">');
   });
-  it("展示で絞ると、館に都道府県を添え、所蔵先は館と違うときだけ1回出す", () => {
-    const text = (holderText: string) =>
-      renderToStaticMarkup(
-        <SwordIndexView
-          swords={[{ ...swords[1], holderText }]}
-          exhibitions={exhibitions}
-          today="2026-12-22"
-          famousIds={[]}
-          orderNote=""
-          filter={{ display: true, designated: false }}
-          sort="famous"
-        />,
-      ).replace(/<[^>]*>/g, "");
-    expect(text("立花家史料館")).toContain("館X（福岡県） 「名刀展」所蔵：立花家史料館");
-    expect(text("館X").match(/館X/g)).toHaveLength(1);
-    expect(text("館X")).not.toContain("所蔵");
+
+  it("絞り込みの短い言葉には、読み上げ用に元の言葉を添える", () => {
+    expect(render(none)).toContain('aria-label="展示あり（展示中・予定の刀だけ）" aria-pressed="false">展示あり</button>');
   });
+
+  const one = (sword: Partial<(typeof swords)[number]> & { alias?: string }) =>
+    renderToStaticMarkup(
+      <SwordIndexView
+        swords={[{ ...swords[1], ...sword }]}
+        exhibitions={exhibitions}
+        today="2026-12-22"
+        famousIds={[]}
+        orderNote=""
+        filter={none}
+        sort="famous"
+      />,
+    );
+
+  it("展示する館が所蔵先と同じなら、広い画面で館名を2回出さないための印を付ける", () => {
+    expect(one({ holderText: "館X" })).toContain('<span class="note" data-own=""><span class="venue-name">館X</span>（福岡県）</span>');
+    expect(one({})).toContain('<span class="note">館X（福岡県）</span>');
+  });
+
+  it("別名は、長い銘を省いても残せるように、銘と分ける", () => {
+    expect(one({ alias: "別名 千鳥" })).toContain(
+      '<small data-alias=""><span class="sub">脇指 無銘</span> <span class="alias">別名 千鳥</span></small>',
+    );
+  });
+
+  it("スマホの3段目は、展示があれば日付と館、なければ「所蔵」を付けた所蔵先にする", () => {
+    const out = render(none);
+    expect(out).toContain('<td class="c-venue" data-label="所蔵" data-keep="">東京国立博物館</td>');
+    expect(out).toContain('<td class="c-venue" data-label="所蔵">立花家史料館</td>');
+  });
+
   it("当てはまる刀がないとき", () => {
     expect(render({ display: true, designated: true })).toContain("当てはまる刀はありません");
   });
@@ -496,22 +528,24 @@ describe("展示日の分からない出品の表示（D-032）", () => {
   ];
   const list: NowExhibition[] = [{ ...announced, venueName: "館X" }];
 
-  it("目録：展示日は要確認と会期の終わり（開催前は始まり）を出す", () => {
-    const view = (today: string) =>
+  it("目録：展示日は要確認と館を出し、会える日付のようには書かない", () => {
+    const view = (display: boolean) =>
       renderToStaticMarkup(
         <SwordIndexView
           swords={swords}
           exhibitions={list}
-          today={today}
-          orderNote="五十音順"
+          today="2026-12-22"
+          orderNote=""
           famousIds={[]}
           sort="famous"
-          filter={{ display: true, designated: false }}
+          filter={{ display, designated: false }}
         />,
       );
-    expect(view("2026-12-22")).toContain("展示日は要確認");
-    expect(view("2026-12-22")).toMatch(/会期は(<!-- -->)?1月17日（日）まで/);
-    expect(view("2026-12-01")).toMatch(/会期は(<!-- -->)?12月5日（土）から/);
+    for (const out of [view(true), view(false)]) {
+      expect(out).toMatch(/展示日は<span class="kakunin"[^>]*>要確認<\/span>/);
+      expect(out).toContain("館X");
+      expect(out).not.toMatch(/class="(until|from)"/);
+    }
   });
 
   it("トップの「いま会える刀」には出さない", () => {

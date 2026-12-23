@@ -1,8 +1,7 @@
 // 刀剣の目録（/swords）と、その絞り込み（D-030）・並び替え（D-031）。
 // ビルド時は全件を描画し、ブラウザで今日の日付（日本時間）と URL の指定を使って描画し直す。
 import { useEffect, useState } from "react";
-import { formatMonthDayWeek, todayJst, untilLabel } from "../lib/date";
-import { quoteTitle } from "../lib/quote-title";
+import { formatMonthDay, PERMANENT_LABEL, todayJst } from "../lib/date";
 import type { SwordStatus } from "../lib/status";
 import {
   filterSwords,
@@ -22,6 +21,8 @@ import UnverifiedBadge from "./ui/UnverifiedBadge";
 
 export interface IndexSword extends NowSword {
   holderText: string;
+  /** よく知られた別名（「別名 髭切」） */
+  alias?: string;
   /** 写真（D-047）があるか */
   hasPhoto?: boolean;
 }
@@ -40,41 +41,52 @@ interface Props {
   orderNote: string;
 }
 
-/** 展示日の分からない刀に添える会期。開催中は終わり、開催前は始まりを出す */
-function announcedSession({ start, end, ongoing }: Extract<SwordStatus, { kind: "announced" }>): string {
-  if (!ongoing) return `${formatMonthDayWeek(start)}から`;
-  return untilLabel(end);
+/** いつ見られるか。一覧では短い日付で書き、「まで」（いま会える）と「から」（これから）で見分ける */
+function DisplayDate({ status }: { status: Exclude<SwordStatus, { kind: "none" }> }) {
+  if (status.kind === "announced") {
+    return (
+      <>
+        展示日は
+        <UnverifiedBadge title="出品は告知されていますが、この刀の展示日は公式ページに記載がありません" />
+      </>
+    );
+  }
+  if (status.kind !== "on_display") return <span className="from">{formatMonthDay(status.from)}から</span>;
+  if (status.until) return <span className="until">{formatMonthDay(status.until)}まで</span>;
+  return <span className="until">{status.permanent ? PERMANENT_LABEL : "展示中（会期未定）"}</span>;
 }
 
-/** 会期・館（都道府県）・展覧会。所蔵先は、展示する館と違うときだけ添える（同じ館名を2回出さない） */
+/**
+ * 日付と、館（都道府県）。予定の分からない刀には何も書かず、所蔵だけを見せる（同じ文が並ぶのを避ける）。
+ * 展覧会の題名は、刀のページで見せる。
+ */
 function DisplayCell({ status, exhibition, holderText }: { status: SwordStatus; exhibition?: IndexExhibition; holderText: string }) {
-  if (status.kind === "none" || !exhibition) return "—";
+  if (status.kind === "none" || !exhibition) return null;
+  const { venueName, prefecture } = exhibition;
   return (
     <>
-      {status.kind === "announced" ? (
-        <>
-          展示日は要確認<span className="note">会期は{announcedSession(status)}</span>
-        </>
-      ) : status.kind === "on_display" ? (
-        <span className="until">{untilLabel(status.until, status.permanent)}</span>
-      ) : (
-        `${formatMonthDayWeek(status.from)}から`
-      )}{" "}
-      {exhibition.confidence === "unverified" && (
+      <DisplayDate status={status} />{" "}
+      {exhibition.confidence === "unverified" && status.kind !== "announced" && (
         <UnverifiedBadge title="この展示情報は、公式サイトでの確認がまだ済んでいません" />
       )}
-      <span className="note">
-        {venueWithPrefecture(exhibition.venueName, exhibition.prefecture)} <a href={`/exhibitions/${exhibition.id}`}>{quoteTitle(exhibition.title)}</a>
-      </span>
-      {holderText !== exhibition.venueName && <span className="note holder">所蔵：{holderText}</span>}
+      {venueName === holderText ? (
+        // 所蔵の列がある広い画面では、同じ館名を2回出さずに「所蔵館」と書く（global.css）
+        <span className="note" data-own="">
+          <span className="venue-name">{venueName}</span>
+          {prefecture && `（${prefecture}）`}
+        </span>
+      ) : (
+        <span className="note">{venueWithPrefecture(venueName, prefecture)}</span>
+      )}
     </>
   );
 }
 
-const BUTTONS: { key: keyof SwordFilter; label: string }[] = [
-  { key: "display", label: "展示中・予定だけ" },
-  { key: "designated", label: "国宝・重要文化財だけ" },
-  { key: "photo", label: "写真のある刀だけ" },
+// 言葉は、スマホで3つが1段に収まる長さにする。detail は読み上げ用
+const BUTTONS: { key: keyof SwordFilter; label: string; detail: string }[] = [
+  { key: "display", label: "展示あり", detail: "展示中・予定の刀だけ" },
+  { key: "designated", label: "国宝・重文", detail: "国宝・重要文化財の刀だけ" },
+  { key: "photo", label: "写真あり", detail: "写真のある刀だけ" },
 ];
 
 const SORTS: { key: SwordSort; label: string }[] = [
@@ -106,12 +118,14 @@ export function SwordIndexView({
     key: sword.id,
     heading: sword.heading,
     subtitle: sword.subtitle,
+    alias: sword.alias,
     href: `/swords/${sword.id}`,
     designation: sword.designation,
     nbthkRank: sword.nbthkRank,
     smiths: sword.smiths,
     venue: sword.holderText,
-    display: filter.display && (
+    keepVenue: status.kind === "none",
+    display: (
       <DisplayCell
         status={status}
         holderText={sword.holderText}
@@ -119,40 +133,48 @@ export function SwordIndexView({
       />
     ),
   }));
-  const order = filter.display
-    ? "展示中（終わりが近い順）→ 開催予定（始まりが近い順）→ 出品予定（展示日は要確認）"
-    : sort === "famous"
-      ? "有名な刀から（運営者の選定。ほかの刀は後ろに五十音順）"
-      : orderNote;
+  // 並びの説明と、日付のない刀の意味は、一覧の下に短く置く
+  const legend = filter.display
+    ? "展示中は終わりが近い順、予定は始まりが近い順です。"
+    : `日付のない刀は、分かっている展示の予定がありません。${sort === "famous" ? "「有名な刀から」は、運営者の選定です。" : orderNote}`;
 
   return (
     <>
       <div className="filters" role="group" aria-label="目録の絞り込み">
-        {BUTTONS.map(({ key, label }) => (
-          <button key={key} type="button" aria-pressed={filter[key] === true} onClick={() => onToggle?.(key)}>
+        {BUTTONS.map(({ key, label, detail }) => (
+          <button
+            key={key}
+            type="button"
+            aria-label={`${label}（${detail}）`}
+            aria-pressed={filter[key] === true}
+            onClick={() => onToggle?.(key)}
+          >
             {label}
           </button>
         ))}
       </div>
-      {/* 展示で絞っている間は会期の順になるので、並び順は選べない */}
-      <fieldset className="sorts" disabled={filter.display}>
-        <legend>並び順</legend>
-        {SORTS.map(({ key, label }) => (
-          <label key={key}>
-            <input type="radio" name="sword-sort" value={key} checked={sort === key} onChange={() => onSort?.(key)} />
-            {label}
-          </label>
-        ))}
-      </fieldset>
-      <p className="filters-note" aria-live="polite">
-        {items.length === swords.length ? `${swords.length}件` : `${swords.length}件のうち${items.length}件`} ／ {order}
-      </p>
+      <div className="sorts">
+        <p className="filters-note" aria-live="polite">
+          {items.length}件
+        </p>
+        {/* 展示で絞っている間は会期の順になるので、並び順は選べない */}
+        {!filter.display && (
+          <span className="sort">
+            <select aria-label="並び順" value={sort} onChange={(e) => onSort?.(e.target.value as SwordSort)}>
+              {SORTS.map(({ key, label }) => (
+                <option key={key} value={key}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </span>
+        )}
+      </div>
       {rows.length > 0 ? (
-        <Catalog
-          rows={rows}
-          columns={filter.display ? { venue: false } : { venue: "所蔵", display: false }}
-          caption="刀剣の目録"
-        />
+        <>
+          <Catalog rows={rows} columns={{ venue: "所蔵" }} caption="刀剣の目録" layout="index" />
+          <p className="legend">{legend}</p>
+        </>
       ) : (
         <p className="note-line">当てはまる刀はありません。絞り込みを外すと、すべての刀を表示します。</p>
       )}
@@ -164,11 +186,17 @@ export default function SwordIndex({ buildToday, ...props }: Props) {
   const [today, setToday] = useState(buildToday);
   const [filter, setFilter] = useState(NO_FILTER);
   const [sort, setSort] = useState<SwordSort>("famous");
+  const [ready, setReady] = useState(false);
   useEffect(() => {
     setToday(todayJst());
     setSort(parseSwordSort(window.location.search));
     setFilter(parseSwordFilter(window.location.search));
+    setReady(true);
   }, []);
+  // URL の指定どおりに並べ直したら、隠しておいた一覧を見せる（src/pages/swords/index.astro）
+  useEffect(() => {
+    if (ready) document.querySelector("[data-pending]")?.removeAttribute("data-pending");
+  }, [ready]);
 
   const replaceSearch = (toSearch: (current: string) => string) => {
     const { pathname, search, hash } = window.location;

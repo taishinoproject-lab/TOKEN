@@ -449,43 +449,57 @@
     text-decoration: underline;
     text-underline-offset: 0.28em;
   }
+  /* 件数と並び順の1行。並び順は、いま選んでいる言葉だけを見せる */
   .sorts {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    column-gap: 22px;
-    min-width: 0;
-    margin: 0;
-    padding: 0;
-    border: 0;
-    font-size: var(--text-callout);
-  }
-  .sorts legend {
-    float: left;
-    padding: 0;
-    font-size: var(--text-footnote);
-    color: var(--color-ink-2);
-  }
-  .sorts label {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
+    justify-content: space-between;
+    gap: 16px;
     min-height: 44px;
-    cursor: pointer;
-  }
-  .sorts input {
-    width: 16px;
-    height: 16px;
-    accent-color: var(--color-ink);
-  }
-  .sorts:disabled label {
-    opacity: 0.4;
-    cursor: default;
   }
   .filters-note {
-    margin: 2px 0 14px;
-    font-size: var(--text-footnote);
+    margin: 0;
+    font-size: var(--text-callout);
+    font-variant-numeric: tabular-nums;
+  }
+  .sorts .sort {
+    position: relative;
     color: var(--color-ink-2);
+  }
+  .sorts .sort::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 2px;
+    width: 7px;
+    height: 7px;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    transform: translateY(-70%) rotate(45deg);
+    pointer-events: none;
+  }
+  /* 文字は 16px のままにする（小さくすると、iPhone で押したときに画面が拡大される） */
+  .sorts select {
+    min-height: 44px;
+    padding: 0 20px 0 0;
+    border: 0;
+    border-radius: 0;
+    appearance: none;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: right;
+    cursor: pointer;
+  }
+  .sorts select option {
+    background: var(--color-bg);
+    color: var(--color-ink);
+  }
+  /* URL の指定どおりに並べ直すまで（src/pages/swords/index.astro） */
+  [data-pending] .sorts,
+  [data-pending] .cat,
+  [data-pending] .legend {
+    visibility: hidden;
   }
   /* ボタン。細い線の四角。主ボタンだけ塗る */
   .actions {
@@ -596,6 +610,13 @@
     font-size: var(--text-footnote);
     color: var(--color-ink-2);
   }
+  /* 別名は、途中で折り返さない */
+  .cat .c-name small .sub {
+    margin-right: 1em;
+  }
+  .cat .c-name small .alias {
+    display: inline-block;
+  }
   /* 刀匠のリンク。行の高さは変えずに、押せる範囲だけを24px以上にする */
   .cat .c-smith a {
     display: inline-block;
@@ -670,9 +691,67 @@
       display: inline;
       margin-left: 0.5em;
     }
-    .cat .note.holder {
+  }
+  /* 刀剣の目録（/swords）。所蔵の列がある広い画面では、展示する館が所蔵先と同じなら「所蔵館」と書く */
+  @media (min-width: 768px) {
+    .cat[data-layout="index"] .note[data-own] .venue-name {
+      display: none;
+    }
+    .cat[data-layout="index"] .note[data-own]::before {
+      content: "所蔵館";
+    }
+  }
+  /*
+    スマホでは、どの刀も同じ3段：名前（右に指定の印）、種別と銘、どこにあるか。
+    3段目は、会える刀なら日付の太字と館、予定の分からない刀なら灰色の「所蔵 ○○」。刀匠は刀のページで見せる
+  */
+  @media (max-width: 767px) {
+    .cat[data-layout="index"] {
+      border-top: 1px solid var(--color-line);
+    }
+    .cat[data-layout="index"] tr {
+      padding: 14px 0;
+    }
+    .cat[data-layout="index"] td.c-desig {
+      float: right;
+      margin: 5px 0 0 12px;
+    }
+    .cat[data-layout="index"] td.c-name .name {
       display: block;
-      margin-left: 0;
+      overflow: hidden;
+    }
+    .cat[data-layout="index"] td.c-name small {
+      margin: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    /* 長い銘を省いて、別名（探す手がかり）を残す */
+    .cat[data-layout="index"] td.c-name small[data-alias] {
+      display: flex;
+    }
+    .cat[data-layout="index"] small[data-alias] > span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cat[data-layout="index"] small[data-alias] > .alias {
+      flex: none;
+      max-width: calc(100% - 4em);
+    }
+    .cat[data-layout="index"] td.c-smith,
+    .cat[data-layout="index"] td.c-venue:not([data-keep]),
+    .cat[data-layout="index"] td.c-display::before {
+      display: none;
+    }
+    .cat[data-layout="index"] td.c-venue {
+      color: var(--color-ink-2);
+    }
+    .cat[data-layout="index"] td.c-venue::before {
+      min-width: 0;
+      margin-right: 0.5em;
+    }
+    .cat[data-layout="index"] td.c-display .note {
+      color: var(--color-ink);
     }
   }
   /* 掲示の形（トップの「いま会える刀」「これから会える刀」）。号を細く大きく、右に会場と期限を置く */

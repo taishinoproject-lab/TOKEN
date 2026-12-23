@@ -21,6 +21,8 @@ export interface CatalogRow {
   heading: string;
   /** 名称の下の小さな文字（種別と銘など） */
   subtitle?: string;
+  /** subtitle に続ける別名。index のスマホでは、長い銘のほうを省いて、別名を残す */
+  alias?: string;
   /** 名称のリンク先。刀剣データがない出品物は省略する */
   href?: string;
   designation?: Designation | null;
@@ -28,6 +30,8 @@ export interface CatalogRow {
   smiths?: CatalogSmith[];
   /** 会場の列（所蔵などに変えるときは columns.venue で項目名を変える） */
   venue?: ReactNode;
+  /** index のスマホで、展示の代わりに会場（所蔵）の行を出す。展示の予定が分からない刀に使う */
+  keepVenue?: boolean;
   /** 展示の列 */
   display?: ReactNode;
   /** 展示の列の下に添える注記（出品物の備考など） */
@@ -54,8 +58,12 @@ interface Props {
   columns?: CatalogColumns;
   /** 表の説明（読み上げ用） */
   caption?: string;
-  /** tiles：1件を1枚のカードにして並べる（トップの「いま会える刀」「これから会える刀」）。既定は表 */
-  layout?: "table" | "tiles";
+  /**
+   * tiles：1件を1枚のカードにして並べる（トップの「いま会える刀」「これから会える刀」）。
+   * index：刀剣の目録。スマホでは、名前・副題・どこにあるか（会える日と館、なければ所蔵）の3段にそろえる。
+   * 既定は表
+   */
+  layout?: "table" | "tiles" | "index";
 }
 
 function SmithList({ smiths }: { smiths: CatalogSmith[] }) {
@@ -77,7 +85,7 @@ export default function Catalog({ rows, columns, caption, layout = "table" }: Pr
   // どの行にも刀匠がない表では、空の列を出さない
   if (!rows.some((row) => row.smiths && row.smiths.length > 0)) cols.smith = false;
   return (
-    <table className="cat" data-layout={layout === "tiles" ? "tiles" : undefined}>
+    <table className="cat" data-layout={layout === "table" ? undefined : layout}>
       {caption && <caption className="sr-only">{caption}</caption>}
       <thead>
         <tr>
@@ -106,7 +114,14 @@ export default function Catalog({ rows, columns, caption, layout = "table" }: Pr
               ) : (
                 <span className="name">{row.heading}</span>
               )}
-              {row.subtitle && <small>{row.subtitle}</small>}
+              {row.alias ? (
+                <small data-alias="">
+                  {row.subtitle && <span className="sub">{row.subtitle}</span>}{" "}
+                  <span className="alias">{row.alias}</span>
+                </small>
+              ) : (
+                row.subtitle && <small>{row.subtitle}</small>
+              )}
             </td>
             {cols.smith && (
               <td className="c-smith" data-label={cols.smith}>
@@ -114,7 +129,7 @@ export default function Catalog({ rows, columns, caption, layout = "table" }: Pr
               </td>
             )}
             {cols.venue && (
-              <td className="c-venue" data-label={cols.venue}>
+              <td className="c-venue" data-label={cols.venue} data-keep={row.keepVenue ? "" : undefined}>
                 {row.venue}
               </td>
             )}
