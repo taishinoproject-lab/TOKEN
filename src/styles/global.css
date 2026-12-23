@@ -947,25 +947,66 @@
     min-height: 44px;
   }
 
+  /* ---------- 畳む欄の見出し（カレンダー、出典）。基礎知識の出典（.g-src）と同じく「＋」を付ける ---------- */
+  .gcal summary,
+  .cal-sub summary,
+  .sources summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: 44px;
+    cursor: pointer;
+    list-style: none;
+  }
+  .gcal summary::-webkit-details-marker,
+  .cal-sub summary::-webkit-details-marker,
+  .sources summary::-webkit-details-marker {
+    display: none;
+  }
+  .gcal summary::before,
+  .cal-sub summary::before,
+  .sources summary::before {
+    content: "＋";
+    margin-right: 6px;
+  }
+  .gcal details[open] > summary::before,
+  .cal-sub[open] > summary::before,
+  .sources details[open] > summary::before {
+    content: "－";
+  }
+
   /* ---------- カレンダーに入れる ---------- */
   .gcal {
+    margin: 12px 0 0;
+    font-size: var(--text-footnote);
+  }
+  .gcal .note-line {
+    margin: 6px 0 0;
+  }
+  .gcal ul {
     display: grid;
     gap: 10px;
-    margin: 12px 0 0;
+    margin: 4px 0 0;
     padding: 0;
     list-style: none;
   }
+  .gcal summary,
+  .cal-sub summary {
+    font-weight: 600;
+  }
+  .gcal ~ .btn {
+    margin-top: 12px;
+  }
   .cal-sub {
-    margin-top: 14px;
-    border-top: 1px solid var(--color-line);
-    border-bottom: 1px solid var(--color-line);
     font-size: var(--text-footnote);
     line-height: 1.8;
   }
-  .cal-sub summary {
-    padding: 12px 0;
-    font-weight: 600;
-    cursor: pointer;
+  .cal-sub .btn {
+    margin: 4px 0 14px;
+  }
+  /* 入れられる予定がないときは、展示の欄に続く1行にする */
+  .stack > .cal[data-empty] {
+    margin-top: 16px;
   }
   .cal-sub p {
     margin: 0 0 8px;
@@ -1160,10 +1201,14 @@
       gap: 72px;
       padding-top: 64px;
     }
+    /* 右の列は追いかけてくる。画面より長い列は、下の端（共有のボタン）まで見えてから止まる。
+       下の端で止め、短い列は画面の高さまで箱を伸ばして、中身が上の帯のすぐ下に来るようにする。
+       100% は左の列の高さ。本文の短い刀で、箱を伸ばしたためにページが長くならないようにする */
     .sword-body > aside {
       position: sticky;
-      top: 76px;
-      align-self: start;
+      bottom: 24px;
+      align-self: end;
+      min-height: min(100%, calc(100dvh - 100px));
     }
   }
   .stack > * + * {
@@ -1242,14 +1287,14 @@
   /* ---------- 出典と最終確認日 ---------- */
   .sources {
     margin: 72px 0 0;
-    padding-top: 12px;
+    padding-top: 2px;
     border-top: 1px solid var(--color-ink);
     font-size: var(--text-caption);
     line-height: 1.75;
     color: var(--color-ink-2);
   }
   .sources h2 {
-    margin: 0 0 8px;
+    margin: 0;
     font-size: var(--text-footnote);
     font-weight: 700;
     color: var(--color-ink);
@@ -1266,7 +1311,7 @@
     margin: 0 4px;
   }
   .sources .checked {
-    margin: 10px 0 0;
+    margin-left: auto;
     color: var(--color-ink);
   }
 

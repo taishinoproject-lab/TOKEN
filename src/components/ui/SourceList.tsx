@@ -1,15 +1,8 @@
-// 出典と最終確認日の欄（案A）。情報ごとに、出典へのリンクと最終確認日を表示する。
+// 出典と最終確認日の欄。見えるのは件数と最終確認日だけにして、出典の一覧は畳んでおく（押すと開く）。
+// 本文の中の番号（#src-3）を押したときに開く処理は、番号を使う刀のページ（pages/swords/[id].astro）にある。
 import { formatFullDate } from "../../lib/date";
-import type { Confidence, Source } from "../../lib/schema";
-import { listedSources } from "../../lib/ui-format";
+import { sourceEntries, type SourceGroup } from "../../lib/ui-format";
 import UnverifiedBadge from "./UnverifiedBadge";
-
-export interface SourceGroup {
-  /** 「展示情報」など、出典の対象。省略時は付けない */
-  label?: string;
-  sources: Source[];
-  confidence?: Confidence;
-}
 
 interface Props {
   groups: SourceGroup[];
@@ -19,31 +12,42 @@ interface Props {
 }
 
 export default function SourceList({ groups, verifiedAt, heading = "出典" }: Props) {
-  const items = groups.flatMap((g, gi) =>
-    listedSources(g.sources).map((s, si) => ({ key: `${gi}-${si}`, source: s, label: g.label, unverified: g.confidence === "unverified" })),
-  );
+  const items = sourceEntries(groups);
+  const unverified = groups.some((g) => g.confidence === "unverified");
+  const checked = verifiedAt && <span className="checked">最終確認日：{formatFullDate(verifiedAt)}</span>;
+  const note = unverified && <p>〔要確認〕の付いた情報は、公式の情報源での確認がまだ済んでいません。</p>;
   return (
     <section className="sources" aria-label={heading}>
-      <h2>{heading}</h2>
       {items.length === 0 ? (
-        <p>出典は登録されていません。</p>
+        <>
+          <h2>{heading}</h2>
+          <p>出典は登録されていません。</p>
+          {note}
+          {checked}
+        </>
       ) : (
-        <ol>
-          {items.map(({ key, source, label, unverified }, i) => (
-            <li key={key} id={`src-${i + 1}`}>
-              {label && `${label}：`}
-              <a href={source.url} rel="noopener noreferrer" target="_blank">
-                {source.title ?? source.url}
-              </a>
-              （取得 {formatFullDate(source.retrieved_at)}）{unverified && <UnverifiedBadge />}
-            </li>
-          ))}
-        </ol>
+        <details>
+          <summary>
+            <h2>
+              {heading}（{items.length}件）
+            </h2>
+            {unverified && <UnverifiedBadge />}
+            {checked}
+          </summary>
+          <ol>
+            {items.map(({ source, label, unverified: itemUnverified }, i) => (
+              <li key={i} id={`src-${i + 1}`}>
+                {label && `${label}：`}
+                <a href={source.url} rel="noopener noreferrer" target="_blank">
+                  {source.title ?? source.url}
+                </a>
+                （取得 {formatFullDate(source.retrieved_at)}）{itemUnverified && <UnverifiedBadge />}
+              </li>
+            ))}
+          </ol>
+          {note}
+        </details>
       )}
-      {groups.some((g) => g.confidence === "unverified") && (
-        <p>〔要確認〕の付いた情報は、公式の情報源での確認がまだ済んでいません。</p>
-      )}
-      {verifiedAt && <p className="checked">最終確認日：{formatFullDate(verifiedAt)}</p>}
     </section>
   );
 }

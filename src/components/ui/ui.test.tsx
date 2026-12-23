@@ -115,6 +115,15 @@ describe("SourceList（出典と最終確認日）", () => {
     expect(out).not.toContain("要確認");
   });
 
+  it("一覧は畳み、件数と最終確認日は畳まずに見せる", () => {
+    const out = html(<SourceList groups={[{ sources, confidence: "confirmed" }]} verifiedAt="2026-10-07" />);
+    const summary = out.match(/<summary>(.*?)<\/summary>/s)?.[1];
+    expect(summary).toContain("出典（1件）");
+    expect(summary).toContain("最終確認日：2026年10月7日");
+    expect(out).toContain("<details><summary>");
+    expect(html(<SourceList groups={[{ sources, confidence: "unverified" }]} />).match(/<summary>(.*?)<\/summary>/s)?.[1]).toContain("要確認");
+  });
+
   it("未確認の情報には要確認を付け、対象の名前を前に置く", () => {
     const out = html(<SourceList groups={[{ label: "展示情報", sources, confidence: "unverified" }]} />);
     expect(out).toContain("展示情報：");
