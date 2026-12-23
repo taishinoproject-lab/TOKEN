@@ -110,15 +110,30 @@ export default function ExhibitionMap({ data }: Props) {
     map.setMinZoom(Math.min(JAPAN_ZOOM, map.getZoom()));
     // 吹き出しを出すと地図がずれ、低い地図ではほかのピンが見えなくなる。閉じたら、出す前の位置に戻す（自分で動かしたときは戻さない）
     let before: L.LatLng | null = null;
+    let popupOpen = false;
+    const forget = () => {
+      before = null;
+    };
     map.on("autopanstart", () => {
       before ??= map.getCenter();
     });
-    map.on("zoomstart dragstart", () => {
-      before = null;
+    map.on("zoomstart dragstart", forget);
+    map.on("keydown", ({ originalEvent }) => {
+      if (originalEvent.key.startsWith("Arrow")) forget();
+      // Leaflet は、丸に焦点があるときに Esc を受け取らない
+      if (originalEvent.key === "Escape") map.closePopup();
+    });
+    map.on("popupopen", () => {
+      popupOpen = true;
     });
     map.on("popupclose", () => {
-      if (before) map.panTo(before);
-      before = null;
+      popupOpen = false;
+      // 続けて別のピンを押したときは、すぐ次の吹き出しが開くので、戻さずに待つ
+      setTimeout(() => {
+        if (popupOpen || mapRef.current !== map) return;
+        if (before) map.panTo(before);
+        forget();
+      });
     });
     return () => {
       map.remove();
