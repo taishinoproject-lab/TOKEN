@@ -109,7 +109,8 @@ let officialImageHost: string | null = null;
 if (sword.official_image_url) officialImageHost = new URL(sword.official_image_url).hostname;
 
 const exhibitionSourceGroups = exhibitions.map((ex) => ({
-  label: `展示情報（${ex.title}）`,
+  label: "展示情報",
+  target: ex.title,
   sources: ex.sources.length > 0 ? ex.sources : [{ url: ex.official_url, title: "展覧会の公式ページ", retrieved_at: ex.verified_at }],
   confidence: ex.confidence,
 }));
@@ -262,7 +263,7 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
 
       <SourceList
         groups={[
-          { sources: sword.sources, confidence: sword.confidence },
+          { sharedLabel: "刀の情報", sources: sword.sources, confidence: sword.confidence },
           ...(sword.image ? [{ label: "写真", sources: [{ url: sword.image.source_url, title: `${sword.image.credit}${sword.image.edited ? `（加工：${sword.image.edited}）` : ""}`, retrieved_at: sword.image.retrieved_at }] }] : []),
           ...exhibitionSourceGroups,
         ]}
@@ -271,3 +272,23 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
     </article>
   </div>
 </BaseLayout>
+
+<script>
+  // 本文の中の出典の番号（SourceRefs.astro、公開についての案内）から、畳んである出典の欄を開く。
+  const openSource = (hash: string): HTMLElement | null => {
+    const item = /^#src-\d+$/.test(hash) ? document.getElementById(hash.slice(1)) : null;
+    const box = item?.closest("details");
+    if (!item || !box || box.open) return null;
+    box.open = true;
+    return item;
+  };
+  // 押したときは、移動の前に開いておく（移動と、行き先の印はブラウザに任せる）
+  document.addEventListener("click", (e) => {
+    const link = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#src-"]');
+    if (link) openSource(link.hash);
+  });
+  // URL に #src-3 を付けて開いたとき、戻る・進むで来たとき
+  const openFromUrl = () => openSource(location.hash)?.scrollIntoView();
+  window.addEventListener("hashchange", openFromUrl);
+  openFromUrl();
+</script>

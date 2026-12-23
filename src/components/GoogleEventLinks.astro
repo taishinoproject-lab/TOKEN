@@ -1,9 +1,11 @@
 ---
 // 展示・会期の予定を、1件ずつ Google カレンダーに追加するリンク（D-043）。
+// いちばん近い予定だけをすぐ押せる所に出し、2件目からは畳む。<slot /> は、最初のリンクのすぐ下に出す文。
 // 終わった予定は、ビルド時に外し、開いたときにも端末の今日の日付で外す。
-import { formatDateRange, todayJst } from "../lib/date";
+import { todayJst } from "../lib/date";
 import { googleEventUrl, upcomingEvents } from "../lib/google-calendar";
 import type { IcsEvent } from "../lib/ics";
+import { shortDateRange } from "../lib/ui-format";
 
 interface Props {
   events: IcsEvent[];
@@ -11,24 +13,43 @@ interface Props {
   swordId?: string;
 }
 const { events, swordId } = Astro.props;
-const rows = upcomingEvents(events, todayJst());
+const today = todayJst();
+const links = upcomingEvents(events, today)
+  .sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0))
+  .map((ev) => ({
+    href: googleEventUrl(ev),
+    end: ev.end,
+    text: [shortDateRange(ev.start, ev.openEnded ? null : ev.end, today), ev.place].filter(Boolean).join("　"),
+  }));
+const [first, ...rest] = links;
 ---
 
 {
-  rows.length > 0 && (
-    <ul class="gcal" data-google-events data-sword-id={swordId}>
-      {rows.map((ev) => (
-        <li data-end={ev.end}>
-          <a class="btn" href={googleEventUrl(ev)} rel="noopener noreferrer" target="_blank">
-            Google カレンダーに追加
-            <small>
-              {ev.openEnded ? `${formatDateRange(ev.start, null)}` : formatDateRange(ev.start, ev.end)}
-              {ev.place && `　${ev.place}`}
-            </small>
-          </a>
-        </li>
-      ))}
-    </ul>
+  first && (
+    <div class="gcal" data-google-events data-sword-id={swordId}>
+      <div data-first-event>
+        <a class="btn" href={first.href} data-end={first.end} rel="noopener noreferrer" target="_blank">
+          Google カレンダーに追加<small>{first.text}</small>
+        </a>
+      </div>
+      <slot />
+      {rest.length > 0 && (
+        <details>
+          <summary>
+            ほかの予定（<span data-event-count>{rest.length}</span>件）
+          </summary>
+          <ul>
+            {rest.map((link) => (
+              <li>
+                <a class="btn" href={link.href} data-end={link.end} rel="noopener noreferrer" target="_blank">
+                  Google カレンダーに追加<small>{link.text}</small>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </div>
   )
 }
 
@@ -37,13 +58,28 @@ const rows = upcomingEvents(events, todayJst());
   import { todayJst } from "../lib/date";
 
   const today = todayJst();
-  for (const list of document.querySelectorAll<HTMLElement>("[data-google-events]")) {
-    for (const item of list.querySelectorAll<HTMLElement>("[data-end]")) {
-      if ((item.dataset.end ?? "") < today) item.remove();
-    }
-    const swordId = list.dataset.swordId;
-    if (swordId) list.addEventListener("click", (e) => {
+  for (const box of document.querySelectorAll<HTMLElement>("[data-google-events]")) {
+    // 押された回数は、欄の全体で受ける（畳んだ中のリンクも、前に出したリンクも数えるため）
+    const swordId = box.dataset.swordId;
+    if (swordId) box.addEventListener("click", (e) => {
       if ((e.target as HTMLElement).closest("a")) recordCalendarClick("google", swordId);
     });
+
+    for (const link of box.querySelectorAll<HTMLElement>("[data-end]")) {
+      if ((link.dataset.end ?? "") < today) (link.closest("li") ?? link).remove();
+    }
+    // 最初の予定が終わっていたら、畳んだ中のいちばん近い予定を前に出す
+    const slot = box.querySelector("[data-first-event]");
+    if (slot && !slot.querySelector("a")) {
+      const next = box.querySelector("li");
+      const link = next?.querySelector("a");
+      if (link) slot.append(link);
+      next?.remove();
+    }
+    const left = box.querySelectorAll("li").length;
+    const count = box.querySelector("[data-event-count]");
+    if (count) count.textContent = String(left);
+    if (left === 0) box.querySelector("details")?.remove();
+    if (!box.querySelector("a[data-end]")) box.remove();
   }
 </script>
