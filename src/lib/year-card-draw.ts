@@ -1,137 +1,89 @@
 // 「その年に会えた刀」の画像（D-037）を、端末の中の canvas に描く。サーバーには送らない（D-008）。
-// 見た目はシェア用画像（src/lib/og/OgImage.tsx）と同じく案A：白木の地、二重罫、白鞘の枠に縦書きの名。
-import { verticalChars } from "./vertical";
-import { sayaFont } from "./saya";
-import { layoutNames, NAME_LINE_HEIGHT, type YearCardContent } from "./year-card";
+// 見た目は、刀のページやシェア用画像（src/lib/og/OgImage.tsx）と同じ組み方：黒い地、細く大きな見出し、細い線。
+import { layoutNames, NAME_ROW_HEIGHT, type YearCardContent } from "./year-card";
 
 export const YEAR_CARD_WIDTH = 1080;
 export const YEAR_CARD_HEIGHT = 1350;
 
-// docs/design/system.md §1 の色
-const C = { shiraki: "#F3EDE1", shiraki2: "#EAE2D2", washi: "#FBF8F2", sumi: "#1E1B18", usuzumi: "#5C554D", mokume: "#CFC2AB" };
-
-const FONT = {
-  fude: { weight: 400, family: '"Yuji Syuku", "Shippori Mincho", serif' },
-  mincho: { weight: 600, family: '"Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif' },
-  title: { weight: 800, family: '"Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif' },
-  gothic: { weight: 400, family: '"Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif' },
-} as const;
-type FontRole = keyof typeof FONT;
+// 黒い舞台（.stage）の色。docs/design/system.md §1
+const C = { bg: "#000000", ink: "#ffffff", ink2: "#999999", line: "#333333" };
 
 const LOGO = "訪剣";
-const TAGLINE = "−TOKEN−　推しの刀に、会いにゆく。";
 /** 書体の読み込みを待つ最大の時間。過ぎたら、端末の書体で描く */
 const FONT_TIMEOUT_MS = 10_000;
 
 const PAD = 72;
 const RIGHT = YEAR_CARD_WIDTH - PAD;
-const PANEL = { x: PAD, y: 292, width: RIGHT - PAD, height: 800 };
-const NAMES = { x: PANEL.x + 56, y: PANEL.y + 44, width: PANEL.width - 112, height: PANEL.height - 128 };
-const REST_HEIGHT = 64;
+const NAMES = { x: PAD, y: 316, width: RIGHT - PAD, height: 790 };
 
-const fontOf = (role: FontRole, size: number) => `${FONT[role].weight} ${size}px ${FONT[role].family}`;
+type Weight = 200 | 400 | 700;
+/** サイトの書体（global.css の --font-sans）をそのまま使う */
+const fontOf = (weight: Weight, size: number) => `${weight} ${size}px ${getComputedStyle(document.body).fontFamily}`;
 
-/** 画像に出す文字の書体を読み込む。Google Fonts は文字の範囲ごとにファイルが分かれているため、使う文字を渡す */
+/** 画像に出す文字の書体を読み込む。書体は文字の範囲ごとにファイルが分かれているため、使う文字を渡す */
 async function loadFonts(content: YearCardContent): Promise<void> {
-  const text: Record<FontRole, string> = {
-    fude: "",
-    mincho: `0123456789ほか${content.unit}${content.stats.map((s) => s.unit).join("")}`,
-    title: LOGO + content.title,
-    gothic: TAGLINE + content.stats.map((s) => s.label).join(""),
+  const labels = content.stats.map((s) => s.label + s.unit).join("");
+  const text: Record<Weight, string> = {
+    200: `0123456789${content.title}`,
+    400: `0123456789ほか…${labels}${content.names.join("")}`,
+    700: LOGO,
   };
-  // 括弧などは縦書き用の字形に置き換わるため、置き換えたあとの文字で読み込む（長すぎる名の省略記号も含める）
-  for (const name of content.names) text[sayaFont(name.text, name.isGo)] += verticalChars(`${name.text}…`).join("");
-  const loading = (Object.keys(FONT) as FontRole[])
-    .filter((role) => text[role] !== "")
-    .map((role) => document.fonts.load(fontOf(role, 40), text[role]));
+  const loading = ([200, 400, 700] as const).map((weight) => document.fonts.load(fontOf(weight, 40), text[weight]));
   // 読み込めない書体があっても、端末の書体で描けるようにする
   await Promise.race([Promise.allSettled(loading), new Promise((resolve) => setTimeout(resolve, FONT_TIMEOUT_MS))]);
 }
 
-/** 横書きの文字を、字間を空けて描く（canvas の letterSpacing が使えないブラウザがあるため、1文字ずつ置く）。右端の位置を返す */
+/** 文字を描き、右端の位置を返す */
 function drawText(
   ctx: CanvasRenderingContext2D,
   text: string,
   x: number,
   y: number,
-  opts: { role: FontRole; size: number; color?: string; tracking?: number },
+  opts: { weight: Weight; size: number; color?: string },
 ): number {
-  ctx.font = fontOf(opts.role, opts.size);
-  ctx.fillStyle = opts.color ?? C.sumi;
-  ctx.textAlign = "left";
-  ctx.textBaseline = "alphabetic";
-  let at = x;
-  for (const char of text) {
-    ctx.fillText(char, at, y);
-    at += ctx.measureText(char).width + opts.size * (opts.tracking ?? 0);
-  }
-  return at;
+  ctx.font = fontOf(opts.weight, opts.size);
+  ctx.fillStyle = opts.color ?? C.ink;
+  ctx.fillText(text, x, y);
+  return x + ctx.measureText(text).width;
 }
 
-function line(ctx: CanvasRenderingContext2D, x1: number, y1: number, x2: number, y2: number, color: string, width = 2) {
-  ctx.strokeStyle = color;
-  ctx.lineWidth = width;
-  ctx.beginPath();
-  ctx.moveTo(x1, y1);
-  ctx.lineTo(x2, y2);
-  ctx.stroke();
+function rule(ctx: CanvasRenderingContext2D, x: number, y: number, width: number, color: string) {
+  ctx.fillStyle = color;
+  ctx.fillRect(x, Math.round(y), width, 2);
 }
 
 function draw(ctx: CanvasRenderingContext2D, content: YearCardContent): void {
-  ctx.fillStyle = C.shiraki;
+  ctx.fillStyle = C.bg;
   ctx.fillRect(0, 0, YEAR_CARD_WIDTH, YEAR_CARD_HEIGHT);
-  line(ctx, 36, 0, 36, YEAR_CARD_HEIGHT, C.mokume);
-  line(ctx, YEAR_CARD_WIDTH - 36, 0, YEAR_CARD_WIDTH - 36, YEAR_CARD_HEIGHT, C.mokume);
+  ctx.textAlign = "left";
+  ctx.textBaseline = "alphabetic";
 
-  // 見出しと二重罫
-  const logoEnd = drawText(ctx, LOGO, PAD, 104, { role: "title", size: 40, tracking: 0.16 });
-  drawText(ctx, TAGLINE, logoEnd + 14, 102, { role: "gothic", size: 24, color: C.usuzumi, tracking: 0.08 });
-  drawText(ctx, content.title, PAD, 218, { role: "title", size: 68, tracking: 0.08 });
-  line(ctx, PAD, 254, RIGHT, 254, C.sumi);
-  line(ctx, PAD, 260, RIGHT, 260, C.sumi);
+  drawText(ctx, LOGO, PAD, 108, { weight: 700, size: 38 });
+  drawText(ctx, content.title, PAD - 4, 254, { weight: 200, size: 100 });
+  rule(ctx, PAD, NAMES.y - 4, RIGHT - PAD, C.ink);
 
-  // 白鞘の枠（継ぎ目の線と目釘穴）
-  ctx.fillStyle = C.washi;
-  ctx.fillRect(PANEL.x, PANEL.y, PANEL.width, PANEL.height);
-  ctx.strokeStyle = C.mokume;
-  ctx.lineWidth = 2;
-  ctx.strokeRect(PANEL.x, PANEL.y, PANEL.width, PANEL.height);
-  const panelBottom = PANEL.y + PANEL.height;
-  for (const x of [PANEL.x + 28, PANEL.x + PANEL.width - 28]) line(ctx, x, PANEL.y + 1, x, panelBottom - 1, C.shiraki2);
-  ctx.strokeStyle = C.mokume;
-  ctx.beginPath();
-  ctx.arc(PANEL.x + PANEL.width / 2, panelBottom - 38, 11, 0, Math.PI * 2);
-  ctx.stroke();
-
-  // 刀の名（縦書き）
-  const layout = layoutNames(content.names.map((n) => n.text), { ...NAMES, restHeight: REST_HEIGHT });
-  const step = layout.size * NAME_LINE_HEIGHT;
-  ctx.fillStyle = C.sumi;
-  ctx.textAlign = "center";
-  ctx.textBaseline = "middle";
-  for (const name of layout.placed) {
-    const { text, isGo } = content.names[name.index];
-    ctx.font = fontOf(sayaFont(text, isGo), layout.size);
-    for (const [i, column] of name.columns.entries()) {
-      let y = NAMES.y + name.y;
-      for (const char of column) {
-        if (char !== null) ctx.fillText(char, NAMES.x + name.xs[i], y + step / 2);
-        y += char === null ? layout.size * 0.5 : step;
-      }
-    }
-  }
+  // 刀の名。1行ごとに細い線で区切る
+  ctx.font = fontOf(400, 100);
+  const layout = layoutNames(content.names, NAMES, (text) => ctx.measureText(text).width / 100);
+  const row = layout.size * NAME_ROW_HEIGHT;
+  const cells = layout.placed.map((p) => ({ ...p, color: C.ink }));
   if (layout.rest > 0) {
-    drawText(ctx, `ほか${layout.rest}${content.unit}`, NAMES.x, panelBottom - 72, { role: "mincho", size: 36, tracking: 0.06 });
+    // 「ほか○口」は、最後の1つ分の場所に入れる
+    const last = layout.placed[layout.placed.length - 1];
+    cells.push({ ...last, text: `ほか${layout.rest}${content.unit}`, y: last.y + row, color: C.ink2 });
+  }
+  for (const { text, x, y, width, color } of cells) {
+    drawText(ctx, text, NAMES.x + x, NAMES.y + y + row / 2 + layout.size * 0.36, { weight: 400, size: layout.size, color });
+    rule(ctx, NAMES.x + x, NAMES.y + y + row - 2, width, C.line);
   }
 
   // 数
-  const cell = (RIGHT - PAD) / content.stats.length;
+  const cell = (RIGHT - PAD) / 3;
   for (const [i, stat] of content.stats.entries()) {
-    const x = PAD + cell * i + (i === 0 ? 0 : 32);
-    if (i > 0) line(ctx, PAD + cell * i, 1138, PAD + cell * i, 1270, C.mokume);
-    drawText(ctx, stat.label, x, 1164, { role: "gothic", size: 28, color: C.usuzumi, tracking: 0.06 });
-    const end = drawText(ctx, String(stat.value), x, 1262, { role: "mincho", size: 88 });
-    drawText(ctx, stat.unit, end + 10, 1260, { role: "mincho", size: 40 });
+    const x = PAD + cell * i;
+    drawText(ctx, stat.label, x, 1172, { weight: 400, size: 28, color: C.ink2 });
+    const end = drawText(ctx, String(stat.value), x - 4, 1278, { weight: 200, size: 104 });
+    drawText(ctx, stat.unit, end + 8, 1276, { weight: 400, size: 32 });
   }
 }
 
