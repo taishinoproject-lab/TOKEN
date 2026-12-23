@@ -16,6 +16,32 @@
   outline: 3px solid #c8200e;
   outline-offset: 2px;
 }
+/* 全国地図のピン。見える丸は小さくし、押せる範囲（.token-hit）は広く取る。近くの館をまとめたものには、館の数を入れる */
+.token-hit {
+  display: grid;
+  place-items: center;
+}
+.token-hit .token-pin {
+  width: 18px;
+  height: 18px;
+}
+.token-hit .token-pin[data-count] {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-width: 2px;
+  font: 700 0.8125rem/1 var(--font-sans);
+  color: #fff;
+}
+.token-hit .token-pin--upcoming[data-count] {
+  color: #000;
+}
+.token-hit:focus-visible {
+  outline: 3px solid #c8200e;
+  outline-offset: 2px;
+  border-radius: 9999px;
+}
 /* 凡例などで使う、ピンと同じ見た目の丸 */
 .token-pin-swatch {
   display: inline-block;
@@ -25,6 +51,17 @@
   border-radius: 9999px;
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.45);
   vertical-align: -2px;
+}
+.token-pin-swatch[data-count] {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  background-color: #000;
 }
 /* 地図の中は、地図の絵に合わせて常に明るい表示の色にする */
 .token-map .leaflet-container {
@@ -52,4 +89,43 @@
 .token-map .token-unverified {
   font-weight: 700;
   color: #c8200e;
+}
+/* 全国地図は縮尺を細かく刻むので、地図の画像の継ぎ目に細い線が見える。画像を少しだけ大きくして重ね、線を消す
+   （Leaflet は継ぎ目対策に明るさを足し合わせるが、重ねると逆に白い線になるので、ふつうの重ね方に戻す） */
+.token-map .leaflet-tile {
+  width: 256.6px !important;
+  height: 256.6px !important;
+  mix-blend-mode: normal !important;
+}
+/* 全国地図の吹き出し。館名を太く、会期はその上か下に小さく出す */
+.token-map .leaflet-popup-content p {
+  margin: 0;
+}
+.token-map .leaflet-popup-content ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.token-map .leaflet-popup-content li {
+  padding: 6px 0;
+}
+.token-map .leaflet-popup-content li + li {
+  border-top: 1px solid #d9d9d9;
+}
+.token-map .leaflet-popup-content small {
+  display: block;
+  font-size: 0.75rem;
+  color: #555;
+  font-variant-numeric: tabular-nums;
+}
+.token-map .token-venue {
+  font-weight: 700;
+}
+.token-map .token-count {
+  font-size: 0.75rem;
+  color: #555;
+}
+.token-map .token-visited {
+  font-size: 0.75rem;
+  font-weight: 400;
 }

@@ -105,3 +105,8 @@ export function prefectureOrder(name: string): number {
 export function findRegion(slug: string): Region | undefined {
   return REGIONS.find((r) => r.slug === slug);
 }
+
+/** 「地方」を省いた短い名前（「関東」）。目次のように、地方の名前だけを並べる所で使う。 */
+export function shortRegionName(region: Region): string {
+  return region.name.replace(/地方$/, "");
+}

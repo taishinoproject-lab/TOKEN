@@ -5,27 +5,35 @@ import PageHeader from "../components/ui/PageHeader.astro";
 import ExhibitionTabs from "../components/ui/ExhibitionTabs.astro";
 import CoverageNote from "../components/CoverageNote.astro";
 import ExhibitionMap from "../components/map/ExhibitionMap.tsx";
+import VenueList from "../components/map/VenueList.tsx";
 import { todayJst } from "../lib/date";
 import { toMapData } from "../lib/map-data";
 
 const venues = (await getCollection("venues")).map((e) => e.data);
 const exhibitions = (await getCollection("exhibitions")).map((e) => e.data);
 const buildToday = todayJst();
-// 地図に必要な項目だけを埋め込む。開催中・開催予定の判定は、ブラウザで今日の日付を使ってやり直す。
+// 地図と一覧に必要な項目だけを埋め込む。開催中・開催予定の判定は、ブラウザで今日の日付を使ってやり直す。
 const mapData = toMapData(venues, exhibitions, buildToday);
 ---
 
-<BaseLayout title="展覧会の地図" current="exhibitions" width="full" description="開催中・開催予定の刀剣の展覧会がある館を、全国の地図で示します。">
+<BaseLayout title="展覧会の地図" current="exhibitions" width="full" description="開催中・開催予定の刀剣の展覧会がある館を、全国の地図と地方ごとの一覧で示します。">
   <div class="wrap">
-    <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title="地図" id="h-map" lead="開催中・開催予定の展覧会がある館です。ピンを押すと、館名と展覧会が表示されます。" />
+    <PageHeader crumbs={[{ label: "展覧会", href: "/exhibitions" }]} title="地図" id="h-map" lead="開催中・開催予定の展覧会を、場所から探せます。" />
     <ExhibitionTabs current="map" />
     <section class="sec" data-first aria-labelledby="h-map">
-      <ExhibitionMap client:only="react" data={mapData} buildToday={buildToday}>
-        {/* 地図と一覧が入るまで画面1つ分の高さを取り、下の文章とフッターが動いて見えないようにする。地図が入ると、この要素ごと消える */}
-        <div slot="fallback" class="min-h-svh">
+      <ExhibitionMap client:only="react" data={mapData}>
+        {/* 地図が入るまで、同じ高さを取っておく。地図が入ると、この要素ごと消える */}
+        <div slot="fallback" class="map-box">
           <p class="empty">地図を読み込んでいます…</p>
         </div>
       </ExhibitionMap>
+      <ul class="map-legend" aria-label="地図の印">
+        <li><span class="token-pin-swatch token-pin--ongoing" aria-hidden="true"></span>黒は開催中</li>
+        <li><span class="token-pin-swatch token-pin--upcoming" aria-hidden="true"></span>灰色は開催予定だけ</li>
+        <li><span class="token-pin-swatch" data-count aria-hidden="true">3</span>数字は近くの館の数</li>
+      </ul>
+      <p class="note-line">丸を押すと、館と会期が出ます。<span class="map-touch">地図は2本指で動きます。</span></p>
+      <VenueList client:load data={mapData} buildToday={buildToday} />
       <CoverageNote />
     </section>
   </div>
