@@ -819,9 +819,10 @@
     color: var(--color-ink);
     white-space: nowrap;
   }
-  /* 短い一覧（/exhibitions）。題名は最後の1文字だけが次の行に落ちないように、会場と刀は県名や刀の名の途中で割れないようにする */
+  /* 短い一覧（/exhibitions）。題名は言葉の途中で割れないように（文節で折り返す）、会場と刀は県名や刀の名の途中で割れないようにする */
   .ex-list[data-brief] .t {
-    text-wrap: balance;
+    text-wrap: pretty;
+    word-break: auto-phrase;
   }
   .ex-list[data-brief] .v {
     word-break: keep-all;
@@ -948,10 +949,24 @@
     border: 0;
   }
   details.notice summary {
-    padding: 11px 0;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
     font-weight: 400;
     color: var(--color-ink-2);
     cursor: pointer;
+    list-style: none;
+  }
+  details.notice summary::-webkit-details-marker {
+    display: none;
+  }
+  /* 畳む欄の印は、出典・カレンダー・基礎知識とそろえる */
+  details.notice summary::before {
+    content: "＋";
+    margin-right: 6px;
+  }
+  details.notice[open] summary::before {
+    content: "－";
   }
   details.notice ul {
     padding: 4px 0 20px;
