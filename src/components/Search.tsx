@@ -43,14 +43,13 @@ function smithsWithBasis({ attributions }: SwordIndexEntry) {
 function SwordSub({ sword, alias }: { sword: SwordIndexEntry; alias?: string }) {
   const aliasText = alias ? `別名 ${alias}` : "";
   if (sword.subtitle) {
-    return <span className="search-sub search-mei">{[aliasText, sword.subtitle, sword.holder].filter(Boolean).join("　")}</span>;
+    return <span className="search-sub search-mei">{[aliasText, sword.subtitle].filter(Boolean).join("　")}</span>;
   }
-  if (!aliasText && !sword.holder && sword.attributions.length === 0) return null;
+  if (!aliasText && sword.attributions.length === 0) return null;
   return (
     <span className="search-sub">
       {aliasText && `${aliasText}　`}
       {smithsWithBasis(sword)}
-      {sword.holder && `　${sword.holder}`}
     </span>
   );
 }
@@ -59,6 +58,12 @@ function SwordSub({ sword, alias }: { sword: SwordIndexEntry; alias?: string }) 
 function SmithLine({ hit }: { hit: SwordHit }) {
   if (!hit.viaSmith || !hit.sword.subtitle) return null;
   return <span className="search-meta">刀匠：{smithsWithBasis(hit.sword)}</span>;
+}
+
+/** 所蔵先。展示の予定が分からない刀には、次の手がかりとして出す。見分けの付かない刀（twin）には、いつも出す */
+function HolderLine({ sword, line }: { sword: SwordIndexEntry; line: SwordDisplayLine }) {
+  if (!sword.holder || (line.kind !== "none" && !sword.twin)) return null;
+  return <span className="search-meta">所蔵：{sword.holder}</span>;
 }
 
 /** いま会えるか、いつ会えるか。色だけに頼らず、必ず言葉でも書く。inPrefecture は、見出しに都道府県名があるとき */
@@ -101,7 +106,7 @@ interface SwordItemProps {
   inPrefecture?: boolean;
 }
 
-/** 検索結果の刀。名前と添え書き、会えるかどうかだけを出す。刀匠・所蔵などは刀のページにある（文字を増やさないため） */
+/** 検索結果の刀。どの刀も、名前と添え書き、会えるかどうか（予定がなければ所蔵先も）の順にそろえる。刀匠などは刀のページにある */
 export function SwordItem({ hit, line, featured = false, inPrefecture = false }: SwordItemProps) {
   const { sword, alias, viaTerm } = hit;
   if (featured) {
@@ -114,6 +119,7 @@ export function SwordItem({ hit, line, featured = false, inPrefecture = false }:
         </a>
         <SwordSub sword={sword} />
         <DisplayLine line={line} />
+        <HolderLine sword={sword} line={line} />
         <SmithLine hit={hit} />
         <NameNote hit={hit} />
       </li>
@@ -128,6 +134,7 @@ export function SwordItem({ hit, line, featured = false, inPrefecture = false }:
         <SwordSub sword={sword} alias={alias} />
       </div>
       <DisplayLine line={line} inPrefecture={inPrefecture} />
+      <HolderLine sword={sword} line={line} />
       <SmithLine hit={hit} />
       <NameNote hit={hit} />
     </li>

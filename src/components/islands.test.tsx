@@ -470,8 +470,13 @@ describe("SwordItem（検索結果の刀）", () => {
     expect(show({ alias: "髭架空" })).toBe("架空丸別名 髭架空　太刀 銘 架空予定なし");
   });
 
-  it("見分けの付かない刀には、名前の横に所蔵先を添える", () => {
-    expect(show({ sword: { ...hit.sword, holder: "架空寺" } as typeof hit.sword })).toBe("架空丸太刀 銘 架空　架空寺予定なし");
+  it("所蔵先は、予定の分からない刀にだけ出す。見分けの付かない刀には、予定があっても出す", () => {
+    const sword = { ...hit.sword, holder: "架空寺" } as typeof hit.sword;
+    expect(show({ sword })).toBe("架空丸太刀 銘 架空予定なし所蔵：架空寺");
+    const soon = { kind: "upcoming_exhibition" as const, lead: "1月8日（金）から", venue, tail: null, unverified: false };
+    const at = (over: object) => text(renderToStaticMarkup(<SwordItem hit={{ ...hit, sword: { ...sword, ...over } }} line={soon} />));
+    expect(at({})).not.toContain("所蔵");
+    expect(at({ twin: true })).toContain("所蔵：架空寺");
   });
 });
 

@@ -245,7 +245,7 @@ describe("流派単位の刀匠（D-012）", () => {
     expect(result.swords.map((h) => attributionLabels(h.sword))).toEqual([["架空一文字派（流派）（在銘）"]]);
   });
 
-  it("名前も銘も同じ別の刀は、所蔵先で見分けられる。見分けられる刀や、所蔵先が不明の刀には入れない", () => {
+  it("名前も銘も同じ別の刀には印（twin）を付け、所蔵先で見分けられる。不明の所蔵先は入れない", () => {
     const go = { go: "庖丁正宗", go_reading: "ほうちょうまさむね" };
     const twins = buildSearchIndex(
       [
@@ -260,7 +260,11 @@ describe("流派単位の刀匠（D-012）", () => {
     const r = searchIndex(twins, "庖丁正宗");
     expect(r.featured).toBeNull();
     expect(r.swords.map((h) => h.sword.holder).sort()).toEqual(["架空文庫", "架空美術館"]);
-    for (const id of ["unknown", "unknown-2", "single"]) expect(twins.swords.find((x) => x.id === id)).not.toHaveProperty("holder");
+    const of = (id: string) => twins.swords.find((x) => x.id === id);
+    expect(of("twin-a")).toHaveProperty("twin", true);
+    expect(of("single")).toHaveProperty("holder", "架空美術館");
+    expect(of("single")).not.toHaveProperty("twin");
+    for (const id of ["unknown", "unknown-2"]) expect(of(id)).not.toHaveProperty("holder");
   });
 });
 
@@ -402,15 +406,17 @@ describe("公開データでの検索", () => {
     expect((r.featured ?? r.swords[0]).alias).toBe(alias);
   });
 
-  it("名前の横の添え書きが同じ刀には、見分けるための所蔵先が入っている", () => {
-    const groups = new Map<string, string[]>();
+  it("名前の横の添え書きが同じ刀には、見分けるための印（twin）と所蔵先が入っている", () => {
+    const groups = new Map<string, typeof real.swords>();
     for (const s of real.swords) {
       const look = JSON.stringify([s.heading, s.subtitle, attributionLabels(s)]);
-      groups.set(look, [...(groups.get(look) ?? []), s.holder ?? ""]);
+      groups.set(look, [...(groups.get(look) ?? []), s]);
     }
-    for (const [look, holders] of groups) {
-      if (holders.length > 1) expect(holders, look).not.toContain("");
-      else expect(holders, look).toEqual([""]);
+    for (const [look, list] of groups) {
+      for (const s of list) {
+        expect(s.twin === true, look).toBe(list.length > 1);
+        if (list.length > 1) expect(s.holder, look).toBeTruthy();
+      }
     }
   });
 

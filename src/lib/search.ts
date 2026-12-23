@@ -25,8 +25,10 @@ export interface SwordIndexEntry {
   heading: string;
   /** 号がある刀の「種別＋銘」。号がない刀は見出しが「種別＋銘」なので空にし、代わりに刀匠（attributions）を名前に添える */
   subtitle: string;
-  /** 所蔵先。名前も銘も刀匠も同じ別の刀（例：2口ある庖丁正宗）があって、見分けられないときだけ入れる */
+  /** 所蔵先。展示の予定が分からない刀に、次の手がかりとして出す。不明なら省略 */
   holder?: string;
+  /** 名前も銘も刀匠も同じ別の刀がある（例：2口ある庖丁正宗）。見分けられるように、所蔵先をいつも出す */
+  twin?: true;
   /** smith_name は表示用の名前（流派なら「（流派）」付き） */
   attributions: { smith_id: string; smith_name: string | null; basis: AttributionBasis }[];
   /** 号・別名などの照合用（go、go_reading、aliases、search_readings を正規化したもの）。強調表示する完全一致の判定に使う（D-013） */
@@ -166,7 +168,8 @@ export function buildSearchIndex(
         id: sw.id,
         heading,
         subtitle,
-        ...((lookCount.get(look) ?? 0) > 1 && holder && holder !== HOLDER_UNKNOWN ? { holder } : {}),
+        ...(holder && holder !== HOLDER_UNKNOWN ? { holder } : {}),
+        ...((lookCount.get(look) ?? 0) > 1 ? { twin: true as const } : {}),
         attributions: sw.attributions.map((a) => ({
           smith_id: a.smith_id,
           smith_name: smithNameById.get(a.smith_id) ?? null,
