@@ -1,11 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { catalogNumber, hasDesignationMark, isLegacyPlaceholderSource, latestRetrievedAt, meiText, sourceNumbers, uniqueSources } from "./ui-format";
+import { catalogNumber, hasDesignationMark, isLegacyPlaceholderSource, latestRetrievedAt, meiText, sourceNumbers, uniqueSources, venueWithPrefecture } from "./ui-format";
 
 describe("ui-format", () => {
   it("目録の番号を2桁にそろえる", () => {
     expect(catalogNumber(0)).toBe("01");
     expect(catalogNumber(11)).toBe("12");
     expect(catalogNumber(99)).toBe("100");
+  });
+
+  it("館名に都道府県名を添える。分からなければ館名だけ", () => {
+    expect(venueWithPrefecture("徳川美術館", "愛知県")).toBe("徳川美術館（愛知県）");
+    expect(venueWithPrefecture("徳川美術館")).toBe("徳川美術館");
   });
 
   it("未指定・不明には指定の印を出さない", () => {

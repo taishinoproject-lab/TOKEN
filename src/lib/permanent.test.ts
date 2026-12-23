@@ -5,7 +5,7 @@ import { groupExhibitions } from "./listing";
 import { activeNotices, noticePeriodText } from "./notices";
 import { swordStatus } from "./status";
 import { formatSession, swordStatusView } from "./status-view";
-import { endingSoon, nowOnDisplay } from "./top-page";
+import { nowOnDisplay, remainingText } from "./top-page";
 
 const permanent = {
   id: "p",
@@ -26,11 +26,11 @@ describe("常設展示", () => {
     expect(formatSession(permanent.start_date, null, true)).not.toContain("2026年");
   });
 
-  it("一覧では、開催中と分けて出す。会期終了が近い展覧会には出さない", () => {
+  it("一覧では、開催中と分けて出す。残りの日数は出さない", () => {
     const groups = groupExhibitions([permanent], "2027-06-01");
     expect(groups.permanent).toHaveLength(1);
     expect(groups.ongoing).toHaveLength(0);
-    expect(endingSoon([permanent], "2027-06-01")).toEqual([]);
+    expect(remainingText(permanent.end_date, "2027-06-01")).toBeNull();
   });
 
   it("カレンダーの予定にはしない", () => {

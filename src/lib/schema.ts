@@ -154,16 +154,28 @@ export const accessNoteSchema = z.strictObject({
   source_urls: sourceUrls,
 });
 
+/**
+ * 検索でだけ使う読み（D-055）。画面には出さない。
+ * 根拠は、画面に出る sources に混ぜず、読みごとに持つ（刀剣の専門サイトなども根拠にしてよいため）
+ */
+export const searchReadingSchema = z.strictObject({
+  reading: z.string().regex(/^[ぁ-ゖー]+$/, { error: "検索用の読みは、ひらがなだけで書いてください" }),
+  /** 読みを確かめたページ */
+  source_url: httpUrl,
+  /** そのページでの読みの表記（例:「髭切（ひげきり）」「Sōza Samonji」） */
+  source_text: z.string().min(1),
+  retrieved_at: isoDateSchema,
+  /** 号・別名などの呼び名を持たない刀に付けるときに必要。読みがこの1口を指すと分かる根拠と、それを確かめた公的なページ */
+  identified_by: z.strictObject({ text: z.string().min(1), source_url: httpUrl }).optional(),
+});
+
 export const swordSchema = z.strictObject({
   id: idSchema,
   go: z.string().min(1).nullable(),
   go_reading: z.string().min(1).nullable(),
   aliases: z.array(z.string()),
-  // 別名の読み（ひらがな）。検索でだけ使い、画面には出さない（D-013）。根拠は sources に入れる
-  alias_readings: z
-    .array(z.string().regex(/^[ぁ-ゖー]+$/, { error: "別名の読みは、ひらがなだけで書いてください" }))
-    .min(1)
-    .optional(),
+  // 検索でだけ使う、号・別名などの読み（D-055）。画面に出す号の読みは go_reading に入れる
+  search_readings: z.array(searchReadingSchema).min(1).optional(),
   // 検索でだけ使う呼び名（D-035）。号・別名としては画面に出さない。name_note が必要
   search_terms: z.array(z.string().min(1)).min(1).optional(),
   // 呼び名についての短い説明。根拠は sources に入れる

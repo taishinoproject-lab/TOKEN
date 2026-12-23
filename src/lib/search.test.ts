@@ -9,7 +9,7 @@ import { MatchLevel, attributionLabels, buildSearchIndex, searchIndex } from "./
 type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
 type SwordFixture = Pick<
   Sword,
-  "id" | "go" | "go_reading" | "aliases" | "alias_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"
+  "id" | "go" | "go_reading" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"
 >;
 
 const smith = (id: string, name: string, reading: string, extra: Partial<SmithFixture> = {}): SmithFixture => ({
@@ -86,7 +86,7 @@ const swords: SwordFixture[] = [
     go: "鬼切丸",
     go_reading: "おにきりまる",
     aliases: ["髭切"],
-    alias_readings: ["ひげきり"],
+    search_readings: [{ reading: "ひげきり", source_url: "https://example.com/yomi", source_text: "髭切（ひげきり）", retrieved_at: "2026-12-23" }],
     mei: "安綱",
     attributions: [{ smith_id: "fx-yasutsuna", basis: "伝" }],
   }),
@@ -144,6 +144,10 @@ describe("searchIndex（data-model.md §10.3 の例）", () => {
     expect(r.featured?.level).toBe(MatchLevel.Exact);
     expect(r.featured?.sword.heading).toBe("鬼切丸");
     expect(r.swords).toEqual([]);
+  });
+
+  it("検索用の読みの根拠は、検索用のデータに入れない（D-055）", () => {
+    expect(JSON.stringify(index)).not.toContain("example.com/yomi");
   });
 
   it("別名の読み（ひげきり）でも、カタカナでも、その刀が強調される", () => {
@@ -284,7 +288,48 @@ describe("公開データでの検索", () => {
     ["じろうだち", "jirotachi"],
     ["てんこうまる", "tenkomaru"],
     ["きょうごくまさむね", "kyogoku-masamune"],
+    // 専門サイトなどで確かめた、検索用の読み（D-055）
+    ["にっかりあおえ", "nikkari-aoe"],
+    ["ニッカリアオエ", "nikkari-aoe"],
+    ["おおでんたみつよ", "odenta"],
+    ["おおてんたみつよ", "odenta"],
+    ["まえだとうしろう", "maeda-toshiro"],
+    ["ごけかねみつ", "goke-kanemitsu"],
+    ["どうよいちもんじ", "doyo-ichimonji"],
+    ["あつしとうしろう", "atsu-toshiro"],
+    ["そはやのつるぎ", "sohaya-no-tsuruki"],
+    ["さよさもんじ", "sayo-samonji"],
+    ["よしもとさもんじ", "yoshimoto-samonji"],
+    ["そうさんさもんじ", "yoshimoto-samonji"],
+    ["おおくりから", "okurikara-hiromitsu"],
+    ["たろうたち", "tarotachi"],
+    ["じろうたち", "jirotachi"],
+    ["ちゃたんなきり", "chatan-nakiri"],
+    ["ちがねまる", "jiganemaru"],
+    ["かしわだち", "kashiwatachi"],
+    ["きつねがさきためつぐ", "kitsunegasaki"],
+    // 号も別名もない刀。どの1口を指すかを確かめたものだけ（identified_by）
+    ["むつのかみよしゆき", "mutsunokami-yoshiyuki-katana-1"],
+    ["いずみのかみかねさだ", "aizu-kanesada-katana-1"],
+    ["こびぜんのぶふさ", "nobufusa-tachi-1"],
+    ["さぶろうくにむね", "bizen-kunimune-tachi-3"],
   ])("「%s」で %s を強調表示する", (query, id) => {
     expect(searchIndex(real, query).featured?.sword.id).toBe(id);
+  });
+
+  it("検索用の読み（search_readings）は、すべてその刀を返す。2口以上に当たる読みは強調表示しない", () => {
+    const readings = (swordsData as unknown as SwordFixture[]).flatMap((s) => (s.search_readings ?? []).map((r) => ({ id: s.id, query: r.reading })));
+    expect(readings.length).toBeGreaterThan(0);
+    for (const { id, query } of readings) {
+      const owners = real.swords.filter((s) => s.goKeys.includes(query)).map((s) => s.id);
+      const r = searchIndex(real, query);
+      expect(owners, query).toContain(id);
+      if (owners.length === 1) {
+        expect(r.featured?.sword.id, query).toBe(id);
+      } else {
+        expect(r.featured, query).toBeNull();
+        expect(ids(r.swords), query).toContain(id);
+      }
+    }
   });
 });

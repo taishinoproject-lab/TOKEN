@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import type { NewsExhibition } from "../../lib/news";
-import { NewsPageView, NewsTopView } from "./NewsList";
+import { NewsPageView } from "./NewsList";
 
 const news = (id: string, over: Partial<NewsExhibition> = {}): NewsExhibition => ({
   id,
@@ -18,7 +18,6 @@ const news = (id: string, over: Partial<NewsExhibition> = {}): NewsExhibition =>
   ...over,
 });
 const page = (list: NewsExhibition[], today: string) => renderToStaticMarkup(<NewsPageView exhibitions={list} today={today} />);
-const top = (list: NewsExhibition[], today: string) => renderToStaticMarkup(<NewsTopView exhibitions={list} today={today} />);
 
 describe("NewsPageView（/news の一覧）", () => {
   it("載せた日の見出しの下に、展覧会名・館・都道府県・会期・状態・刀を出す", () => {
@@ -41,20 +40,5 @@ describe("NewsPageView（/news の一覧）", () => {
 
   it("新着がなければ、展覧会の一覧を案内する", () => {
     expect(page([news("a")], "2026-12-28")).toContain('href="/exhibitions"');
-  });
-});
-
-describe("NewsTopView（トップの小さな欄）", () => {
-  it("直近3件と、/news へのリンクを出す", () => {
-    const out = top(["a", "b", "c", "d"].map((id) => news(id)), "2026-12-22");
-    expect(out).toContain("新着の展覧会");
-    expect(out.match(/<li>/g)).toHaveLength(3);
-    expect(out).toContain('href="/news"');
-    expect(out).toContain("12月21日に掲載");
-  });
-
-  it("新着がないときは、欄ごと出さない", () => {
-    expect(top([news("a")], "2026-12-28")).toBe("");
-    expect(top([], "2026-12-22")).toBe("");
   });
 });

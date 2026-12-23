@@ -6,6 +6,11 @@ export function catalogNumber(index: number): string {
   return String(index + 1).padStart(2, "0");
 }
 
+/** 館名に都道府県名を添える。「徳川美術館（愛知県）」。都道府県が分からなければ館名だけ */
+export function venueWithPrefecture(name: string, prefecture?: string): string {
+  return prefecture ? `${name}（${prefecture}）` : name;
+}
+
 /** 指定の印を出すか。「未指定」「不明」は出さない */
 export function hasDesignationMark(designation: Designation | null | undefined): designation is Designation {
   return Boolean(designation) && designation !== "未指定" && designation !== "不明";

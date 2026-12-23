@@ -1,10 +1,9 @@
-// 新しく載せた展示（D-039）。/news の一覧（載せた日ごと）と、トップの小さな欄（直近3件）。
+// 新しく載せた展示（D-039）。/news の一覧（載せた日ごと）。
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って判定し直す。
 import { useEffect, useState } from "react";
-import { daysBetween, formatFullDate, formatMonthDayJa, todayJst } from "../../lib/date";
+import { daysBetween, formatFullDate, todayJst } from "../../lib/date";
 import {
   groupByAddedDate,
-  NEWS_TOP_OPTIONS,
   newsItems,
   swordNamesText,
   type NewsExhibition,
@@ -19,12 +18,10 @@ import "./news.css";
 interface Props {
   exhibitions: NewsExhibition[];
   buildToday: string;
-  /** page：/news の一覧、top：トップの小さな欄 */
-  variant: "page" | "top";
 }
 
 /** 左の日付は、展覧会の一覧と同じく、開催中なら終了日、開催予定なら開始日にする */
-function toListItem({ exhibition: ex, status, swords }: NewsItem, today: string, showAdded: boolean): ExListItem {
+function toListItem({ exhibition: ex, status, swords }: NewsItem, today: string): ExListItem {
   const view = exhibitionStatusView(status);
   const names = swordNamesText(swords);
   const end = status === "ongoing" ? ex.end_date : null;
@@ -40,7 +37,6 @@ function toListItem({ exhibition: ex, status, swords }: NewsItem, today: string,
     notes: [
       formatSession(ex.start_date, ex.end_date, ex.permanent),
       ...(names ? [`会える有名な刀：${names}`] : []),
-      ...(showAdded ? [`${formatMonthDayJa(ex.added_at)}に掲載`] : []),
     ],
     badge: (
       <StatusBadge tone={view.tone} size="sm">
@@ -68,38 +64,17 @@ export function NewsPageView({ exhibitions, today }: { exhibitions: NewsExhibiti
             {formatFullDate(date)}
             <span>{items.length}件</span>
           </h2>
-          <ExList items={items.map((item) => toListItem(item, today, false))} />
+          <ExList items={items.map((item) => toListItem(item, today))} />
         </section>
       ))}
     </div>
   );
 }
 
-/** 新着がないときは、見出しも含めて何も出さない */
-export function NewsTopView({ exhibitions, today }: { exhibitions: NewsExhibition[]; today: string }) {
-  const items = newsItems(exhibitions, today, NEWS_TOP_OPTIONS);
-  if (items.length === 0) return null;
-  return (
-    <section className="sec news" aria-labelledby="h-news">
-      <div className="wrap">
-        <div className="sec-h">
-          <h2 id="h-news">新着の展覧会</h2>
-          <span className="aside">直近の{items.length}件</span>
-        </div>
-        <ExList items={items.map((item) => toListItem(item, today, true))} />
-        <p className="more">
-          <a href="/news">新着の展覧会をすべて見る</a>
-        </p>
-      </div>
-    </section>
-  );
-}
-
-export default function NewsList({ exhibitions, buildToday, variant }: Props) {
+export default function NewsList({ exhibitions, buildToday }: Props) {
   const [today, setToday] = useState(buildToday);
   useEffect(() => {
     setToday(todayJst());
   }, []);
-  const View = variant === "top" ? NewsTopView : NewsPageView;
-  return <View exhibitions={exhibitions} today={today} />;
+  return <NewsPageView exhibitions={exhibitions} today={today} />;
 }

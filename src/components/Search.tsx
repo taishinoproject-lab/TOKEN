@@ -14,6 +14,7 @@ import {
   type SwordIndexEntry,
 } from "../lib/search";
 import { NO_DISPLAY_DATA, searchPrefecture, swordDisplayLine, type PrefectureResult, type SwordDisplayLine } from "../lib/search-display";
+import { venueWithPrefecture } from "../lib/ui-format";
 import AttributionMark from "./ui/AttributionMark";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
 
@@ -54,9 +55,7 @@ function DisplayLine({ line }: { line: SwordDisplayLine }) {
       {venue && (
         <>
           {" "}
-          <span>
-            {venue.name}（{venue.prefecture}）
-          </span>
+          <span>{venueWithPrefecture(venue.name, venue.prefecture)}</span>
         </>
       )}
       {tail && (

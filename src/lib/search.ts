@@ -28,7 +28,7 @@ export interface SwordIndexEntry {
   holder?: string;
   /** smith_name は表示用の名前（流派なら「（流派）」付き） */
   attributions: { smith_id: string; smith_name: string | null; basis: AttributionBasis }[];
-  /** 号・別名の照合用（go、go_reading、aliases、alias_readings を正規化したもの）。強調表示する完全一致の判定に使う（D-013） */
+  /** 号・別名などの照合用（go、go_reading、aliases、search_readings を正規化したもの）。強調表示する完全一致の判定に使う（D-013） */
   goKeys: string[];
   /** 検索でだけ使う呼び名の照合用と、その説明（D-035）。ない刀では省略 */
   termKeys?: string[];
@@ -88,7 +88,7 @@ const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[
 ];
 
 type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
-type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "alias_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note">;
+type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note">;
 
 export function buildSearchIndex(
   swords: readonly SwordForIndex[],
@@ -121,7 +121,7 @@ export function buildSearchIndex(
           smith_name: smithNameById.get(a.smith_id) ?? null,
           basis: a.basis,
         })),
-        goKeys: uniqueNonEmpty([sw.go, sw.go_reading, ...sw.aliases, ...(sw.alias_readings ?? [])]),
+        goKeys: uniqueNonEmpty([sw.go, sw.go_reading, ...sw.aliases, ...(sw.search_readings ?? []).map((r) => r.reading)]),
         ...(sw.search_terms ? { termKeys: uniqueNonEmpty(sw.search_terms) } : {}),
         ...(sw.name_note ? { nameNote: sw.name_note } : {}),
         keys: uniqueNonEmpty([...sw.aliases, sw.mei === MEI_UNKNOWN ? "" : sw.mei, name.heading, bladeAndMei(sw)]),

@@ -424,21 +424,43 @@ describe("館のお知らせ（D-033）", () => {
   });
 });
 
-describe("別名の読み（D-013）", () => {
+describe("検索でだけ使う読み（D-055）", () => {
   const run = (fields: Record<string, unknown>) => {
     const data = validData();
     Object.assign(data.swords[0], fields);
     return validateData(data as RawData, today).errors.map((e) => e.message).join("\n");
   };
-
-  it("別名があり、ひらがなの読みなら通る", () => {
-    expect(run({ aliases: ["架空切"], alias_readings: ["かくうぎり"] })).toBe("");
+  const yomi = (reading: string, extra: Record<string, unknown> = {}) => ({
+    reading,
+    source_url: "https://example.com/yomi",
+    source_text: `架空切（${reading}）`,
+    retrieved_at: "2026-10-01",
+    ...extra,
   });
 
-  it("別名がない、ひらがな以外が混じる、空の配列はエラー", () => {
-    expect(run({ aliases: [], alias_readings: ["かくうぎり"] })).toContain("aliases（別名）が必要です");
-    expect(run({ aliases: ["架空切"], alias_readings: ["カクウ切"] })).toContain("ひらがなだけ");
-    expect(run({ aliases: ["架空切"], alias_readings: [] })).not.toBe("");
+  it("号か別名があり、ひらがなの読みと根拠があれば通る", () => {
+    expect(run({ go: null, go_reading: null, aliases: ["架空切"], search_readings: [yomi("かくうぎり")] })).toBe("");
+    expect(run({ go: "架空切", go_reading: null, aliases: [], search_readings: [yomi("かくうぎり")] })).toBe("");
+  });
+
+  it("号も別名もない刀には、検索用の呼び名か、その刀を指すと分かる根拠が必要", () => {
+    const nameless = { go: null, go_reading: null, aliases: [] };
+    const identified_by = { text: "架空家に伝わった、架空美術館の刀。", source_url: "https://example.com/sword" };
+    expect(run({ ...nameless, search_readings: [yomi("かくうぎり")] })).toContain("identified_by");
+    expect(run({ ...nameless, search_readings: [yomi("かくうぎり", { identified_by })] })).toBe("");
+    expect(run({ ...nameless, search_readings: [yomi("かくうぎり", { identified_by: { text: "根拠のページなし" } })] })).not.toBe("");
+    expect(run({ ...nameless, search_terms: ["架空切"], name_note: "所蔵館の呼び名は「架空」です。", search_readings: [yomi("かくうぎり")] })).toBe("");
+  });
+
+  it("ひらがな以外が混じる、空の配列、根拠がないものはエラー", () => {
+    expect(run({ go: "架空切", search_readings: [yomi("カクウ切")] })).toContain("ひらがなだけ");
+    expect(run({ go: "架空切", search_readings: [] })).not.toBe("");
+    expect(run({ go: "架空切", search_readings: [yomi("かくうきり", { source_url: undefined })] })).not.toBe("");
+  });
+
+  it("go_reading やほかの読みと同じものはエラー", () => {
+    expect(run({ go: "架空切", go_reading: "かくうぎり", search_readings: [yomi("かくうぎり")] })).toContain("重なっています");
+    expect(run({ go: "架空切", go_reading: null, search_readings: [yomi("かくうぎり"), yomi("かくうぎり")] })).toContain("重なっています");
   });
 });
 
