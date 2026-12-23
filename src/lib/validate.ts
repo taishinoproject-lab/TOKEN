@@ -230,6 +230,15 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
     if (sword.search_terms && !sword.name_note) {
       errors.push({ ...at, message: "search_terms を付けるには、呼び名の説明（name_note）が必要です（D-035）" });
     }
+    // 読み物（D-051）：根拠の URL は sources にあるものだけ。評価（praise）には、2つ以上のサイトの出典が必要
+    const sourceUrlSet = new Set(sword.sources.map((s) => s.url));
+    const cited = [...(sword.highlights ?? []), ...(sword.episodes ?? []), ...(sword.reputation ? [sword.reputation] : [])];
+    for (const url of new Set(cited.flatMap((c) => c.source_urls))) {
+      if (!sourceUrlSet.has(url)) errors.push({ ...at, message: `読み物の source_urls "${url}" が、sources にありません（D-051）` });
+    }
+    if (sword.reputation?.kind === "praise" && new Set(sword.reputation.source_urls.map((u) => new URL(u).hostname)).size < 2) {
+      errors.push({ ...at, message: "出来ばえの評価（reputation の praise）には、2つ以上のサイトの出典が必要です（D-051）" });
+    }
     checkConfirmedSources("swords.json", sword, errors, warnings);
   }
 

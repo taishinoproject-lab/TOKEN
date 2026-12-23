@@ -1499,6 +1499,58 @@
   }
 
   /* ---------- 本文 ---------- */
+  /* 刀の見どころ（D-051） */
+  .reputation {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--color-line);
+    font-size: var(--text-headline);
+    font-weight: 600;
+  }
+  .highlights {
+    margin: 0;
+  }
+  .highlights > div {
+    display: grid;
+    grid-template-columns: 5em minmax(0, 1fr);
+    gap: 0 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .highlights dt {
+    font-size: var(--text-footnote);
+    line-height: 1.96;
+    color: var(--color-ink-2);
+  }
+  .highlights dd {
+    margin: 0;
+    font-size: var(--text-callout);
+  }
+  /* 出典の欄の番号 */
+  .ref {
+    position: relative;
+    padding: 0 6px;
+    font-size: var(--text-caption);
+    line-height: 1;
+    vertical-align: super;
+    color: var(--color-ink-2);
+  }
+  /* 押せる範囲だけを24px四方に広げる（見た目は変えない） */
+  .ref::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 24px;
+    height: 24px;
+    transform: translate(-50%, -50%);
+  }
+  /* 番号が並ぶときに、押せる範囲が重ならない間隔にする */
+  .ref + .ref {
+    margin-left: 8px;
+  }
+  .sources li:target {
+    background: var(--color-fill);
+  }
   .prose h2 {
     margin: 0 0 10px;
     padding-top: 10px;
