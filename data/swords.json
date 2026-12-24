@@ -28279,5 +28279,334 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sukezane-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "助真",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sukezane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 74.5,
+    "sori_cm": 3.0,
+    "holder_venue_id": "mitsui-memorial-museum",
+    "holder_text": "三井記念美術館",
+    "provenance": "北三井家→三井文庫（三井記念美術館）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "手元は小さく乱れ、上へいくほど、大きな丁子や、花びらを重ねたような丁子がまじってはなやかになる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131957"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で高く反り、根元がしっかり張る。切先は短く、ずんぐりしている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131957"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "助真は、鎌倉に招かれて刀を作った名工。銘のある作は、ごくわずかしか残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131957"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/131957",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131957",
+        "title": "文化遺産オンライン「太刀〈銘助真〉」（姿と刃文、助真の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘助真／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131957",
+        "title": "文化遺産オンライン「太刀〈銘助真〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長74.5 反3.0 元幅3.1 茎長21.8 （㎝） 1口 三井記念美術館 東京都中央区日本橋室町2-1-1三井本館7階 重文指定年月日:19570219 国宝指定年月日: 登録年月日: 公益財団法人三井文庫"
+      },
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+        "title": "三井記念美術館 展覧会の出品目録（2025年。4-3「太刀 銘助真」、鎌倉時代・13世紀、旧蔵は北三井家）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-ichimonji-naginata-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "薙刀",
+    "mei": "一",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-ichimonji",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 50.2,
+    "sori_cm": 1.9,
+    "holder_venue_id": "mitsui-memorial-museum",
+    "holder_text": "三井記念美術館",
+    "provenance": "北三井家→三井文庫（三井記念美術館）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子や丸い山が入り乱れる。真ん中あたりが、とくにはなやか。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165345"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏に、薙刀によくある形の溝と、それに添う細い溝を彫る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165345"
+        ]
+      },
+      {
+        "part": "時代",
+        "text": "鎌倉時代の薙刀は、ほとんど残っていない。一文字派の作風も分かる、貴重な1口。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165345"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/165345",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165345",
+        "title": "文化遺産オンライン「薙刀〈銘一〉」（一文字派の作であること、姿・刃文・彫刻、時代）",
+        "retrieved_at": "2026-12-24",
+        "quote": "薙刀〈銘一／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165345",
+        "title": "文化遺産オンライン「薙刀〈銘一〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長50.2 反1.9 元幅3.2 茎長46.6 （㎝） 1口 三井記念美術館 東京都中央区日本橋室町2-1-1三井本館7階 重文指定年月日:19520719 国宝指定年月日: 登録年月日: 公益財団法人三井文庫"
+      },
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+        "title": "三井記念美術館 展覧会の出品目録（2025年。4-5「薙刀 銘一」、鎌倉時代・13世紀、旧蔵は北三井家）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "enju-kuninobu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国信",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "enju-kuninobu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代",
+    "blade_length_cm": 71.8,
+    "sori_cm": 3.0,
+    "holder_venue_id": "mitsui-memorial-museum",
+    "holder_text": "三井記念美術館",
+    "provenance": "北三井家→三井文庫（三井記念美術館）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "幅の広い、まっすぐに近い刃文。その内側に、もう1本の線が走って、二重に見えるところが多い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165455"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長さを縮めた太刀だが、反りはいまも高い。切先は、短めでずんぐりしている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165455"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "肥後国（熊本県）の延寿派、国信の作。残っている作が少ないなかで、状態もよい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165455"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/165455",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165455",
+        "title": "文化遺産オンライン「太刀〈銘国信〉」（延寿国信の作であること、姿・刃文・彫刻）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘国信／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165455",
+        "title": "文化遺産オンライン「太刀〈銘国信〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長71.8 反3.0 元幅3.1 茎長22.1 （㎝） 1口 三井記念美術館 東京都中央区日本橋室町2-1-1三井本館7階 重文指定年月日:19550622 国宝指定年月日: 登録年月日: 公益財団法人三井文庫"
+      },
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+        "title": "三井記念美術館 展覧会の出品目録（2025年。4-6「太刀 銘国信」。時代は鎌倉時代・14世紀と記載、旧蔵は北三井家）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kanemitsu-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船住兼光／暦応二年正月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・暦応2年（1339）",
+    "blade_length_cm": 78.8,
+    "sori_cm": 2.2,
+    "holder_venue_id": "mitsui-memorial-museum",
+    "holder_text": "三井記念美術館",
+    "provenance": "北三井家→三井文庫（三井記念美術館）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "小さな丸い山に、片側だけ角ばった「片落ち」の形がまじる。父の景光を思わせる作風とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/154478"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "暦応2年（1339）正月の年月がある。兼光の銘が入った太刀は少なく、年の分かる貴重な例。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/154478"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で反り、根元がしっかり張る。茎は切り詰められず、もとの形で残る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/154478"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/154478",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154478",
+        "title": "文化遺産オンライン「太刀〈銘備州長船住兼光／暦応二年正月日〉」（姿・刃文・彫刻、父の景光に似た作風、年紀）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備州長船住兼光／暦応二年正月日〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154478",
+        "title": "文化遺産オンライン「太刀〈銘備州長船住兼光／暦応二年正月日〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "長78.8 反2.2 元幅2.9 （㎝） 1口 三井記念美術館 東京都中央区日本橋室町2-1-1三井本館7階 重文指定年月日:19520329 国宝指定年月日: 登録年月日: 公益財団法人三井文庫"
+      },
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+        "title": "三井記念美術館 展覧会の出品目録（2025年。4-7「太刀 銘備州長船住兼光 暦応二年」、旧蔵は北三井家）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-motomitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船基光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-motomitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 74.8,
+    "holder_venue_id": "mitsui-memorial-museum",
+    "holder_text": "三井記念美術館",
+    "provenance": "北三井家→三井文庫（三井記念美術館）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "幅が広くて薄く、切先が大きい。反りは浅い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165365"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丸い山が並ぶ「互の目」。裏には丁子もまじる。表と裏を見比べたい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165365"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "兼光の門人と伝わる基光の作。銘のある太刀は少ない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165365"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/165365",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165365",
+        "title": "文化遺産オンライン「太刀〈銘備州長鉛基光〉」（姿・刃文、兼光の門と伝わること）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備州長鉛基光／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165365",
+        "title": "文化遺産オンライン「太刀〈銘備州長鉛基光〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長74.8 反19.7 元幅4.5 茎長21.0 （㎝） 1口 三井記念美術館 東京都中央区日本橋室町2-1-1三井本館7階 重文指定年月日:19530331 国宝指定年月日: 登録年月日: 公益財団法人三井文庫"
+      },
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+        "title": "三井記念美術館 展覧会の出品目録（2025年。4-8「太刀 銘備州長船基光」、南北朝時代・14世紀、旧蔵は北三井家）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

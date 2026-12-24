@@ -4400,5 +4400,47 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "enju-kuninobu",
+    "name": "国信",
+    "reading": "くにのぶ",
+    "aliases": [
+      "延寿国信"
+    ],
+    "school": "延寿派",
+    "province": "肥後国",
+    "era": "南北朝時代",
+    "description": "肥後国（熊本県）の延寿派の刀工。京都の長谷部国信とは、別の刀工として登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165455",
+        "title": "文化遺産オンライン「太刀〈銘国信〉」（延寿派の刀工であること、読み）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘国信／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-motomitsu",
+    "name": "基光",
+    "reading": "もとみつ",
+    "aliases": [
+      "長船基光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代",
+    "description": "備前の長船の刀工。兼光の門人と伝わる（文化遺産オンラインによる）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165365",
+        "title": "文化遺産オンライン「太刀〈銘備州長鉛基光〉」（兼光の門と伝わること、読み）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備州長鉛基光／〉"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
