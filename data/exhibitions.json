@@ -1470,12 +1470,10 @@
       },
       {
         "label": "刀 和泉守兼定",
-        "sword_id": "kanesada-katana-1",
         "note": "同名で代の異なる刀工がいて、館の解説に代の記載がないため、刀匠へのリンクは付けていない"
       },
       {
         "label": "刀 行光",
-        "sword_id": "tosaburo-yukimitsu-katana-1",
         "smith_id": "tosaburo-yukimitsu"
       },
       {
@@ -1554,6 +1552,11 @@
       {
         "url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=319",
         "title": "福岡市博物館 収蔵品データベース（二字国俊・行光・和泉守兼定の各ページに「企画展示室1「黒田家の名宝4」で展示中！（2026/10/20～2026/12/27）」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=321",
+        "title": "福岡市博物館 収蔵品データベース「刀 「行光」」（相模国鎌倉の刀工で新藤五国光の弟子とする解説。「企画展示室1「黒田家の名宝4」で展示中！（2026/10/20～2026/12/27）」）",
         "retrieved_at": "2026-12-24"
       }
     ],
