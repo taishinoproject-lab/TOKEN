@@ -10780,5 +10780,263 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sanjo-munechika-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "三条",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sanjo-munechika",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代",
+    "blade_length_cm": 78.2,
+    "holder_text": "南宮大社",
+    "provenance": "矢橋亮吉が南宮大社に奉納",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "反りが深く、手元から先へ細くなり、切先は小さい。まず全体の輪郭を眺めたい。",
+        "source_urls": [
+          "https://www.pref.gifu.lg.jp/page/363103.html",
+          "https://www.nangu-san.com/about/swords.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かい乱れの中に、先のとがった長めの刃がときどき混じる。",
+        "source_urls": [
+          "https://www.pref.gifu.lg.jp/page/363103.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "銘は「三条」の2字だけ。作者とされる三条宗近が住んだ、京都の地名を刻む。",
+        "source_urls": [
+          "https://www.nangu-san.com/about/swords.html",
+          "https://www.pref.gifu.lg.jp/page/363103.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "所蔵する南宮大社は、三条宗近の作で今に残る刀は、国内に5口だけだと紹介している。",
+        "source_urls": [
+          "https://www.nangu-san.com/about/swords.html"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "南宮大社の宝物殿で、毎年11月3日にだけ一般公開されます。",
+      "source_urls": [
+        "https://www.nangu-san.com/about/swords.html"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6181",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘三条／〉」（重要文化財、平安、作者「三条」、所有者「南宮大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.nangu-san.com/about/swords.html",
+        "title": "南宮大社「刀剣」（所蔵の太刀 銘三条。長さ2尺5寸8分5厘・約78.2cm、三条宗近の作で現存するのは5口、宝物殿の公開は毎年11月3日だけ）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.gifu.lg.jp/page/363103.html",
+        "title": "岐阜県「太刀 銘三条」（国指定重要文化財、所有者 南宮大社。姿と刃文の特徴、裏の二字銘、赤坂の矢橋亮吉からの奉納、タルイピアセンターに寄託）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
+        "title": "長野県立美術館「国宝、重文が紡ぐ名刀物語」展覧会ページ（「重要文化財《太刀 銘 三条》平安時代・12世紀 南宮大社【前期展示】」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunimitsu-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "来国光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 83.6,
+    "sori_cm": 3.5,
+    "holder_venue_id": "shiogama-shrine-museum",
+    "holder_text": "鹽竈神社",
+    "provenance": "伊達綱基（仙台藩主）→鹽竈神社",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "乱れた刃文に、ゆったりした波が混じる。切先の中では、刃文の先がとがる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5968"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "根元を切り詰めていない、作られたときの長さのまま。刃だけで83.6cmある長い太刀。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5968"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "拵の鞘は金の梨子地で、菊と「竹に雀」の紋を蒔絵で表す。柄に巻いた糸は浅黄色。",
+        "source_urls": [
+          "https://shiogamajinja.jp/shiogama-shrine-museum/",
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/01tati.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "延宝3年（1675）11月10日、仙台藩の4代藩主・伊達綱基が、領国の平穏を祈って鹽竈神社に奉納した。",
+        "source_urls": [
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/01tati.html",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5968"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5968",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘来国光／〉」（重要文化財、長83.6cm、反3.5cm、鎌倉、所有者「塩竃神社」、延宝3年11月10日 伊達綱基の寄進、刃文と生ぶ茎）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/01tati.html",
+        "title": "宮城県「指定文化財〈重要文化財〉太刀（銘文 来国光）」（鹽竈神社蔵。伊達家4代綱基が領国安穏を祈って奉納。拵の形。長さは86.4cmと記載）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://shiogamajinja.jp/shiogama-shrine-museum/",
+        "title": "鹽竈神社博物館（主な収蔵品「太刀 銘 来国光（重要文化財／金梨地菊竹に雀紋蒔絵糸巻太刀拵共）」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "minamoto-kiyomaro-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "為窪田清音君 山浦環源清麿製／弘化丙午年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "minamoto-kiyomaro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "江戸時代・弘化3年（1846）",
+    "blade_length_cm": 80.0,
+    "sori_cm": 1.9,
+    "holder_text": "不明",
+    "story": "銘のとおり、恩人の窪田清音のために鍛えて贈った太刀。長野県宝に指定されている。",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "身幅が広く、切先も長く伸びた力強い形。南北朝時代の相州伝にならったとされる。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1413.html"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "刀身に、2本並んだ細い溝（二筋樋）が彫られている。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1413.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「為窪田清音君」と、贈る相手の名前から始まる。続く「山浦環」は清麿の別の名。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1413.html",
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1098.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "弘化3年（1846）は、それまで正行や環と名乗っていた刀工が「清麿」に改めた年。この太刀は、その年の8月の作。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1413.html",
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1098.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "http://bunkazai-nagano.jp/modules/dbsearch/page1413.html",
+        "title": "長野市文化財データベース「太刀（銘：為窪田清音君山浦環源清麿製 弘化丙午年八月日）」（県宝、昭和40年1月14日指定、所在 長野市小島田町、刀身80.0cm、反り1.9cm、二筋樋、恩人の窪田清音に贈ったこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "http://bunkazai-nagano.jp/modules/dbsearch/page1098.html",
+        "title": "長野市文化財データベース「短刀」（県宝、銘 源清麿。初めは正行、のちに環といい、弘化3年に清麿と改名したこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
+        "title": "長野県立美術館「国宝、重文が紡ぐ名刀物語」展覧会ページ（「重要美術品・長野県宝《太刀 銘 為窪田清音君 山浦環源清麿製／弘化丙午年八月日》江戸時代・弘化3年（1846）」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "daikoku-masamune",
+    "go": "大黒正宗",
+    "go_reading": "だいこくまさむね",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "正宗作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代",
+    "holder_text": "不明",
+    "sources": [
+      {
+        "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
+        "title": "富山県水墨美術館「日本刀の世界」（2011年）出品目録（「短刀 銘 正宗作 号 大黒正宗」、読み「だいこくまさむね」、鎌倉時代、附属 黒漆塗葵紋合口拵。指定の欄に記号がなく、所蔵者の記載もない）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
+        "title": "長野県立美術館「国宝、重文が紡ぐ名刀物語」展覧会ページ（みどころに、名物・御家名物の一つとして《大黒正宗》の名前）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

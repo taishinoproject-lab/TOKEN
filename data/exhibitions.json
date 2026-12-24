@@ -3167,6 +3167,8 @@
       },
       {
         "label": "重要文化財 太刀 銘 三条",
+        "sword_id": "sanjo-munechika-tachi-1",
+        "smith_id": "sanjo-munechika",
         "period_ids": [
           "前期"
         ],
@@ -3192,6 +3194,7 @@
       },
       {
         "label": "重要美術品・長野県宝 太刀 銘 為窪田清音君 山浦環源清麿製／弘化丙午年八月日",
+        "sword_id": "minamoto-kiyomaro-tachi-1",
         "smith_id": "minamoto-kiyomaro",
         "period_ids": [
           "前期",
@@ -3205,6 +3208,36 @@
         "smith_id": "awataguchi-yoshimitsu",
         "dates_unconfirmed": true,
         "note": "京都国立博物館蔵。前期・後期のどちらかに展示（どちらかは未発表）"
+      },
+      {
+        "label": "大黒正宗（名物）",
+        "sword_id": "daikoku-masamune",
+        "smith_id": "masamune",
+        "dates_unconfirmed": true,
+        "note": "展覧会ページの「みどころ」に名前だけが載る（作品リストは未発表）。展示日は未発表"
+      },
+      {
+        "label": "国宝 一文字吉房の太刀",
+        "smith_id": "fukuoka-yoshifusa",
+        "note": "展覧会ページの「みどころ」に名前だけが載る（作品リストは未発表）。前期・後期のどちらかに展示（どちらかは未発表）"
+      },
+      {
+        "label": "国宝 長船長光の太刀",
+        "smith_id": "osafune-nagamitsu",
+        "note": "展覧会ページの「みどころ」に名前だけが載る（作品リストは未発表）。前期・後期のどちらかに展示（どちらかは未発表）"
+      },
+      {
+        "label": "重要文化財 古備前高綱の太刀",
+        "note": "展覧会ページの「みどころ」に名前だけが載る（作品リストは未発表）。前期・後期のどちらかに展示（どちらかは未発表）"
+      },
+      {
+        "label": "知久江（御家名物）",
+        "note": "展覧会ページの「みどころ」に名前だけが載る（作品リストは未発表）。展示日は未発表"
+      },
+      {
+        "label": "重要美術品 刀 源清麿",
+        "smith_id": "minamoto-kiyomaro",
+        "note": "展覧会ページの「みどころ」に、太刀と並ぶ重要美術品の刀として載る（作品リストは未発表）。展示日は未発表"
       }
     ],
     "sources": [
@@ -3229,9 +3262,14 @@
         "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
         "title": "京都国立博物館 館外での作品公開（長野県立美術館への出品作品の一覧に、重文「短刀 銘吉光（名物秋田藤四郎）」、E甲459。展示期間の記載はない）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
+        "title": "長野県立美術館 展覧会ページ「みどころ」（国宝6口に一文字吉房・長船長光の太刀、重要文化財に古備前高綱の太刀、名物・御家名物に大黒正宗・知久江、源清麿の重要美術品が太刀と刀の2口。国宝・重要文化財は前期と後期で全点入れ替え）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3984,6 +4022,7 @@
     "exhibits": [
       {
         "label": "重要文化財 太刀 来国光（拵共）",
+        "sword_id": "rai-kunimitsu-tachi-4",
         "smith_id": "rai-kunimitsu",
         "note": "鎌倉時代・14世紀"
       },
@@ -4004,7 +4043,7 @@
         "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
