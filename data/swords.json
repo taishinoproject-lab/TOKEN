@@ -4182,6 +4182,7 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "石田三成が所持していたことから、この名で呼ばれる。",
+    "provenance": "毛利若狭守→宇喜多秀家→石田三成→結城秀康→津山藩松平家→東京国立博物館",
     "highlights": [
       {
         "part": "傷",
@@ -4197,6 +4198,15 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/507507",
           "https://emuseum.nich.go.jp/detail?langId=&content_base_id=100511&content_part_id=001&content_pict_id=001"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "慶長4年（1599）、徳川家康との争いに敗れた石田三成は、居城の佐和山城に引きこもることになった。道中を守って送り届けたのが、家康の子の結城秀康。三成は、その礼としてこの刀を贈ったと伝わる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=&content_base_id=100511&content_part_id=001&content_pict_id=001",
+          "https://www.library-archives.pref.fukui.lg.jp/fukui/08/2021exhb/202110m/20211029m.html"
         ]
       }
     ],
@@ -4237,8 +4247,18 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=&content_base_id=100511&content_part_id=001&content_pict_id=001",
-        "title": "e国宝「刀 無銘 正宗（名物 石田正宗）」（東京国立博物館。寸法、刃文、切り込みの跡、「石田切込」の呼び名）",
+        "title": "e国宝「刀 無銘 正宗（名物 石田正宗）」（東京国立博物館。寸法、刃文、切り込みの跡、「石田切込」の呼び名。『享保名物帳』にある、宇喜多秀家から石田三成、結城秀康への伝来）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/08/2021exhb/202110m/20211029m.html",
+        "title": "福井県文書館 松平文庫テーマ展36「秀康刀剣ものがたり」（2021年）（慶長4年に佐和山城まで送った礼として、三成が秀康に譲ったこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://sanobi.or.jp/snwp/wp-content/uploads/2026/09/2026.09_iroha2026-list.pdf",
+        "title": "佐野美術館・徳川美術館「名刀のいろは」出品目録（2026年）（伝来の欄に、毛利若狭守・宇喜多秀家・石田三成・結城秀康所持、津山松平家伝来）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -4364,6 +4384,7 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "城和泉守が所持したことを記した金象嵌の銘がある。",
+    "provenance": "城和泉守→津軽家→東京国立博物館",
     "highlights": [
       {
         "part": "刃文",
@@ -4381,6 +4402,15 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "慶長14年（1609）6月、金工の埋忠寿斎が刀を短く仕立て直し、本阿弥光徳の鑑定を、金の文字で茎に入れた。持ち主の城和泉守は、武田家に仕え、のちに徳川家康の家臣となった武将。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125504",
+          "https://online.bunka.go.jp/heritages/detail/545506"
+        ]
+      }
+    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19975?locale=ja",
     "image": {
       "file": "jo-izumi-masamune.jpg",
@@ -4394,7 +4424,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/545506",
-        "title": "文化遺産オンライン「刀 金象嵌銘 城和泉守所持 正宗磨上 本阿（花押）」",
+        "title": "文化遺産オンライン「刀 金象嵌銘 城和泉守所持 正宗磨上 本阿（花押）」（持ち主が武田家の家臣で、のちに徳川家康に仕えたこと。津軽家の伝来）",
         "retrieved_at": "2026-12-20",
         "quote": "刀 金象嵌銘 城和泉守所持 正宗磨上 本阿（花押）"
       },
@@ -4406,7 +4436,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/125504",
-        "title": "文化遺産オンライン「刀〈金象嵌銘城和泉守所持／正宗磨上本阿（花押）〉」",
+        "title": "文化遺産オンライン「刀〈金象嵌銘城和泉守所持／正宗磨上本阿（花押）〉」（慶長14年6月に埋忠寿斎が磨上げ、本阿弥光徳の金象嵌銘を施したこと）",
         "retrieved_at": "2026-12-20",
         "quote": "刀〈金象嵌銘城和泉守所持／正宗磨上本阿（花押）〉"
       },
@@ -4986,11 +5016,19 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "慶長16年（1611）、豊臣家と徳川家の対立が深まるなか、徳川家康は豊臣秀頼を京都の二条城に招いた。この刀は、その折に秀頼から家康へ贈られた。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e4%b8%80%e6%96%87%e5%ad%97%e3%80%80%e5%90%8d%e7%89%a9-%e5%8d%97%e6%b3%89%e4%b8%80%e6%96%87%e5%ad%97/"
+        ]
+      }
+    ],
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e4%b8%80%e6%96%87%e5%ad%97%e3%80%80%e5%90%8d%e7%89%a9-%e5%8d%97%e6%b3%89%e4%b8%80%e6%96%87%e5%ad%97/",
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e4%b8%80%e6%96%87%e5%ad%97%e3%80%80%e5%90%8d%e7%89%a9-%e5%8d%97%e6%b3%89%e4%b8%80%e6%96%87%e5%ad%97/",
-        "title": "徳川美術館 作品検索「刀 無銘 一文字 名物 南泉一文字」",
+        "title": "徳川美術館 作品検索「刀 無銘 一文字 名物 南泉一文字」（慶長16年に、二条城で豊臣秀頼から徳川家康へ贈られたこと）",
         "retrieved_at": "2026-12-20",
         "quote": "作品名 刀 無銘 一文字 名物 南泉一文字"
       },
@@ -5682,6 +5720,39 @@
     "era": "鎌倉時代",
     "blade_length_cm": 21.8,
     "holder_text": "永青文庫",
+    "story": "刃長21.8cmに対して幅が4.8cmもある、変わった姿から「庖丁」と呼ばれる。一時は、僧の安国寺恵瓊の愛刀だった。同じ名で呼ばれる別の短刀が、徳川美術館にもある。",
+    "provenance": "安国寺恵瓊→奥平信昌→忍藩奥平松平家→伊東巳代治→細川護立→永青文庫",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波に、耳のような形の山が交じる。小さな沸がよくつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192583"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長さは約22cm、幅は5cm近い。刀身はとても薄く、反りはほんのわずか。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192583"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）に、光る粒が厚くつく。黒く光る線（地景）も入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192583"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "永青文庫を創った細川護立は、刀集めの思い出をまとめた『刀剣回顧談』（1938年）で、この短刀の美しさを惜しみなくほめている。護立の前は、政治家の伊東巳代治が持っていた。",
+        "source_urls": [
+          "https://eiseibunko.com/images_exhibition/2022/221122_pressrelease.pdf"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/192583",
     "sources": [
       {
@@ -5708,36 +5779,11 @@
       },
       {
         "url": "https://eiseibunko.com/images_exhibition/2022/221122_pressrelease.pdf",
-        "title": "永青文庫 プレスリリース 2022-11-22（名物庖丁正宗は伊東巳代治の旧蔵で、細川護立の収集品との記載）",
+        "title": "永青文庫 プレスリリース 2022-11-22（名物庖丁正宗は伊東巳代治の旧蔵で、細川護立の収集品との記載。伊東巳代治の旧蔵であること、細川護立が『刀剣回顧談』で庖丁の美しさを称えたこと）",
         "retrieved_at": "2026-12-22"
       }
     ],
-    "confidence": "confirmed",
-    "story": "刃長21.8cmに対して幅が4.8cmもある、変わった姿から「庖丁」と呼ばれる。一時は、僧の安国寺恵瓊の愛刀だった。同じ名で呼ばれる別の短刀が、徳川美術館にもある。",
-    "provenance": "安国寺恵瓊→奥平信昌→忍藩奥平松平家→伊東巳代治→細川護立→永青文庫",
-    "highlights": [
-      {
-        "part": "刃文",
-        "text": "ゆるやかな波に、耳のような形の山が交じる。小さな沸がよくつく。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/192583"
-        ]
-      },
-      {
-        "part": "姿",
-        "text": "長さは約22cm、幅は5cm近い。刀身はとても薄く、反りはほんのわずか。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/192583"
-        ]
-      },
-      {
-        "part": "地鉄",
-        "text": "板の木目のような肌（板目）に、光る粒が厚くつく。黒く光る線（地景）も入る。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/192583"
-        ]
-      }
-    ]
+    "confidence": "confirmed"
   },
   {
     "id": "kokin-denju-no-tachi",
@@ -5758,6 +5804,39 @@
     "blade_length_cm": 79.9,
     "sori_cm": 2.9,
     "holder_text": "永青文庫",
+    "story": "細川幽斎が、公家の烏丸光広に『古今和歌集』の解釈の秘伝「古今伝授」を授けたとき、一緒に贈った太刀と伝えられる。のちに、細川家の当主で永青文庫を創った細川護立が、40年あまり望み続けた末に手に入れた。",
+    "provenance": "細川幽斎→烏丸光広→細川護立→永青文庫",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "切先は小さくつまり、反りは手元で深い。姿の美しい太刀とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203609"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れた「小乱れ」。手元の近くでは、刃文が途中から始まる（焼き落とし）。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203609"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "しっとりとうるおって見える、と評される。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203609"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "関ヶ原の戦いのとき、徳川方についた細川幽斎は、丹後の田辺城に60日にわたって立てこもり、石田三成方の兵を引きつけた。太刀を贈られた烏丸光広は、このさなかに古今伝授を受けたとされる。",
+        "source_urls": [
+          "https://www.eiseibunko.com/collection/bugu3.html"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/203609",
     "sources": [
       {
@@ -5786,34 +5865,14 @@
         "url": "https://eiseibunko.com/images_exhibition/2022/221122_pressrelease.pdf",
         "title": "永青文庫 プレスリリース 2022-11-22（古今伝授の太刀は細川幽斎ゆかりの刀で、細川護立が40余年の宿望をかなえて入手したとの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.eiseibunko.com/collection/bugu3.html",
+        "title": "永青文庫 コレクション「古今伝授の太刀」（田辺城に60日籠城したこと、烏丸光広に贈られた太刀とされること）",
+        "retrieved_at": "2026-12-25"
       }
     ],
-    "confidence": "confirmed",
-    "story": "細川幽斎が、公家の烏丸光広に『古今和歌集』の解釈の秘伝「古今伝授」を授けたとき、一緒に贈った太刀と伝えられる。のちに、細川家の当主で永青文庫を創った細川護立が、40年あまり望み続けた末に手に入れた。",
-    "provenance": "細川幽斎→烏丸光広→細川護立→永青文庫",
-    "highlights": [
-      {
-        "part": "姿",
-        "text": "切先は小さくつまり、反りは手元で深い。姿の美しい太刀とされる。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/203609"
-        ]
-      },
-      {
-        "part": "刃文",
-        "text": "細かく乱れた「小乱れ」。手元の近くでは、刃文が途中から始まる（焼き落とし）。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/203609"
-        ]
-      },
-      {
-        "part": "地鉄",
-        "text": "しっとりとうるおって見える、と評される。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/203609"
-        ]
-      }
-    ]
+    "confidence": "confirmed"
   },
   {
     "id": "atagi-giri",
@@ -7796,6 +7855,8 @@
     "blade_length_cm": 23.6,
     "holder_venue_id": "fukuyama-museum-of-art",
     "holder_text": "ふくやま美術館",
+    "story": "「左」と銘を切る刀工の短刀で、豊臣秀吉の持ち物だった。秀吉の刀を写した絵図には「じゅらく」と書かれていて、当時はその名で呼ばれたとわかる。「太閤左文字」は、昭和になって付いた名とみられている。",
+    "provenance": "豊臣秀吉→徳川家康→徳川秀忠→遠州浜松の井上家→ふくやま美術館（小松安弘コレクション）",
     "highlights": [
       {
         "part": "切先",
@@ -7809,6 +7870,13 @@
         "text": "ゆるやかな波に、丸い山（互の目）が交じる。とくに明るく冴えて見えるとされる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/203679"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刀身の中ほどから切先へかけて、刃の線が描くふくらみ。左文字の短刀のよさは、この形にあるとされる。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
         ]
       }
     ],
@@ -7835,6 +7903,11 @@
         "url": "https://intojapanwaraku.com/rock/craft-rock/122478/",
         "title": "和樂web。「太閤左文字（たいこうさもんじ）」と記載（読みの根拠）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "ふくやま美術館「小松安弘コレクション」（国宝 短刀 銘左／筑州住（号 じゅらく（太閤左文字）））（号の由来、豊臣秀吉から井上家までの伝来、姿の特徴）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -9839,11 +9912,19 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "4文字は、古くは「丙毛槐林」と読まれていた。「丙毛」は飛鳥時代の豪族・蘇我馬子を、「槐林」は大臣を指す言葉だと伝えられていた。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125737"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/125737",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/125737",
-        "title": "文化遺産オンライン「丙子椒林剣」",
+        "title": "文化遺産オンライン「丙子椒林剣」（古くは「丙毛槐林」と読み、蘇我馬子と大臣の意とされたこと）",
         "retrieved_at": "2026-12-20",
         "quote": "刃長65.8 元幅2.5 先幅1.7 鋒長1.6 （㎝） 1口 重文指定年月日:19120903 国宝指定年月日:19520329 登録年月日: 四天王寺"
       }
@@ -10916,6 +10997,14 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/165145"
         ]
+      },
+      {
+        "part": "銘",
+        "text": "茎に、金の文字が入る。「永禄三年五月十九日」は、今川義元が討たれた桶狭間の戦いの日。もう一面には、織田信長の名がある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165145",
+          "https://www.city.toyoake.lg.jp/2001.htm"
+        ]
       }
     ],
     "access_note": {
@@ -10927,7 +11016,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/165145",
-        "title": "文化遺産オンライン「刀〈義元左文字 無銘中心ニ「永禄三年五月十九日義元討捕刻彼所持刀織田尾張守信長」ト金象眼アリ〉」",
+        "title": "文化遺産オンライン「刀〈義元左文字 無銘中心ニ「永禄三年五月十九日義元討捕刻彼所持刀織田尾張守信長」ト金象眼アリ〉」（金象嵌銘の文字）",
         "retrieved_at": "2026-12-22",
         "quote": "刃長67.0 元幅5.1 先幅2.3 反り1.6 （㎝）"
       },
@@ -10945,6 +11034,11 @@
         "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2026_sword/",
         "title": "京都国立博物館 特集展示「縁を結ぶかたな—国宝・重要文化財で学ぶ刀剣鑑賞—」（会期は2026年2月4日〜3月22日。作品一覧に「名物義元左文字」京都・建勲神社）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.city.toyoake.lg.jp/2001.htm",
+        "title": "豊明市「国指定史跡 桶狭間古戦場伝説地」（桶狭間の戦いが永禄3年5月19日であること）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12363,6 +12457,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "堀秀政が買い取って豊臣秀吉に献上し、慶長3年（1598）、秀吉の形見として前田利長が受け取った。利長が亡くなると将軍・徳川秀忠に献上されたが、前田利常の代に、ふたたび前田家へ戻された。",
+        "source_urls": [
+          "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-16305/"
+        ]
+      }
+    ],
     "reputation": {
       "kind": "title",
       "text": "江戸時代には「江戸第一」とたたえられた。",
@@ -12381,6 +12483,11 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/475",
         "title": "国指定文化財等データベース「刀〈無銘義弘（名物富田江）／〉」（国宝）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-16305/",
+        "title": "石川県立美術館 特別陳列「加賀藩前田家の名刀」（2024年）（堀秀政が購入して秀吉に献上し、前田利長、徳川秀忠、前田利常へと移ったこと）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
