@@ -3948,18 +3948,21 @@
     "exhibits": [
       {
         "label": "国宝 沃懸地酢漿平文兵庫鎖太刀",
+        "sword_id": "ikakeji-katabami-hyogogusari-tachi",
         "period_ids": [
           "前期"
         ]
       },
       {
         "label": "国宝 沃懸地獅子文毛抜形太刀",
+        "sword_id": "ikakeji-shishimon-kenukigata-tachi",
         "period_ids": [
           "後期"
         ]
       },
       {
         "label": "重要文化財 柏木菟腰刀",
+        "sword_id": "kashiwa-mimizuku-koshigatana",
         "period_ids": [
           "前期"
         ]
@@ -3978,7 +3981,7 @@
         "quote": "豪華絢爛 春日大社の刀剣と甲冑にみる信仰と美の世界 開催期間 前期：2026年12月26日（土）〜2027年2月17日（水） 後期：2027年2月20日（土）〜2027年4月11日（日）"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },

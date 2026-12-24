@@ -11065,5 +11065,365 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ikakeji-shishimon-kenukigata-tachi",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "沃懸地獅子文毛抜形太刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "いかけじししもんけぬきがたたち",
+        "source_url": "https://online.bunka.go.jp/heritages/detail/125877",
+        "source_text": "いかけじししもんけぬきがたたち〈なかみむめい〉",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "国宝",
+    "era": "平安時代後期（外装は鎌倉時代前期）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "刀身と外装がそろって伝わる、春日大社の国宝。古い「毛抜太刀」にならった形で、同じ種類の太刀はごくわずかしか残っていない。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "鞘は、金の粉を厚くまいた地。表にも裏にも、獅子が3頭ずつ描かれている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125877"
+        ]
+      },
+      {
+        "part": "柄",
+        "text": "真ん中に、昔の毛抜きに似た形の大きな金具が付く。「毛抜形太刀」の呼び名は、この形から。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125877"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125877",
+        "title": "文化遺産オンライン「沃懸地獅子文毛抜形太刀〈中身無銘〉」（名称。毛抜形太刀の名の由来と、残っている数が少ないこと）",
+        "retrieved_at": "2026-12-24",
+        "quote": "沃懸地獅子文毛抜形太刀〈中身無銘／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125877",
+        "title": "文化遺産オンライン「沃懸地獅子文毛抜形太刀〈中身無銘〉」（鞘の獅子、寸法、指定、所有者）",
+        "retrieved_at": "2026-12-24",
+        "quote": "総長98.4 鞘長78.5 柄長19.4 （㎝） 1口 重文指定年月日:19411106 国宝指定年月日:19560628 登録年月日: 春日大社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/482",
+        "title": "国指定文化財等データベース（文化庁）「沃懸地獅子文毛抜形太刀〈中身無銘〉」（国宝、所有者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.6「沃懸地獅子文毛抜形太刀」。刀身は平安時代後期、拵は鎌倉時代前期）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/museum_exhibitions/17043/",
+        "title": "春日大社国宝殿 冬季特別公開のページ（主な展示品「国宝 沃懸地獅子文毛抜形太刀 後期」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ikakeji-katabami-hyogogusari-tachi",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "沃懸地酢漿平文兵庫鎖太刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "いかけじかたばみひょうもんひょうごぐさりたち",
+        "source_url": "https://online.bunka.go.jp/heritages/detail/203799",
+        "source_text": "いかけじかたばみひょうもんひょうごぐさりたち〈なかみむめい〉",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "国宝",
+    "era": "平安時代後期（外装は鎌倉時代）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "腰に吊るす部分に鎖を使った「兵庫鎖太刀」。春日大社には、酢漿草（かたばみ）の紋をもつ国宝の兵庫鎖太刀が2口あり、ほぼ同じころの作とみられている。こちらは全長の長いほうで、刀身も伝わる。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "金の粉をまいた鞘に、酢漿草の紋が並ぶ。紋は、金属の薄い板で表されている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203799",
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf"
+        ]
+      },
+      {
+        "part": "鎖",
+        "text": "鎖は銀製。もう1口の酢漿草の太刀とくらべると、やや細やかに作られている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203799"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203799",
+        "title": "文化遺産オンライン「沃懸地酢漿平文兵庫鎖太刀〈中身無銘〉」（名称。もう1口の酢漿紋の太刀との違い）",
+        "retrieved_at": "2026-12-24",
+        "quote": "沃懸地酢漿平文兵庫鎖太刀〈中身無銘／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203799",
+        "title": "文化遺産オンライン「沃懸地酢漿平文兵庫鎖太刀〈中身無銘〉」（鞘と鎖、寸法、指定、所有者）",
+        "retrieved_at": "2026-12-24",
+        "quote": "総長104.8 鞘長84.8 柄長21.2 （㎝） 1口 重文指定年月日:19560628 国宝指定年月日:19560628 登録年月日: 春日大社"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148568",
+        "title": "文化遺産オンライン「沃懸地酢漿紋兵庫鎖太刀〈中身無銘〉」（春日大社にある、もう1口の国宝。この刀とは別のもので、総長98.2cm）",
+        "retrieved_at": "2026-12-24",
+        "quote": "沃懸地酢漿紋兵庫鎖太刀〈中身無銘／〉"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.19「沃懸地酢漿平文兵庫鎖太刀 拵・身」。刀身は平安時代後期、拵は鎌倉時代。No.18の酢漿紋の太刀は拵だけ）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/museum_exhibitions/17043/",
+        "title": "春日大社国宝殿 冬季特別公開のページ（主な展示品「国宝 沃懸地酢漿平文兵庫鎖太刀 前期」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kashiwa-mimizuku-koshigatana",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "柏木菟腰刀",
+      "柏木兎短刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "かしわみみずくたんとう",
+        "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6289",
+        "source_text": "かしわみみずくたんとう",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "name_note": "春日大社は「柏木菟腰刀」、国の指定では「柏木兎短刀」と書かれています。",
+    "blade_type": "短刀",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "南北朝時代（14世紀）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "太刀に添えて腰に差した「腰刀」。刀身と外装の両方が伝わり、どちらも南北朝時代のもの。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6289",
+        "title": "国指定文化財等データベース（文化庁）「柏木兎短刀」（重要文化財、南北朝、所有者「春日大社」、昭和25年8月29日指定）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kasugataisha.or.jp/wp-content/uploads/2024/12/20241221_%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%9B%AE%E9%8C%B2%EF%BC%89%E6%97%A5%E6%9C%AC%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2024年12月からの特別展の出品目録（No.36「重要文化財 柏木兎腰刀」。刀身・拵とも南北朝時代〔14世紀〕）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.27「柏木菟腰刀 拵・身」。「太刀の指添 腰刀」の欄）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/museum_exhibitions/17043/",
+        "title": "春日大社国宝殿 冬季特別公開のページ（主な展示品「重要文化財 柏木菟腰刀 前期」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kinji-raden-kenukigata-tachi",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "金地螺鈿毛抜形太刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "きんじらでんけぬきがたたち",
+        "source_url": "https://online.bunka.go.jp/heritages/detail/177942",
+        "source_text": "きんじらでんけぬきがたたち",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "太刀",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "国宝",
+    "era": "平安時代（12世紀）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "鞘に、竹やぶで雀を追いかける猫が描かれた国宝の太刀。金具の多くに純度の高い金が使われ、「黄金の太刀」とも呼ばれる。刀身は錆びて、鞘から抜くことができない。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "貝を貼った螺鈿の猫が、雀を追い、捕まえて歩き去るまでを、鞘にそって順に見せる。竹や猫の一部には色ガラスも入る。",
+        "source_urls": [
+          "https://www.mlit.go.jp/tagengo-db/common/001927566.pdf",
+          "https://www.kasugataisha.or.jp/museum/takaramono/",
+          "https://online.bunka.go.jp/heritages/detail/177942"
+        ]
+      },
+      {
+        "part": "柄",
+        "text": "刀身とひとつながりの鉄で作り、毛抜きのような形の大きな透かしを開けている。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/museum/takaramono/",
+          "https://online.bunka.go.jp/heritages/detail/177942"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "猫は首輪を付けた姿で描かれている。平安時代に、猫が飼われていたことを伝える絵でもある。",
+        "source_urls": [
+          "https://www.mlit.go.jp/tagengo-db/common/001927566.pdf"
+        ]
+      }
+    ],
+    "reputation": {
+      "kind": "title",
+      "text": "「黄金の太刀」とも称される。",
+      "source_urls": [
+        "https://www.kasugataisha.or.jp/museum/takaramono/",
+        "https://www.kasugataisha.or.jp/museum_exhibitions/15770/"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/177942",
+        "title": "文化遺産オンライン「金地螺鈿毛抜形太刀」（名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "金地螺鈿毛抜形太刀"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/177942",
+        "title": "文化遺産オンライン「金地螺鈿毛抜形太刀」（柄と鞘の作り、寸法、指定、所有者）",
+        "retrieved_at": "2026-12-24",
+        "quote": "総長96.3 柄長18.2 （㎝） 1口 重文指定年月日:19510609 国宝指定年月日:19510609 登録年月日: 春日大社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/316",
+        "title": "国指定文化財等データベース（文化庁）「金地螺鈿毛抜形太刀」（国宝、平安、所有者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/museum/takaramono/",
+        "title": "春日大社国宝殿 主な収蔵品「国宝 金地螺鈿毛抜形太刀」（平安時代〔12世紀〕、柄の作り、猫の螺鈿と色ガラス、「黄金の太刀」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/museum_exhibitions/15770/",
+        "title": "春日大社国宝殿 2025年12月からの特別公開のページ（主な展示品「国宝 金地螺鈿毛抜形太刀」前期展示。「黄金の太刀」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.mlit.go.jp/tagengo-db/common/001927566.pdf",
+        "title": "国土交通省 観光庁 多言語解説文データベース「金地螺鈿毛抜形太刀」（刀身が錆びて抜けないこと、猫の場面の順、首輪）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kinso-kao-chirashi-hyogogusari-tachi",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "金装花押散兵庫鎖太刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "きんそうかおうちらしひょうごぐさりたち",
+        "source_url": "https://online.bunka.go.jp/heritages/detail/197530",
+        "source_text": "きんそうかおうちらしひょうごぐさりたち〈なかみむめい／じょうじよねんのねんきがある〉",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "太刀",
+    "mei": "貞治四年卯月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "伝"
+      }
+    ],
+    "designation": "国宝",
+    "era": "南北朝時代・貞治4年（1365）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "金色の外装に、24個の花押（サイン）が墨で書かれた国宝の太刀。花押の形から足利一門のものとみられ、足利義満が奉納したと伝わる。刀身には作者の名がなく、「貞治四年卯月日」という年だけが刻まれている。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "柄も鞘も、金をほどこした銀の板で包む。そこに花押が、鐔も合わせて24個、墨で書かれている。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/museum/takaramono/",
+          "https://online.bunka.go.jp/heritages/detail/197530"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "全長は約122cm。幅が広く、切先も大きい。南北朝時代らしい、力強い大きな太刀。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/museum/takaramono/",
+          "https://online.bunka.go.jp/heritages/detail/197530"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197530",
+        "title": "文化遺産オンライン「金装花押散兵庫鎖太刀〈中身無銘／貞治四年の年記がある〉」（名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "金装花押散兵庫鎖太刀〈中身無銘／貞治四年の年記がある〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197530",
+        "title": "文化遺産オンライン「金装花押散兵庫鎖太刀」（花押の数と場所、寸法、指定、所有者、足利義満の奉納という社伝）",
+        "retrieved_at": "2026-12-24",
+        "quote": "総長122.4 鞘長97.3 柄長27.9 （㎝） 1口 重文指定年月日:19560628 国宝指定年月日:19560628 登録年月日: 春日大社"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/museum/takaramono/",
+        "title": "春日大社国宝殿 主な収蔵品「国宝 金装花押散兵庫鎖太刀」（24個の花押、刀身の姿、年紀「貞治四年卯月日」、備前の長船兼光の作と考えられていること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kasugataisha.or.jp/wp-content/uploads/2024/12/20241221_%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%9B%AE%E9%8C%B2%EF%BC%89%E6%97%A5%E6%9C%AC%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2024年12月からの特別展の出品目録（No.30「国宝 金装花押散兵庫鎖太刀」。刀身は貞治4年、拵は南北朝時代〔14世紀〕）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
