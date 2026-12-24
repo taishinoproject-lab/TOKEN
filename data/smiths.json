@@ -3330,5 +3330,55 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-sukemura",
+    "name": "助村",
+    "reading": "すけむら",
+    "aliases": [
+      "備前助村"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代前期",
+    "description": "「備前助村」と銘を切る刀工。京都国立博物館は鎌倉時代前期の作、文化庁は平安時代の作としている。出典に流派の記載がないため、入れていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/575463",
+        "title": "文化遺産オンライン「刀 折返銘備前助村」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 折返銘備前助村"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8063.html",
+        "title": "京都国立博物館 館蔵品データベース「刀 折返銘備前助村」（読み「ビゼンスケムラ」、鎌倉時代前期）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ikkanshi-tadatsuna",
+    "name": "忠綱",
+    "reading": "ただつな",
+    "aliases": [
+      "一竿子忠綱",
+      "粟田口一竿子忠綱"
+    ],
+    "era": "江戸時代中期",
+    "description": "大坂で活動した刀工。刀身の彫刻も自ら手がけ、「一竿子彫」として珍重された（京都国立博物館による）。「粟田口近江守忠綱」と銘を切る刀工との関係は確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/517914",
+        "title": "文化遺産オンライン「太刀 銘粟田口一竿子忠綱彫同作／宝永六年八月吉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘粟田口一竿子忠綱彫同作／宝永六年八月吉"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101128&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘粟田口一竿子忠綱彫同作／宝永六年八月吉」（江戸時代中期に大坂で活動したこと、「一竿子彫」のこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
