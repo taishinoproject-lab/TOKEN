@@ -10780,5 +10780,330 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ichian-masamune",
+    "go": "一庵正宗",
+    "go_reading": "いちあんまさむね",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・14世紀",
+    "blade_length_cm": 24.5,
+    "sori_cm": 0,
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "story": "豊臣秀長の家臣だった横浜一庵が持っていたことから、この名が付いた。『享保名物帳』に載る名物。",
+    "provenance": "横浜一庵→徳川将軍家→彦根井伊家→徳川綱吉（5代将軍）→徳川吉通（尾張徳川家4代）→徳川美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "刀身の中ほどから切先にかけて、刃文が二重に見える。砂を掃いたような跡や、光る筋も多い。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%80%e5%ba%b5%e6%ad%a3%e5%ae%97/",
+          "https://online.bunka.go.jp/heritages/detail/154538"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "明るく、ところどころに大きな模様が交じる。全体としては、おだやかな出来。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%80%e5%ba%b5%e6%ad%a3%e5%ae%97/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%80%e5%ba%b5%e6%ad%a3%e5%ae%97/",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%80%e5%ba%b5%e6%ad%a3%e5%ae%97/",
+        "title": "徳川美術館 作品検索「短刀 無銘 正宗 名物 一庵正宗」（横浜一庵の所持、綱吉の遺物として徳川吉通が受けたこと、地鉄と刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作品名 短刀 無銘 正宗 名物 一庵正宗"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%80%e5%ba%b5%e6%ad%a3%e5%ae%97/",
+        "title": "徳川美術館 作品検索「短刀 無銘 正宗 名物 一庵正宗」（作者・指定・時代・寸法）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作者名 正宗 文化財指定 重要文化財 作品分類 刀剣 国 日本 時代 鎌倉 世紀 14世紀 数量 1振 材質・技法 サイズ 刃長24.5cm 反り無し 茎長9.4cm"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154538",
+        "title": "文化遺産オンライン「短刀〈無銘伝正宗（名物一庵正宗）〉」（一庵法印が持ったことによる号、『享保名物帳』に載ること、刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈無銘伝正宗（名物一庵正宗）／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154538",
+        "title": "文化遺産オンライン「短刀〈無銘伝正宗（名物一庵正宗）〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長24.7 内反 元幅2.2 茎長9.4 （㎝） 1口 徳川美術館 愛知県名古屋市東区徳川町1017 重文指定年月日:19531114 国宝指定年月日: 登録年月日: 公益財団法人徳川黎明会"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osaka-nagamei-masamune",
+    "go": "大坂長銘正宗",
+    "go_reading": "おおさかながめいまさむね",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "相州住正宗 嘉暦三年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・嘉暦3年（1328）",
+    "blade_length_cm": 25.8,
+    "sori_cm": 0.2,
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "細川藤孝→豊臣秀吉→豊臣秀頼→徳川家康→徳川義直（尾張徳川家初代）→尾張徳川家→徳川美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "刃先だけでなく、刀身の全体に焼きの模様が広がる（皆焼）ような、はなやかな出来。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e7%9b%b8%e5%b7%9e%e4%bd%8f%e6%ad%a3%e5%ae%97-%e5%98%89%e6%9a%a6%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e3%80%80%e5%90%8d%e7%89%a9-%e5%a4%a7%e5%9d%82/"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「相州住正宗」の下に「嘉暦三年八月日」と年月まで刻む。嘉暦3年は1328年。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e7%9b%b8%e5%b7%9e%e4%bd%8f%e6%ad%a3%e5%ae%97-%e5%98%89%e6%9a%a6%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e3%80%80%e5%90%8d%e7%89%a9-%e5%a4%a7%e5%9d%82/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "大坂の陣で大坂城が焼けたとき、この短刀も火をかぶった。そののち、徳川家康に仕えた初代の越前康継が、刃を焼き直してよみがえらせた。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e7%9b%b8%e5%b7%9e%e4%bd%8f%e6%ad%a3%e5%ae%97-%e5%98%89%e6%9a%a6%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e3%80%80%e5%90%8d%e7%89%a9-%e5%a4%a7%e5%9d%82/",
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/%E5%90%8D%E5%88%80%E6%AD%A3%E5%AE%97%E3%81%A8%E7%9B%B8%E6%A8%A1%E4%BC%9D_%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%88.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e7%9b%b8%e5%b7%9e%e4%bd%8f%e6%ad%a3%e5%ae%97-%e5%98%89%e6%9a%a6%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e3%80%80%e5%90%8d%e7%89%a9-%e5%a4%a7%e5%9d%82/",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e7%9b%b8%e5%b7%9e%e4%bd%8f%e6%ad%a3%e5%ae%97-%e5%98%89%e6%9a%a6%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e3%80%80%e5%90%8d%e7%89%a9-%e5%a4%a7%e5%9d%82/",
+        "title": "徳川美術館 作品検索「短刀 銘 相州住正宗 嘉暦三年八月日 名物 大坂長銘正宗」（細川藤孝から豊臣秀吉・秀頼への伝来、大坂城で焼けて康継が焼き直したこと、刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作品名 短刀 銘 相州住正宗 嘉暦三年八月日 名物 大坂長銘正宗"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e7%9b%b8%e5%b7%9e%e4%bd%8f%e6%ad%a3%e5%ae%97-%e5%98%89%e6%9a%a6%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e3%80%80%e5%90%8d%e7%89%a9-%e5%a4%a7%e5%9d%82/",
+        "title": "徳川美術館 作品検索「短刀 銘 相州住正宗 嘉暦三年八月日 名物 大坂長銘正宗」（作者・指定・時代・寸法）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作者名 正宗 文化財指定 作品分類 刀剣 国 日本 時代 鎌倉 世紀 14世紀 数量 1振 材質・技法 サイズ 刃長25.8cm 反り0.2cm 茎長10.5cm"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/%E5%90%8D%E5%88%80%E6%AD%A3%E5%AE%97%E3%81%A8%E7%9B%B8%E6%A8%A1%E4%BC%9D_%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%88.pdf",
+        "title": "徳川美術館 特別展「名刀正宗と相模伝」（2022年）展示作品リスト（No.21「短刀 銘 相州住正宗 嘉暦三年八月日 名物 大坂長銘正宗」豊臣秀頼・徳川家康・徳川義直所持、初代越前康継再刃（大坂焼物）、尾張徳川家寄贈。指定の欄に記号がない）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hyogo-moriie",
+    "go": "兵庫守家",
+    "go_reading": "ひょうごもりいえ",
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国長船住守家",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 72.5,
+    "sori_cm": 2.7,
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川義直（尾張徳川家初代。道具帳からの推定）→尾張徳川家→徳川美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子に、おたまじゃくしの形に似た「蛙子」が交じって、はなやかに乱れる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%82%99%e5%89%8d%e5%9b%bd%e9%95%b7%e8%88%b9%e4%bd%8f%e5%ae%88%e5%ae%b6%e3%80%80%e5%90%8d%e7%89%a9-%e5%85%b5%e5%ba%ab%e5%ae%88%e5%ae%b6/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で高く反り、切先へ向かって細くなる。品のよい太刀姿。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%82%99%e5%89%8d%e5%9b%bd%e9%95%b7%e8%88%b9%e4%bd%8f%e5%ae%88%e5%ae%b6%e3%80%80%e5%90%8d%e7%89%a9-%e5%85%b5%e5%ba%ab%e5%ae%88%e5%ae%b6/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "きめの細かい地に、乱れた白い影（映り）が、はっきりと立つ。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%82%99%e5%89%8d%e5%9b%bd%e9%95%b7%e8%88%b9%e4%bd%8f%e5%ae%88%e5%ae%b6%e3%80%80%e5%90%8d%e7%89%a9-%e5%85%b5%e5%ba%ab%e5%ae%88%e5%ae%b6/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%82%99%e5%89%8d%e5%9b%bd%e9%95%b7%e8%88%b9%e4%bd%8f%e5%ae%88%e5%ae%b6%e3%80%80%e5%90%8d%e7%89%a9-%e5%85%b5%e5%ba%ab%e5%ae%88%e5%ae%b6/",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%82%99%e5%89%8d%e5%9b%bd%e9%95%b7%e8%88%b9%e4%bd%8f%e5%ae%88%e5%ae%b6%e3%80%80%e5%90%8d%e7%89%a9-%e5%85%b5%e5%ba%ab%e5%ae%88%e5%ae%b6/",
+        "title": "徳川美術館 作品検索「太刀 銘 備前国長船住守家 名物 兵庫守家」（徳川義直の差し料と推定されること、姿、映り、刃文、守家が畠田派を代表する刀工であること）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作品名 太刀 銘 備前国長船住守家 名物 兵庫守家"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%82%99%e5%89%8d%e5%9b%bd%e9%95%b7%e8%88%b9%e4%bd%8f%e5%ae%88%e5%ae%b6%e3%80%80%e5%90%8d%e7%89%a9-%e5%85%b5%e5%ba%ab%e5%ae%88%e5%ae%b6/",
+        "title": "徳川美術館 作品検索「太刀 銘 備前国長船住守家 名物 兵庫守家」（作者・指定・時代・寸法）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作者名 守家 文化財指定 重要文化財 作品分類 刀剣 国 日本 時代 鎌倉 世紀 13世紀 数量 1振 材質・技法 サイズ 刃長72.5cm 反り2.7cm 茎長21.5cm"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "togawa-shizu",
+    "go": "戸川志津",
+    "go_reading": "とがわしづ",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "shizu-kaneuji",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 27.0,
+    "sori_cm": 0,
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "戸川逵安（備中庭瀬藩主）→徳川家光（3代将軍）→徳川義直（尾張徳川家初代）→徳川将軍家→徳川頼宣（紀伊徳川家初代）→徳川光友（尾張徳川家2代）→徳川美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "乱れた刃文が、強く光る。大きな模様の交じる地鉄との取り合わせを見たい。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e5%bf%97%e6%b4%a5%e3%80%80%e5%90%8d%e7%89%a9-%e6%88%b8%e5%b7%9d%e5%bf%97%e6%b4%a5/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "身幅のせまい、細身の短刀。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e5%bf%97%e6%b4%a5%e3%80%80%e5%90%8d%e7%89%a9-%e6%88%b8%e5%b7%9d%e5%bf%97%e6%b4%a5/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "3代将軍の徳川家光が、尾張徳川家の初代・義直に与えた。その後いちど将軍家に戻り、今度は紀伊徳川家の初代・頼宣の遺品として、尾張家の2代・光友に贈られた。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e5%bf%97%e6%b4%a5%e3%80%80%e5%90%8d%e7%89%a9-%e6%88%b8%e5%b7%9d%e5%bf%97%e6%b4%a5/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e5%bf%97%e6%b4%a5%e3%80%80%e5%90%8d%e7%89%a9-%e6%88%b8%e5%b7%9d%e5%bf%97%e6%b4%a5/",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e5%bf%97%e6%b4%a5%e3%80%80%e5%90%8d%e7%89%a9-%e6%88%b8%e5%b7%9d%e5%bf%97%e6%b4%a5/",
+        "title": "徳川美術館 作品検索「短刀 無銘 志津 名物 戸川志津」（戸川逵安の所持、将軍家・尾張家・紀伊家の間を移った伝来、姿と刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作品名 短刀 無銘 志津 名物 戸川志津"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e5%bf%97%e6%b4%a5%e3%80%80%e5%90%8d%e7%89%a9-%e6%88%b8%e5%b7%9d%e5%bf%97%e6%b4%a5/",
+        "title": "徳川美術館 作品検索「短刀 無銘 志津 名物 戸川志津」（作者・指定・時代・寸法）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作者名 志津 文化財指定 作品分類 刀剣 国 日本 時代 南北朝 世紀 14世紀 数量 1振 材質・技法 サイズ 刃長27.0cm 反り無し 茎長9.7cm"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sozui-masamune",
+    "go": "宗瑞正宗",
+    "go_reading": "そうずいまさむね",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代・14世紀",
+    "holder_venue_id": "shozokan",
+    "holder_text": "皇居三の丸尚蔵館",
+    "story": "毛利輝元（出家後の名は宗瑞）が持っていたことから、この名が付いた。",
+    "provenance": "毛利輝元→徳川家達→明治天皇（明治20年〔1887〕献上）→皇居三の丸尚蔵館",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "明治37年（1904）に作られた拵が付く。金具は純金で、花唐草の透かし彫り。花の中心には、山梨産の水晶が入る。",
+        "source_urls": [
+          "https://collection.shozokan.nich.go.jp/?at=detail&id=2459"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸時代の名刀の台帳『享保名物帳』からは、はじめ行光の作とされ、のちに正宗へと鑑定が変わったことがうかがえる。",
+        "source_urls": [
+          "https://collection.shozokan.nich.go.jp/?at=detail&id=2459"
+        ]
+      }
+    ],
+    "official_image_url": "https://collection.shozokan.nich.go.jp/?at=detail&id=2459",
+    "sources": [
+      {
+        "url": "https://collection.shozokan.nich.go.jp/?at=detail&id=2459",
+        "title": "皇居三の丸尚蔵館 収蔵品「短刀 無銘 伝正宗 名物宗瑞正宗／花唐草透彫水晶入短刀拵」（SZK002459。号の由来、行光から正宗への極めの変更、徳川家達からの献上、明治37年の拵）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tokuyo-moriie",
+    "go": "とくよう",
+    "go_reading": null,
+    "aliases": [
+      "とくよう守家"
+    ],
+    "blade_type": "太刀",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "不明",
+    "era": "鎌倉時代・14世紀",
+    "holder_venue_id": "shozokan",
+    "holder_text": "皇居三の丸尚蔵館",
+    "official_image_url": "https://collection.shozokan.nich.go.jp/?at=detail&id=2452",
+    "sources": [
+      {
+        "url": "https://collection.shozokan.nich.go.jp/?at=detail&id=2452",
+        "title": "皇居三の丸尚蔵館 収蔵品「太刀 備前国守家 号「とくよう」」（SZK002452。作者、時代、拵は明治16年、伝来・献上地は山形）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
