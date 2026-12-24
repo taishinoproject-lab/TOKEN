@@ -29382,7 +29382,7 @@
     "era": "鎌倉時代末期",
     "blade_length_cm": 82.0,
     "sori_cm": 2.5,
-    "holder_text": "蟹仙洞",
+    "holder_text": "蟹仙洞（2025年に閉館）",
     "highlights": [
       {
         "part": "姿",
@@ -29427,6 +29427,16 @@
         "url": "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1062",
         "title": "山形県「山形の宝 検索navi」太刀 銘 来国次（鎌倉末期、寸法、姿と刃文、銘の大きさ、太刀の遺例の少なさ）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kaisendo.jp/",
+        "title": "蟹仙洞 公式サイト「蟹仙洞からのご挨拶」（2025年8月末に法人を解散して運営を終え、清算の手続き中であること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kaisendo.jp/seven-major-contemporary-artworks/",
+        "title": "蟹仙洞 公式サイト「Seven Major Contemporary Artworks」（英語。2025年8月31日に美術館の活動を終え、閉館したこと）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -29449,7 +29459,7 @@
     "era": "南北朝時代",
     "blade_length_cm": 73.0,
     "sori_cm": 2.0,
-    "holder_text": "蟹仙洞",
+    "holder_text": "蟹仙洞（2025年に閉館）",
     "highlights": [
       {
         "part": "刃文",
@@ -29498,6 +29508,16 @@
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5983",
         "title": "国指定文化財等データベース「太刀〈銘備前国長船住長義〉」（目釘穴の下の長銘）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kaisendo.jp/",
+        "title": "蟹仙洞 公式サイト「蟹仙洞からのご挨拶」（2025年8月末に法人を解散して運営を終え、清算の手続き中であること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kaisendo.jp/seven-major-contemporary-artworks/",
+        "title": "蟹仙洞 公式サイト「Seven Major Contemporary Artworks」（英語。2025年8月31日に美術館の活動を終え、閉館したこと）",
         "retrieved_at": "2026-12-24"
       }
     ],
