@@ -27191,5 +27191,330 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "katakama-yari-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "片鎌槍"
+    ],
+    "blade_type": "槍",
+    "mei": "加藤清正息女　瑤林院様御入輿之節御持込",
+    "mei_kind": "朱銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代・16世紀",
+    "blade_length_cm": 32.7,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "provenance": "加藤清正→瑤林院→紀州徳川家→徳川茂承→東京国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "左右に枝のような刃が出る十文字槍のうち、片方の枝だけが短い形。「片鎌槍」と呼ばれる。",
+        "source_urls": [
+          "https://colbase.nich.go.jp/collection_items/tnm/F-15921?locale=ja"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "柄に入る茎に、朱い漆の字がある。加藤清正の娘・瑤林院が嫁ぐときに持ってきた、という内容。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/523895",
+          "https://colbase.nich.go.jp/collection_items/tnm/F-15921?locale=ja"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "戦国武将の加藤清正が使ったとされる槍。娘の瑤林院は、のちに紀州徳川家の初代となる徳川頼宣に嫁ぐとき、この槍を持っていった。",
+        "source_urls": [
+          "https://colbase.nich.go.jp/collection_items/tnm/F-15921?locale=ja"
+        ]
+      },
+      {
+        "text": "清正が朝鮮で虎と戦ったときに片側の枝が折れ、磨き直したのがいまの形だと伝わる。ただし東京国立博物館は、作られたときからこの形だったとみている。",
+        "source_urls": [
+          "https://colbase.nich.go.jp/collection_items/tnm/F-15921?locale=ja"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-15921?locale=ja",
+    "image": {
+      "file": "katakama-yari-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-15921?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/523895",
+        "title": "文化遺産オンライン「片鎌槍」（種別、時代、朱銘）",
+        "retrieved_at": "2026-12-24",
+        "quote": "片鎌槍 かたかまやり その他 / 室町 室町時代・16世紀 1本 銘文：朱銘 加藤清正息女 瑤林院様御入輿之節御持込"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-15921?locale=ja",
+        "title": "ColBase「槍 銘 加藤清正息女　瑤林院様御入輿之節御持込」（東京国立博物館、F-15921。形、加藤清正の所用、瑤林院の嫁入り、虎退治の言い伝え、徳川茂承の寄贈。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/C0090727",
+        "title": "東京国立博物館 画像検索「片鎌槍」（F-15921、長32.7）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "seki-kaneshige-yari-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "槍",
+    "mei": "兼重作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "seki-kaneshige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "室町時代・16世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "provenance": "瑤林院（加藤清正の娘）→紀州徳川家→徳川茂承→東京国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の部分がとくに大きい「大身槍」。室町時代の中ごろから戦場でさかんに使われた槍の、大型のもの。",
+        "source_urls": [
+          "https://colbase.nich.go.jp/collection_items/tnm/F-15920?locale=ja"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎に「兼重作」の銘。加藤清正の娘の嫁入りの品だったことも、朱い漆で書き入れてある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/490164",
+          "https://colbase.nich.go.jp/collection_items/tnm/F-15920?locale=ja"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "青く光る貝をはめこんだ、長さ2.5mを超える柄が、別に残っている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/490164"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "加藤清正の娘・瑤林院が、紀州徳川家の初代の頼宣に嫁いだときの持参品。徳川家では、清正の槍として受け継がれた。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/490164"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-15920?locale=ja",
+    "image": {
+      "file": "seki-kaneshige-yari-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-15920?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/490164",
+        "title": "文化遺産オンライン「大身槍」（銘と朱漆の書き入れ、瑤林院の嫁入り、紀州徳川家の伝え、柄）",
+        "retrieved_at": "2026-12-24",
+        "quote": "大身槍 おおみのやり その他 / 室町 関兼重 室町時代・16世紀 1本 銘文：銘 兼重作"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-15920?locale=ja",
+        "title": "ColBase「槍 銘 兼重作」（東京国立博物館、F-15920。大身槍の説明、作者の説明、徳川茂承の寄贈。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-yoshimitsu-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "吉光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "awataguchi-yoshimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "吉光の短刀に多いのは、まっすぐな刃文。これは丸い山が並ぶ「互の目」で、数の少ない作風。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/451466"
+        ]
+      },
+      {
+        "part": "作風",
+        "text": "似た刃文をもつ吉光の短刀に、名物の後藤藤四郎や乱藤四郎がある。見比べると面白い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/451466"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-6?locale=ja",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/451466",
+        "title": "文化遺産オンライン「短刀」（銘、時代、作者、刃文の特徴）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 たんとう その他 / 鎌倉 粟田口吉光 鎌倉時代・13世紀 1口 銘文：銘 吉光"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-6?locale=ja",
+        "title": "ColBase「短刀 銘 吉光」（東京国立博物館、F-6。所蔵と番号）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-tomonari-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国友成",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-tomonari",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "平安時代・12世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "反りのある日本刀の形ができあがった、平安時代の終わりごろの太刀。長さを縮めず、もとの形で残る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/490154"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れた「小乱れ」の刃文。光る粒（沸）がたくさんつき、古風な味わいがある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/490154"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-15810?locale=ja",
+    "image": {
+      "file": "ko-bizen-tomonari-tachi-4.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-15810?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/490154",
+        "title": "文化遺産オンライン「太刀」（銘、時代、姿と刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 平安 古備前友成 平安時代・12世紀 1口 銘文：銘 備前国友成"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-15810?locale=ja",
+        "title": "ColBase「太刀 銘 備前国友成」（東京国立博物館、F-15810。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chogi-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "備州長船住長義／正平十七年十月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "chogi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代・正平17年（1362）",
+    "blade_length_cm": 27.6,
+    "sori_cm": 0.2,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "provenance": "川田龍吉→東京国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "ゆるやかに波打つ刃文。光る粒（沸）が目立ち、備前の刀工にしては珍しい、力強い作風。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/553716"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "作者の名と、正平17年（1362）10月の年月を刻む。いつ作られたかが分かる、貴重な1口。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/553716"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-17053?locale=ja",
+    "image": {
+      "file": "chogi-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-17053?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/553716",
+        "title": "文化遺産オンライン「短刀」（銘、寸法、時代、刃文と地鉄）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 たんとう その他 / 南北朝 長船長義 南北朝時代・正平17年(1362) 鍛鉄製 刃長 27.6 反り 0.2 1口 銘文：備州長船住長義／正平十七年十月日"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-17053?locale=ja",
+        "title": "ColBase「短刀 銘 備州長船住長義／正平十七年十月日」（東京国立博物館、F-17053。所蔵と番号、川田龍吉の寄贈。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
