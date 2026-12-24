@@ -5724,5 +5724,386 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bitchu-moritoshi",
+    "name": "守利",
+    "reading": "もりとし",
+    "aliases": [],
+    "province": "備中国",
+    "era": "鎌倉時代初期",
+    "description": "秋水美術館の太刀に「守利」の銘がある刀工。館の目録は、備中国（岡山県西部）の鎌倉時代初期の作としている。国宝の太刀を作った守利と同じ刀工かどうかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 守利 77.2 2.5 鎌倉時代初期 備中国 裏 表"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-norinari",
+    "name": "則成",
+    "reading": "のりなり",
+    "aliases": [],
+    "province": "備前国",
+    "era": "鎌倉時代初期",
+    "description": "秋水美術館の太刀に「則成」の銘がある刀工。館の目録は、備前国（岡山県南東部）の鎌倉時代初期の作としている。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 則成 70.6 2.4 鎌倉時代初期 備前国 裏 表"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nakahara-kunimune",
+    "name": "中原国宗",
+    "reading": "なかはらくにむね",
+    "aliases": [],
+    "province": "備前国",
+    "era": "鎌倉時代後期",
+    "description": "嘉元4年（1306）の年号と「中原国宗」の銘がある太刀を残した、備前国（岡山県南東部）の刀工（秋水美術館の目録による）。「備前三郎」と呼ばれる国宗との関係は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 嘉元二二年五月日 中原国宗 76.1 2.7 鎌倉時代後期 備前国 秋田藩佐竹家伝来 裏 表"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "uda-kunimitsu",
+    "name": "国光",
+    "reading": "くにみつ",
+    "aliases": [
+      "宇多国光"
+    ],
+    "school": "宇多派",
+    "province": "越中国",
+    "era": "鎌倉時代末期",
+    "description": "越中国（富山県）の宇多派の刀工。秋水美術館に「宇多国光」と銘のある太刀がある。宇多派は、室町時代にも越中で活動した（同館による）。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 宇多国光 69.0 1.6 鎌倉時代末期 越中国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/collection/",
+        "title": "秋水美術館「コレクション」（越中国の刀工と宇多派の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamashiro-kunimasa",
+    "name": "国正",
+    "reading": "くにまさ",
+    "aliases": [],
+    "province": "山城国",
+    "era": "江戸時代初期",
+    "description": "山城国（京都府）の刀工。秋水美術館に「国正」と銘のある刀がある。くわしい系統は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 国正 67.5 2.6 江戸時代初期 山城国 表 裏"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echigonokami-kanesada",
+    "name": "包貞",
+    "reading": "かねさだ",
+    "aliases": [
+      "越後守包貞"
+    ],
+    "province": "摂津国",
+    "era": "江戸時代前期",
+    "description": "「越後守包貞」と銘を切った、摂津国（大阪府など）の刀工（秋水美術館の目録による）。同じ名を継いだ刀工がいるかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 刀 銘 越後守包貞 76.6 0.9 江戸時代前期 摂津国 表 裏"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kawachinokami-kunisuke",
+    "name": "国助",
+    "reading": "くにすけ",
+    "aliases": [
+      "河内守国助"
+    ],
+    "province": "摂津国",
+    "era": "江戸時代前期",
+    "description": "「河内守国助」と銘を切った、摂津国（大阪府など）の刀工（秋水美術館の目録による）。代は確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 刀 銘 河内守国助 76.0 1.0 江戸時代前期 摂津国 表 裏"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fujiwara-toshimitsu",
+    "name": "俊光",
+    "reading": "としみつ",
+    "aliases": [
+      "藤原俊光"
+    ],
+    "province": "備前国",
+    "era": "昭和時代",
+    "description": "昭和30年（1955）の年号と「備前国長船住藤原俊光造」の銘がある太刀を残した、長船（岡山県瀬戸内市）の刀工（備前長船刀剣博物館の展示品一覧による）。",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.2の銘と年代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "2 太刀 銘 備前国長船住藤原俊光造／昭和三十年十一月吉祥日 68.5 2.1 昭和30年（1955年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshii-kiyonori",
+    "name": "清則",
+    "reading": "きよのり",
+    "aliases": [
+      "吉井清則"
+    ],
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "備前国の吉井に住んだと銘に記した刀工。寛正3年（1462）の年号がある刀が、備前長船刀剣博物館にある。同じ名の刀工がほかにいるかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.10の銘と年代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "10 刀 銘 備前国吉井住清則／寛正三年二月日 64.2 1.5 室町時代中期（1462年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikafusa",
+    "name": "近房",
+    "reading": "ちかふさ",
+    "aliases": [],
+    "era": "平安時代末期〜鎌倉時代初期",
+    "description": "岡山県立博物館の太刀に「近房」の銘がある刀工。備前長船刀剣博物館の特別展「古備前」に、その太刀が出品された。くわしい系統は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.18の銘と年代、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "18 太刀 銘 近房 68.7 1.8 平安時代末期～鎌倉時代初期 （12世紀） 岡山県立博物館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-kunikiyo",
+    "name": "国清",
+    "reading": "くにきよ",
+    "aliases": [
+      "山城守国清",
+      "越前国清"
+    ],
+    "province": "越前国",
+    "era": "江戸時代前期",
+    "description": "「山城守」を名のった、越前（福井県）の刀工。初代は信濃の松代の刀工の子で、堀川国広の晩年の弟子とされ、藩主の松平忠昌とともに越前へ移ったとみられている。康継と並ぶ越前の名工で、国清の名は幕末まで10代続いた（福井市立郷土歴史博物館による）。このデータの国清がどの代かは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（国清と国次の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-kunitsugu",
+    "name": "国次",
+    "reading": "くにつぐ",
+    "aliases": [
+      "山城守国次"
+    ],
+    "province": "越前国",
+    "era": "江戸時代前期",
+    "description": "「山城守」を名のった越前（福井県）の刀工。康継の門下とされ、のちに福井から江戸へ出た。同じころ福井藩に仕えた「伊勢守国次」とは別人（福井市立郷土歴史博物館による）。",
+    "sources": [
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（国清と国次の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sagami-hiromasa",
+    "name": "広正",
+    "reading": "ひろまさ",
+    "aliases": [
+      "相州広正"
+    ],
+    "province": "相模国",
+    "era": "室町時代中期",
+    "description": "相模国（神奈川県）の刀工。宝徳元年（1449）の年号がある脇指が、福井市立郷土歴史博物館にある。同じ名の刀工が何人いたかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.18「脇指 銘 相州住広正／宝徳元年十月日」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "koyama-munetsugu",
+    "name": "宗次",
+    "reading": "むねつぐ",
+    "aliases": [
+      "固山宗次",
+      "備前介宗次"
+    ],
+    "era": "江戸時代末期",
+    "description": "江戸時代の終わりごろの刀工。「固山備前介藤原宗次」と銘を切った、弘化4年（1847）の槍が東京国立博物館にある。名槍「蜻蛉切」の写しで、銘には試し突きのことも記されている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/536834",
+        "title": "文化遺産オンライン「大笹穂槍（蜻蛉切写）」（作者、年代、銘文、東京国立博物館）",
+        "retrieved_at": "2026-12-25",
+        "quote": "固山宗次 江戸時代・弘化4年(1847)"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-yoshikane",
+    "name": "吉包",
+    "reading": "よしかね",
+    "aliases": [
+      "信国吉包"
+    ],
+    "province": "筑前国",
+    "era": "江戸時代前期",
+    "description": "「筑州住源信国吉包」と銘を切った、筑前国（福岡県）の刀工。南蛮鉄（外国から運ばれた鉄）を使ったと記す刀が、東京国立博物館にある。平安時代の古備前の「吉包」とは別人。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/466309",
+        "title": "文化遺産オンライン「刀 銘筑州住源信国吉包 以南蛮鉄之作」（作者、時代、銘文、東京国立博物館）",
+        "retrieved_at": "2026-12-25",
+        "quote": "信国吉包 江戸時代・17世紀 1口 銘文：銘 筑州住源信国吉包 ; 以南蛮鉄之作"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ogoma-sota",
+    "name": "胤長",
+    "reading": "あつなが",
+    "aliases": [
+      "小駒胤長",
+      "小駒宗太胤長",
+      "平胤長"
+    ],
+    "era": "江戸時代末期",
+    "description": "「小駒宗太平胤長」と銘を切った、江戸時代末期の刀工。直胤の弟子とされる（静岡県による）。安政2年（1855）に伊豆の韮山（静岡県）で作ったと銘に記す刀もある（藤枝市郷土博物館・文学館による）。名の読みは、静岡県のページのふりがなによる。",
+    "teacher_ids": [
+      "taikei-naotane"
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html",
+        "title": "静岡県「しずおか文化財ナビ 太刀 銘（小駒宗太平胤長造 弘化丙午冬爲小川爲綏）」（読み、江川担庵のお抱え刀匠、直胤の弟子）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「於豆州韮山平胤長作／安政二年八月日」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "choun-koretoshi",
+    "name": "是俊",
+    "reading": "これとし",
+    "aliases": [
+      "長運斎是俊"
+    ],
+    "province": "出羽国",
+    "era": "江戸時代末期",
+    "description": "米沢藩の刀工・加藤綱俊の子。父の綱俊と一緒に作った刀が残る（米沢市上杉博物館による）。",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo31.pdf",
+        "title": "米沢市上杉博物館 年報VOL.31（綱俊と是俊の親子で作った刀の説明）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.22「長運斎是俊／文久三亥八月日」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "akama-tsunanobu",
+    "name": "綱信",
+    "reading": "つなのぶ",
+    "aliases": [
+      "赤間綱信"
+    ],
+    "province": "出羽国",
+    "era": "江戸時代後期",
+    "description": "「米沢住赤間綱信」などと銘を切った、米沢（山形県）の刀工。文化14年（1817）から弘化4年（1847）までの年号の作が、米沢市上杉博物館にある（同館の年報による）。",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.31〜33、赤間家の刀工として綱信の作3口）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bingo-masaie",
+    "name": "正家",
+    "reading": "まさいえ",
+    "aliases": [],
+    "province": "備後国",
+    "era": "南北朝時代",
+    "description": "備後国（広島県東部）の刀工。土浦藩主の土屋家に伝わった無銘の刀が、正家の作とされている（土浦市立博物館による）。",
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+        "title": "土浦市立博物館 今月の土屋家刀剣（資料番号54「刀 無銘（正家）」、備後、南北朝時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
