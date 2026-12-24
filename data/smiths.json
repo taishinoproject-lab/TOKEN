@@ -2283,6 +2283,12 @@
         "url": "http://www.pref.kagoshima.jp/reimeikan/josetsu/bumon/art/katana/index.html",
         "title": "鹿児島県歴史・美術センター黎明館「薩摩刀」（新刀期の刀工「宮原正清」）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/439077",
+        "title": "文化遺産オンライン「刀」（主水正正清。解説で「宮原正清」と同じ刀工とされること、一葉葵紋、主水正の受領）",
+        "retrieved_at": "2026-12-24",
+        "quote": "主水正正清"
       }
     ],
     "confidence": "confirmed"

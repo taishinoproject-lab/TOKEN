@@ -11876,7 +11876,7 @@
     "era": "鎌倉時代初期",
     "holder_venue_id": "tsuchiura-city-museum",
     "holder_text": "土浦市立博物館",
-    "story": "後鳥羽天皇の御番鍛冶をつとめた、青江の恒次の作とみられている太刀。徳川光圀が隠居するときに、水戸少将から土屋家へ贈られた。",
+    "story": "後鳥羽院の番鍛冶をつとめた、青江の恒次の作とみられている太刀。徳川光圀が隠居するときに、水戸少将から土屋家へ贈られた。",
     "provenance": "水戸少将→土浦藩主・土屋家→土浦市立博物館",
     "highlights": [
       {
@@ -12001,9 +12001,10 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "頭が丸く、根元のくびれた山が目につく。「蛙子丁子（かわずこちょうじ）」と呼ばれ、守家らしさがよく出るところ。",
+        "text": "「丁子」の刃文に、頭が丸く根元のくびれた「蛙子（かわずこ）」が交じる。守家の刀の特色とされる形。",
         "source_urls": [
-          "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html"
+          "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html",
+          "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-66/"
         ]
       }
     ],
@@ -12027,7 +12028,7 @@
       },
       {
         "url": "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-66/",
-        "title": "茨城県教育委員会「太刀 銘 守家造」（刃長2尺3寸弱、反り5分5厘）",
+        "title": "茨城県教育委員会「太刀 銘 守家造」（刃文、刃長2尺3寸弱、反り5分5厘）",
         "retrieved_at": "2026-12-24"
       }
     ],
