@@ -13282,7 +13282,7 @@
       },
       {
         "part": "作者",
-        "text": "国宗の国宝の太刀は、日光東照宮などにもある。この太刀は、それと肩を並べる最高の出来とされる。",
+        "text": "国宗の国宝の太刀は、日光東照宮にもある。この太刀は、それと肩を並べる最高の出来とされる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/541",
           "https://online.bunka.go.jp/heritages/detail/189076"
@@ -13341,7 +13341,7 @@
       }
     ],
     "designation": "国宝",
-    "era": "鎌倉時代",
+    "era": "鎌倉時代末期",
     "blade_length_cm": 26.5,
     "holder_text": "公益財団法人防府毛利報公会（毛利博物館）",
     "story": "腰に差して使う、鐔のない短い刀。鎌倉時代の軍記物語に出てくる「筒金入りの腰刀」にあたり、実物が残る例は少ない。刀身は、大和の当麻派の作と伝わる。",
@@ -13355,7 +13355,7 @@
       },
       {
         "part": "刀身",
-        "text": "反りのない、厚みのある短い刀。まっすぐな木目のような肌は、大和の刀工に多い特徴。",
+        "text": "反りのない、厚みのある短い刀。まっすぐな木目のような肌（柾目）が通り、大和の刀らしい作とされる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/348",
           "https://online.bunka.go.jp/heritages/detail/125544"
@@ -13363,7 +13363,7 @@
       },
       {
         "part": "刃文",
-        "text": "幅の広い直刃。ところどころで沸が崩れ、砂を掃いたような筋がしきりにかかる。",
+        "text": "幅の広い直刃。ところどころで沸が荒くなり、砂を掃いたような筋がしきりにかかる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/348"
         ]
@@ -13411,7 +13411,7 @@
     "mei_kind": "無銘",
     "attributions": [],
     "designation": "国宝",
-    "era": "鎌倉時代",
+    "era": "鎌倉時代（外装）",
     "holder_venue_id": "kasugataisha-museum",
     "holder_text": "春日大社",
     "story": "腰に吊るす部分に鎖を使った「兵庫鎖太刀」。春日大社には、酢漿草（かたばみ）の紋をもつ国宝の兵庫鎖太刀が2口ある。こちらは全長98.2cmの、短いほう。",
@@ -13454,7 +13454,12 @@
       },
       {
         "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
-        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.18「沃懸地酢漿紋兵庫鎖太刀・拵」国宝、鎌倉時代）",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.18「沃懸地酢漿紋兵庫鎖太刀・拵」国宝、鎌倉時代。目録には外装〔拵〕だけが書かれている）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/484",
+        "title": "国指定文化財等データベース（文化庁）「沃懸地酢漿平文兵庫鎖太刀〈中身無銘〉」（春日大社のもう1口。総長104.8cmで、こちらの98.2cmより長い）",
         "retrieved_at": "2026-12-24"
       }
     ],
