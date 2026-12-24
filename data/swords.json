@@ -9351,6 +9351,39 @@
     "blade_length_cm": 71.2,
     "sori_cm": 2.8,
     "holder_text": "日光東照宮",
+    "story": "日光東照宮に伝わる、刀工・助真の太刀。加藤清正が徳川家康に献上したとされ、家康がふだん使いにしたという。黒漆塗りの鞘に革の柄をつけた拵（外装）も有名で、同じ形の拵は「助真拵」と呼ばれる。",
+    "provenance": "加藤清正→徳川家康→日光東照宮",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大ぶりの丁子に、丸い山やとがった山が交じって、激しく乱れる。沸も強い。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/290"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "やや幅の広い溝（棒樋）が、表と裏の両方に通る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/290"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "家康が差すために付けた打刀拵は、黒ずくめで簡素。藍色の革を巻いた柄に、四つ葉の形を透かした鉄の鐔が付く。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%8A%A9%E7%9C%9F%E3%80%80%E9%99%84%E3%80%80%E6%89%93%E5%88%80%E6%8B%B5%E3%80%91/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "加藤清正から贈られた太刀を、家康は愛刀にした。いまの長さに短くしたのも、家康だと考えられている。日光東照宮では、家康をまつって以来、またとない神宝として大切に伝えてきた。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%8A%A9%E7%9C%9F%E3%80%80%E9%99%84%E3%80%80%E6%89%93%E5%88%80%E6%8B%B5%E3%80%91/"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/188826",
     "sources": [
       {
@@ -9379,27 +9412,14 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/290",
         "title": "国指定文化財等データベース「太刀〈銘助真〉」（日光東照宮。刃文、彫物、助真拵）",
         "retrieved_at": "2026-12-23"
-      }
-    ],
-    "confidence": "confirmed",
-    "story": "日光東照宮に伝わる、刀工・助真の太刀。加藤清正が徳川家康に献上したとされ、家康がふだん使いにしたという。黒漆塗りの鞘に革の柄をつけた拵（外装）も有名で、同じ形の拵は「助真拵」と呼ばれる。",
-    "provenance": "加藤清正→徳川家康→日光東照宮",
-    "highlights": [
-      {
-        "part": "刃文",
-        "text": "大ぶりの丁子に、丸い山やとがった山が交じって、激しく乱れる。沸も強い。",
-        "source_urls": [
-          "https://kunishitei.bunka.go.jp/heritage/detail/201/290"
-        ]
       },
       {
-        "part": "彫刻",
-        "text": "やや幅の広い溝（棒樋）が、表と裏の両方に通る。",
-        "source_urls": [
-          "https://kunishitei.bunka.go.jp/heritage/detail/201/290"
-        ]
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%8A%A9%E7%9C%9F%E3%80%80%E9%99%84%E3%80%80%E6%89%93%E5%88%80%E6%8B%B5%E3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 助真 附 打刀拵」（加藤清正から贈られた家康の愛刀で、家康が磨り上げたとみられること。東照宮の神宝としての伝来、打刀拵の特徴）",
+        "retrieved_at": "2026-12-25"
       }
-    ]
+    ],
+    "confidence": "confirmed"
   },
   {
     "id": "bizen-kunimune-tachi-3",
@@ -12989,6 +13009,15 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "「祢々」は、河童のことだという。例大祭の弥生祭では、男体山でとらえた雄鹿の生皮を敷き、その上に、柏太刀・瀬登太刀と3口そろえて飾るならわしがある。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/",
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e9%bb%92%e6%bc%86%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e6%9f%8f%e5%a4%aa%e5%88%80/"
+        ]
+      }
+    ],
     "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/",
     "sources": [
       {
@@ -12998,8 +13027,13 @@
       },
       {
         "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/",
-        "title": "栃木県「とちぎの文化財」【山金造波文蛭巻 大太刀中身無銘（号 祢々切丸太刀）】（読み「ねねきりまるたち」、長さ216.7cm、反り6.4cm、号の由来、「中宮祠宝物館にて常設展示」）",
+        "title": "栃木県「とちぎの文化財」【山金造波文蛭巻 大太刀中身無銘（号 祢々切丸太刀）】（読み「ねねきりまるたち」、長さ216.7cm、反り6.4cm、号の由来、「中宮祠宝物館にて常設展示」。祢々とは河童のことであるとの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e9%bb%92%e6%bc%86%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e6%9f%8f%e5%a4%aa%e5%88%80/",
+        "title": "とちぎの文化財「山金造黒漆蛭巻 大太刀中身無銘（号 柏太刀）」（弥生祭で雄鹿の生皮の上に3口を飾る習わし）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -13111,6 +13145,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "二荒山神社の弥生祭では、男体山でとらえた雄鹿の生皮を敷き、その上に、祢々切丸・柏太刀と3口そろえて飾るならわしがある。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e9%bb%92%e6%bc%86%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e6%9f%8f%e5%a4%aa%e5%88%80/"
+        ]
+      }
+    ],
     "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e7%80%ac%e7%99%bb%e5%a4%aa%e5%88%80%ef%bc%89%e3%80%80%e9%99%84%e3%80%80%e9%87%91%e9%8a%85%e8%9b%ad%e5%b7%bb%e5%85%b5/",
     "sources": [
       {
@@ -13125,7 +13167,7 @@
       },
       {
         "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e9%bb%92%e6%bc%86%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e6%9f%8f%e5%a4%aa%e5%88%80/",
-        "title": "栃木県「とちぎの文化財」【山金造黒漆蛭巻 大太刀中身無銘（号 柏太刀）】（弥生祭で祢々切丸・柏太刀・瀬登太刀の3口を飾る習わし）",
+        "title": "栃木県「とちぎの文化財」【山金造黒漆蛭巻 大太刀中身無銘（号 柏太刀）】（弥生祭で祢々切丸・柏太刀・瀬登太刀の3口を飾る習わし。弥生祭で雄鹿の生皮の上に3口を飾る習わし）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -14279,6 +14321,14 @@
           "https://museum.city.fukuoka.jp/archives/leaflet/081/index02.html",
           "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html"
         ]
+      },
+      {
+        "part": "銘",
+        "text": "茎に「兼元」の銘がある。作者は美濃（岐阜県）の刀工で、「関の孫六」の名で知られる。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/leaflet/081/index02.html",
+          "https://museum.city.fukuoka.jp/archives/leaflet/060/index02.html"
+        ]
       }
     ],
     "sources": [
@@ -14290,13 +14340,13 @@
       },
       {
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index02.html",
-        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」2ページ目（「大船兼元」の表記、銘・法量・作者）",
+        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」2ページ目（「大船兼元」の表記、銘・法量・作者。「兼元」の銘、美濃の刀工で通称は孫六）",
         "retrieved_at": "2026-12-24",
         "quote": "１０ 刀 大船兼元 1口／長さ77.0cm 反り1.3cm／室町時代 中心（なかご）に「兼元」の銘あり。"
       },
       {
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/060/index02.html",
-        "title": "福岡市博物館 アーカイブズ No.060「黒田資料名品展４」（「刀 大仙兼元（だいせんかねもと）（関の孫六）」、室町時代、「長さ76.4 反り1.8」とある。黒田資料）",
+        "title": "福岡市博物館 アーカイブズ No.060「黒田資料名品展４」（「刀 大仙兼元（だいせんかねもと）（関の孫六）」、室町時代、「長さ76.4 反り1.8」とある。黒田資料。「関の孫六」の表記）",
         "retrieved_at": "2026-12-24"
       },
       {
@@ -20447,6 +20497,12 @@
           "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e7%9b%b8%e5%b7%9e%e4%bd%8f%e6%ad%a3%e5%ae%97-%e5%98%89%e6%9a%a6%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e3%80%80%e5%90%8d%e7%89%a9-%e5%a4%a7%e5%9d%82/",
           "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/%E5%90%8D%E5%88%80%E6%AD%A3%E5%AE%97%E3%81%A8%E7%9B%B8%E6%A8%A1%E4%BC%9D_%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%88.pdf"
         ]
+      },
+      {
+        "text": "大坂城が落ちた慶長20年（1615）、家康は京都の二条城で康継に、城にあった名刀を探し出して造り直すよう命じた。「一期一振」や「鯰尾藤四郎」も、康継が焼き直した刀として知られる。",
+        "source_urls": [
+          "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/145.pdf"
+        ]
       }
     ],
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e7%9b%b8%e5%b7%9e%e4%bd%8f%e6%ad%a3%e5%ae%97-%e5%98%89%e6%9a%a6%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e3%80%80%e5%90%8d%e7%89%a9-%e5%a4%a7%e5%9d%82/",
@@ -20467,6 +20523,11 @@
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/%E5%90%8D%E5%88%80%E6%AD%A3%E5%AE%97%E3%81%A8%E7%9B%B8%E6%A8%A1%E4%BC%9D_%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%88.pdf",
         "title": "徳川美術館 特別展「名刀正宗と相模伝」（2022年）展示作品リスト（No.21「短刀 銘 相州住正宗 嘉暦三年八月日 名物 大坂長銘正宗」豊臣秀頼・徳川家康・徳川義直所持、初代越前康継再刃（大坂焼物）、尾張徳川家寄贈。指定の欄に記号がない）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/145.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シート No.145「越前康継」（慶長20年閏6月に、家康が二条城で康継に大坂城の名刀の捜索と「再造」を命じたこと、康継が再刃した名刀）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -21515,9 +21576,24 @@
         "source_urls": [
           "https://knmdb.kyohaku.go.jp/27754.html"
         ]
+      },
+      {
+        "text": "元禄10年（1697）、紀伊の徳川光貞が、屋敷を訪れた5代将軍・徳川綱吉に献上した。綱吉は元禄15年、加賀の前田綱紀の屋敷を初めて訪ねたときに、この刀を綱紀へ与えている。「島津」の名の由来は、分かっていない。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/jp/learn/assets/publications/knm-bulletin/37/037_sakuhin_a.pdf"
+        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2344?locale=ja",
+    "image": {
+      "file": "shimazu-masamune.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2344?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/565922",
@@ -21543,7 +21619,7 @@
       },
       {
         "url": "https://www.kyohaku.go.jp/jp/learn/assets/publications/knm-bulletin/37/037_sakuhin_a.pdf",
-        "title": "京都国立博物館『学叢』37号「名物「島津正宗」について」（E甲344の調査。刃長68.7cm）",
+        "title": "京都国立博物館『学叢』37号「名物「島津正宗」について」（E甲344の調査。刃長68.7cm。徳川光貞から綱吉、綱吉から前田綱紀への贈答の年。名の由来は未詳とされること）",
         "retrieved_at": "2026-12-24"
       },
       {
@@ -21557,16 +21633,7 @@
         "retrieved_at": "2026-12-24"
       }
     ],
-    "confidence": "confirmed",
-    "image": {
-      "file": "shimazu-masamune.jpg",
-      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2344?locale=ja",
-      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
-      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
-      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
-      "edited": "横向きに回した、周囲の余白を切り抜いた",
-      "retrieved_at": "2026-12-24"
-    }
+    "confidence": "confirmed"
   },
   {
     "id": "okayama-toshiro",
@@ -26503,11 +26570,25 @@
     "blade_length_cm": 25.8,
     "holder_text": "個人蔵",
     "provenance": "徳川将軍家→加賀前田家",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "腰刀の拵が残っていて、短刀と一緒に重要文化財に指定されている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6485"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/267744.pdf",
         "title": "ふくやま美術館「正宗十哲」出品目録（2024年。No.14 短刀 無銘 正宗（名物 伏見正宗）。重要文化財、刃長25.8、徳川将軍家・加賀前田家の伝来、個人）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6485",
+        "title": "国指定文化財等データベース「短刀〈無銘正宗（名物伏見正宗）〉」（重要文化財、個人所有、附として腰刀拵があること）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
