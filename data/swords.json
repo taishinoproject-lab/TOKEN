@@ -12100,6 +12100,15 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "献上した仲宗根豊見親は、宮古島の主長。『球陽』の記録では、宝剣と宝玉を王府に納めた1522年を境に、一族の名を「鯖祖氏」から「忠導氏」へ改めている。",
+        "source_urls": [
+          "https://www.city.miyakojima.lg.jp/soshiki/kyouiku/syougaigakusyu/hakubutsukan/files/s017simojitoshi.pdf",
+          "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109783"
+        ]
+      }
+    ],
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109783",
     "sources": [
       {
@@ -12111,6 +12120,11 @@
         "url": "https://www.rekishi-archive.city.naha.okinawa.jp/news/486",
         "title": "那覇市歴史博物館 お知らせ（令和7年（2025年）9月1日から展示活動を終了。収蔵品は中城御殿跡地に整備される施設で収蔵・展示する予定で、開始の時期は決まり次第知らせるとの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.miyakojima.lg.jp/soshiki/kyouiku/syougaigakusyu/hakubutsukan/files/s017simojitoshi.pdf",
+        "title": "宮古島市のサイトに載る博物館の論文（『根馬氏系図家譜正統』の記録について。PDF）（『球陽』によれば、仲宗根豊見親は1522年の宝剣・宝玉の献上までは「鯖祖氏」、のちに「忠導氏」を名乗ったこと）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
