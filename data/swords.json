@@ -18489,5 +18489,161 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 38.2,
+    "sori_cm": 0.8,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "表には、天蓋・梵字・蓮の台・鍬形・剣が縦に並ぶ。裏は、溝の中に2つの梵字と剣を彫る。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8061.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波を中心に乱れる。信国が学んだともいわれる、相州の貞宗に似た刃文。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101120&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "もとは幅の広い脇指。短くしたときに銘が失われたとみられ、信国の作と伝わっている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101120&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/534678",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/534678",
+        "title": "文化遺産オンライン「短刀 無銘（信国）」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 無銘（信国）"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/534678",
+        "title": "文化遺産オンライン「短刀 無銘（信国）」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・14世紀 刃長38.2cm:反り0.8cm 1口 銘文：表に朱書銘があるが、現在摩滅して判読できない 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲216?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2216?locale=ja",
+        "title": "ColBase「短刀 無銘（信国）」（京都国立博物館、E甲216、重要文化財）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8061.html",
+        "title": "京都国立博物館 館蔵品データベース「短刀 無銘（信国）」（E甲216。彫刻、朱書きの銘の跡、貞宗の影響）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101120&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「短刀 無銘（信国）」（京都国立博物館、E甲216。もとの形、刃文、信国の作という伝え）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "samonji-tanto-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "左／筑州住",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "samonji",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 25.4,
+    "sori_cm": 0.25,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "明るく光る筋（金筋）や、砂を掃いたような筋（砂流し）が強く出る。豪快で華やかな刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/574695",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101404&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "切先",
+        "text": "切先の刃文は、鋭く突き上げる。勢いのあるとがった形は、左文字の大きな特徴。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101404&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "大きさ",
+        "text": "左の短刀は小ぶりなものが多いが、これは刃の長さ25.4cm。同じ作者の短刀の中では大ぶり。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/574695",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101404&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/574695",
+    "image": {
+      "file": "samonji-tanto-4.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F100?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/574695",
+        "title": "文化遺産オンライン「短刀 銘 左／筑州住」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘 左／筑州住"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/574695",
+        "title": "文化遺産オンライン「短刀 銘 左／筑州住」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代 14世紀 鉄 鍛造 総長35.3 刃長25.4 反0.25 1口 重要文化財 所蔵館のウェブサイト: 九州国立博物館 https://colbase.nich.go.jp/collection_items/kyuhaku/F100?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F100?locale=ja",
+        "title": "ColBase「短刀 銘 左／筑州住」（九州国立博物館、F100、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101404&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「短刀 銘 左／筑州住」（九州国立博物館、F100。寸法、姿・刃文・切先の特徴）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
