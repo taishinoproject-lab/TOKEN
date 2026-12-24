@@ -2609,5 +2609,26 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osumi-toshihira",
+    "name": "大隅俊平",
+    "reading": "おおすみとしひら",
+    "aliases": [],
+    "era": "昭和〜平成（1932〜2009）",
+    "description": "群馬県太田市に生まれた現代の刀匠（1932〜2009）。宮入昭平に学んで1960年に独立し、平成9年（1997）に重要無形文化財「日本刀」の保持者（人間国宝）に認定された。まっすぐな刃文（直刃）を作り続け、「直刃の大隅」と呼ばれた。",
+    "sources": [
+      {
+        "url": "https://www.city.ota.gunma.jp/page/1031809.html",
+        "title": "太田市「刀匠 大隅俊平について」（来歴、作風、年譜。平成9年に重要無形文化財保持者〔日本刀〕に認定）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.ota.gunma.jp/uploaded/attachment/42675.pdf",
+        "title": "太田市立大隅俊平美術館 企画展「大太刀」チラシPDF（「人間国宝 大隅俊平の大太刀」「直刃の大隅」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
