@@ -5192,5 +5192,71 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-tochika",
+    "name": "遠近",
+    "reading": "とおちか",
+    "aliases": [],
+    "province": "備前国",
+    "era": "鎌倉時代末期",
+    "description": "鎌倉時代の終わりごろの、備前国（岡山県）の刀工。残っている作品は少ない（栃木県による）。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e9%81%a0%e8%bf%91%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 遠近」（読み、遠近の説明）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5997",
+        "title": "国指定文化財等データベース「太刀〈銘遠近／〉」（作者、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bishu-kaneshige",
+    "name": "兼重",
+    "reading": "かねしげ",
+    "aliases": [
+      "備州住兼重"
+    ],
+    "era": "南北朝時代",
+    "description": "「備州住兼重作」と銘を切る、南北朝時代の刀工。備州（備前・備中・備後）のどの国かは、確かめていない。美濃国の兼重とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%b7%9e%e4%bd%8f%e5%85%bc%e9%87%8d%e4%bd%9c%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 備州住兼重作」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5998",
+        "title": "国指定文化財等データベース「太刀〈銘備州住兼重作／〉」（作者、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rikio",
+    "name": "力王",
+    "reading": "りきおう",
+    "aliases": [],
+    "era": "南北朝時代",
+    "description": "「力王」と銘を切る、南北朝時代の刀工。鶏足寺（栃木県足利市）に太刀がある。住んだ国や流派は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%8a%9b%e7%8e%8b%e3%80%80%e9%99%84%e3%80%80%e9%bb%92%e6%bc%86%e5%a4%aa%e5%88%80%e6%8b%b5%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 力王 附 黒漆太刀拵」（銘と読み）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6004",
+        "title": "国指定文化財等データベース「太刀〈銘力王／〉」（作者、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
