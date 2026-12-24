@@ -11644,7 +11644,7 @@
       },
       {
         "part": "外装",
-        "text": "腰に下げるところに、武具用の鎖を使った「兵庫鎖太刀」。神社や寺への奉納にもよく用いられた形。",
+        "text": "腰に下げるところに、武具用の鎖を使った「兵庫鎖太刀」。神社や寺に奉納されることもあった形。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100466",
           "https://colbase.nich.go.jp/collection_items/tnm/F-151-2?locale=ja"
@@ -11731,7 +11731,7 @@
       },
       {
         "part": "刃文",
-        "text": "沸の粒がよくついた、乱れた刃文。正宗に代表される相模の刀の特徴が出ている。",
+        "text": "沸の粒がついた、乱れた刃文。相模の刀の作風（相州伝）の特徴が出ている。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-94?locale=ja"
         ]
@@ -11755,6 +11755,11 @@
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-94?locale=ja",
         "title": "ColBase「刀（名物 籠手切正宗）」（朝倉家の伝来と号の由来、織田信長の所持、大津伝十郎の拝領、刃文）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
+        "title": "「日本刀の世界」展の出品目録（富山県。「刀 無銘 切付銘 朝倉籠手切太刀也…」「名物 籠手切正宗」東京国立博物館。国宝・重要文化財・重要美術品などの凡例があり、指定の欄に印がない）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -11762,7 +11767,7 @@
   {
     "id": "kitano-go",
     "go": "北野江",
-    "go_reading": null,
+    "go_reading": "きたのごう",
     "aliases": [
       "北野郷"
     ],
@@ -11779,7 +11784,7 @@
     "era": "鎌倉〜南北朝時代・14世紀",
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
-    "story": "前田利常が、京都の北野で試し斬りをしたことから、この名が付いた。「江」は作者の郷義弘のこと。",
+    "story": "京都の北野で、前田利常がこの刀の試し斬りをしたことにちなむ。「江」は作者の郷義弘のこと。",
     "provenance": "前田利常→加賀前田家→明治天皇（明治43年〔1910〕献上）→東京国立博物館",
     "highlights": [
       {
@@ -11791,7 +11796,7 @@
       },
       {
         "part": "銘",
-        "text": "義弘の銘は刻まれていない。鑑定した本阿弥光徳が、義弘の作であることを金の象嵌で入れた。",
+        "text": "金の象嵌で「江磨上」と「光徳（花押）」の文字が入る。「江」は作者の義弘、「磨上」は刀を短く直したこと。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-208?locale=ja"
         ]
@@ -11815,6 +11820,11 @@
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-208?locale=ja",
         "title": "ColBase「刀 金象嵌銘 江磨上 光徳（花押）（名物北野江）」（前田利常の試し斬りによる号、明治43年に明治天皇へ献上されたこと、刃文）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
+        "title": "「日本刀の世界」展の出品目録（富山県。「刀 金象嵌銘 江磨上 光徳」「名物 北野江」と読み「きたのごう」、東京国立博物館。国宝・重要文化財・重要美術品などの凡例があり、指定の欄に印がない）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -11835,7 +11845,7 @@
     ],
     "designation": "未指定",
     "era": "鎌倉時代・14世紀",
-    "blade_length_cm": 68.6,
+    "blade_length_cm": 68.7,
     "sori_cm": 1.5,
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
@@ -11843,7 +11853,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "切先と、刀身の上のほうにある、刃文が二重に見えるところ。この刀が島津正宗とされた決め手になった。",
+        "text": "切先の刃文の形と、刀身の上のほうの2か所で刃文が二重に見えるところ。島津正宗と考えられる決め手になった。",
         "source_urls": [
           "https://knmdb.kyohaku.go.jp/27754.html"
         ]
@@ -11878,7 +11888,17 @@
       },
       {
         "url": "https://www.nich.go.jp/wp-content/uploads/2015/11/nenpo2013_app.pdf",
-        "title": "国立文化財機構 平成25年度の年報 収蔵品一覧表（「刀 無銘（名物島津正宗）」長さ68.6cm・反り1.5cm、再発見されて寄贈されたこと）",
+        "title": "国立文化財機構 平成25年度の年報（「刀 無銘（名物島津正宗）」収蔵品一覧の反り1.5cm、修理の欄の刃長68.7cm、再発見されて寄贈されたこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/learn/assets/publications/knm-bulletin/37/037_sakuhin_a.pdf",
+        "title": "京都国立博物館『学叢』37号「名物「島津正宗」について」（E甲344の調査。刃長68.7cm）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/theme/floor1_5/f1_5_koremade/kinko_20141015.html",
+        "title": "京都国立博物館「秀吉の愛した天下三作」（2014年）展示作品リスト（「刀 無銘（名物島津正宗）」。国宝・重文と書く指定の欄が空欄）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -11898,7 +11918,7 @@
         "basis": "在銘"
       }
     ],
-    "designation": "未指定",
+    "designation": "不明",
     "era": "鎌倉時代・13世紀",
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
@@ -11907,7 +11927,7 @@
     "highlights": [
       {
         "part": "地鉄",
-        "text": "濁りのない、青みがかった黒い光を返す。吉光の作のなかでも尊ばれた美しさ。",
+        "text": "濁りのない、青みがかった黒い光を返す。吉光の作が尊ばれてきた美しさのひとつ。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-4-1?locale=ja"
         ]
