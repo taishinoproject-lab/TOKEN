@@ -3152,5 +3152,133 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ko-aoe-yasutsugu",
+    "name": "康次",
+    "reading": "やすつぐ",
+    "aliases": [
+      "古青江康次"
+    ],
+    "school": "古青江派",
+    "province": "備中国",
+    "era": "鎌倉時代",
+    "description": "平安時代の終わりから鎌倉時代の中ごろまでの青江派（古青江）を代表する刀工の一人。銘のある作は少ないとされる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/464395",
+        "title": "文化遺産オンライン「太刀（古青江康次）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・13世紀 1口 銘文：銘 康次 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19831?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100473",
+        "title": "e国宝「太刀 銘康次」（作者の読み「こあおえやすつぐ」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-kunikane",
+    "name": "国包",
+    "reading": "くにかね",
+    "aliases": [
+      "古備前国包"
+    ],
+    "school": "古備前派",
+    "province": "備前国",
+    "era": "平安時代",
+    "description": "古備前の刀工の一人とされる。残っている作は少ない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/490534",
+        "title": "文化遺産オンライン「太刀（古備前国包）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "平安時代・12世紀 1口 銘文：銘 国包 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19832?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100474",
+        "title": "e国宝「太刀 銘 国包」（作者の読み「こびぜんくにかね」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "enju-kunitomo",
+    "name": "国友",
+    "reading": "くにとも",
+    "aliases": [
+      "延寿国友"
+    ],
+    "school": "延寿派",
+    "province": "肥後国",
+    "era": "鎌倉時代",
+    "description": "肥後国の延寿派の刀工。来国俊の弟子と伝わる。粟田口派の国友とは、別の刀工として登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/524265",
+        "title": "文化遺産オンライン「太刀（延寿国友）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・正中元年(1324) 1口 銘文：銘 左衛門尉藤原国友 正中元年□月日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19833?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100475",
+        "title": "e国宝「太刀 銘左衛門尉藤原国友正中元年□月日」（作者の読み「えんじゅくにとも」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-kageyori",
+    "name": "景依",
+    "reading": "かげより",
+    "aliases": [
+      "備前景依"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "「景依」と銘を切る備前の刀工は何人か知られ、関係には諸説がある。ここでは、東京国立博物館が「備前景依」と表記する、古い作風の刀工を登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/464914",
+        "title": "文化遺産オンライン「太刀（備前景依）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・12～13世紀 1口 銘文：銘 景依 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19870?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100477",
+        "title": "e国宝「太刀 銘景依」（作者の読み「びぜんかげより」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "soshu-kunihiro",
+    "name": "国広",
+    "reading": "くにひろ",
+    "aliases": [
+      "相州国広"
+    ],
+    "province": "相模国",
+    "era": "鎌倉時代末期",
+    "description": "鎌倉に住んだ刀工。新藤五国光の子と伝わる。堀川派の国広とは時代の違う、別の刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/430864",
+        "title": "文化遺産オンライン「短刀（相州国広）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・元亨4年(1324) 1口 銘文：銘 (梵字）国広 鎌倉住人／元亨四年十月三日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19976?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100486",
+        "title": "e国宝「短刀 銘国広鎌倉住人 元亨四年十月三日」（作者の読み「そうしゅうくにひろ」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
