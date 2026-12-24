@@ -11093,7 +11093,7 @@
     "provenance": "徳川家慶→松平春嶽（天保9年〔1838〕に拝領）→福井市春嶽公記念文庫",
     "episodes": [
       {
-        "text": "天保9年（1838）、11歳で福井藩主になった松平春嶽が、初めて江戸城に上がった日に、将軍の徳川家慶から授かった太刀。自分の差し料とは分けて、拝領の品として箱に納められていた。",
+        "text": "天保9年（1838）、11歳で福井藩主になった松平春嶽が、初めて江戸城に上がった日に、将軍の徳川家慶から授かった太刀。松平家の刀の記録には、春嶽の差し料とは別に「一之御箱」に納めたとあり、拝領の品として大切にされたとみられる。",
         "source_urls": [
           "https://jmapps.ne.jp/cityfukui/det.html?data_id=14518"
         ]
@@ -12199,6 +12199,157 @@
       {
         "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/145.pdf",
         "title": "福井市立郷土歴史博物館 展示解説シートNo.145「名刀工 越前康継」（熱田神宮に奉納した重要文化財の銘文と、その意味）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tsuruga-morishige-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "敦賀市指定文化財。同じ銘の太刀が敦賀市立博物館にもう1口ある（刃長68.8cm、安田コレクション）。",
+    "blade_type": "太刀",
+    "mei": "一越州敦賀住盛重作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "tsuruga-morishige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代〜室町時代",
+    "blade_length_cm": 70.0,
+    "sori_cm": 2.31,
+    "holder_venue_id": "tsuruga-city-museum",
+    "holder_text": "敦賀市立博物館",
+    "access_note": {
+      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品された。",
+      "source_urls": [
+        "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf",
+        "title": "敦賀市立博物館「敦博刀剣資料公開展」展示リストPDF（2026-02-03〜03-08。No.1「太刀 一越州敦賀住盛重作 南北朝～室町 70.0 2.31 市指定文化財」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://tsuruga-municipal-museum.jp/events/event/%e6%95%a6%e5%8d%9a%e5%88%80%e5%89%a3%e8%b3%87%e6%96%99%e5%85%ac%e9%96%8b%e5%b1%95/",
+        "title": "敦賀市立博物館「敦博刀剣資料公開展」展覧会ページ（主な展示資料「太刀 一越州敦賀住盛重作 敦賀市指定文化財」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tsuruga-mitsuyuki-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "敦賀市指定文化財。",
+    "blade_type": "短刀",
+    "mei": "越州敦賀光行／嘉慶二年五月十六日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "tsuruga-mitsuyuki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代・嘉慶2年（1388）",
+    "blade_length_cm": 30.2,
+    "holder_venue_id": "tsuruga-city-museum",
+    "holder_text": "敦賀市立博物館",
+    "access_note": {
+      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品された。",
+      "source_urls": [
+        "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf",
+        "title": "敦賀市立博物館「敦博刀剣資料公開展」展示リストPDF（2026-02-03〜03-08。No.4「短刀 (表)越州敦賀光行 (裏)嘉慶二年五月十六日 1388年 30.2 市指定文化財」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://tsuruga-municipal-museum.jp/events/event/%e6%95%a6%e5%8d%9a%e5%88%80%e5%89%a3%e8%b3%87%e6%96%99%e5%85%ac%e9%96%8b%e5%b1%95/",
+        "title": "敦賀市立博物館「敦博刀剣資料公開展」展覧会ページ（主な展示資料「短刀 (表)越州敦賀光行 (裏)嘉慶二年五月十六日 敦賀市指定文化財」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-yasutsugu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "康継の名は何代も続いた。何代目の作かは、館の目録に書かれていない。",
+    "blade_type": "刀",
+    "mei": "於武州江戸越前康継／拝領南蛮鉄本多飛騨守二ツ胴及度々末世剱是也",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要美術品",
+    "era": "江戸時代",
+    "blade_length_cm": 72.1,
+    "sori_cm": 1.7,
+    "holder_venue_id": "tsuruga-city-museum",
+    "holder_text": "敦賀市立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "裏に、授かった南蛮鉄（外国の鉄）を使ったこと、本多飛騨守の名、2つ重ねた胴を断つ試し斬りをしたことが彫られている。",
+        "source_urls": [
+          "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品された。",
+      "source_urls": [
+        "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf",
+        "title": "敦賀市立博物館「敦博刀剣資料公開展」展示リストPDF（2026-02-03〜03-08。No.7「刀 (表)於武州江戸越前康継 (裏)拝領南蛮鉄本多飛騨守二ツ胴及度々末世剱是也 江戸時代 72.1 1.7 重要美術品 安田コレクション」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-yasutsugu-ken-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "敦賀市指定文化財。康継の名は何代も続いた。何代目の作かは、館の目録に書かれていない。",
+    "blade_type": "剣",
+    "mei": "康継入道於武州江戸作之／寛永二十年五月吉",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "江戸時代・寛永20年（1643）",
+    "blade_length_cm": 42.4,
+    "holder_venue_id": "tsuruga-city-museum",
+    "holder_text": "敦賀市立博物館",
+    "access_note": {
+      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品された。",
+      "source_urls": [
+        "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf",
+        "title": "敦賀市立博物館「敦博刀剣資料公開展」展示リストPDF（2026-02-03〜03-08。No.10「剣 康継入道於武州江戸作之 寛永二十年五月吉 1643年 42.4 敦賀市指定文化財」）",
         "retrieved_at": "2026-12-24"
       }
     ],

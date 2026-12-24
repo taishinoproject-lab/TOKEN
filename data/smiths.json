@@ -2501,5 +2501,48 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "tsuruga-morishige",
+    "name": "盛重",
+    "reading": "もりしげ",
+    "aliases": [
+      "敦賀盛重"
+    ],
+    "province": "越前国",
+    "era": "南北朝時代〜室町時代",
+    "description": "越前国の敦賀に住んだ刀工。「越州敦賀住盛重作」と銘を入れた太刀が、敦賀市立博物館に2口ある。同じ名の刀工が何代いるかは確かめていない。",
+    "sources": [
+      {
+        "url": "https://tsuruga-municipal-museum.jp/events/event/%e6%95%a6%e5%8d%9a%e5%88%80%e5%89%a3%e8%b3%87%e6%96%99%e5%85%ac%e9%96%8b%e5%b1%95/",
+        "title": "敦賀市立博物館「敦博刀剣資料公開展」展覧会ページ（「敦賀盛重や越前康継等の郷土所縁の刀剣」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf",
+        "title": "敦賀市立博物館「敦博刀剣資料公開展」展示リストPDF（2026-02-03〜03-08。No.1・No.2「太刀 一越州敦賀住盛重作」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tsuruga-mitsuyuki",
+    "name": "光行",
+    "reading": "みつゆき",
+    "aliases": [
+      "敦賀光行"
+    ],
+    "province": "越前国",
+    "era": "南北朝時代",
+    "description": "越前国の敦賀の刀工。嘉慶2年（1388）の年号を入れた短刀が、敦賀市立博物館にある。",
+    "sources": [
+      {
+        "url": "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf",
+        "title": "敦賀市立博物館「敦博刀剣資料公開展」展示リストPDF（2026-02-03〜03-08。No.4・No.5「短刀 (表)越州敦賀光行」、1388年など）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
