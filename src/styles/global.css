@@ -506,6 +506,16 @@
     :not([data-show-all]) > astro-island .cat tr[data-rest] {
       display: none;
     }
+    /* 展覧会の一覧の続き（ExhibitionIndex.tsx）。開いた区分は、戻ってきたときも開いて見せる */
+    .ex-list li[data-rest] {
+      display: none;
+    }
+    [data-open~="ongoing"] [data-group="ongoing"] .ex-list li[data-rest],
+    [data-open~="upcoming"] [data-group="upcoming"] .ex-list li[data-rest] {
+      display: grid;
+    }
+    [data-open~="ongoing"] [data-group="ongoing"] .show-all,
+    [data-open~="upcoming"] [data-group="upcoming"] .show-all,
     [data-show-all] .show-all {
       display: none;
     }
@@ -816,6 +826,12 @@
   }
   .cat[data-layout="tiles"] td.c-display {
     font-size: var(--text-callout);
+  }
+  /* スマホでは、刀のページの先頭（D-058）と同じ「日付／館」の順にそろえる */
+  @media (max-width: 767px) {
+    .cat[data-layout="tiles"] td.c-venue {
+      order: 1;
+    }
   }
   @media (min-width: 768px) {
     .cat[data-layout="tiles"] tr {
@@ -1451,6 +1467,13 @@
     font-size: var(--text-callout);
     font-weight: 600;
   }
+  .photo-cards .intro {
+    display: block;
+    margin-top: 8px;
+    font-size: var(--text-footnote);
+    line-height: 1.75;
+    color: var(--color-ink-2);
+  }
   .photo-band + .sec {
     padding-top: 96px;
   }
@@ -1728,6 +1751,10 @@
   }
   .notice + .ex-group {
     margin-top: 40px;
+  }
+  details.ex-ended {
+    margin-top: 56px;
+    border-top: 1px solid var(--color-ink);
   }
 
   /* ---------- 地図ページの地図・凡例・館の一覧 ---------- */

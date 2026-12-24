@@ -1646,6 +1646,177 @@
       "changed_at": "2026-12-24",
       "fetched_at": "2026-12-24",
       "sha256": "5cd6c14837ea001cdf05a2a7f6cf7c3e48e4c3187c8c8c6c102bc0ef2d5e56d5"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/576496",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_576496-c24212eb.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "0dcd427beddcc898051de87427872c451165b4a927ffb14a42aceae29a52416d"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/608063",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_608063-90e63ef3.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "4b5a8488c8e17c159e193205888f4a5325126a010d0e87d445637a4e3bfc92ec"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/131744",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_131744-204dbfc3.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "aea7d4b3e12d0f911823a92877014255d84783536fb0baf43c34efec8f840b4c"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/131997",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_131997-7e7b827b.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "e244ffd869fc70c111141723b264d0d2471596892b43b0fee55140438ac8f4db"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/156171",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_156171-4fa956fd.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "6f067e353f4696a4f6ab35a50f9a40c16b2837270ae9cfab2ea8f87860bbb7eb"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/436858",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_436858-433734ab.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "cdf2d29742a62e652fc3621160ce14896861acb17773c6818c5509ef7a4b1ffc"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/543264",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_543264-ef78f5d9.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "b22d23c12bc5bc66a32a2f27a993fdc023b54b741349bb40d1088062705882d9"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/125877",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_125877-25a99356.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "4adfeec1eedd1f631820627fedb863a71f2dc474ca42c194fba201ef06363ded"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/131634",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_131634-9f5e86d9.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "a6c64159732b4bd3a3d3f594aa5f2631c6f0c241c94649b22c4b2244295c66c5"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/148568",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_148568-e2a8e96b.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "12c13535c89e4071380dc9c1e746f5a3996520fce0ded432af25f20fedca9a0d"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/154178",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_154178-b5d1c240.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "28e82b973a3cdd0191a0991a51ad26a6a500a49c728b5d0a28b5cc7b8350395e"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/177942",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_177942-9d4ee5b6.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "50639ef987fe63f715a427a583e5c462b7a6303b48444545157b7402133a5a1a"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/194626",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_194626-47963e04.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "08c0db2c706402b0ab31a8d66ea3a1ce2ab7edf382b3c72fadd260143e8ea6f9"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/197530",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_197530-a7783ae2.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "7c60e18201a5dbcf57b70f44033cda8fc65c98b9547eae674f23e319aaeb05f0"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/203799",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_203799-8dde18ed.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "5d6f921324e3a76cef86fad8c6b0d1e50d13778a1dd09268d597b711f93cf01b"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/209409",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_209409-2c6990b7.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "3815f16b22a892382626964d9488532f6e2b3d555e792e74df1cd82a579f36ec"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/429772",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_429772-42087109.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "ae6761e82b0b1b12d7ca41af075c3012d2c79446933951db222bf8d728d93334"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/439077",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_439077-1ce52a87.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "71fcbc9c300737d5006bedb16c1722ac7afd75db5d1f67bdcf644baac56d65d0"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/489331",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_489331-3a7970f7.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "1b772bf7f3d30552e0eea9d43a118a731202626423df1838db5562b323c89808"
     }
   ]
 }

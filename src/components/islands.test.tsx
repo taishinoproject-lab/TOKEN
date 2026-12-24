@@ -183,7 +183,8 @@ describe("NowOnDisplayView（いま会える刀）", () => {
     expect(out).toContain("10月7日現在、1件を展示中");
     expect(out).toContain("三日月宗近");
     expect(out).not.toContain("童子切安綱");
-    expect(out).toContain("「名刀展」");
+    // 展覧会名は、刀のページで見せる（D-062）
+    expect(out).not.toContain("名刀展");
   });
 
   it("展示中の刀がなければ、そう書く", () => {
@@ -219,56 +220,61 @@ describe("トップの刀の欄（残り日数・これから会える刀・写�
     expect(now("2027-01-08")).not.toContain("remaining");
   });
 
-  it("いま会える刀：10件までは全部を出し、すべて見るリンクは出さない", () => {
+  it("いま会える刀：5件までは全部を出し、すべて見るリンクは出さない", () => {
     const ids = Array.from({ length: NOW_LIMIT }, (_, i) => `s${i}`);
     const out = renderToStaticMarkup(
       <NowOnDisplayView famousIds={[]} swords={ids.map((id) => sword(id, id))} exhibitions={[show("C", "2026-12-01", "2027-03-01", ids)]} today="2026-12-23" />,
     );
-    expect(out.match(/class="c-name"/g)).toHaveLength(10);
-    expect(out).toContain("12月23日現在、10件を展示中");
+    expect(out.match(/class="c-name"/g)).toHaveLength(5);
+    expect(out).toContain("12月23日現在、5件を展示中");
     expect(out).not.toContain("すべて見る");
   });
 
-  it("いま会える刀：10件を超えたら、終わりが近い10件と、全体の件数を書いたリンクを出す", () => {
-    const ids = Array.from({ length: 11 }, (_, i) => `s${i}`);
-    // 常設展示を先に渡しても、最後に並ぶので10件から外れる
-    const shows = [show("P", "2026-01-01", null, ["s0"], { permanent: true }), show("C", "2026-12-01", "2027-03-01", ids.slice(1))];
+  it("いま会える刀：5件を超えたら、有名な刀を先に5件と、全体の件数を書いたリンクを出す", () => {
+    const ids = Array.from({ length: 7 }, (_, i) => `s${i}`);
+    const shows = [show("C", "2026-12-01", "2027-03-01", ids.slice(0, 6)), show("L", "2026-12-01", "2027-04-01", ["s6"])];
     const out = renderToStaticMarkup(
-      <NowOnDisplayView famousIds={[]} swords={ids.map((id) => sword(id, `${id}丸`))} exhibitions={shows} today="2026-12-23" />,
+      <NowOnDisplayView famousIds={["s6"]} swords={ids.map((id) => sword(id, `${id}丸`))} exhibitions={shows} today="2026-12-23" />,
     ).replaceAll("<!-- -->", "");
     expect(out.match(/class="c-name"/g)).toHaveLength(NOW_LIMIT);
-    expect(out).not.toContain("s0丸");
-    expect(out).toContain("12月23日現在、11件を展示中");
-    expect(out).toContain('<a href="/swords?display=1">いま会える刀をすべて見る（11件）</a>');
-
-    // 有名な刀は、終わりが遠くても（常設展示でも）10件に入り、並びは終わりが近い順のまま
-    const withFamous = renderToStaticMarkup(
-      <NowOnDisplayView famousIds={["s0"]} swords={ids.map((id) => sword(id, `${id}丸`))} exhibitions={shows} today="2026-12-23" />,
-    ).replaceAll("<!-- -->", "");
-    expect(withFamous.match(/class="c-name"/g)).toHaveLength(NOW_LIMIT);
-    expect(withFamous.indexOf("s0丸")).toBeGreaterThan(withFamous.indexOf("s9丸"));
-    expect(withFamous).not.toContain("s10丸");
-    expect(withFamous).toContain("11件を展示中。有名な刀を中心に、終わりが近い順");
+    // 有名な刀は、終わりが遠くても入り、並びは終わりが近い順のまま
+    expect(out.indexOf("s6丸")).toBeGreaterThan(out.indexOf("s3丸"));
+    expect(out).not.toContain("s4丸");
+    expect(out).toContain("7件を展示中。有名な刀を中心に、終わりが近い順");
+    expect(out).toContain('<a href="/swords?display=1">いま会える刀をすべて見る（7件）</a>');
   });
 
-  it("これから会える刀：始まりの日・館・展覧会を出し、いま会える刀は出さない", () => {
+  it("いま会える刀：常設展示の刀は、有名な刀でも、期限のある刀で5件に足りないときだけ出す（D-062）", () => {
+    const view = (dated: number) => {
+      const ids = Array.from({ length: dated }, (_, i) => `s${i}`);
+      const shows = [show("P", "2026-01-01", null, ["p"], { permanent: true }), show("C", "2026-12-01", "2027-03-01", ids)];
+      return renderToStaticMarkup(
+        <NowOnDisplayView famousIds={["p"]} swords={["p", ...ids].map((id) => sword(id, `${id}丸`))} exhibitions={shows} today="2026-12-23" />,
+      ).replaceAll("<!-- -->", "");
+    };
+    expect(view(5)).not.toContain("p丸");
+    expect(view(5)).toContain("いま会える刀をすべて見る（6件）");
+    expect(view(3).indexOf("p丸")).toBeGreaterThan(view(3).indexOf("s2丸"));
+  });
+
+  it("これから会える刀：始まりの日と館を出し、いま会える刀は出さない", () => {
     const out = renderToStaticMarkup(<ComingSwordsView famousIds={[]} swords={swords} exhibitions={list} today="2026-12-23" />);
     expect(out).toContain("次丸");
     expect(out).toContain("1月8日（金）から");
     expect(out).toMatch(/B館(<!-- -->)?（愛知県）/);
-    expect(out).toContain("「B展」");
+    expect(out).not.toContain("B展");
     expect(out).toContain('href="/swords?display=1"');
     expect(out).not.toContain("今丸");
     expect(out).not.toContain("無丸");
   });
 
-  it("これから会える刀：6件まで。なければ、そう書く", () => {
+  it("これから会える刀：3件まで。なければ、そう書く", () => {
     const ids = Array.from({ length: 8 }, (_, i) => `s${i}`);
     const view = (today: string) =>
       renderToStaticMarkup(
         <ComingSwordsView famousIds={[]} swords={ids.map((id) => sword(id, id))} exhibitions={[show("C", "2027-02-01", "2027-03-01", ids)]} today={today} />,
       );
-    expect(view("2026-12-23").match(/class="c-name"/g)).toHaveLength(6);
+    expect(view("2026-12-23").match(/class="c-name"/g)).toHaveLength(3);
     expect(view("2027-02-01")).toContain("これから展示が始まる刀は、登録されていません。");
   });
 
@@ -279,6 +285,7 @@ describe("トップの刀の欄（残り日数・これから会える刀・写�
       subtitle: "",
       designation: "国宝",
       holderText: "A館",
+      intro: id === "now" ? "号の由来。" : undefined,
       image: { src: `/${id}.webp`, srcSet: "", width: 640, height: 60 },
     }));
     const out = renderToStaticMarkup(<PhotoSwordsView photos={photos} photoTotal={35} exhibitions={list} today="2026-12-23" />);
@@ -287,6 +294,7 @@ describe("トップの刀の欄（残り日数・これから会える刀・写�
     expect(out).toContain("12月27日（日）まで　A館（愛知県）");
     expect(out).toContain("1月8日（金）から　B館（愛知県）");
     expect(out.match(/class="when"/g)).toHaveLength(2);
+    expect(out.match(/class="intro"/g)).toHaveLength(1);
   });
 
   it("展覧会への入口：開催中・開催予定の件数を、今日の日付で数える", () => {
@@ -346,7 +354,22 @@ describe("ExhibitionIndexView（展覧会の一覧）", () => {
       expect(out.match(/会期未定</g)).toHaveLength(1);
       expect(out.match(/見られない日もあります/g)).toHaveLength(1);
       expect(out.match(/下の線は残りの日数/g)).toHaveLength(1);
-      expect(out).toContain("直近の1件");
+      expect(out.replaceAll("<!-- -->", "")).toContain("<summary>終了した展覧会（直近の1件）</summary>");
+    });
+
+    it("開催中・開催予定は、はじめに5件だけ見せる。残りも HTML に入れ、開いた区分は全部見せる（D-062）", () => {
+      const many = Array.from({ length: 8 }, (_, i) => ({ ...list[0], id: `on${i}`, title: `展${i}` }));
+      const out = brief(many).replaceAll("<!-- -->", "");
+      expect(out.match(/data-rest=""/g)).toHaveLength(3);
+      expect(out).toContain("展7");
+      expect(out).toContain("開催中をすべて表示する（8件）");
+      // 残りがわずかなら、区切らない
+      expect(brief(many.slice(0, 7))).not.toContain("data-rest");
+      const open = renderToStaticMarkup(<ExhibitionIndexView exhibitions={many} today="2026-10-07" brief opened={["ongoing"]} />);
+      expect(open).not.toContain("data-rest");
+      expect(open).not.toContain("すべて表示する");
+      // 館や刀匠のページの形では、区切らない
+      expect(renderToStaticMarkup(<ExhibitionIndexView exhibitions={many} today="2026-10-07" />)).not.toContain("data-rest");
     });
 
     it("開催予定は、左の日付の下に終わりの日も出す。延期と会期未定には出さない", () => {

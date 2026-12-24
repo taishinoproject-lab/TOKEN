@@ -502,10 +502,12 @@
         "label": "脇指 金房政次"
       },
       {
-        "label": "重美 短刀 小野繁慶"
+        "label": "重美 短刀 小野繁慶",
+        "smith_id": "hankei"
       },
       {
-        "label": "刀 大和守元平"
+        "label": "刀 大和守元平",
+        "smith_id": "oku-motohira"
       }
     ],
     "sources": [
@@ -903,6 +905,7 @@
       },
       {
         "label": "小太刀 銘 吉房",
+        "smith_id": "fukuoka-yoshifusa",
         "note": "備前長船刀剣博物館蔵"
       },
       {
@@ -915,10 +918,12 @@
       },
       {
         "label": "刀 折返銘 景光",
+        "smith_id": "osafune-kagemitsu",
         "note": "個人蔵"
       },
       {
         "label": "短刀 銘 備州長船住長義／応安五年十二月日",
+        "smith_id": "chogi",
         "note": "個人蔵（備前長船刀剣博物館寄託）"
       },
       {
@@ -927,6 +932,7 @@
       },
       {
         "label": "太刀 銘 国宗",
+        "smith_id": "bizen-kunimune",
         "note": "個人蔵（備前長船刀剣博物館寄託）"
       },
       {
@@ -956,10 +962,12 @@
       },
       {
         "label": "太刀 銘 正恒",
+        "smith_id": "ko-bizen-masatsune",
         "note": "岡山県立博物館蔵"
       },
       {
         "label": "太刀 無銘（包平）",
+        "smith_id": "kanehira",
         "note": "林原美術館蔵"
       },
       {
@@ -972,6 +980,7 @@
       },
       {
         "label": "太刀 銘 正恒",
+        "smith_id": "ko-bizen-masatsune",
         "note": "個人蔵（林原美術館寄託）"
       },
       {
@@ -980,10 +989,12 @@
       },
       {
         "label": "太刀 銘 正恒",
+        "smith_id": "ko-bizen-masatsune",
         "note": "個人蔵"
       },
       {
         "label": "太刀 朱銘 友成",
+        "smith_id": "ko-bizen-tomonari",
         "note": "名古屋刀剣博物館蔵"
       },
       {
@@ -996,10 +1007,12 @@
       },
       {
         "label": "脇指 無銘（助真）",
+        "smith_id": "sukezane",
         "note": "個人蔵"
       },
       {
         "label": "脇指 無銘（長光）",
+        "smith_id": "osafune-nagamitsu",
         "note": "個人蔵"
       },
       {
@@ -1016,6 +1029,7 @@
       },
       {
         "label": "刀 折返銘 正恒 （附）金梨子地五七桐紋散金蒔絵鞘糸巻太刀拵",
+        "smith_id": "ko-bizen-masatsune",
         "note": "個人蔵"
       },
       {
@@ -1249,7 +1263,7 @@
         "quote": "32 太刀 銘 信房作 62.3 1.8 平安時代末期（12世紀） 当館蔵"
       }
     ],
-    "verified_at": "2026-12-14",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1278,7 +1292,7 @@
         "quote": "料金 一般：500円（400円）、高大生：300円（250円）、中学生以下：無料 ※（ ）内は20名以上の団体料金 ※65歳以上の方：400円（必須：年齢の分かる証明書提示） ※高大生は学生証提示必須 ※障がい者手帳提示の方と付添者1名：無料 開催場所 備前長船刀剣博物館 2階展示室 「刀剣の見方」"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1333,7 +1347,7 @@
         "quote": "第72回重要刀剣等新指定展 2027年1月9日(土) ～ 3月7日(日) 次回展示"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1354,7 +1368,7 @@
         "quote": "3月20日(土) ～ 5月23日(日) 刀剣博物館 館蔵名品展(仮) 刀剣博物館の館蔵品を中心に、刀剣・刀装・刀装具その他工芸分野の枠を越えた様々な作品を展示します。"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1382,6 +1396,7 @@
       },
       {
         "label": "大身鎗 名物 日本号",
+        "sword_id": "nihongo",
         "note": "通年展示"
       }
     ],
@@ -1459,6 +1474,7 @@
     "exhibits": [
       {
         "label": "重要美術品 刀 二字国俊",
+        "sword_id": "niji-kunitoshi-katana-2",
         "smith_id": "niji-kunitoshi"
       },
       {
@@ -1468,11 +1484,11 @@
       },
       {
         "label": "刀 和泉守兼定",
-        "note": "「和泉守兼定」は同名で代が異なる刀工がいるため、刀匠へのリンクは付けていない"
+        "note": "同名で代の異なる刀工がいて、館の解説に代の記載がないため、刀匠へのリンクは付けていない"
       },
       {
         "label": "刀 行光",
-        "note": "出品リストに国・流派の記載がないため、刀匠へのリンクは付けていない"
+        "smith_id": "tosaburo-yukimitsu"
       },
       {
         "label": "大身鎗 名物 日本号",
@@ -1546,9 +1562,19 @@
         "title": "福岡市博物館 企画展示「黒田家の名宝4」解説",
         "retrieved_at": "2026-11-16",
         "quote": "No.630 企画展示室1 黒田家の名宝4 2026年8月18日（火）～2027年4月25日（日）"
+      },
+      {
+        "url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=319",
+        "title": "福岡市博物館 収蔵品データベース（二字国俊・行光・和泉守兼定の各ページに「企画展示室1「黒田家の名宝4」で展示中！（2026/10/20～2026/12/27）」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=321",
+        "title": "福岡市博物館 収蔵品データベース「刀 「行光」」（相模国鎌倉の刀工で新藤五国光の弟子とする解説。「企画展示室1「黒田家の名宝4」で展示中！（2026/10/20～2026/12/27）」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1646,7 +1672,7 @@
         "quote": "No.630 企画展示室1 黒田家の名宝4 2026年8月18日（火）～2027年4月25日（日）"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1670,7 +1696,9 @@
         "label": "太刀 銘 一 伝吉岡一文字"
       },
       {
-        "label": "刀 大仙兼元"
+        "label": "刀 大仙兼元",
+        "sword_id": "daisen-kanemoto",
+        "smith_id": "magoroku-kanemoto"
       },
       {
         "label": "脇差 銘 備州長船成光"
@@ -1749,7 +1777,7 @@
         "quote": "No.630 企画展示室1 黒田家の名宝4 2026年8月18日（火）～2027年4月25日（日）"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1909,7 +1937,7 @@
         "quote": "17 小脇指 銘 正宗 徳川頼宣(紀伊家初代)･徳川義直(尾張家初代)所持 鎌倉 14"
       }
     ],
-    "verified_at": "2026-12-18",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-18",
     "confidence": "confirmed"
   },
@@ -1920,7 +1948,13 @@
     "start_date": "2027-04-17",
     "end_date": "2027-06-13",
     "official_url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
+    "list_url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
     "periods": [
+      {
+        "id": "Ａ期間",
+        "start_date": "2027-04-17",
+        "end_date": "2027-05-16"
+      },
       {
         "id": "Ｂ期間",
         "start_date": "2027-05-18",
@@ -1947,6 +1981,9 @@
         "label": "重要文化財 太刀 銘 真守造",
         "sword_id": "sanemori-tachi-1",
         "smith_id": "sanemori",
+        "period_ids": [
+          "Ｂ期間"
+        ],
         "note": "高松松平家歴史資料（香川県立ミュージアム保管）"
       },
       {
@@ -2020,6 +2057,161 @@
         "period_ids": [
           "Ｂ期間"
         ]
+      },
+      {
+        "label": "直刀",
+        "note": "古墳時代。個人蔵"
+      },
+      {
+        "label": "蕨手刀",
+        "note": "奈良時代。個人蔵"
+      },
+      {
+        "label": "太刀 無銘",
+        "note": "平安時代。個人蔵"
+      },
+      {
+        "label": "太刀 銘 安綱",
+        "smith_id": "yasutsuna",
+        "note": "大道寺家伝来。佐野美術館蔵"
+      },
+      {
+        "label": "刀 銘 備前國住長船与三左衛門尉祐定 天文亖年二月吉日",
+        "note": "佐野美術館蔵"
+      },
+      {
+        "label": "重要美術品 刀 銘 相模守政常入道",
+        "sword_id": "sagami-no-kami-masatsune-katana-1",
+        "smith_id": "sagami-no-kami-masatsune",
+        "note": "徳川将軍家伝来。徳川美術館蔵"
+      },
+      {
+        "label": "短刀 銘 来國俊",
+        "smith_id": "rai-kunitoshi",
+        "note": "個人蔵"
+      },
+      {
+        "label": "重要美術品 脇指 銘 相模國住人廣光 康安二年十月日（号 火車切）",
+        "sword_id": "kasha-giri",
+        "smith_id": "sagami-hiromitsu",
+        "note": "佐野美術館蔵"
+      },
+      {
+        "label": "薙刀直し太刀 銘 備前國長船住長義",
+        "smith_id": "chogi",
+        "note": "個人蔵"
+      },
+      {
+        "label": "短刀 銘 助宗（号 おそらく）",
+        "sword_id": "osoraku",
+        "note": "武田信玄所持と伝える。個人蔵"
+      },
+      {
+        "label": "重要文化財 刀 無銘 正宗",
+        "sword_id": "masamune-katana-1",
+        "smith_id": "masamune",
+        "note": "藤堂家・徳川将軍家伝来。佐野美術館蔵"
+      },
+      {
+        "label": "小脇指 銘 則重",
+        "smith_id": "norishige",
+        "note": "徳川美術館蔵"
+      },
+      {
+        "label": "重要文化財 刀 朱銘 義弘 本阿（花押）（名物 松井江）",
+        "sword_id": "matsui-go",
+        "smith_id": "go-yoshihiro",
+        "note": "佐野美術館蔵"
+      },
+      {
+        "label": "刀 銘（葵紋）於武州江戸越前康継 以□（南）蠻鐵",
+        "note": "個人蔵"
+      },
+      {
+        "label": "太刀 銘 濃州関住人奈良太郎藤原兼永 耐錆鋼以作之（葵紋）献上 名古屋市ヨリ皇太子殿下髙砂御太刀寫 昭和九年二月吉日 彫刻同作",
+        "note": "徳川美術館蔵"
+      },
+      {
+        "label": "刀 銘 奉納熱田神宮大前 皇紀弐千六百七拾四年八月朔日 倣 一 周防國杉田善昭作之 平成二十四年三月日筑州住光代銘",
+        "note": "熱田神宮蔵"
+      },
+      {
+        "label": "短刀 銘 二十五代二十六代兼房 天鉄刀Ⅱ空宙博",
+        "note": "岐阜かかみがはら航空宇宙博物館蔵"
+      },
+      {
+        "label": "小脇指 銘 安吉",
+        "note": "徳川綱吉・綱誠所持。徳川美術館蔵"
+      },
+      {
+        "label": "脇指 銘 安吉",
+        "note": "佐野美術館蔵"
+      },
+      {
+        "label": "三角身鎗 銘 相州住助廣 金象嵌銘 延宝七己未年 孝孫忠宴敬志 慶長十九甲寅歳仲冬終六摂刕大坂之役 顕祖 憲忠公所持之鑓也",
+        "note": "梅津憲忠所持。徳川美術館蔵"
+      },
+      {
+        "label": "大太刀 銘 信國",
+        "note": "徳川光友所持と伝える。徳川美術館蔵"
+      },
+      {
+        "label": "刀 銘 和泉守藤原兼定 石破渋谷木工頭明秀 伊勢山田是作永正十亖年□ 金象嵌銘 二胴切落",
+        "note": "佐野美術館蔵"
+      },
+      {
+        "label": "脇指 銘 虎徹興里作 寛文五年三月吉日",
+        "smith_id": "nagasone-kotetsu",
+        "note": "徳川綱誠所持。徳川美術館蔵"
+      },
+      {
+        "label": "重要文化財 刀 金象嵌銘 備前國兼光 本阿弥（花押）（名物 大兼光）",
+        "sword_id": "o-kanemitsu",
+        "smith_id": "osafune-kanemitsu",
+        "note": "佐野美術館蔵"
+      },
+      {
+        "label": "刀 銘 兼元",
+        "note": "刀剣博物館蔵"
+      },
+      {
+        "label": "重要美術品 刀 銘 駿州住重國造之 金象嵌銘 一夜業風起 吹倒二佛堂",
+        "smith_id": "nanki-shigekuni",
+        "note": "個人蔵"
+      },
+      {
+        "label": "小脇指 銘 来國次",
+        "smith_id": "rai-kunitsugu",
+        "period_ids": [
+          "Ａ期間"
+        ],
+        "note": "徳川家綱・綱誠所持。徳川美術館蔵"
+      },
+      {
+        "label": "重要文化財 刀 無銘 伝来国光",
+        "sword_id": "rai-kunimitsu-katana-1",
+        "smith_id": "rai-kunimitsu",
+        "note": "ふくやま美術館（小松安弘コレクション）蔵"
+      },
+      {
+        "label": "国宝 薙刀 銘 備前國長船住人長光造",
+        "sword_id": "osafune-nagamitsu-naginata-1",
+        "smith_id": "osafune-nagamitsu",
+        "period_ids": [
+          "Ａ期間"
+        ],
+        "note": "佐野美術館蔵"
+      },
+      {
+        "label": "短刀 無銘 正宗（名物 小松正宗）",
+        "sword_id": "komatsu-masamune",
+        "smith_id": "masamune",
+        "note": "佐野美術館蔵"
+      },
+      {
+        "label": "刀 無銘 兼光 附 折紙 元和七年六月三日 本阿弥光室",
+        "smith_id": "osafune-kanemitsu",
+        "note": "徳川美術館蔵"
       }
     ],
     "sources": [
@@ -2148,9 +2340,14 @@
         "title": "徳川美術館 作品検索「太刀 銘 来国俊 正和二二年十月廿三日□□ 歳七十五」の作品展示期間",
         "retrieved_at": "2026-12-20",
         "quote": "特別展 とくびとさのび 名刀のいろは 作品展示期間：2027年5月18日（火） ～ 6月13日（日） ＜Ｂ期間＞"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（2026年11月の版。刀剣49口の銘・所蔵者、「A期間：4/17(土)～5/16(日)、B期間：5/18(火)～6/13(日)」「展示期間が空欄の場合は全期間展示します」、期間の欄は PDF を画像にして確認）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed",
     "admission": "一般 2,000円"
@@ -2220,7 +2417,9 @@
     "periods": [],
     "exhibits": [
       {
-        "label": "重要文化財 太刀 銘 元弘三年六月一日実阿作（筑前）"
+        "label": "重要文化財 太刀 銘 元弘三年六月一日実阿作（筑前）",
+        "sword_id": "jitsua-tachi-1",
+        "smith_id": "jitsua"
       },
       {
         "label": "愛知県指定文化財 太刀 銘 豊後国行平作（豊後）",
@@ -2411,7 +2610,7 @@
         "quote": "令和8年11月25日～12月24日 北陸道と山陰道"
       }
     ],
-    "verified_at": "2026-10-07",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -2439,7 +2638,7 @@
         "quote": "令和9年1月1日～1月25日 もののふ(武士)と熱田"
       }
     ],
-    "verified_at": "2026-10-07",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -2467,7 +2666,7 @@
         "quote": "令和9年1月27日～2月21日 新刀・新々刀"
       }
     ],
-    "verified_at": "2026-10-07",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -2495,7 +2694,7 @@
         "quote": "令和9年2月23日～3月22日 東海道と東山道"
       }
     ],
-    "verified_at": "2026-10-07",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -2618,7 +2817,18 @@
       },
       {
         "label": "助広",
-        "note": "ふくやま美術館の出品目録は未公開。展覧会名（新刀・東西の巨匠 虎徹と助広）による。助広は同名で複数代いるため、刀匠へのリンクは付けていない"
+        "smith_id": "tsuda-sukehiro",
+        "note": "ふくやま美術館の出品目録は未公開。展覧会名（新刀・東西の巨匠 虎徹と助広）による"
+      },
+      {
+        "label": "重要文化財 刀 銘 長曾禰興里入道乕徹",
+        "smith_id": "nagasone-kotetsu",
+        "note": "個人蔵。京都国立博物館の「館外での作品公開」に出品として載る。前期・後期の別は未発表"
+      },
+      {
+        "label": "刀 銘 津田越前守助廣／延寶二二年八月日",
+        "smith_id": "tsuda-sukehiro",
+        "note": "個人蔵。京都国立博物館の「館外での作品公開」に出品として載る。前期・後期の別は未発表"
       }
     ],
     "sources": [
@@ -2627,9 +2837,14 @@
         "title": "ふくやま美術館 特別展（2026年度）",
         "retrieved_at": "2026-11-16",
         "quote": "【新刀・東西の巨匠 虎徹と助広】 2027年1月24日（日）～3月22日（月・休） 前期：2月21日（日）まで、後期：2月23日（火・祝）から"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
+        "title": "京都国立博物館 館外での作品公開（ふくやま美術館「虎徹と助広」展、会期2027年1月24日～3月22日への出品に、重文「刀 銘長曾禰興里入道乕徹」と「刀 銘津田越前守助廣／延寶二二年八月日」。どちらも個人蔵。展示期間の記載はない）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -2697,6 +2912,7 @@
       },
       {
         "label": "特別重要刀剣 太刀 銘 延吉",
+        "smith_id": "senjuin-nobuyoshi",
         "period_ids": [
           "前期",
           "後期"
@@ -2705,6 +2921,7 @@
       },
       {
         "label": "特別重要刀剣 太刀 銘 定利",
+        "smith_id": "ayanokoji-sadatoshi",
         "period_ids": [
           "前期",
           "後期"
@@ -2832,6 +3049,7 @@
       },
       {
         "label": "重要刀剣 刀 無銘 伝江",
+        "smith_id": "go-yoshihiro",
         "period_ids": [
           "前期",
           "後期"
@@ -2866,6 +3084,7 @@
       },
       {
         "label": "特別重要刀剣 脇指 銘 備州長船倫光 貞治二年二月日",
+        "smith_id": "osafune-tomomitsu",
         "period_ids": [
           "前期",
           "後期"
@@ -2892,6 +3111,7 @@
       },
       {
         "label": "重要刀剣 脇指 銘 武蔵大掾藤原忠廣 寛永六年二月吉日（切付銘）洛陽三条住定恒",
+        "smith_id": "hizen-tadahiro",
         "period_ids": [
           "前期",
           "後期"
@@ -3103,7 +3323,7 @@
         "quote": "重要刀剣 刀 銘 河内守国助 76.0 1.0 江戸時代前期 摂津国 表 裏"
       }
     ],
-    "verified_at": "2026-12-18",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-18",
     "confidence": "confirmed"
   },
@@ -3167,6 +3387,8 @@
       },
       {
         "label": "重要文化財 太刀 銘 三条",
+        "sword_id": "sanjo-munechika-tachi-1",
+        "smith_id": "sanjo-munechika",
         "period_ids": [
           "前期"
         ],
@@ -3192,6 +3414,7 @@
       },
       {
         "label": "重要美術品・長野県宝 太刀 銘 為窪田清音君 山浦環源清麿製／弘化丙午年八月日",
+        "sword_id": "minamoto-kiyomaro-tachi-1",
         "smith_id": "minamoto-kiyomaro",
         "period_ids": [
           "前期",
@@ -3205,6 +3428,55 @@
         "smith_id": "awataguchi-yoshimitsu",
         "dates_unconfirmed": true,
         "note": "京都国立博物館蔵。前期・後期のどちらかに展示（どちらかは未発表）"
+      },
+      {
+        "label": "大黒正宗",
+        "sword_id": "daikoku-masamune",
+        "smith_id": "masamune",
+        "dates_unconfirmed": true,
+        "note": "展覧会ページの「みどころ」に、号だけが載る（作品リストは未発表）。展示日は未発表"
+      },
+      {
+        "label": "国宝 一文字吉房の太刀",
+        "smith_id": "fukuoka-yoshifusa",
+        "note": "展覧会ページの「みどころ」に名前だけが載る（作品リストは未発表）。前期・後期のどちらかに展示（どちらかは未発表）"
+      },
+      {
+        "label": "国宝 長船長光の太刀",
+        "smith_id": "osafune-nagamitsu",
+        "note": "展覧会ページの「みどころ」に名前だけが載る（作品リストは未発表）。前期・後期のどちらかに展示（どちらかは未発表）"
+      },
+      {
+        "label": "重要文化財 古備前高綱の太刀",
+        "note": "展覧会ページの「みどころ」に名前だけが載る（作品リストは未発表）。前期・後期のどちらかに展示（どちらかは未発表）"
+      },
+      {
+        "label": "知久江（御家名物）",
+        "note": "展覧会ページの「みどころ」に名前だけが載る（作品リストは未発表）。展示日は未発表"
+      },
+      {
+        "label": "重要美術品 刀 源清麿",
+        "smith_id": "minamoto-kiyomaro",
+        "note": "展覧会ページの「みどころ」に、太刀と並ぶ重要美術品の刀として載る（作品リストは未発表）。展示日は未発表"
+      },
+      {
+        "label": "短刀 銘 正宗",
+        "smith_id": "masamune",
+        "sword_id": "masamune-tanto-1",
+        "dates_unconfirmed": true,
+        "note": "京都国立博物館蔵（E甲579）。同館の「館外での作品公開」に出品として載る。展示日は未発表"
+      },
+      {
+        "label": "刀 金象嵌銘 義弘／薫山（花押）",
+        "smith_id": "go-yoshihiro",
+        "note": "京都国立博物館蔵（E甲466）。同館の「館外での作品公開」に出品として載る。展示日は未発表"
+      },
+      {
+        "label": "重要美術品 刀 折返銘 正恒",
+        "sword_id": "ko-bizen-masatsune-katana-1",
+        "smith_id": "ko-bizen-masatsune",
+        "dates_unconfirmed": true,
+        "note": "京都国立博物館蔵（E甲570）。同館の「館外での作品公開」に出品として載る。展示日は未発表"
       }
     ],
     "sources": [
@@ -3227,11 +3499,16 @@
       },
       {
         "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
-        "title": "京都国立博物館 館外での作品公開（長野県立美術館への出品作品の一覧に、重文「短刀 銘吉光（名物秋田藤四郎）」、E甲459。展示期間の記載はない）",
-        "retrieved_at": "2026-12-22"
+        "title": "京都国立博物館 館外での作品公開（長野県立美術館への出品作品の一覧に、重文「短刀 銘吉光（名物秋田藤四郎）」E甲459、「短刀 銘正宗」E甲579、「刀 金象嵌銘義弘／薫山（花押）」E甲466、国宝「太刀 銘則国」E甲204、「刀 折返銘正恒」E甲570。展示期間の記載はない）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
+        "title": "長野県立美術館 展覧会ページ「みどころ」（国宝6口に一文字吉房・長船長光の太刀、重要文化財に古備前高綱の太刀、名物・御家名物に大黒正宗・知久江、源清麿の重要美術品が太刀と刀の2口。国宝・重要文化財は前期と後期で全点入れ替え）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3249,6 +3526,7 @@
     "exhibits": [
       {
         "label": "刀 銘 駿州島田住義助作／永正二年乙丑十二月日",
+        "smith_id": "shimada-yoshisuke",
         "note": "刀工: 義助"
       },
       {
@@ -3257,18 +3535,22 @@
       },
       {
         "label": "脇差 銘 義助",
+        "smith_id": "shimada-yoshisuke",
         "note": "刀工: 義助"
       },
       {
         "label": "太刀 銘 助宗",
-        "note": "刀工: 助宗"
+        "smith_id": "shimada-sukemune",
+        "note": "刀工: 助宗。藤枝市郷土博物館・文学館所蔵"
       },
       {
         "label": "脇差 銘 広助",
+        "smith_id": "shimada-hirosuke",
         "note": "刀工: 広助"
       },
       {
         "label": "刀 銘 広助",
+        "smith_id": "shimada-hirosuke",
         "note": "刀工: 広助"
       },
       {
@@ -3281,14 +3563,17 @@
       },
       {
         "label": "刀 銘 兼明 高天神",
+        "smith_id": "takatenjin-kaneaki",
         "note": "刀工: 兼明"
       },
       {
         "label": "脇差 銘 兼明 高天神",
+        "smith_id": "takatenjin-kaneaki",
         "note": "刀工: 兼明"
       },
       {
         "label": "槍 銘 兼明 高天神",
+        "smith_id": "takatenjin-kaneaki",
         "note": "刀工: 兼明"
       },
       {
@@ -3301,15 +3586,17 @@
       },
       {
         "label": "大身槍 銘 兼明 高天神",
+        "smith_id": "takatenjin-kaneaki",
         "note": "刀工: 兼明"
       },
       {
         "label": "刀 銘 （葵紋）以南蛮鉄於武州江戸越前康継",
-        "note": "刀工: 越前康継（初代）"
+        "smith_id": "echizen-yasutsugu",
+        "note": "刀工: 越前康継（初代）。個人所蔵"
       },
       {
         "label": "剣 銘 （葵紋）康継以南蛮鉄／於武州江戸作之",
-        "note": "刀工: 越前康継（2代）"
+        "note": "刀工: 越前康継（2代）。個人所蔵"
       },
       {
         "label": "太刀 銘 遠州浜松住磯部一貫斎光廣 行年八十四才作 平成十一年五月上吉日 ウツスナリ 乾為磐田市国府台古田氏",
@@ -3321,10 +3608,12 @@
       },
       {
         "label": "脇差 銘 島田住源義助／寛永三年八月日",
+        "smith_id": "shimada-yoshisuke",
         "note": "刀工: 義助"
       },
       {
         "label": "刀 銘 繁慶",
+        "smith_id": "hankei",
         "note": "刀工: 繁慶"
       },
       {
@@ -3337,10 +3626,12 @@
       },
       {
         "label": "短刀 銘 県令江川氏作／弘化□八月日",
+        "smith_id": "egawa-hidetatsu",
         "note": "刀工: 江川英龍"
       },
       {
         "label": "脇差 銘 江川太郎",
+        "smith_id": "egawa-hidetatsu",
         "note": "刀工: 江川英龍"
       },
       {
@@ -3370,9 +3661,14 @@
         "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
         "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDF。28口を目で読み取り）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukenngakatarutirasi.pdf",
+        "title": "藤枝市郷土博物館・文学館 特別展チラシPDF（太刀「助宗」は館の所蔵、越前康継の刀と剣は個人所蔵）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3449,7 +3745,8 @@
         ]
       },
       {
-        "label": "刀 銘「一葉葵紋主水正正清」"
+        "label": "刀 銘「一葉葵紋主水正正清」",
+        "smith_id": "mondonosho-masakiyo"
       },
       {
         "label": "刀 銘「康光」 稗田康光"
@@ -3464,6 +3761,7 @@
       },
       {
         "label": "太刀 無銘 伝 三条宗近",
+        "smith_id": "sanjo-munechika",
         "period_ids": [
           "11月19日〜12月27日"
         ],
@@ -3510,7 +3808,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3527,7 +3825,8 @@
     "exhibits": [
       {
         "label": "大隅俊平作 大太刀 6口",
-        "note": "美術館所蔵・寄託"
+        "smith_id": "osumi-toshihira",
+        "note": "美術館所蔵・寄託。四尺六寸の大太刀を含む"
       }
     ],
     "sources": [
@@ -3537,7 +3836,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3563,7 +3862,7 @@
         "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3663,6 +3962,7 @@
       },
       {
         "label": "太刀 銘 恒次",
+        "sword_id": "aoe-tsunetsugu-tachi-1",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
@@ -3676,10 +3976,13 @@
       },
       {
         "label": "脇指 銘 製此刀之時静修斎自傍観之大笑予亦唖然蓋酔／中児戯耳此日春寒風方屡而梅花如雪焉／（棟銘）鯨海酔侯",
+        "sword_id": "yamauchi-yodo-wakizashi-1",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
         "label": "脇指 銘 信国",
+        "sword_id": "nobukuni-wakizashi-1",
+        "smith_id": "nobukuni",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
@@ -3692,6 +3995,8 @@
       },
       {
         "label": "短刀 銘 兼道／天正三年八月日",
+        "sword_id": "kanemichi-tanto-1",
+        "smith_id": "seki-kanemichi",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
@@ -3713,6 +4018,8 @@
       },
       {
         "label": "脇指 銘 南蛮鉄於武州江戸／越前康継",
+        "sword_id": "echizen-yasutsugu-wakizashi-1",
+        "smith_id": "echizen-yasutsugu",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
@@ -3721,6 +4028,8 @@
       },
       {
         "label": "脇指 無銘 「藤島陣」",
+        "sword_id": "fujishima-jin",
+        "smith_id": "fujishima-school",
         "note": "福井市春嶽公記念文庫（当館所蔵）。鑑賞台"
       }
     ],
@@ -3736,7 +4045,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3763,6 +4072,9 @@
       },
       {
         "label": "栃木県指定文化財 脇指 銘 環",
+        "sword_id": "minamoto-kiyomaro-wakizashi-1",
+        "smith_id": "minamoto-kiyomaro",
+        "dates_unconfirmed": true,
         "note": "足利市蔵。特別出品"
       },
       {
@@ -3775,10 +4087,14 @@
       },
       {
         "label": "刀 銘 於江府長運斎綱俊 坂寄歓喜所持",
+        "smith_id": "choun-tsunatoshi",
         "note": "米沢市上杉博物館・赤羽刀"
       },
       {
         "label": "米沢市指定文化財 刀 銘 於江府長運斎綱俊作之 嘉永元年十月日 同年廿三日太々土壇拂",
+        "sword_id": "choun-tsunatoshi-katana-1",
+        "smith_id": "choun-tsunatoshi",
+        "dates_unconfirmed": true,
         "note": "米沢市上杉博物館"
       },
       {
@@ -3788,6 +4104,7 @@
       {
         "label": "重要美術品 太刀 長谷部国信（号 唐柏）",
         "sword_id": "karakashiwa",
+        "smith_id": "hasebe-kuninobu",
         "dates_unconfirmed": true,
         "note": "個人蔵。上杉家伝来刀剣。特別出品"
       },
@@ -3816,7 +4133,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3830,15 +4147,46 @@
     "flyer_url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
     "admission": "無料",
     "periods": [],
-    "exhibits": [],
+    "exhibits": [
+      {
+        "label": "太刀 銘 奉上三河国宝飯国府住鋤柄勘左エ門尉源国佐作／嘉永五年壬子六月吉日",
+        "smith_id": "sukigara-kunisuke",
+        "note": "大社神社所蔵"
+      },
+      {
+        "label": "刀 銘 三州住鋤柄国佐／文久二壬戌八月吉日",
+        "smith_id": "sukigara-kunisuke",
+        "note": "岡崎市美術博物館所蔵"
+      },
+      {
+        "label": "刀 銘 三州住耿々齊国武／慶応四辰年",
+        "smith_id": "sukigara-kunitake",
+        "note": "個人蔵"
+      },
+      {
+        "label": "短刀 銘 膺懲刀 正五位源通旭為従四位源韶邦朝臣令鍛之／三州住耿々齊国武明治三年二月日",
+        "smith_id": "sukigara-kunitake",
+        "note": "個人蔵。「膺」は、チラシでは異体字"
+      },
+      {
+        "label": "刀 銘 三州住鋤柄武宣／慶応元丑歳",
+        "smith_id": "sukigara-takenobu",
+        "note": "個人蔵"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
         "title": "豊川市 企画展ページ（会期、「令和8年12月5日（土曜）から令和9年1月17日（日曜）」、内容、「三代―国佐（くにすけ)・国武（くにたけ）・武宣(たけのぶ)―」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+        "title": "豊川市桜ヶ丘ミュージアム 企画展「鋼の鍛錬術師」チラシPDF（写真で紹介されている刀5口の銘と所蔵。ほかの出品は書かれていない）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3855,19 +4203,32 @@
     "periods": [],
     "exhibits": [
       {
-        "label": "鹿児島市指定有形文化財 短刀 銘 波平友安作"
+        "label": "鹿児島市指定有形文化財 短刀 銘 波平友安作",
+        "sword_id": "naminohira-tomoyasu-tanto-1",
+        "smith_id": "naminohira-tomoyasu"
       },
       {
-        "label": "鹿児島県指定有形文化財 刀 銘 薩州住藤原正房"
+        "label": "鹿児島県指定有形文化財 刀 銘 薩州住藤原正房",
+        "sword_id": "masafusa-katana-1",
+        "smith_id": "satsuma-masafusa"
       },
       {
-        "label": "鹿児島県指定有形文化財 刀 銘（一ツ葉葵紋）主水正藤原正清"
+        "label": "鹿児島県指定有形文化財 刀 銘（一ツ葉葵紋）主水正藤原正清",
+        "sword_id": "mondonosho-masakiyo-katana-1",
+        "smith_id": "mondonosho-masakiyo"
       },
       {
-        "label": "鹿児島県指定有形文化財 刀 銘（一ツ葉葵紋）主馬首一平藤原安代"
+        "label": "鹿児島県指定有形文化財 刀 銘（一ツ葉葵紋）主馬首一平藤原安代",
+        "sword_id": "shumenokami-yasuyo-katana-1",
+        "smith_id": "shumenokami-yasuyo"
       },
       {
-        "label": "鹿児島県指定有形文化財 刀 銘 奥大和守平朝臣元平 寛政十午春"
+        "label": "鹿児島県指定有形文化財 刀 銘 奥大和守平朝臣元平 寛政十午春",
+        "sword_id": "oku-motohira-katana-1",
+        "smith_id": "oku-motohira"
+      },
+      {
+        "label": "脇指 銘 伯耆守平朝臣正幸"
       }
     ],
     "sources": [
@@ -3882,7 +4243,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3911,7 +4272,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3938,18 +4299,21 @@
     "exhibits": [
       {
         "label": "国宝 沃懸地酢漿平文兵庫鎖太刀",
+        "sword_id": "ikakeji-katabami-hyogogusari-tachi",
         "period_ids": [
           "前期"
         ]
       },
       {
         "label": "国宝 沃懸地獅子文毛抜形太刀",
+        "sword_id": "ikakeji-shishimon-kenukigata-tachi",
         "period_ids": [
           "後期"
         ]
       },
       {
         "label": "重要文化財 柏木菟腰刀",
+        "sword_id": "kashiwa-mimizuku-koshigatana",
         "period_ids": [
           "前期"
         ]
@@ -3968,7 +4332,7 @@
         "quote": "豪華絢爛 春日大社の刀剣と甲冑にみる信仰と美の世界 開催期間 前期：2026年12月26日（土）〜2027年2月17日（水） 後期：2027年2月20日（土）〜2027年4月11日（日）"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3984,6 +4348,7 @@
     "exhibits": [
       {
         "label": "重要文化財 太刀 来国光（拵共）",
+        "sword_id": "rai-kunimitsu-tachi-4",
         "smith_id": "rai-kunimitsu",
         "note": "鎌倉時代・14世紀"
       },
@@ -4004,7 +4369,7 @@
         "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4118,6 +4483,7 @@
     "exhibits": [
       {
         "label": "剣 銘 國永",
+        "sword_id": "kuninaga-ken-1",
         "smith_id": "gojo-kuninaga",
         "note": "杭全神社所蔵。一般公開は初めて"
       }
@@ -4132,9 +4498,14 @@
         "url": "https://www.osakamushis.jp/",
         "title": "大阪歴史博物館 トップページ（会期は「予定」と表記、「(2027/1/6～2027/2/23予定)」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.osakamushis.jp/news/2026/tenjigae/261105.html",
+        "title": "大阪歴史博物館 展示更新情報「杭全神社所蔵「剣 銘 國永」を初公開」（2026-12-07更新。会期「令和9年（2027）1月6日（水）～2月23日（火・祝）」、7階 出口側特設ケース）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4156,7 +4527,7 @@
         "quote": "令和9年 1月9日(土曜日) 2月28日(日曜日) 新春企画展「昭和の名ランナー 瀬古利彦 ―栄光の足跡―」 【特集陳列】刀剣セレクションⅣ"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4178,7 +4549,7 @@
         "quote": "3月13日(土曜日) 5月9日(日曜日) 春の企画展「沼波弄山没後250年記念 華やぐ器 ―色絵と古萬古―」 【特集陳列】刀剣セレクションⅤ"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4273,15 +4644,18 @@
     "exhibits": [
       {
         "label": "短刀 銘 正宗",
+        "sword_id": "masamune-tanto-1",
         "smith_id": "masamune",
         "note": "京都国立博物館蔵（永美月氏寄贈）"
       },
       {
         "label": "重要美術品 太刀 正宗ト銘アリ（名物木下正宗）",
+        "sword_id": "kinoshita-masamune",
         "smith_id": "masamune"
       },
       {
         "label": "短刀 朱銘 元和二 正宗／光徳（花押）（名物朱判正宗）",
+        "sword_id": "shuhan-masamune",
         "smith_id": "masamune"
       },
       {
@@ -4292,10 +4666,14 @@
       },
       {
         "label": "太刀 銘 （菊紋） 和泉守来金道／遥奉鈞命享保庚戌年於京師二柄ヲ打一柄ハ献シ一柄ハ則是也",
+        "sword_id": "rai-kinmichi-tachi-1",
+        "smith_id": "rai-kinmichi",
         "note": "京都国立博物館蔵"
       },
       {
         "label": "薙刀 銘 大和尻懸住則長作／切付銘宮本能登守包則継之",
+        "sword_id": "shikkake-norinaga-naginata-1",
+        "smith_id": "shikkake-norinaga",
         "note": "京都国立博物館蔵（渡辺実氏寄贈）"
       },
       {
@@ -4319,7 +4697,7 @@
         "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-22",
     "confidence": "confirmed"
   },
@@ -4436,7 +4814,9 @@
     "exhibits": [
       {
         "label": "刀 無銘（貞次）",
-        "note": "備中、南北朝時代"
+        "sword_id": "aoe-sadatsugu-katana-1",
+        "smith_id": "aoe-sadatsugu",
+        "note": "資料番号10。備中、南北朝時代。重要美術品"
       },
       {
         "label": "刀 無銘（正家）",
@@ -4464,7 +4844,7 @@
         "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-22",
     "confidence": "confirmed"
   },
@@ -4507,19 +4887,25 @@
     "periods": [],
     "exhibits": [
       {
-        "label": "刀 銘[表]家次"
+        "label": "刀 銘[表]家次",
+        "smith_id": "shogen-ietsugu"
       },
       {
-        "label": "刀 銘[表]加州藤原住家次作 [裏]大永弐年八月吉日"
+        "label": "刀 銘[表]加州藤原住家次作 [裏]大永弐年八月吉日",
+        "sword_id": "shogen-ietsugu-katana-1",
+        "smith_id": "shogen-ietsugu"
       },
       {
-        "label": "脇指 銘[表]加州住家次"
+        "label": "脇指 銘[表]加州住家次",
+        "smith_id": "shogen-ietsugu"
       },
       {
-        "label": "脇指 銘[表]加州藤原家次作"
+        "label": "脇指 銘[表]加州藤原家次作",
+        "smith_id": "shogen-ietsugu"
       },
       {
-        "label": "短刀 銘[表]家次"
+        "label": "短刀 銘[表]家次",
+        "smith_id": "shogen-ietsugu"
       }
     ],
     "sources": [
@@ -4534,7 +4920,7 @@
         "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-22",
     "confidence": "confirmed"
   },
@@ -4630,6 +5016,7 @@
       },
       {
         "label": "太刀 銘 備前国長船住兼光 建武□年□月日",
+        "smith_id": "osafune-kanemitsu",
         "note": "前期と後期で表裏を入れ替えて展示"
       },
       {

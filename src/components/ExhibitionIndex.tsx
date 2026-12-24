@@ -2,7 +2,7 @@
 // 展覧会の一覧（/exhibitions）、館ページ、刀匠ページで使う。
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って分け直す。
 // 「あと○日」の表示は未決定のため出さない（system.md §5）。
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { daysBetween, formatDotDate, todayJst, weekdayJa } from "../lib/date";
 import { groupExhibitions, type ExhibitionGroupKey } from "../lib/listing";
 import { meetableSwords, shortSwordNamesText, type FamousExhibits } from "../lib/news";
@@ -38,9 +38,14 @@ interface Props {
   /**
    * 展覧会の一覧（/exhibitions）の短い形。1件を、題名・会場・会える有名な刀の3段までにする。
    * 日付は左の1列にまとめる（開催中は終わりの日、開催予定は始まりの日と終わりの日）。会期の行は、それと重なるので出さない。
+   * 区分ごとに、はじめは5件だけ見せる。終了した展覧会は畳む（D-062）。
    */
   brief?: boolean;
 }
+
+/** 短い形で、区分ごとにはじめに見せる件数。残りが REST_MIN 未満なら区切らない */
+const FIRST_ITEMS = 5;
+const REST_MIN = 3;
 
 const GROUP_LABELS: Record<ExhibitionGroupKey, string> = {
   ongoing: "開催中",
@@ -131,7 +136,14 @@ export function ExhibitionIndexView({
   idPrefix = "ex",
   headingLevel = 3,
   brief = false,
-}: Omit<Props, "buildToday"> & { today: string }) {
+  opened = [],
+  onOpen,
+}: Omit<Props, "buildToday"> & {
+  today: string;
+  /** 「すべて表示する」を押した区分（短い形のとき） */
+  opened?: readonly ExhibitionGroupKey[];
+  onOpen?: (key: ExhibitionGroupKey) => void;
+}) {
   const grouped = groupExhibitions(exhibitions, today, { endedLimit });
   return (
     <>
@@ -140,6 +152,18 @@ export function ExhibitionIndexView({
         if (key === "permanent" && list.length === 0) return null;
         const Heading = headingLevel === 2 ? "h2" : "h3";
         const headingId = `${idPrefix}-${key}`;
+        const items = list.map(({ exhibition, status }) => toItem(exhibition, status, key, today, brief));
+        // 短い形では、終わった展覧会は畳んでおく
+        if (brief && key === "ended") {
+          if (list.length === 0) return null;
+          return (
+            <details key={key} className="notice ex-ended">
+              <summary>終了した展覧会（直近の{list.length}件）</summary>
+              <ExList items={items} brief />
+            </details>
+          );
+        }
+        const cut = brief && list.length >= FIRST_ITEMS + REST_MIN && !opened.includes(key);
         return (
           <section key={key} className="ex-group" aria-labelledby={headingId} data-group={key}>
             <Heading id={headingId} className="cap">
@@ -149,7 +173,14 @@ export function ExhibitionIndexView({
             {list.length === 0 ? (
               <p className="empty">{GROUP_LABELS[key]}の展覧会は登録されていません。</p>
             ) : (
-              <ExList items={list.map(({ exhibition, status }) => toItem(exhibition, status, key, today, brief))} brief={brief} />
+              <ExList items={items} brief={brief} first={cut ? FIRST_ITEMS : undefined} />
+            )}
+            {cut && (
+              <div className="actions show-all">
+                <button type="button" className="btn" onClick={() => onOpen?.(key)}>
+                  {GROUP_LABELS[key]}をすべて表示する（{list.length}件）
+                </button>
+              </div>
             )}
           </section>
         );
@@ -158,10 +189,32 @@ export function ExhibitionIndexView({
   );
 }
 
+/** 開いた区分を、ブラウザの履歴に覚えておく名前（src/pages/exhibitions/index.astro でも使う） */
+const OPENED_KEY = "openExhibitionGroups";
+
 export default function ExhibitionIndex({ buildToday, ...rest }: Props) {
   const [today, setToday] = useState(buildToday);
+  const [opened, setOpened] = useState<ExhibitionGroupKey[]>([]);
+  const listRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     setToday(todayJst());
+    const saved: unknown = window.history.state?.[OPENED_KEY];
+    if (Array.isArray(saved)) setOpened(saved as ExhibitionGroupKey[]);
   }, []);
-  return <ExhibitionIndexView {...rest} today={today} />;
+
+  const onOpen = (key: ExhibitionGroupKey) => {
+    const next = [...opened, key];
+    // 展覧会のページから戻ったときも、開いたままにする
+    window.history.replaceState({ ...window.history.state, [OPENED_KEY]: next }, "");
+    const link = listRef.current?.querySelector<HTMLAnchorElement>(`[data-group="${key}"] li[data-rest] a`);
+    setOpened(next);
+    // 押したボタンは消えるので、焦点を、続きの1件目に移す
+    requestAnimationFrame(() => link?.focus({ preventScroll: true }));
+  };
+
+  return (
+    <div ref={listRef}>
+      <ExhibitionIndexView {...rest} today={today} opened={opened} onOpen={onOpen} />
+    </div>
+  );
 }
