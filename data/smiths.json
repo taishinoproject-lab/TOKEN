@@ -2250,5 +2250,30 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "samonji-yasuyoshi",
+    "name": "安吉",
+    "reading": "やすよし",
+    "aliases": [
+      "左安吉"
+    ],
+    "school": "左文字派",
+    "province": "筑前国",
+    "era": "南北朝時代",
+    "description": "筑前の名工・左文字の子と伝えられる刀工。正平12年（1357）と17年（1362）の年号を刻んだ作がある。のちに長州へ移ったとされる。",
+    "sources": [
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100507",
+        "title": "e国宝「短刀 銘左安吉（名物一柳安吉）」（左文字の子と伝えられること、正平12年・17年の銘）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F101?locale=ja",
+        "title": "ColBase「短刀 銘 安吉」（左の子といわれ、のちに長州へ移住したとされること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
