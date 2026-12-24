@@ -3829,6 +3829,7 @@
       },
       {
         "label": "薙刀 銘「越後守包貞」",
+        "smith_id": "echigonokami-kanesada",
         "period_ids": [
           "2月27日〜11月17日"
         ]
@@ -4354,7 +4355,8 @@
         "smith_id": "oku-motohira"
       },
       {
-        "label": "脇指 銘 伯耆守平朝臣正幸"
+        "label": "脇指 銘 伯耆守平朝臣正幸",
+        "smith_id": "hokinokami-masayuki"
       }
     ],
     "sources": [
@@ -5138,7 +5140,9 @@
         "label": "矢の根槍 銘 美濃守藤原政常"
       },
       {
-        "label": "重要美術品 短刀 銘 山城国西陣住人埋忠明寿 慶長拾三年三月吉日 所持熊谷清六"
+        "label": "重要美術品 短刀 銘 山城国西陣住人埋忠明寿 慶長拾三年三月吉日 所持熊谷清六",
+        "sword_id": "umetada-myoju-tanto-1",
+        "smith_id": "umetada-myoju"
       },
       {
         "label": "刀 銘 肥前国忠吉"

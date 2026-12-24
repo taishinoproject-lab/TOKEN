@@ -42206,5 +42206,45 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "umetada-myoju-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "山城国西陣住人埋忠明寿 慶長拾三年三月吉日／所持熊谷清六",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "umetada-myoju",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "江戸時代・慶長13年（1608）",
+    "holder_text": "東建コーポレーション株式会社",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者の名と慶長13年（1608）の年に加えて、持ち主の熊谷清六の名も刻む。明寿の短刀には、このように持ち主の名を入れたものがほかにもある。",
+        "source_urls": [
+          "https://www.touken.or.jp/Portals/0/pdf/mokuroku/umetada2020list.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/umetada2020list.pdf",
+        "title": "大阪歴史博物館・刀剣博物館「埋忠〈UMETADA〉」出品一覧（2020〜2021年。No.17「短刀 銘 山城国西陣住人埋忠明寿 慶長拾三年三月吉日／所持熊谷清六」、東建コーポレーション。寸法の記載なし。No.16・18・19・21にも、持ち主の名のある明寿の短刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-sword-sculpture/sword-sculpture.pdf",
+        "title": "名古屋刀剣博物館 特別展「華麗なる刀身彫刻」展示作品リスト（「重要美術品 短刀 銘 山城国西陣住人埋忠明寿 慶長拾三年三月吉日 所持熊谷清六」。2026-12-22 に目で読み取ったもの）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
