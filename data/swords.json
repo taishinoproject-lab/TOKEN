@@ -39271,5 +39271,2747 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bitchu-moritoshi-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "守利",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bitchu-moritoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "鎌倉時代初期",
+    "blade_length_cm": 77.2,
+    "sori_cm": 2.5,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（特別重要刀剣、銘「守利」、刃長77.2・反り2.5、備中国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 守利 77.2 2.5 鎌倉時代初期 備中国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-norinari-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "則成",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-norinari",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "鎌倉時代初期",
+    "blade_length_cm": 70.6,
+    "sori_cm": 2.4,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（特別重要刀剣、銘「則成」、刃長70.6・反り2.4、備前国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 則成 70.6 2.4 鎌倉時代初期 備前国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "senjuin-nobuyoshi-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "延吉",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "senjuin-nobuyoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "鎌倉時代中期",
+    "blade_length_cm": 68.8,
+    "sori_cm": 2.2,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "provenance": "犬養毅（木堂）旧蔵",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（特別重要刀剣、銘「延吉」、刃長68.8・反り2.2、大和国、犬養毅〔木堂〕旧蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 延吉 68.8 2.2 鎌倉時代中期 大和国 犬養毅（木堂）旧蔵 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ayanokoji-sadatoshi-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "定利",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ayanokoji-sadatoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "鎌倉時代前期",
+    "blade_length_cm": 70.1,
+    "sori_cm": 1.8,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "provenance": "日向国佐土原の島津家伝来",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（特別重要刀剣、銘「定利」、刃長70.1・反り1.8、山城国、佐土原島津家伝来）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 定利 70.1 1.8 鎌倉時代前期 山城国 日州佐土原島津家伝来 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "unsho-tachi-6",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "雲生",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "unsho",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "鎌倉時代後期",
+    "blade_length_cm": 64.5,
+    "sori_cm": 1.7,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "provenance": "徳川家茂（江戸幕府14代将軍）の指料",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、銘「雲生」、刃長64.5・反り1.7、備前国、徳川家茂指料）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 太刀 銘 雲生 64.5 1.7 鎌倉時代後期 備前国 徳川家茂指料 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nakahara-kunimune-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "嘉元二二年五月日 中原国宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nakahara-kunimune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "鎌倉時代後期・嘉元4年（1306）",
+    "blade_length_cm": 76.1,
+    "sori_cm": 2.7,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "provenance": "秋田藩佐竹家伝来",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（特別重要刀剣、銘「嘉元二二年五月日 中原国宗」、刃長76.1・反り2.7、備前国、秋田藩佐竹家伝来）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 嘉元二二年五月日 中原国宗 76.1 2.7 鎌倉時代後期 備前国 秋田藩佐竹家伝来 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "norishige-tanto-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "則重",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "norishige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "鎌倉時代末期",
+    "blade_length_cm": 24.5,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、銘「則重」、刃長24.5・内反り、越中国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 短刀 銘 則重 24.5 内反り 鎌倉時代末期 越中国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "norishige-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "二ツ胴落 中川勘左衛門正宜（花押）",
+    "mei_kind": "金象嵌銘",
+    "attributions": [
+      {
+        "smith_id": "norishige",
+        "basis": "伝"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "鎌倉時代末期",
+    "blade_length_cm": 64.1,
+    "sori_cm": 0.8,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、無銘 則重、金象嵌「二ツ胴落 中川勘左衛門正宜（花押）」、刃長64.1・反り0.8、越中国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 刀 無銘 則重 （金象嵌）二ツ胴落 中川勘左衛門 正宜（花押） 64.1 0.8 鎌倉時代末期 越中国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hasebe-kunishige-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "長谷部国重",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hasebe-kunishige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "南北朝時代",
+    "blade_length_cm": 27.9,
+    "sori_cm": 0.3,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、銘「長谷部国重」、刃長27.9・反り0.3、山城国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 短刀 銘 長谷部国重 27.9 0.3 南北朝時代 山城国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hasebe-kunishige-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "長谷部国重",
+    "mei_kind": "金象嵌銘",
+    "attributions": [
+      {
+        "smith_id": "hasebe-kunishige",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "南北朝時代",
+    "blade_length_cm": 72.1,
+    "sori_cm": 1.3,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "provenance": "徳川将軍家伝来",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（特別重要刀剣、金象嵌銘「長谷部国重」、刃長72.1・反り1.3、山城国、徳川将軍家伝来）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 刀 金象嵌銘 長谷部国重 72.1 1.3 南北朝時代 山城国 徳川将軍家伝来 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "go-yoshihiro-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "郷義弘／鍳定本阿弥長識（花押）",
+    "mei_kind": "朱銘",
+    "attributions": [
+      {
+        "smith_id": "go-yoshihiro",
+        "basis": "伝"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "南北朝時代",
+    "blade_length_cm": 69.3,
+    "sori_cm": 1.9,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、無銘 伝江、朱銘「郷義弘／鍳定本阿弥長識（花押）」、刃長69.3・反り1.9、越中国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 刀 無銘 伝江 郷義弘/鍳定本阿弥長識（花 押）と朱銘がある。 69.3 1.9 南北朝時代 越中国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "uda-kunimitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "宇多国光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "uda-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "鎌倉時代末期",
+    "blade_length_cm": 69.0,
+    "sori_cm": 1.6,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（特別重要刀剣、銘「宇多国光」、刃長69.0・反り1.6、越中国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 宇多国光 69.0 1.6 鎌倉時代末期 越中国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-morikage-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "備州長船住盛景／永和元年十月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-morikage",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "南北朝時代・永和元年（1375）",
+    "blade_length_cm": 63.2,
+    "sori_cm": 1.4,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（特別重要刀剣、銘「備州長船住盛景 永和元年十月日」、刃長63.2・反り1.4）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 刀 銘 備州長船住盛景 永和元年十月日 63.2 1.4 南北朝時代 備前国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-tomomitsu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "備州長船倫光／貞治二年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-tomomitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "南北朝時代・貞治2年（1363）",
+    "blade_length_cm": 30.8,
+    "sori_cm": 0.2,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（特別重要刀剣、銘「備州長船倫光 貞治二年二月日」、刃長30.8・反り0.2）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 脇指 銘 備州長船倫光 貞治二年二月日 30.8 0.2 南北朝時代 貞治二年 （1363 年） 備前国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamashiro-kunimasa-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "国正",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yamashiro-kunimasa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代初期",
+    "blade_length_cm": 67.5,
+    "sori_cm": 2.6,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（銘「国正」、刃長67.5・反り2.6、山城国。指定の欄は空欄）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 国正 67.5 2.6 江戸時代初期 山城国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hizen-tadahiro-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "武蔵大掾藤原忠廣／寛永六年二月吉日／（切付銘）洛陽三条住定恒",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hizen-tadahiro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "江戸時代前期・寛永6年（1629）",
+    "blade_length_cm": 32.45,
+    "sori_cm": 0.6,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、銘「武蔵大掾藤原忠廣 寛永六年二月吉日」、切付銘「洛陽三条住定恒」、刃長32.45・反り0.6）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 脇指 銘 武蔵大掾藤原忠廣 寛永六年二月吉日（切付銘）洛陽三 条住定恒 32.45 0.6 江戸時代前期 肥前国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echigonokami-kanesada-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "越後守包貞",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "echigonokami-kanesada",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "江戸時代前期",
+    "blade_length_cm": 76.6,
+    "sori_cm": 0.9,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、銘「越後守包貞」、刃長76.6・反り0.9、摂津国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 刀 銘 越後守包貞 76.6 0.9 江戸時代前期 摂津国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kawachinokami-kunisuke-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "河内守国助",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "kawachinokami-kunisuke",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "江戸時代前期",
+    "blade_length_cm": 76.0,
+    "sori_cm": 1.0,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、銘「河内守国助」、刃長76.0・反り1.0、摂津国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 刀 銘 河内守国助 76.0 1.0 江戸時代前期 摂津国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hasebe-kuninobu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "長谷部国信",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hasebe-kuninobu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "南北朝時代",
+    "blade_length_cm": 33.5,
+    "sori_cm": 0.3,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "provenance": "尾張徳川家→徳川家茂（長州征伐のときの献上品）→徳川将軍家伝来",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "刃先だけでなく、刀身のあちこちに焼きが入る「皆焼」。矢の端のように二つに割れた形の刃文がまじる。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e9%95%b7%e8%b0%b7%e9%83%a8%e5%9b%bd%e4%bf%a1/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、長さものびた、南北朝時代らしい姿。刀身はとても薄く作られている。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e9%95%b7%e8%b0%b7%e9%83%a8%e5%9b%bd%e4%bf%a1/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "幕府が長州藩を攻めた「長州征伐」の折に、尾張徳川家が14代将軍の徳川家茂へ贈った脇指。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e9%95%b7%e8%b0%b7%e9%83%a8%e5%9b%bd%e4%bf%a1/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e9%95%b7%e8%b0%b7%e9%83%a8%e5%9b%bd%e4%bf%a1/",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、銘「長谷部国信」、刃長33.5・反り0.3、徳川将軍家伝来）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 脇指 銘 長谷部国信 33.5 0.3 南北朝時代 山城国 徳川将軍家伝来 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e9%95%b7%e8%b0%b7%e9%83%a8%e5%9b%bd%e4%bf%a1/",
+        "title": "秋水美術館 コレクション「脇指 銘 長谷部国信」（刃長33.5・反り0.3、重要刀剣、南北朝時代中期、姿と刃文、尾張徳川家から徳川家茂への献上）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hasebe-kuninobu-wakizashi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "長谷部国信",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hasebe-kuninobu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "南北朝時代",
+    "blade_length_cm": 32.2,
+    "sori_cm": 0.5,
+    "holder_venue_id": "shusui-museum-of-art",
+    "holder_text": "秋水美術館",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（重要刀剣、銘「長谷部国信」、刃長32.2・反り0.5、山城国）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 脇指 銘 長谷部国信 32.2 0.5 南北朝時代 山城国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/schedule/schedule_cat/exhibition/ex-hold/",
+        "title": "秋水美術館 開催中の展覧会（館が収蔵する刀剣から選んで展示する、との説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fujiwara-toshimitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国長船住藤原俊光造／昭和三十年十一月吉祥日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fujiwara-toshimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和30年（1955）",
+    "blade_length_cm": 68.5,
+    "sori_cm": 2.1,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.2。銘、刃長68.5・反り2.1、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "2 太刀 銘 備前国長船住藤原俊光造／昭和三十年十一月吉祥日 68.5 2.1 昭和30年（1955年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-yoshifusa-tachi-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "小太刀 吉房"
+    ],
+    "blade_type": "太刀",
+    "mei": "吉房",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-yoshifusa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代中期",
+    "blade_length_cm": 55.0,
+    "sori_cm": 1.4,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃長55.0cm。ふつうの太刀より短い「小太刀」。",
+        "source_urls": [
+          "https://www.city.setouchi.lg.jp/site/token/1315.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.3。銘、刃長55.0・反り1.4、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "3 小太刀 銘 吉房 55.0 1.4 鎌倉時代中期（13世紀） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshii-kiyonori-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "備前国吉井住清則／寛正三年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yoshii-kiyonori",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代中期・寛正3年（1462）",
+    "blade_length_cm": 64.2,
+    "sori_cm": 1.5,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.10。銘、刃長64.2・反り1.5、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "10 刀 銘 備前国吉井住清則／寛正三年二月日 64.2 1.5 室町時代中期（1462年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-morikage-wakizashi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "備州長船盛景",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-morikage",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "南北朝時代",
+    "blade_length_cm": 34.0,
+    "sori_cm": 0.7,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.11。銘、刃長34.0・反り0.7、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "11 脇指 銘 備州長船盛景 34.0 0.7 南北朝時代（14世紀） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-katsumitsu-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "備州住長船勝光 長享二年九月日／於御陣作之",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-katsumitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代後期・長享2年（1488）",
+    "blade_length_cm": 23.4,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "裏に「於御陣作之」（御陣で、これを作った）と刻む。戦の陣中で作ったことを伝える銘。",
+        "source_urls": [
+          "https://www.city.setouchi.lg.jp/site/token/1315.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.13。銘、刃長23.4、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "13 短刀 銘 備州住長船勝光 長享二年九月日／於御陣作之 23.4 なし 室町時代後期（1488年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "toshitsune-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-toshitsune",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代初期",
+    "blade_length_cm": 80.0,
+    "sori_cm": 2.9,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.21。無銘、刃長80.0・反り2.9、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "21 刀 無銘 （利恒） 80.0 2.9 鎌倉時代初期（13世紀） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masatsune-tachi-9",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "岡山県立博物館には、作者の違う「正恒」の太刀がもう1口ある（古青江派。岡山県の指定文化財）。",
+    "blade_type": "太刀",
+    "mei": "正恒",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-masatsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "平安時代後期",
+    "blade_length_cm": 76.4,
+    "sori_cm": 1.8,
+    "holder_venue_id": "okayama-prefectural-museum",
+    "holder_text": "岡山県立博物館",
+    "provenance": "2009年ごろ、岡山県立博物館に寄贈",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.16。銘、刃長76.4・反り1.8、岡山県立博物館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "16 太刀 銘 正恒 76.4 1.8 平安時代後期（12世紀） 岡山県立博物館蔵"
+      },
+      {
+        "url": "https://www.pref.okayama.jp/img/kenhaku/data/publish/dayori073.pdf",
+        "title": "岡山県立博物館だより73号（2010年3月。「正恒」銘の太刀の寄贈と記念の特別陳列、古備前の刀工、重要美術品の認定）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/419471.pdf",
+        "title": "岡山県立博物館 出品目録（2023年4月〜5月。同館所蔵の「太刀 銘 正恒（古備前）」、重要美術品の印）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/261312.pdf",
+        "title": "岡山県の指定文化財「太刀正恒（古青江）」（岡山県立博物館にある、もう1口の正恒。刃長73.1）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikafusa-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "近房",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "chikafusa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代末期〜鎌倉時代初期",
+    "blade_length_cm": 68.7,
+    "sori_cm": 1.8,
+    "holder_venue_id": "okayama-prefectural-museum",
+    "holder_text": "岡山県立博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.18。銘、刃長68.7・反り1.8、岡山県立博物館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "18 太刀 銘 近房 68.7 1.8 平安時代末期～鎌倉時代初期 （12世紀） 岡山県立博物館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanehira-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "kanehira",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代後期",
+    "blade_length_cm": 75.1,
+    "sori_cm": 2.0,
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.17。無銘、刃長75.1・反り2.0、林原美術館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "17 太刀 無銘 （包平） 75.1 2.0 平安時代後期（12世紀） 林原美術館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobufusa-tachi-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "信房",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "鎌倉時代前期",
+    "blade_length_cm": 68.0,
+    "sori_cm": 2.2,
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.28。銘、刃長68.0・反り2.2、林原美術館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "28 太刀 銘 信房 68.0 2.2 鎌倉時代前期（13世紀） 林原美術館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-tomonari-tachi-9",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "友成",
+    "mei_kind": "朱銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-tomonari",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代末期",
+    "blade_length_cm": 74.9,
+    "sori_cm": 2.6,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.23。朱銘、刃長74.9・反り2.6、名古屋刀剣博物館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "23 太刀 朱銘 友成 74.9 2.6 平安時代末期（12世紀） 名古屋刀剣博物館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-shin-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "銘の「真」より下が切れているため、作者の名は分からない。",
+    "blade_type": "太刀",
+    "mei": "真（以下切れ）",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "鎌倉時代初期",
+    "blade_length_cm": 71.3,
+    "sori_cm": 2.2,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.19。銘、刃長71.3・反り2.2、名古屋刀剣博物館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "19 太刀 銘 真（以下切れ） 71.3 2.2 鎌倉時代初期（13世紀） 名古屋刀剣博物館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "岡山県の指定文化財「信国太刀」。昭和30年（1955）指定。",
+    "blade_type": "太刀",
+    "mei": "信国",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "南北朝時代末期〜室町時代初期",
+    "blade_length_cm": 68.0,
+    "sori_cm": 2.1,
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎に「信国」の2字を切る。京都の来派の流れをくむ刀工で、岡山県は2代目の信国の作とみている。",
+        "source_urls": [
+          "https://www.pref.okayama.lg.jp/uploaded/attachment/261334.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.okayama.lg.jp/uploaded/attachment/261334.pdf",
+    "sources": [
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/261334.pdf",
+        "title": "岡山県の指定文化財「信国太刀」（県指定重要文化財、昭和30年指定、刃長68.0・反り2.1、2代目信国とみる解説）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.okayama.jp/page/detail-50786.html",
+        "title": "岡山県「県指定文化財一覧（その3）重要文化財（工芸品）」（信国の太刀は1口だけ。ほかの信国は短刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
+        "title": "岡山県立博物館 出品目録（平常展「日本刀―備前と山城―」、No.25「太刀 銘 信国」、岡山県指定重要文化財、個人蔵、南北朝〜室町時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-tsuneie-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "経家",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-tsuneie",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代・永享11年（1439）",
+    "holder_venue_id": "okayama-prefectural-museum",
+    "holder_text": "岡山県立博物館",
+    "sources": [
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
+        "title": "岡山県立博物館 出品目録（平常展「日本刀―備前と山城―」、No.19「太刀 銘 経家」、永享11年〔1439〕、同館蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "genbeenojo-sukesada-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「祐定」を名乗る刀工は何人もいて、「源兵衛尉」という通称で区別される。",
+    "blade_type": "刀",
+    "mei": "源兵衛尉祐定",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "安土桃山時代・天正5年（1577）",
+    "holder_venue_id": "okayama-prefectural-museum",
+    "holder_text": "岡山県立博物館",
+    "sources": [
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
+        "title": "岡山県立博物館 出品目録（平常展「日本刀―備前と山城―」、No.20「刀 銘 源兵衛尉祐定」、天正5年〔1577〕、同館蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/598230",
+        "title": "文化遺産オンライン「刀 銘 備州長船源兵衛尉祐定作／天正五年八月日」（九州国立博物館の別の刀。祐定の同名の刀工と、源兵衛尉などの通称の説明）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀　銘　備州長船源兵衛尉祐定作／天正五年八月日"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanehira-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "包平",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "kanehira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代末期",
+    "blade_length_cm": 75.9,
+    "sori_cm": 2.8,
+    "holder_text": "藤島神社（福井市立郷土歴史博物館に寄託）",
+    "provenance": "徳川慶勝（旧尾張藩主）→藤島神社",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.1「太刀 銘 包平」、刃長75.9・反り2.8、藤島神社蔵、旧尾張藩主の徳川慶勝から藤島神社へ）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "toyohara-shimosaka-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "於豊原下坂／末世剣是也",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代末期〜安土桃山時代",
+    "blade_length_cm": 67.1,
+    "sori_cm": 1.5,
+    "holder_text": "下荒井八幡神社（福井市立郷土歴史博物館に寄託）",
+    "provenance": "下荒井八幡神社に奉納",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.3「刀 銘 於豊原下坂／末世剣是也」、刃長67.1・反り1.5、下荒井八幡神社の奉納刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-kunitsugu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "山城守藤原国次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "echizen-kunitsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代前期",
+    "blade_length_cm": 75.3,
+    "sori_cm": 0.4,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.4「刀 銘 山城守藤原国次」、刃長75.3・反り0.4、同館蔵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（国清と国次の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "norishige-katana-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "norishige",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代末期",
+    "blade_length_cm": 67.3,
+    "sori_cm": 2.0,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館",
+    "provenance": "山崎行栄氏旧蔵",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.6「刀 無銘（越中則重）」、刃長67.3・反り2.0、同館蔵、山崎行栄氏旧蔵）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikugonokami-kanenori-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "筑後守藤原包則",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代前期",
+    "blade_length_cm": 58.2,
+    "sori_cm": 1.1,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.7「脇指 銘 筑後守藤原包則」、刃長58.2・反り1.1、同館蔵）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mutsunokami-daido-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "陸奥守大道作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代末期",
+    "blade_length_cm": 71.2,
+    "sori_cm": 1.4,
+    "holder_text": "越葵文庫（福井市立郷土歴史博物館に寄託）",
+    "provenance": "徳川将軍家→越前松平家→越葵文庫",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.10「刀 銘 陸奥守大道作」、刃長71.2・反り1.4、越葵文庫、将軍家から越前松平家へ）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kanemitsu-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "備州長船兼光／延□□年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "南北朝時代",
+    "blade_length_cm": 26.6,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "provenance": "尾張徳川家（徳川義親。松平春嶽の子）→松平永芳（春嶽の孫）→福井市春嶽公記念文庫",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.13「短刀 銘 備州長船兼光/延□□年八月日」、刃長26.6・反り内反り、福井市春嶽公記念文庫〔同館所蔵〕、尾張徳川家の徳川義親から松平永芳へ）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/image/echizentokenmkuroku.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「越前の刀剣」出展資料一覧（No.17の同じ短刀。刃長は27cmと記載）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanemoto-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「兼元」を名のる刀工は何人もいる。どの兼元かは、確かめていない。",
+    "blade_type": "脇指",
+    "mei": "兼元",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代末期",
+    "blade_length_cm": 37.4,
+    "sori_cm": 0.6,
+    "holder_text": "越葵文庫（福井市立郷土歴史博物館に寄託）",
+    "provenance": "越前松平家→越葵文庫",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.14「脇指 銘 兼元」、刃長37.4・反り0.6、越葵文庫、越前松平家伝来）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/image/echizentokenmkuroku.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「越前の刀剣」出展資料一覧（No.23の同じ脇指。金梨子地葵紋高蒔絵の合口拵が付属。刃長は37.3cmと記載）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-eikyo-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "銘の「備州長船」より下が読めず、作者の名は分からない。",
+    "blade_type": "脇指",
+    "mei": "備州長船（以下判読不能）／永享六年二月日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代・永享6年（1434）",
+    "blade_length_cm": 60.0,
+    "sori_cm": 1.9,
+    "holder_text": "越葵文庫（福井市立郷土歴史博物館に寄託）",
+    "provenance": "越前松平家（松平春嶽の指料）→越葵文庫",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.15「脇指 銘 備州長船（以下判読不能）/永享六年二月日」、刃長60.0・反り1.9、越葵文庫、越前松平家伝来）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/153list.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「お殿様の御刀拝見」展示資料一覧（No.10「脇指 銘 備州長船□□／永享六年二月日」60.0cm、松平春嶽の所用、蝋色塗の小さ刀拵が付属）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-kunikiyo-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「国清」の名は、幕末まで10代受け継がれた。どの代かは、展示の一覧に書かれていない。",
+    "blade_type": "刀",
+    "mei": "山城守藤原国清",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "echizen-kunikiyo",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代前期",
+    "blade_length_cm": 70.6,
+    "sori_cm": 1.4,
+    "holder_text": "越葵文庫（福井市立郷土歴史博物館に寄託）",
+    "provenance": "越前松平家→越葵文庫",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.16「刀 銘 山城守藤原国清」、刃長70.6・反り1.4、越葵文庫、越前松平家伝来）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（国清の経歴と、国清の名が10代続いたこと）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sagami-hiromasa-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "相州住広正／宝徳元年十月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sagami-hiromasa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代中期・宝徳元年（1449）",
+    "blade_length_cm": 35.4,
+    "sori_cm": 0.6,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "provenance": "越前松平家（松平春嶽の指料）→福井市春嶽公記念文庫",
+    "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14520",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.18「脇指 銘 相州住広正／宝徳元年十月日」、刃長35.4・反り0.6、福井市春嶽公記念文庫〔同館所蔵〕、松平春嶽の指料）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14520",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「脇差 銘（表）「相州住広正」（裏）「宝徳元年十月日」（第参番）」（写真）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/153list.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「お殿様の御刀拝見」展示資料一覧（No.9の同じ脇指。松平春嶽の所用。刃長は35.5cmと記載）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "norishige-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "則重",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "norishige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13〜14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "転陵院好君（尾張徳川家9代・宗睦の正室）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.26「小脇指 銘 則重」、転陵院好君の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/%E5%90%8D%E5%88%80%E6%AD%A3%E5%AE%97%E3%81%A8%E7%9B%B8%E6%A8%A1%E4%BC%9D_%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%88.pdf",
+        "title": "徳川美術館 特別展「名刀正宗と相模伝」展示作品リスト（2022年。No.57「小脇指 銘 則重」、転陵院好君所持「鎌倉・14世紀」。所蔵の記載のない作品は同館の所蔵、との凡例）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasuyoshi-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「安吉」を名のる刀工は複数いる。どの安吉かは、出品リストに書かれていない。",
+    "blade_type": "脇指",
+    "mei": "安吉",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川綱吉（5代将軍）、徳川綱誠（尾張徳川家3代）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.45「小脇指 銘 安吉」、徳川綱吉・綱誠の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukehiro-yari-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "作者の助広は「相州住」と銘を切る室町時代の刀工。江戸時代の大坂の刀工、津田助広とは別人。",
+    "blade_type": "槍",
+    "mei": "相州住助廣／（金象嵌銘）延宝七己未年 孝孫忠宴敬志 慶長十九甲寅歳仲冬終六摂刕大坂之役 顕祖 憲忠公所持之鑓也",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代・15〜16世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "梅津憲忠→小川潤三氏→徳川美術館（寄贈）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "金の象嵌で、慶長19年（1614）の大坂の陣のとき、先祖の憲忠が持っていた槍だと記す。刻ませたのは子孫の忠宴で、延宝7年（1679）のこと。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.48「三角身鎗 銘 相州住助廣 金象嵌銘 延宝七己未年 孝孫忠宴敬志 慶長十九甲寅歳仲冬終六摂刕大坂之役 顕祖 憲忠公所持之鑓也」、梅津憲忠の所持、小川潤三氏の寄贈、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-otachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "大太刀",
+    "mei": "信國",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "室町時代・14〜15世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川光友（尾張徳川家2代）の所持と伝わる",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.54「大太刀 銘 信國」、徳川光友所持と伝える、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nagasone-kotetsu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "虎徹興里作／寛文五年三月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nagasone-kotetsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代・寛文5年（1665）",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川綱誠（尾張徳川家3代）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.57「脇指 銘 虎徹興里作 寛文五年三月吉日」、徳川綱誠の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunitsugu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "来國次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunitsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川家綱（4代将軍）、徳川綱誠（尾張徳川家3代）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.67「小脇指 銘 来國次」、徳川家綱・綱誠の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kanemitsu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川宗勝（尾張徳川家8代）の所持",
+    "highlights": [
+      {
+        "part": "鑑定書",
+        "text": "元和7年（1621）6月3日付の、本阿弥光室の折紙（鑑定書）が付いている。刀に銘はなく、兼光の作とされる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.93「刀 無銘 兼光 附 折紙 元和七年六月三日 本阿弥光室」、徳川宗勝の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nara-taro-kanenaga-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "濃州関住人奈良太郎藤原兼永／耐錆鋼以作之（葵紋）献上 名古屋市ヨリ皇太子殿下髙砂御太刀寫 昭和九年二月吉日 彫刻同作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "昭和時代・昭和9年（1934）",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "銘に「耐錆鋼」とある。さびにくい鋼で作った太刀。名古屋市が皇太子へ献上した「高砂御太刀」の写しだと記す。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.35「太刀 銘 濃州関住人奈良太郎藤原兼永 耐錆鋼以作之（葵紋）献上 名古屋市ヨリ皇太子殿下髙砂御太刀寫 昭和九年二月吉日 彫刻同作」、昭和9年、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasutsuna-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "安綱",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yasutsuna",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "平安時代・12世紀",
+    "holder_venue_id": "sano-art-museum",
+    "holder_text": "佐野美術館",
+    "provenance": "大道寺家伝来",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.4「太刀 銘 安綱」、大道寺家伝来、佐野美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yozozaemon-sukesada-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「祐定」を名のる刀工は何人もいて、「与三左衛門尉」という通称で区別される。",
+    "blade_type": "刀",
+    "mei": "備前國住長船与三左衛門尉祐定／天文亖年二月吉日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代・天文4年（1535）",
+    "holder_venue_id": "sano-art-museum",
+    "holder_text": "佐野美術館",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.10「刀 銘 備前國住長船与三左衛門尉祐定 天文亖年二月吉日」、天文4年、佐野美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanesada-ise-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「兼定」を名のる刀工は何人もいる。どの代かは、出品リストに書かれていない。",
+    "blade_type": "刀",
+    "mei": "和泉守藤原兼定／石破渋谷木工頭明秀／伊勢山田是作永正十亖年□／（金象嵌銘）二胴切落",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代・永正14年（1517）",
+    "holder_venue_id": "sano-art-museum",
+    "holder_text": "佐野美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "金の象嵌で「二胴切落」と入る。試し斬りの結果を記したもの。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「伊勢山田」で永正14年（1517）に作った、と刻む。作った場所と年が分かる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.56「刀 銘 和泉守藤原兼定 石破渋谷木工頭明秀 伊勢山田是作永正十亖年□ 金象嵌銘 二胴切落」、永正14年、佐野美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sugita-yoshiaki-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "奉納熱田神宮大前 皇紀弐千六百七拾四年八月朔日／倣 一 周防國杉田善昭作之 平成二十四年三月日筑州住光代銘",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "平成時代・平成24年（2012）",
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "provenance": "熱田神宮に奉納",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.37「刀 銘 奉納熱田神宮大前 皇紀弐千六百七拾四年八月朔日 倣 一 周防國杉田善昭作之 平成二十四年三月日筑州住光代銘」、平成24年、熱田神宮。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masamune-wakizashi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "徳川美術館には、「正宗」と銘のある小脇指が、少なくとももう1口ある（南北朝〜室町時代の作）。",
+    "blade_type": "脇指",
+    "mei": "正宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川頼宣（紀伊徳川家初代）、徳川義直（尾張徳川家初代）の所持",
+    "highlights": [
+      {
+        "part": "鑑定書",
+        "text": "元禄12年（1699）7月3日付の、本阿弥光忠の折紙（鑑定書）が付いている。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日。No.17「小脇指 銘 正宗」、徳川頼宣・義直の所持。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25",
+        "quote": "17 小脇指 銘 正宗 徳川頼宣(紀伊家初代)･徳川義直(尾張家初代)所持 鎌倉 14"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/%E5%90%8D%E5%88%80%E6%AD%A3%E5%AE%97%E3%81%A8%E7%9B%B8%E6%A8%A1%E4%BC%9D_%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%88.pdf",
+        "title": "徳川美術館 特別展「名刀正宗と相模伝」展示作品リスト（2022年。No.17「小脇指 銘 正宗」、徳川頼宣・徳川義直所持。別のNo.25「小脇指 銘 正宗」は南北朝〜室町時代」。所蔵の記載のない作品は同館の所蔵、との凡例）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ichimonji-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "一文字派の作と伝わる。福岡一文字か吉岡一文字かなど、くわしい系統は作品リストに書かれていない。",
+    "blade_type": "脇指",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川宗春（尾張徳川家7代）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日。No.16「脇指 無銘 伝 一文字」、徳川宗春の所持。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25",
+        "quote": "16 脇指 無銘 伝 一文字 徳川宗春(尾張家7代)所持 南北朝 14"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tentetsuto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "天鉄刀Ⅱ"
+    ],
+    "blade_type": "短刀",
+    "mei": "二十五代二十六代兼房／天鉄刀Ⅱ空宙博",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "令和2年（2020）",
+    "holder_text": "岐阜かかみがはら航空宇宙博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "25代と26代の兼房が、2人で名を刻んだ合作。「空宙博」の字も入っている。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.43-①「短刀 銘 二十五代二十六代兼房 天鉄刀Ⅱ空宙博」、令和2年〔2020〕、現代、岐阜かかみがはら航空宇宙博物館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tentetsuto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "天鉄刀Ⅲ"
+    ],
+    "blade_type": "剣",
+    "mei": "二十五代二十六代兼房／天鉄刀Ⅲ空宙博",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "令和2年（2020）",
+    "holder_text": "岐阜かかみがはら航空宇宙博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "25代と26代の兼房が、2人で名を刻んだ合作。「空宙博」の字も入っている。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.43-②「剣 銘 二十五代二十六代兼房 天鉄刀Ⅲ空宙博」、令和2年〔2020〕、現代、岐阜かかみがはら航空宇宙博物館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tonbo-kiri-utsushi",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "東京国立博物館での名は「大笹穂槍（蜻蛉切写）」。名槍「蜻蛉切」を写したもので、本物とは別の槍。",
+    "blade_type": "槍",
+    "mei": "世傳蜻蛉切効正真作　形摸而固山備前介藤原宗次鋳之／于時弘化四年丁未年八月　同年十月三日於千住眉間数多突通返良業突手山田吉利",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "koyama-munetsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・弘化4年（1847）",
+    "blade_length_cm": 43.9,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "世に伝わる「蜻蛉切」の本物にならい、形を写して作った、と刻む。作ったのは弘化4年（1847）8月。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/536834"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "同じ年の10月3日に、千住（東京都）で山田吉利が試し突きをしたことも、銘に記されている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/536834"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/536834",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/536834",
+        "title": "文化遺産オンライン「大笹穂槍（蜻蛉切写）」（作者、年代、銘文、東京国立博物館）",
+        "retrieved_at": "2026-12-25",
+        "quote": "固山宗次 江戸時代・弘化4年(1847)"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/536834",
+        "title": "文化遺産オンライン「大笹穂槍（蜻蛉切写）」（刃長）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刃長43.9 元幅3.2"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8431&lang=ja",
+        "title": "東京国立博物館「武士の装い―平安～江戸」展示作品リスト（大笹穂槍（蜻蛉切写）、固山宗次、弘化4年、列品番号 F-19797-41）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-yoshikane-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "筑州住源信国吉包／以南蛮鉄之作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni-yoshikane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・17世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「以南蛮鉄之作」は、南蛮鉄で作ったという意味。南蛮鉄は、外国から船で運ばれてきた鉄のこと。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/466309",
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/466309",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/466309",
+        "title": "文化遺産オンライン「刀 銘筑州住源信国吉包 以南蛮鉄之作」（作者、時代、銘文、東京国立博物館。ColBase へのリンクの列品番号は F-334）",
+        "retrieved_at": "2026-12-25",
+        "quote": "信国吉包 江戸時代・17世紀 1口 銘文：銘 筑州住源信国吉包 ; 以南蛮鉄之作"
+      },
+      {
+        "url": "https://collection.kyuhaku.jp/exhibition/202702.html",
+        "title": "九州国立博物館 文化交流展示室 作品（令和9年2月・3月。J室の刀 銘 筑州住源信国吉包/以南蛮鉄之作、東京国立博物館蔵、「2/9～4/4」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ（別の刀の解説。「南蛮鉄」は、南蛮船が運んできた鉄のこと）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshiie-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "作者は吉家。山城国（京都府）の吉家か、備前国（岡山県）の福岡一文字派の吉家か、館は両方の可能性を挙げている。",
+    "blade_type": "太刀",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "不明",
+    "era": "平安時代〜鎌倉時代・12〜13世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "sources": [
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8431&lang=ja",
+        "title": "東京国立博物館「武士の装い―平安～江戸」展示作品リスト（太刀、「山城（あるいは福岡一文字）吉家」、平安～鎌倉時代・12～13世紀、列品番号 F-1-1。拵は F-1-2）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "go-yoshihiro-katana-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "義弘／薫山（花押）",
+    "mei_kind": "金象嵌銘",
+    "attributions": [
+      {
+        "smith_id": "go-yoshihiro",
+        "basis": "極め"
+      }
+    ],
+    "designation": "不明",
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "official_image_url": "https://knmdb.kyohaku.go.jp/29673.html",
+    "sources": [
+      {
+        "url": "https://knmdb.kyohaku.go.jp/29673.html",
+        "title": "京都国立博物館 館蔵品データベース「刀 金象嵌銘義弘／薫山（花押）」（台帳番号 E甲466、指定区分は空欄、写真）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
+        "title": "京都国立博物館「館外での作品公開」（長野県立美術館「名刀物語」に E甲466 を出品）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shimada-sukemune-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "助宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "shimada-sukemune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代",
+    "blade_length_cm": 72.2,
+    "sori_cm": 2.8,
+    "holder_venue_id": "fujieda-museum",
+    "holder_text": "藤枝市郷土博物館・文学館",
+    "sources": [
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「助宗」太刀、刃長72.2・反り2.8、室町時代、第一章「戦国大名今川氏と島田鍛冶」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukenngakatarutirasi.pdf",
+        "title": "藤枝市郷土博物館・文学館 特別展チラシPDF（太刀「助宗」は館の所蔵）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "suishinshi-masahide-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "水心子正秀　出硎閃々光芒如花／二腰両腕一割若瓜",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "suishinshi-masahide",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代後期",
+    "blade_length_cm": 69.4,
+    "sori_cm": 1.4,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展チラシPDF（主な出品作品「刀 銘 水心子正秀 出硎閃々光芒如花 二腰両腕一割若瓜」、日本美術刀剣保存協会・刀剣博物館）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.42の同じ刀。刃長69.4・反り1.4、日本美術刀剣保存協会）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E6%97%A5%E6%9C%AC%E5%88%80%E3%81%AE%E8%A6%8B%E6%96%B9-%E5%A7%BF-%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "刀剣博物館「日本刀の見方 パートⅠ 姿」目録（2019年。No.27の同じ刀、武蔵、江戸時代後期、二尺二寸九分）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "taikei-naotane-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "荘司筑前大掾大慶藤直胤（花押）／文政四年五月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "taikei-naotane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・文政4年（1821）",
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展チラシPDF（主な出品作品「刀 銘 荘司筑前大掾大慶藤直胤（花押） 文政四年五月日」、日本美術刀剣保存協会・刀剣博物館。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tsunatoshi-koretoshi-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "於江府長寿斎綱俊 応渡邉公需造之／長運斎是俊 安政五歳二月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "choun-tsunatoshi",
+        "basis": "在銘"
+      },
+      {
+        "smith_id": "choun-koretoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・安政5年（1858）",
+    "holder_text": "重要文化財渡邉家保存会",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "綱俊と是俊、2人の名を刻む。渡邉公の求めに応じて、江戸で作ったと記されている。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
+        "title": "米沢市上杉博物館 企画展ページ（主な出品作品「脇指 銘 於江府長寿斎綱俊 応渡邉公需造之 長運斎是俊 安政五歳二月吉日」、重要文化財渡邉家保存会。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo31.pdf",
+        "title": "米沢市上杉博物館 年報VOL.31（別の刀の説明。綱俊と是俊は親子）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "akama-tsunanobu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "米沢住赤間綱信／文政五年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "akama-tsunanobu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・文政5年（1822）",
+    "blade_length_cm": 52.6,
+    "sori_cm": 1.7,
+    "holder_venue_id": "yonezawa-uesugi-museum",
+    "holder_text": "米沢市上杉博物館",
+    "episodes": [
+      {
+        "text": "戦後に連合国軍が集めた「赤羽刀」の1口。持ち主の分からない刀は国のものになり、各地の公立の博物館へ譲られた。この館は、郷土の刀を中心に37口を受け取った。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
+        "title": "米沢市上杉博物館 企画展ページ（主な出品作品「脇指 銘 米沢住赤間綱信 文政五年二月日」、同館蔵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.32の同じ脇指。赤羽刀の印、刃長52.6・反り1.7。赤羽刀の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "choun-tsunatoshi-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "於江府長運斎綱俊／坂寄歓喜所持",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "choun-tsunatoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代後期",
+    "blade_length_cm": 69.8,
+    "sori_cm": 2.1,
+    "holder_venue_id": "yonezawa-uesugi-museum",
+    "holder_text": "米沢市上杉博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "江戸で作ったことと、坂寄歓喜という持ち主の名を刻む。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "戦後に連合国軍が集めた「赤羽刀」の1口。持ち主の分からない刀は国のものになり、各地の公立の博物館へ譲られた。この館は、郷土の刀を中心に37口を受け取った。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展チラシPDF（主な出品作品「刀 銘 於江府長運斎綱俊 坂寄歓喜所持」、同館蔵、赤羽刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.17の同じ刀。赤羽刀の印、刃長69.8・反り2.1。赤羽刀の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "unju-korekazu-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "石堂運寿斎是一作／嘉永二年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "unju-korekazu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・嘉永2年（1849）",
+    "holder_text": "長井市（山形県）",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展チラシPDF（主な出品作品「刀 銘 石堂運寿斎是一作 嘉永二年八月日」、長井市。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukigara-kunisuke-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "奉上三河国宝飯国府住鋤柄勘左エ門尉源国佐作／嘉永五年壬子六月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sukigara-kunisuke",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・嘉永5年（1852）",
+    "holder_text": "大社神社（愛知県豊川市）",
+    "provenance": "大社神社に奉納",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「奉上」で始まる、神社へ納めたときの銘。国府（豊川市国府町）に住む国佐が作り、大社神社に奉納された太刀。",
+        "source_urls": [
+          "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+          "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+        "title": "豊川市桜ヶ丘ミュージアム 企画展「鋼の鍛錬術師」チラシPDF（銘の全文、大社神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
+        "title": "豊川市 企画展「鋼の鍛錬術師」のページ（写真の説明「大社神社の奉納太刀」、国府村の鋤柄家の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukigara-kunisuke-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "三州住鋤柄国佐／文久二壬戌八月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sukigara-kunisuke",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・文久2年（1862）",
+    "holder_text": "岡崎市美術博物館",
+    "sources": [
+      {
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+        "title": "豊川市桜ヶ丘ミュージアム 企画展「鋼の鍛錬術師」チラシPDF（銘の全文、岡崎市美術博物館所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bingo-masaie-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "bingo-masaie",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "南北朝時代",
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "provenance": "土浦藩主・土屋家→土浦市立博物館",
+    "episodes": [
+      {
+        "text": "土屋家の刀の台帳「御腰物」に「御陣刀」として出てくる刀が、これにあたると館は推定している。「金子三枚」と値を記した札が付く。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+        "title": "土浦市立博物館 今月の土屋家刀剣（資料番号54「刀 無銘（正家）」、備後、南北朝時代、「御陣刀」との推定、代金子三枚の下札。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mihara-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "備後国（広島県東部）の三原の刀工の作とされる。",
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代初期",
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "provenance": "今治藩主・松平定郷→土浦藩主・土屋家→土浦市立博物館",
+    "episodes": [
+      {
+        "text": "土屋家の刀の台帳「御腰物」の記述から、今治藩主の松平定郷から贈られた刀とみられている。「金子十五枚」の値を記した鑑定書（折紙）が付く。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+        "title": "土浦市立博物館 今月の土屋家刀剣（資料番号55「刀 無銘（三原）」、備後、室町時代初期、松平伊予守定郷からの贈り物との見方、代金子拾五枚の折紙。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masumida-motouji-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "元亀元年庚午九月吉日濃州関住人大和守元氏作／奉寄進真清田宮御剣一腰 兼見",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代・元亀元年（1570）",
+    "holder_text": "真清田神社（愛知県一宮市）",
+    "provenance": "真清田神社に奉納",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "表に元亀元年（1570）の年と、美濃国の関（岐阜県関市）の刀工・元氏の名。裏に、真清田宮へ奉納したことを刻む。",
+        "source_urls": [
+          "https://h-am.jp/exhibition/2026/touken/touken.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.45「太刀 銘「元亀元年庚午九月吉日濃州関住人大和守元氏作／奉寄進真清田宮御剣一腰 兼見」」、真清田神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masumida-kanenobu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "兼信作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "天正8年（1580）",
+    "holder_text": "真清田神社（愛知県一宮市）",
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.46「刀 銘「兼信作」」、真清田神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masumida-jumyo-ken-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "剣",
+    "mei": "法橋弘安斎寿命作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代前期・元禄元年（1688）",
+    "holder_text": "真清田神社（愛知県一宮市）",
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.47「剣 銘「法橋弘安斎寿命作」」、真清田神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "umetada-myoju-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "山城国西陣住人埋忠明寿 慶長拾三年三月吉日／所持熊谷清六",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "umetada-myoju",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "江戸時代・慶長13年（1608）",
+    "holder_text": "東建コーポレーション株式会社",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者の名と慶長13年（1608）の年に加えて、持ち主の熊谷清六の名も刻む。明寿の短刀には、このように持ち主の名を入れたものがほかにもある。",
+        "source_urls": [
+          "https://www.touken.or.jp/Portals/0/pdf/mokuroku/umetada2020list.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/umetada2020list.pdf",
+        "title": "大阪歴史博物館・刀剣博物館「埋忠〈UMETADA〉」出品一覧（2020〜2021年。No.17「短刀 銘 山城国西陣住人埋忠明寿 慶長拾三年三月吉日／所持熊谷清六」、東建コーポレーション。寸法の記載なし。No.16・18・19・21にも、持ち主の名のある明寿の短刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-sword-sculpture/sword-sculpture.pdf",
+        "title": "名古屋刀剣博物館 特別展「華麗なる刀身彫刻」展示作品リスト（「重要美術品 短刀 銘 山城国西陣住人埋忠明寿 慶長拾三年三月吉日 所持熊谷清六」。2026-12-22 に目で読み取ったもの）",
+        "retrieved_at": "2026-12-22"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
