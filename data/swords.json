@@ -36954,7 +36954,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "「備前国福岡住」と、住んだ土地まで刻む。福岡は、いまの岡山県にあった、刀作りのさかんな土地。",
+        "text": "「備前国福岡住」と、住んだ土地まで刻む。福岡は、備前国（いまの岡山県）の土地の名。",
         "source_urls": [
           "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70063&pid=bl"
         ]
@@ -37151,7 +37151,7 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代",
-    "holder_text": "白山比咩神社",
+    "holder_text": "白山比咩神社（石川県立美術館に保管）",
     "provenance": "前田利明（大聖寺藩2代藩主）…白山比咩神社（明暦4年〔1658〕奉納）",
     "highlights": [
       {
@@ -37178,7 +37178,7 @@
     ],
     "episodes": [
       {
-        "text": "明暦4年（1658）5月、大聖寺藩の2代藩主・前田利明が奉納した。鞘は飾りの少ない黒塗りだが、金具には、前田家の梅鉢の紋が透かしてある。",
+        "text": "大聖寺藩の2代藩主・前田利明が、明暦4年（1658）の5月に奉納した。鞘は飾りの少ない黒塗りだが、金具には、前田家の梅鉢の紋が透かしてある。",
         "source_urls": [
           "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/kougeihin/2.html"
         ]
@@ -37188,7 +37188,7 @@
     "sources": [
       {
         "url": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/kougeihin/2.html",
-        "title": "石川県「石川の文化財 太刀 銘長光」（長光の晩年の作とする見方、姿・地鉄・刃文、前田利明の奉納、外装）",
+        "title": "石川県「石川の文化財 太刀 銘長光」（所在 白山比咩神社、石川県立美術館保管、長さ74.5cm、長光の晩年の作とする見方、姿・地鉄・刃文、前田利明の奉納、外装）",
         "retrieved_at": "2026-12-25"
       },
       {
@@ -37430,7 +37430,7 @@
       }
     ],
     "access_note": {
-      "text": "静岡県の資料では、山頂の上社の社殿に展示されているとあります。",
+      "text": "静岡県の資料によると、展示の場所は、山頂にある上社の社殿です。",
       "source_urls": [
         "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/362/shizuokaisan2-3.pdf"
       ]
@@ -37499,7 +37499,7 @@
       }
     ],
     "access_note": {
-      "text": "静岡県の資料では、山頂の上社の社殿に展示されているとあります。",
+      "text": "静岡県の資料によると、展示の場所は、山頂にある上社の社殿です。",
       "source_urls": [
         "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/362/shizuokaisan2-3.pdf"
       ]
