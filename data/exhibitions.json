@@ -3830,15 +3830,46 @@
     "flyer_url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
     "admission": "無料",
     "periods": [],
-    "exhibits": [],
+    "exhibits": [
+      {
+        "label": "太刀 銘 奉上三河国宝飯国府住鋤柄勘左エ門尉源国佐作／嘉永五年壬子六月吉日",
+        "smith_id": "sukigara-kunisuke",
+        "note": "大社神社所蔵"
+      },
+      {
+        "label": "刀 銘 三州住鋤柄国佐／文久二壬戌八月吉日",
+        "smith_id": "sukigara-kunisuke",
+        "note": "岡崎市美術博物館所蔵"
+      },
+      {
+        "label": "刀 銘 三州住耿々齊国武／慶応四辰年",
+        "smith_id": "sukigara-kunitake",
+        "note": "個人蔵"
+      },
+      {
+        "label": "短刀 銘 膺懲刀 正五位源通旭為従四位源韶邦朝臣令鍛之／三州住耿々齊国武明治三年二月日",
+        "smith_id": "sukigara-kunitake",
+        "note": "個人蔵。「膺」は、チラシでは異体字"
+      },
+      {
+        "label": "刀 銘 三州住鋤柄武宣／慶応元丑歳",
+        "smith_id": "sukigara-takenobu",
+        "note": "個人蔵"
+      }
+    ],
     "sources": [
       {
         "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
         "title": "豊川市 企画展ページ（会期、「令和8年12月5日（土曜）から令和9年1月17日（日曜）」、内容、「三代―国佐（くにすけ)・国武（くにたけ）・武宣(たけのぶ)―」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+        "title": "豊川市桜ヶ丘ミュージアム 企画展「鋼の鍛錬術師」チラシPDF（写真で紹介されている刀5口の銘と所蔵。ほかの出品は書かれていない）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },

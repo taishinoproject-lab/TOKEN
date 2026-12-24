@@ -2362,5 +2362,79 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sukigara-kunisuke",
+    "name": "国佐",
+    "reading": "くにすけ",
+    "aliases": [
+      "鋤柄国佐",
+      "鋤柄勘左衛門国佐"
+    ],
+    "province": "三河国",
+    "era": "江戸時代末期",
+    "description": "三河国の国府村（いまの豊川市国府町）の刀工。鋤や鍬、鎌などを作る鍛冶屋だった鋤柄家が、江戸時代の後期に刀鍛冶へ転じた、その初代。",
+    "sources": [
+      {
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
+        "title": "豊川市 企画展「鋼の鍛錬術師」のページ（宝飯郡国府村の鋤柄家が、農具などの鍛冶から刀鍛冶に転じたこと、三代の名前と読み）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+        "title": "豊川市桜ヶ丘ミュージアム 企画展「鋼の鍛錬術師」チラシPDF（何代目か、作品の銘と年）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukigara-kunitake",
+    "name": "国武",
+    "reading": "くにたけ",
+    "aliases": [
+      "鋤柄国武",
+      "耿々齊国武"
+    ],
+    "province": "三河国",
+    "era": "江戸時代末期〜明治時代初期",
+    "description": "三河国の国府村（いまの豊川市国府町）で、三代続いた刀鍛冶・鋤柄家の二代。",
+    "sources": [
+      {
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
+        "title": "豊川市 企画展「鋼の鍛錬術師」のページ（宝飯郡国府村の鋤柄家が、農具などの鍛冶から刀鍛冶に転じたこと、三代の名前と読み）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+        "title": "豊川市桜ヶ丘ミュージアム 企画展「鋼の鍛錬術師」チラシPDF（何代目か、作品の銘と年）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukigara-takenobu",
+    "name": "武宣",
+    "reading": "たけのぶ",
+    "aliases": [
+      "鋤柄武宣"
+    ],
+    "province": "三河国",
+    "era": "江戸時代末期",
+    "description": "三河国の国府村（いまの豊川市国府町）で、三代続いた刀鍛冶・鋤柄家の三代。",
+    "sources": [
+      {
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
+        "title": "豊川市 企画展「鋼の鍛錬術師」のページ（宝飯郡国府村の鋤柄家が、農具などの鍛冶から刀鍛冶に転じたこと、三代の名前と読み）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+        "title": "豊川市桜ヶ丘ミュージアム 企画展「鋼の鍛錬術師」チラシPDF（何代目か、作品の銘と年）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
