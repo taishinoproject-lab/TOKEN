@@ -39286,7 +39286,7 @@
     "sori_cm": 0,
     "holder_venue_id": "sanada-treasure-museum",
     "holder_text": "真田宝物館",
-    "story": "真田信之の妻・大蓮院（小松殿）を、蛇の出てくる悪い夢から守ったという言い伝えから、「蛇呪い」と呼ばれる。",
+    "story": "真田信之の正室・大蓮院（小松殿）が、この短刀をまくらもとに置くと、蛇の夢を見なくなったという言い伝えがある。",
     "provenance": "真田家…真田宝物館",
     "highlights": [
       {
@@ -39342,6 +39342,7 @@
       "三原の刀",
       "三原の大刀"
     ],
+    "name_note": "長野県宝。真田家に伝わった呼び名。",
     "blade_type": "刀",
     "mei": "無銘",
     "mei_kind": "無銘",
@@ -39362,13 +39363,12 @@
         "part": "姿",
         "text": "もとはもっと長かったものを、茎（手に持つ部分）の側から大きく切り詰めてある。",
         "source_urls": [
-          "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html",
-          "https://adeac.jp/nagano-city/texthtml/d100150/ct00000011/ht000090"
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html"
         ]
       },
       {
         "part": "刃文",
-        "text": "細かい光の粒がついた、まっすぐな刃文。ところどころで、刃の中に斜めの短い筋が入る。",
+        "text": "細かい光の粒がついた、まっすぐな刃文。刃の中に短い筋がよく入り、斜めに傾くところもある。",
         "source_urls": [
           "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html"
         ]
@@ -39412,6 +39412,7 @@
     "aliases": [
       "吉光の短刀"
     ],
+    "name_note": "長野県宝。",
     "blade_type": "短刀",
     "mei": "吉光",
     "mei_kind": "銘",
@@ -39459,7 +39460,7 @@
         ]
       },
       {
-        "text": "真田家でいちばん大切な宝とされ、いざというときに運び出す長持の奥に納めてあった。藩が明治まで続いたのはこの短刀のおかげ、とまでいわれた。",
+        "text": "真田家でいちばん大切な宝とされ、いざというときに運び出す長持の奥に納めてあった。藩が明治まで続いた理由の1つは、この短刀だとまでいわれた。",
         "source_urls": [
           "http://bunkazai-nagano.jp/modules/dbsearch/page1136.html"
         ]
@@ -39499,18 +39500,11 @@
     "sori_cm": 0.9,
     "holder_venue_id": "sanada-treasure-museum",
     "holder_text": "真田宝物館",
-    "provenance": "真田昌幸（所用と伝わっていた）…真田信之（所用と伝わる）…真田家…真田宝物館",
+    "provenance": "真田信之（所用とされる。古くは父の昌幸の所用と伝わっていた）…真田家…真田宝物館",
     "highlights": [
       {
         "part": "姿",
-        "text": "長い柄をつけて使う「長巻」を、刀に作り直したもの。長巻だったなごりで、切先がとても大きい。",
-        "source_urls": [
-          "https://adeac.jp/nagano-city/catalog/sc00006041"
-        ]
-      },
-      {
-        "part": "持ち主",
-        "text": "真田信之が使ったと伝わる。反りは0.9cmと浅い。",
+        "text": "長い柄をつけて使う「長巻」を、刀に作り直したもの。長巻だったなごりで、切先がとても大きい。反りは0.9cm。",
         "source_urls": [
           "https://adeac.jp/nagano-city/catalog/sc00006041"
         ]
@@ -39567,7 +39561,7 @@
         ]
       },
       {
-        "part": "地鉄と刃文",
+        "part": "作風",
         "text": "京都で栄えた来派の特徴が、よく出ている。",
         "source_urls": [
           "https://adeac.jp/nagano-city/catalog/sc00025167"
@@ -39597,6 +39591,7 @@
     "go": "牛切丸",
     "go_reading": null,
     "aliases": [],
+    "name_note": "栃木県指定文化財。",
     "blade_type": "太刀",
     "mei": "一",
     "mei_kind": "銘",
@@ -39609,7 +39604,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "刃の長さは81.8cm。背が山の形をした、どっしりと力強い太刀。",
+        "text": "刃の長さは81.8cm。背の断面が山の形をした（庵棟）、力強い姿の太刀。",
         "source_urls": [
           "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/"
         ]
@@ -39632,9 +39627,10 @@
       }
     ],
     "access_note": {
-      "text": "ふだんは公開されていません。",
+      "text": "栃木県のページでは、非公開とされています。大田原市のページには「那須与一伝承館寄託」とあります。",
       "source_urls": [
-        "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/"
+        "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/",
+        "https://www.city.ohtawara.tochigi.jp/docs/2013082767516/"
       ]
     },
     "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/",
@@ -39646,7 +39642,7 @@
       },
       {
         "url": "https://www.city.ohtawara.tochigi.jp/docs/2013082767516/",
-        "title": "大田原市「太刀 銘 一」（栃木県指定、「牛切丸」の由来、奉納の伝え）",
+        "title": "大田原市「太刀 銘 一」（栃木県指定、「牛切丸」の由来、奉納の伝え、那須与一伝承館に寄託）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -39657,6 +39653,7 @@
     "go": "古狐丸",
     "go_reading": "こぎつねまる",
     "aliases": [],
+    "name_note": "佐久市指定文化財。石切劔箭神社にある「小狐丸」とは、別の刀。",
     "blade_type": "太刀",
     "mei": "日向伝左衛門広高作／古狐丸",
     "mei_kind": "銘",
@@ -39666,7 +39663,7 @@
     "sori_cm": 1.1,
     "holder_text": "個人蔵（長野県佐久市）",
     "story": "名工・三条宗近の「小狐丸」を手本にして作ったと伝わる。茎の裏に「古狐丸」と刻まれている。",
-    "provenance": "日向家（作者の生家の子孫）",
+    "provenance": "作者の生家の子孫が所蔵",
     "highlights": [
       {
         "part": "銘",
@@ -39730,11 +39727,11 @@
     "holder_venue_id": "tsuchiura-city-museum",
     "holder_text": "土浦市立博物館",
     "story": "茎の表に「影法師」と刻まれている。この銘が、そのまま刀の名になっている。",
-    "provenance": "土屋昌次（武田家の家臣）か、弟の昌恒…土浦市立博物館",
+    "provenance": "土屋昌次（武田家の家臣。持ち主と考えられている）…土浦市立博物館",
     "highlights": [
       {
         "part": "銘",
-        "text": "裏の「右衛門尉持之」は、「右衛門尉がこれを持つ」という、持ち主の名のり。",
+        "text": "裏の「右衛門尉持之」は、「右衛門尉がこれを持つ」と読める。持ち主を示す銘とみられている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/402161"
         ]
@@ -39762,7 +39759,7 @@
         ]
       },
       {
-        "text": "昭和29年（1954）の鑑定書では、相模国の行光の作とされていた。",
+        "text": "昭和29年（1954）に本阿弥光遜が出した鑑定書（折紙）では、相模国の行光の作とされていた。いまの館の説明とは違う。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/402161"
         ]
@@ -39804,7 +39801,7 @@
     "sori_cm": 2.2,
     "holder_venue_id": "chido-museum",
     "holder_text": "致道博物館",
-    "story": "茎に、金の象嵌で「袖の雪」と入っている。",
+    "story": "金の象嵌で「袖の雪」と入っている。名の由来は、館の解説には書かれていない。",
     "provenance": "奥平信光（天正3年〔1575〕）…菅実秀（庄内藩中老）…酒井家（明治28年〔1895〕献上）…致道博物館",
     "highlights": [
       {
@@ -39892,7 +39889,7 @@
       },
       {
         "part": "彫刻",
-        "text": "表と裏で彫りが違う。表は溝を1本、裏は細い2本の線（護摩箸）。",
+        "text": "表と裏で彫りが違う。表は根元に近いところの溝（腰樋）、裏は細い2本の線（護摩箸）。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6142"
         ]
@@ -39935,6 +39932,7 @@
     "aliases": [
       "笹丸"
     ],
+    "name_note": "「笹丸」は、付属の外装（革包太刀拵）の号。国の指定の名称にも「笹丸」とある。",
     "blade_type": "太刀",
     "mei": "□前国則宗",
     "mei_kind": "銘",
@@ -39953,7 +39951,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "「備前国則宗」と切ったとみられるが、はじめの2字は、読みにくくなっている。",
+        "text": "はじめの2字は、今は読みにくい。江戸時代の名刀の一覧『享保名物帳』には「備前国則宗」と書かれている。",
         "source_urls": [
           "https://www.kyohaku.go.jp/old/jp/theme/img/touken_guide_2016.pdf"
         ]
@@ -40007,6 +40005,7 @@
     "go": "黒漆剣",
     "go_reading": "こくしつけん",
     "aliases": [],
+    "name_note": "国の指定の名称が「黒漆剣」。坂上田村麻呂が使ったという話は、寺の言い伝え。",
     "blade_type": "その他",
     "mei": "無銘",
     "mei_kind": "無銘",
