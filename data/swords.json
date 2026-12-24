@@ -11278,12 +11278,12 @@
     "blade_length_cm": 28.3,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
-    "story": "短刀としては大ぶりで、厚みもある。この大きさと、作者の貞吉が大和国（奈良県）の保昌派の刀工だったことが、名のもとになった。",
+    "story": "短刀としては大ぶりで、厚みもある。その姿から「大保昌」と呼ばれる。「保昌」は、作者の貞吉が属した大和国（奈良県）の刀工の一派。",
     "provenance": "加賀前田家→東京国立博物館（渡邊誠一郎氏寄贈）",
     "highlights": [
       {
         "part": "地鉄",
-        "text": "木の柾目のように、まっすぐ平行に走る肌が見どころ。保昌派の刀の、いちばんの目印。",
+        "text": "木の柾目のように、まっすぐ平行に走る肌が見どころ。保昌派の刀の特徴。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100504",
           "https://colbase.nich.go.jp/collection_items/tnm/F-20112?locale=ja"
@@ -11291,7 +11291,7 @@
       },
       {
         "part": "刃文",
-        "text": "まっすぐな刃文に沸がつき、明るく冴える。",
+        "text": "まっすぐな刃文に沸がつき、冴えて見える。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100504",
           "https://colbase.nich.go.jp/collection_items/tnm/F-20112?locale=ja"
@@ -11299,7 +11299,7 @@
       },
       {
         "part": "作者",
-        "text": "国宝の短刀「桑山保昌」と並んで、貞吉の代表作とされる。",
+        "text": "名物の短刀「桑山保昌」と並んで、貞吉の代表作とされる。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100504",
           "https://colbase.nich.go.jp/collection_items/tnm/F-20112?locale=ja"
@@ -11377,7 +11377,7 @@
       },
       {
         "part": "刃文",
-        "text": "ゆるく波打つ線に、小さな互の目が交じる。光にかざすと強く反射し、鋭い印象を受ける。",
+        "text": "ゆるく波打つ線に、小さな互の目が交じる。ほかの刀より光をよくはね返し、きりっとして見える。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-20115?locale=ja",
           "https://emuseum.nich.go.jp/detail?content_base_id=100507"
@@ -11431,12 +11431,12 @@
     "sori_cm": 2.2,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
-    "story": "『享保名物帳』によると、豊臣秀吉のころに、蜂屋という「あふれ者」が持っていたことから、この名が付いた。",
+    "story": "「あふれ者」と呼ばれた、蜂屋という人物の持ち物だったことが名の由来とされる。『享保名物帳』が、秀吉の時代の話として伝えている。",
     "provenance": "蜂屋某→東京国立博物館（渡邊誠一郎氏寄贈）",
     "highlights": [
       {
         "part": "姿",
-        "text": "ふつうの太刀よりずっと短い「小太刀」。腰に下げたと考えられるが、使いみちははっきりしない。",
+        "text": "ふつうの太刀よりずっと短い「小太刀」。太刀と同じように腰に下げたらしいが、何に使ったかははっきりしない。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100499"
         ]
