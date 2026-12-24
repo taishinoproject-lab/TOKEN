@@ -36419,7 +36419,7 @@
     "blade_length_cm": 52.4,
     "sori_cm": 1.7,
     "holder_text": "輪王寺（栃木県日光市）",
-    "provenance": "経俊（僧）…輪王寺（寛正6年〔1465〕に中禅寺へ奉納）",
+    "provenance": "経俊（行台坊）…輪王寺（寛正6年〔1465〕に中禅寺へ奉納）",
     "highlights": [
       {
         "part": "姿",
@@ -36445,7 +36445,7 @@
     ],
     "episodes": [
       {
-        "text": "寛正6年（1465）、日光の中禅寺の僧・経俊が納めた。鉄でできた、古いはばき（刃の根元の金具）も残っている。",
+        "text": "寛正6年（1465）、行台坊の経俊という人が、日光の中禅寺に納めた。鉄でできた、古いはばき（刃の根元の金具）も残っている。",
         "source_urls": [
           "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e4%bc%9d%e3%80%80%e8%a1%8c%e5%b9%b3%ef%bc%89%e3%80%91/"
         ]
@@ -36517,7 +36517,7 @@
     ],
     "episodes": [
       {
-        "text": "寺には、後嵯峨天皇の皇子が生まれるときに祈りをささげ、そのお礼に納められた太刀だと伝わる。",
+        "text": "後嵯峨天皇の皇子の誕生を祈る役目を、鶏足寺が受けたときの縁で納められた太刀だと、寺に伝わる。",
         "source_urls": [
           "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%8a%9b%e7%8e%8b%e3%80%80%e9%99%84%e3%80%80%e9%bb%92%e6%bc%86%e5%a4%aa%e5%88%80%e6%8b%b5%e3%80%91/"
         ]
@@ -36702,7 +36702,7 @@
     "highlights": [
       {
         "part": "来歴",
-        "text": "徳川家康が、晩年に腰に差していた脇指。長さは51.6cm。",
+        "text": "徳川家康が、晩年に腰に差していたとされる脇指。長さは51.6cm。",
         "source_urls": [
           "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041886/1004975/1021099.html"
         ]
@@ -36710,13 +36710,6 @@
       {
         "part": "作者",
         "text": "名は刻まれていない。相模国（神奈川県）の行光の作と伝わる。行光は、相州伝を生んだ刀工の1人。",
-        "source_urls": [
-          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041886/1004975/1021099.html"
-        ]
-      },
-      {
-        "part": "外装",
-        "text": "糸巻太刀拵が、付属として一緒に指定されている。",
         "source_urls": [
           "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041886/1004975/1021099.html"
         ]
@@ -36739,7 +36732,7 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6194",
-        "title": "国指定文化財等データベース「脇指〈無銘（伝相州行光作）／〉」（指定番号01307、時代、所有者 久能山東照宮）",
+        "title": "国指定文化財等データベース「脇指〈無銘（伝相州行光作）／〉」（指定番号01307、時代、付属の指定は「黒鮫柄黒漆鞘小サ刀」、所有者 久能山東照宮）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -36898,7 +36891,7 @@
     "highlights": [
       {
         "part": "刀身",
-        "text": "背（棟）に、戦場で敵の刀を受けたときのものとみられる切込みがある。",
+        "text": "背（棟）に切込みがある。いくさで、相手の刀を防いだときの傷とみられる。",
         "source_urls": [
           "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70071&pid=bl"
         ]
