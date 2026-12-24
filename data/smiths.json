@@ -4148,5 +4148,52 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "hatakeda-mitsumori",
+    "name": "光守",
+    "reading": "みつもり",
+    "aliases": [
+      "畠田光守"
+    ],
+    "school": "畠田派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "鎌倉時代の備前国の一派、畠田派の刀工。残っている作は少ない（東京国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19793?locale=ja",
+        "title": "ColBase「脇指 銘 光守造」（東京国立博物館、F-19793。畠田派の光守の解説）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hizen-tadayoshi",
+    "name": "忠吉",
+    "reading": "ただよし",
+    "aliases": [
+      "肥前忠吉",
+      "肥前国忠吉"
+    ],
+    "province": "肥前国",
+    "era": "桃山時代〜江戸時代初期",
+    "description": "佐賀藩主の鍋島家に仕えた刀工。京都の埋忠明寿に学び、肥前刀の基礎を築いた。元和10年（1624）に「忠広」と名を改めたとされる（東京国立博物館の解説による）。このサイトでは、「忠広」と銘のある刀は、忠広の項に分けている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/485260",
+        "title": "文化遺産オンライン「刀」（所蔵館の登録。鍋島家に仕えたこと、元和10年に忠広と改めたこと）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 かたな その他 / 江戸 肥前忠吉 江戸時代・17世紀 1口 銘文：銘 南無観世音菩薩／肥前国忠吉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/506443",
+        "title": "文化遺産オンライン「刀」（所蔵館の登録。埋忠明寿に学んだこと、佐賀藩に仕えたこと）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 かたな その他 / 安土・桃山 肥前忠吉 安土桃山時代・慶長5年(1600) 1口 銘文：銘 肥前国忠吉／慶長五年八月吉日"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
