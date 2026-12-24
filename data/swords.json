@@ -11007,6 +11007,7 @@
     "era": "鎌倉時代",
     "blade_length_cm": 78.5,
     "sori_cm": 2.7,
+    "holder_venue_id": "hie-jinja",
     "holder_text": "日枝神社",
     "provenance": "徳川徳松（のちの5代将軍・徳川綱吉）が奉納（正保3年〔1646〕）→日枝神社",
     "highlights": [
@@ -11067,6 +11068,11 @@
       {
         "url": "https://www.hiejinja.net/gallery/treasure/",
         "title": "日枝神社「宝物殿ギャラリー」（「太刀 銘 則宗」国宝。初宮参りの奉納、姿の特徴、公開の時期の目安）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
+        "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展に、国宝の則宗が出ること）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -13565,6 +13571,181 @@
       {
         "url": "https://www.nabunken.go.jp/nabunkenblog/2016/10/tanken149.html",
         "title": "奈良文化財研究所「なぶんけんブログ」（石上神宮に伝わる国宝の七支刀。遅くとも4世紀代のもので、百済王が倭王のために作らせたと銘文にあること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bungo-yukihira-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "豊後国行平作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bungo-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_venue_id": "hie-jinja",
+    "holder_text": "日枝神社",
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/131387",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131387",
+        "title": "文化遺産オンライン「太刀〈銘豊後国行平作〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘豊後国行平作／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131387",
+        "title": "文化遺産オンライン「太刀〈銘豊後国行平作〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 日枝神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6020",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘豊後国行平作〉」（重要文化財、所有者「日枝神社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
+        "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「太刀 銘 豊後国行平作」重要文化財）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "manju-yoshitsugu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州万寿住右衛門尉吉次作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "manju-yoshitsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_venue_id": "hie-jinja",
+    "holder_text": "日枝神社",
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/154078",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154078",
+        "title": "文化遺産オンライン「太刀〈銘備州万寿住右衛門尉吉次作〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備州万寿住右衛門尉吉次作／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154078",
+        "title": "文化遺産オンライン「太刀〈銘備州万寿住右衛門尉吉次作〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 日枝神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6021",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備州万寿住右衛門尉吉次作〉」（重要文化財、所有者「日枝神社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
+        "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「太刀 銘 備州万寿住右衛門尉吉次作」重要文化財）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takakane-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "高包",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "takakane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代",
+    "holder_venue_id": "hie-jinja",
+    "holder_text": "日枝神社",
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/209309",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209309",
+        "title": "文化遺産オンライン「太刀〈銘高包〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘高包／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209309",
+        "title": "文化遺産オンライン「太刀〈銘高包〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 日枝神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6022",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘高包〉」（重要文化財、所有者「日枝神社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
+        "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「太刀 銘 高包」重要文化財）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ayanokoji-sadatoshi-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "定利",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_venue_id": "hie-jinja",
+    "holder_text": "日枝神社",
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/198223",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198223",
+        "title": "文化遺産オンライン「太刀〈銘定利〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘定利／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198223",
+        "title": "文化遺産オンライン「太刀〈銘定利〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:19360829 国宝指定年月日: 登録年月日: 日枝神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6026",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘定利〉」（重要文化財、所有者「日枝神社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
+        "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「太刀 銘 定利」重要文化財）",
         "retrieved_at": "2026-12-24"
       }
     ],

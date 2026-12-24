@@ -2197,5 +2197,45 @@
     ],
     "confidence": "confirmed",
     "verified_at": "2026-12-22"
+  },
+  {
+    "id": "hie-jinja",
+    "name": "日枝神社 宝物殿",
+    "short_name": "日枝神社",
+    "prefecture": "東京都",
+    "city": "千代田区",
+    "address": "東京都千代田区永田町2-10-5",
+    "lat": 35.67485,
+    "lng": 139.739838,
+    "official_url": "https://www.hiejinja.net/",
+    "guide_url": "https://www.hiejinja.net/gallery/treasure/",
+    "access_url": "https://www.hiejinja.net/access/",
+    "nearest_station": {
+      "text": "東京メトロ千代田線 赤坂駅 出口2から徒歩3分",
+      "source": {
+        "url": "https://www.hiejinja.net/access/",
+        "title": "日枝神社 アクセス（「地下鉄（千代田線）赤坂駅（出口2）徒歩3分」）",
+        "retrieved_at": "2026-12-24"
+      }
+    },
+    "verified_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.hiejinja.net/access/",
+        "title": "日枝神社 アクセス（住所「東京都千代田区永田町2丁目10番5号」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E6%B0%B8%E7%94%B0%E7%94%BA2-10-5",
+        "title": "国土地理院 住所検索（「東京都千代田区永田町二丁目１０番」の代表点の緯度経度、「139.739838,35.67485」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/about/",
+        "title": "日枝神社について（宝物殿、入館料は無料）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

@@ -2509,5 +2509,41 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "manju-yoshitsugu",
+    "name": "吉次",
+    "reading": "よしつぐ",
+    "aliases": [
+      "万寿吉次"
+    ],
+    "era": "鎌倉時代",
+    "description": "銘に「備州万寿住右衛門尉」と名のる刀工。備中国青江の「吉次」と同じ刀工かどうかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154078",
+        "title": "文化遺産オンライン「太刀〈銘備州万寿住右衛門尉吉次作〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備州万寿住右衛門尉吉次作／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takakane",
+    "name": "高包",
+    "reading": "たかかね",
+    "aliases": [],
+    "era": "平安時代",
+    "description": "重要文化財の太刀に「高包」と銘を切る刀工。出典に国や流派の記載がないため、入れていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209309",
+        "title": "文化遺産オンライン「太刀〈銘高包〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘高包／〉"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
