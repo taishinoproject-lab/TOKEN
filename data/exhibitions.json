@@ -5321,54 +5321,21 @@
   },
   {
     "id": "2026-kyushu-national-museum-bunka-koryuten",
-    "title": "文化交流展（平常展）",
+    "title": "文化交流展（平常展） 刀 無銘 伝備前光忠の展示",
     "venue_id": "kyushu-national-museum",
     "room": "4階 文化交流展示室 基本展示室",
     "start_date": "2026-11-25",
-    "end_date": "2027-05-09",
-    "official_url": "https://collection.kyuhaku.jp/exhibition/202701.html",
+    "end_date": "2027-02-14",
+    "official_url": "https://collection.kyuhaku.jp/gallery/6065.html",
     "list_url": "https://collection.kyuhaku.jp/exhibition/202701.html",
     "admission": "一般 700円",
-    "periods": [
-      {
-        "id": "2月14日まで",
-        "start_date": "2026-11-25",
-        "end_date": "2027-02-14"
-      },
-      {
-        "id": "2月16日から",
-        "start_date": "2027-02-16",
-        "end_date": "2027-05-09"
-      },
-      {
-        "id": "12月8日〜4月4日",
-        "start_date": "2026-12-08",
-        "end_date": "2027-04-04"
-      }
-    ],
+    "periods": [],
     "exhibits": [
       {
         "label": "刀 無銘 伝備前光忠",
         "sword_id": "osafune-mitsutada-katana-6",
         "smith_id": "osafune-mitsutada",
-        "period_ids": [
-          "2月14日まで"
-        ]
-      },
-      {
-        "label": "太刀 銘 国行",
-        "sword_id": "rai-kuniyuki-tachi-5",
-        "smith_id": "rai-kuniyuki",
-        "period_ids": [
-          "2月16日から"
-        ]
-      },
-      {
-        "label": "国宝 金銅装頭椎大刀（福岡県宮地嶽古墳出土）",
-        "period_ids": [
-          "12月8日〜4月4日"
-        ],
-        "note": "福岡・宮地嶽神社蔵。古墳から出た大刀"
+        "note": "展示期間は館の予定で、変わることがある。年末は休館"
       }
     ],
     "sources": [
@@ -5378,18 +5345,49 @@
         "retrieved_at": "2026-12-25"
       },
       {
+        "url": "https://collection.kyuhaku.jp/exhibition/202701.html",
+        "title": "九州国立博物館 文化交流展示室 作品（令和9年1月・2月。刀 無銘伝備前光忠、基本展示室、「～2/14」。都合により変更の場合もある、との注記）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kyuhaku.jp/visit/visit_top.html",
+        "title": "九州国立博物館 ご利用案内（文化交流展〈平常展〉の観覧料。休館日は月曜日と年末）",
+        "retrieved_at": "2026-12-25",
+        "quote": "文化交流展（平常展） 料金 一般 700円"
+      }
+    ],
+    "verified_at": "2026-12-25",
+    "added_at": "2026-12-25",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-kyushu-national-museum-bunka-koryuten-0216",
+    "title": "文化交流展（平常展） 太刀 銘 国行の展示",
+    "venue_id": "kyushu-national-museum",
+    "room": "4階 文化交流展示室 基本展示室",
+    "start_date": "2027-02-16",
+    "end_date": "2027-05-09",
+    "official_url": "https://collection.kyuhaku.jp/gallery/41840.html",
+    "list_url": "https://collection.kyuhaku.jp/exhibition/202702.html",
+    "admission": "一般 700円",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "太刀 銘 国行",
+        "sword_id": "rai-kuniyuki-tachi-5",
+        "smith_id": "rai-kuniyuki",
+        "note": "展示期間は館の予定で、変わることがある"
+      }
+    ],
+    "sources": [
+      {
         "url": "https://collection.kyuhaku.jp/gallery/41840.html",
         "title": "九州国立博物館 収蔵品ギャラリー「太刀 銘 国行」（展示期間〈予定〉、「2027年02月16日～2027年05月09日」）",
         "retrieved_at": "2026-12-25"
       },
       {
-        "url": "https://collection.kyuhaku.jp/exhibition/202612.html",
-        "title": "九州国立博物館 文化交流展示室 作品（令和8年12月・1月。金銅装頭椎大刀は「12/8～4/4」）",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://collection.kyuhaku.jp/exhibition/202701.html",
-        "title": "九州国立博物館 文化交流展示室 作品（令和9年1月・2月。都合により変更の場合もあります、との注記）",
+        "url": "https://collection.kyuhaku.jp/exhibition/202702.html",
+        "title": "九州国立博物館 文化交流展示室 作品（令和9年2月・3月。太刀 銘国行、基本展示室、「2/16～5/9」。都合により変更の場合もある、との注記）",
         "retrieved_at": "2026-12-25"
       },
       {

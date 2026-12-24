@@ -37043,7 +37043,16 @@
         ]
       }
     ],
-    "official_image_url": "https://collection.kyuhaku.jp/gallery/41840.html",
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F77?locale=ja",
+    "image": {
+      "file": "rai-kuniyuki-tachi-5.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F77?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
     "sources": [
       {
         "url": "https://collection.kyuhaku.jp/gallery/41840.html",
@@ -37053,6 +37062,11 @@
       {
         "url": "https://collection.kyuhaku.jp/exhibition/202701.html",
         "title": "九州国立博物館 文化交流展示室 作品（令和9年1月・2月。作者・所蔵。指定の欄は空欄）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F77?locale=ja",
+        "title": "ColBase「太刀 銘 国行」（九州国立博物館、F77。所蔵と番号、刃長87.6・反り2.2、北﨑徹郎の寄贈。写真）",
         "retrieved_at": "2026-12-25"
       }
     ],
