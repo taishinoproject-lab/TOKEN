@@ -28427,5 +28427,358 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "masatsune-tachi-6",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "正恒",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-masatsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代初期",
+    "blade_length_cm": 78.4,
+    "sori_cm": 3.8,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "provenance": "豊前小倉藩・小笠原家",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "長さ78.4cm、反り3.8cm。大きく反った、力強い姿がいちばんの見どころ。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=24&dispmid=650",
+          "https://online.bunka.go.jp/heritages/detail/194566"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れた刃文に、丁子がまじる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/194566"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "黒い漆を塗った太刀拵が付き、あわせて重要文化財に指定されている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/194566"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/194566",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/194566",
+        "title": "文化遺産オンライン「太刀〈銘正恒〉 附黒漆太刀拵」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘正恒／〉 附黒漆太刀拵"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/194566",
+        "title": "文化遺産オンライン「太刀〈銘正恒〉 附黒漆太刀拵」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長78.4 反3.8 元幅3.4 先幅2.2 鋒長3.3 茎長20.4 （㎝） 1口 刀剣博物館 東京都墨田区横網1-12-9 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 公益財団法人日本美術刀剣保存協会"
+      },
+      {
+        "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=24&dispmid=650",
+        "title": "刀剣博物館 所蔵品「重要文化財 太刀 銘 正恒」（78.4cm、鎌倉時代初期、姿、同名の刀工、小倉藩小笠原家の伝来）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobufusa-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "信房作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nobufusa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代末期〜鎌倉時代初期",
+    "blade_length_cm": 76.2,
+    "sori_cm": 1.9,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "provenance": "徳川吉宗→池田吉泰（鳥取藩主）→因幡池田家",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "細かく乱れた刃文に、小さな丁子がまじる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/183672"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "作られたときの姿を残す。根元が広く、手元で反る。茎は、雉の足のような形（雉子股）。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=27&dispmid=650",
+          "https://online.bunka.go.jp/heritages/detail/183672"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「信房作」の銘のほかに、「常」の1字がある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6075"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "享保3年（1718）に、鳥取藩主の池田吉泰が、8代将軍の徳川吉宗から授かった太刀。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=27&dispmid=650"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/183672",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183672",
+        "title": "文化遺産オンライン「太刀〈銘信房作〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘信房作／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183672",
+        "title": "文化遺産オンライン「太刀〈銘信房作〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長76.2 反1.9 元幅2.8 茎長15.9 （㎝） 1口 刀剣博物館 東京都墨田区横網1-12-9 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 公益財団法人日本美術刀剣保存協会"
+      },
+      {
+        "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=27&dispmid=650",
+        "title": "刀剣博物館 所蔵品「重要文化財 太刀 銘 信房作」（76.2cm、古備前の信房の作、姿、鳥取藩池田家の伝来と吉宗からの拝領）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6075",
+        "title": "国指定文化財等データベース「太刀〈銘信房作〉」（銘文「信房作 常」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kato-kunihiro",
+    "go": "加藤国広",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "国広",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "horikawa-kunihiro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "安土桃山時代",
+    "blade_length_cm": 69.5,
+    "sori_cm": 1.8,
+    "holder_venue_id": "mitsui-memorial-museum",
+    "holder_text": "三井記念美術館",
+    "provenance": "加藤清正（所持）…北三井家→三井文庫（三井記念美術館）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "波や丸い山がまじり、大きく乱れる。刃から離れた地鉄にも、焼きの模様（飛焼）が散る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/183662"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「國廣」の2字を、太い線で刻む。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6065"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "切先が少し長めに延びる。国広らしい、大胆でのびやかな作風。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/183662"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "三井記念美術館の目録は、この刀の持ち主として、戦国武将の加藤清正の名を挙げている。",
+        "source_urls": [
+          "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/183662",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183662",
+        "title": "文化遺産オンライン「刀〈銘国広〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈銘国広／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183662",
+        "title": "文化遺産オンライン「刀〈銘国広〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長69.5 反1.8 元幅3.4 （㎝） 1口 三井記念美術館 東京都中央区日本橋室町2-1-1三井本館7階 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 公益財団法人三井文庫"
+      },
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+        "title": "三井記念美術館 展覧会の出品目録（2025年。4-9「刀 銘国広 号加藤国広」、所持者は加藤清正、桃山時代・17世紀、旧蔵は北三井家）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6065",
+        "title": "国指定文化財等データベース「刀〈銘国広〉」（銘は表の棟寄りに太く「國廣」。作風）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "norimune-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "則宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-norimune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安〜鎌倉時代・12〜13世紀",
+    "holder_venue_id": "mitsui-memorial-museum",
+    "holder_text": "三井記念美術館",
+    "provenance": "北三井家→三井文庫（三井記念美術館）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "手元に大きな焼きの山があり、中ほどは丁子まじりの乱れ、先はまっすぐに近い。場所ごとに表情が変わる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131234"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "則宗は、後鳥羽上皇の刀を作った番鍛冶と伝わる名工。銘のある作は少ない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131234"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "蒔絵で葵の紋をあらわした、江戸時代の糸巻太刀拵が付く。",
+        "source_urls": [
+          "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/131234",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131234",
+        "title": "文化遺産オンライン「太刀〈銘則宗〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘則宗／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131234",
+        "title": "文化遺産オンライン「太刀〈銘則宗〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 三井記念美術館 東京都中央区日本橋室町2-1-1三井本館7階 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 公益財団法人三井文庫"
+      },
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+        "title": "三井記念美術館 展覧会の出品目録（2025年。4-1「太刀 銘則宗」と葵紋蒔絵糸巻太刀拵、12〜13世紀、旧蔵は北三井家）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6067",
+        "title": "国指定文化財等データベース「太刀〈銘則宗〉」（銘は表の棟寄りに細い鏨）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "norishige-tanto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "則重",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "norishige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・14世紀",
+    "blade_length_cm": 24.2,
+    "holder_text": "大倉集古館",
+    "provenance": "溝口家（越後新発田藩主）→大倉家→大倉集古館",
+    "highlights": [
+      {
+        "part": "地鉄",
+        "text": "折り重ねて鍛えた模様の変化が、強くあらわれている。",
+        "source_urls": [
+          "https://www.shukokan.org/Portals/0/images/exhibition/history/2024/20250128warrior_leaf.pdf"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "はなやかな刃文。光る線（金筋）や、砂を掃いたような筋（砂流し）がかかる。",
+        "source_urls": [
+          "https://www.shukokan.org/Portals/0/images/exhibition/history/2024/20250128warrior_leaf.pdf",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6073"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "越後新発田藩主・溝口直正の娘の久美子が、大倉喜七郎に嫁ぐとき、懐刀として持ってきた刀といわれる。",
+        "source_urls": [
+          "https://www.shukokan.org/Portals/0/images/exhibition/history/2024/20250128warrior_leaf.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.shukokan.org/Portals/0/images/exhibition/history/2024/20250128warrior_leaf.pdf",
+        "title": "大倉集古館 企画展の解説（2025年。「短刀 銘 則重」、大倉喜七郎の妻・久美子の輿入れ道具、刃文と地鉄）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6073",
+        "title": "国指定文化財等データベース「短刀〈銘則重〉」（重要文化財、長24.2cm、大倉集古館保管、所有者は大倉文化財団。刃文）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
