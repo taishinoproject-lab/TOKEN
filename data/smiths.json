@@ -3488,5 +3488,320 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-yoshitsugu",
+    "name": "吉次",
+    "reading": "よしつぐ",
+    "aliases": [
+      "青江吉次"
+    ],
+    "school": "青江派",
+    "province": "備中国",
+    "era": "鎌倉時代末期",
+    "description": "備中国の青江で作った刀工。鎌倉時代の終わりごろの青江派（中青江）に数えられる。東京国立博物館に、元徳2年（1330）の銘の太刀がある。「備州万寿住」と銘を切る吉次と同じ刀工かどうかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/516939",
+        "title": "文化遺産オンライン「太刀 銘 備中国青江住右衛門尉平吉次作 元徳二年五月日」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・元徳2年(1330) 1口 銘文：銘 備中国青江住右衛門尉平吉次作／元徳二年五月日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-217?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100471",
+        "title": "e国宝「太刀 銘備中国青江住右衛門尉平吉次作 元徳弐年五月日」（作者の読み「あおえよしつぐ」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-aoe-yasutsugu",
+    "name": "康次",
+    "reading": "やすつぐ",
+    "aliases": [
+      "古青江康次"
+    ],
+    "school": "古青江派",
+    "province": "備中国",
+    "era": "鎌倉時代",
+    "description": "平安時代の終わりから鎌倉時代の中ごろまでの青江派（古青江）を代表する刀工の一人。古青江には、銘のある作が少ないとされる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/464395",
+        "title": "文化遺産オンライン「太刀（古青江康次）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・13世紀 1口 銘文：銘 康次 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19831?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100473",
+        "title": "e国宝「太刀 銘康次」（作者の読み「こあおえやすつぐ」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-kunikane",
+    "name": "国包",
+    "reading": "くにかね",
+    "aliases": [
+      "古備前国包"
+    ],
+    "school": "古備前派",
+    "province": "備前国",
+    "era": "平安時代",
+    "description": "古備前の刀工の一人とされる。残っている作は少ない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/490534",
+        "title": "文化遺産オンライン「太刀（古備前国包）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "平安時代・12世紀 1口 銘文：銘 国包 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19832?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100474",
+        "title": "e国宝「太刀 銘 国包」（作者の読み「こびぜんくにかね」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "enju-kunitomo",
+    "name": "国友",
+    "reading": "くにとも",
+    "aliases": [
+      "延寿国友"
+    ],
+    "school": "延寿派",
+    "province": "肥後国",
+    "era": "鎌倉時代",
+    "description": "肥後国の延寿派の刀工。来国俊の弟子と伝わる。粟田口派の国友とは、別の刀工として登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/524265",
+        "title": "文化遺産オンライン「太刀（延寿国友）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・正中元年(1324) 1口 銘文：銘 左衛門尉藤原国友 正中元年□月日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19833?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100475",
+        "title": "e国宝「太刀 銘左衛門尉藤原国友正中元年□月日」（作者の読み「えんじゅくにとも」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-kageyori",
+    "name": "景依",
+    "reading": "かげより",
+    "aliases": [
+      "備前景依"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "「景依」と銘を切る備前の刀工は何人か知られ、関係には諸説がある。ここでは、東京国立博物館が「備前景依」と表記する、古い作風の刀工を登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/464914",
+        "title": "文化遺産オンライン「太刀（備前景依）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・12～13世紀 1口 銘文：銘 景依 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19870?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100477",
+        "title": "e国宝「太刀 銘景依」（作者の読み「びぜんかげより」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "soshu-kunihiro",
+    "name": "国広",
+    "reading": "くにひろ",
+    "aliases": [
+      "相州国広"
+    ],
+    "province": "相模国",
+    "era": "鎌倉時代末期",
+    "description": "鎌倉に住んだ刀工。新藤五国光の子と伝わる。堀川派の国広とは時代の違う、別の刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/430864",
+        "title": "文化遺産オンライン「短刀（相州国広）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・元亨4年(1324) 1口 銘文：銘 (梵字）国広 鎌倉住人／元亨四年十月三日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19976?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100486",
+        "title": "e国宝「短刀 銘国広鎌倉住人 元亨四年十月三日」（作者の読み「そうしゅうくにひろ」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "horikawa-kuniyasu",
+    "name": "国安",
+    "reading": "くにやす",
+    "aliases": [
+      "堀川国安"
+    ],
+    "school": "堀川派",
+    "province": "山城国",
+    "era": "安土桃山時代〜江戸時代初期",
+    "description": "日向国の飫肥の生まれで、堀川国広の弟子と伝わる刀工。京都の一条堀川に住んだ。残っている作は多くない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/553906",
+        "title": "文化遺産オンライン「刀（堀川国安）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "安土桃山～江戸時代・16～17世紀 1口 銘文：銘 国安 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20096?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100495",
+        "title": "e国宝「刀 銘国安」（作者の読み「ほりかわくにやす」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-moritsugu",
+    "name": "守次",
+    "reading": "もりつぐ",
+    "aliases": [
+      "青江守次"
+    ],
+    "school": "青江派",
+    "province": "備中国",
+    "era": "南北朝時代",
+    "description": "南北朝時代に、青江派の中心となった刀工の一人とされる。鎌倉時代の中ごろの青江派にも守次がいるが、別に扱う。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/413111",
+        "title": "文化遺産オンライン「太刀（青江守次）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・延文2年(1357) 1口 銘文：銘 備中国住守次作 延文二年十二月日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20108?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100500",
+        "title": "e国宝「太刀 銘備中国住守次作、延文二年十二月日」（作者の読み「あおえもりつぐ」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-mitsukane",
+    "name": "光包",
+    "reading": "みつかね",
+    "aliases": [
+      "来光包",
+      "中堂来光包"
+    ],
+    "school": "来派",
+    "province": "近江国",
+    "era": "鎌倉時代",
+    "description": "来国俊の弟子と伝わる刀工。近江国に住み、比叡山延暦寺の根本中堂で刀を打ったと伝わることから、「中堂来光包」とも呼ばれる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131827",
+        "title": "文化遺産オンライン「短刀〈銘光包〉」（国指定文化財等データベース。名称・指定・所蔵）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19530331 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100492",
+        "title": "e国宝「短刀 銘光包」（作者の読み「らいみつかね」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19993?locale=ja",
+        "title": "ColBase「短刀」（東京国立博物館、列品番号 F-19993。近江国に住んだこと、「中堂来光包」の呼び名）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-yoshikane",
+    "name": "吉包",
+    "reading": "よしかね",
+    "aliases": [
+      "古備前吉包"
+    ],
+    "school": "古備前派",
+    "province": "備前国",
+    "era": "平安時代〜鎌倉時代",
+    "description": "古備前の刀工の一人とされる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131967",
+        "title": "文化遺産オンライン「太刀〈銘吉包〉」（国指定文化財等データベース。名称・指定・所蔵）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19570618 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100464",
+        "title": "e国宝「太刀 銘吉包」（作者の読み「こびぜんよしかね」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-sadazane",
+    "name": "貞真",
+    "reading": "さだざね",
+    "aliases": [
+      "福岡一文字貞真"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "福岡一文字派の刀工。宗忠の子と伝わる。作風は、父より古風とされる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/516127",
+        "title": "文化遺産オンライン「太刀（福岡一文字貞真）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・13世紀 1口 銘文：銘 貞真 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20156-1?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100514",
+        "title": "e国宝「太刀 銘貞真 附 絲巻太刀拵」（作者の読み「ふくおかいちもんじさだざね」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ichimonji-hiro",
+    "name": "弘",
+    "reading": "ひろ",
+    "aliases": [
+      "備前一文字弘"
+    ],
+    "school": "一文字派",
+    "province": "備前国",
+    "description": "「弘」と一文字の銘を切る刀工。ほかに似た作がなく、詳しいことは分かっていない。作風から、備前の一文字派とみられている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/477188",
+        "title": "文化遺産オンライン「太刀 銘 弘 附 黒漆打刀」（東京国立博物館の登録。名称・指定・列品番号）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 弘 附 黒漆打刀 その他 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19888?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100479",
+        "title": "e国宝「太刀 銘 弘□ 附内刀拵」（作者の読み「びぜんいちもんじひろ」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
