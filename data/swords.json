@@ -11038,5 +11038,237 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "o-kanemitsu",
+    "go": "大兼光",
+    "go_reading": "おおかねみつ",
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "備前國兼光／本阿弥（花押）",
+    "mei_kind": "金象嵌銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代",
+    "blade_length_cm": 83.5,
+    "sori_cm": 2.3,
+    "holder_venue_id": "sano-art-museum",
+    "holder_text": "佐野美術館",
+    "provenance": "豊臣秀吉→藤堂高虎→徳川将軍家→佐野美術館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "もとは1mを超えたとみられる大太刀を、短く仕立て直した刀。身幅が広く、切先も大きい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/156171",
+          "https://sanobi.or.jp/en/about/japanese_sword/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかに波打つ刃文が、途切れずに続く。ところどころに、丸い山が混じる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/156171",
+          "https://sanobi.or.jp/en/about/japanese_sword/"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎の文字は金で入れたもの。裏に作者の「備前國兼光」、表に鑑定した本阿弥家の名。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/156171"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸時代の名刀の台帳「享保名物帳」に載る。豊臣秀吉の遺品として藤堂高虎に贈られ、のちに徳川将軍家に伝わったという。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/156171"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/156171",
+        "title": "文化遺産オンライン「刀〈金象嵌銘備前国兼光（名物大兼光）／本阿弥（花押）〉」（号の読み、もとは大太刀で本阿弥光温が金象嵌を入れたこと、秀吉の遺物として藤堂高虎に贈られ将軍家に伝わったこと）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈金象嵌銘備前国兼光（名物大兼光）／本阿弥（花押）〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/156171",
+        "title": "文化遺産オンライン「刀〈金象嵌銘備前国兼光（名物大兼光）／本阿弥（花押）〉」（寸法・指定・所蔵。寸法は佐野美術館のページの値を採った）",
+        "retrieved_at": "2026-12-24",
+        "quote": "長83.4 反り2.2 （㎝） 1口 静岡県三島市中田町1-43 重文指定年月日:19590627 国宝指定年月日: 登録年月日: 公益財団法人佐野美術館"
+      },
+      {
+        "url": "https://sanobi.or.jp/en/about/japanese_sword/",
+        "title": "佐野美術館 英語版「Japanese Sword」（Meibutsu “Oo-Kanemitsu”。刃長83.5cm、反り2.3cm、もとは1mを超えたとみられる大太刀、刃文の特徴）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.59「重要文化財 刀 金象嵌銘 備前國兼光／本阿弥（花押）（名物 大兼光）」豊臣秀吉・藤堂高虎所持、徳川将軍家伝来、佐野美術館）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "komatsu-masamune",
+    "go": "小松正宗",
+    "go_reading": "こまつまさむね",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "鎌倉時代",
+    "holder_venue_id": "sano-art-museum",
+    "holder_text": "佐野美術館",
+    "provenance": "前田利常→前田光高→前田綱紀→佐野美術館",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.90「短刀 無銘 正宗（名物 小松正宗）」鎌倉、前田利常・光高・綱紀所持、佐野美術館。指定の欄に記号がない）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
+        "title": "富山県水墨美術館「日本刀の世界」（2011年）出品目録（「短刀 無銘 正宗 名物 小松正宗」、読み「こまつまさむね」、重要刀剣の記号、佐野美術館）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osoraku",
+    "go": "おそらく",
+    "go_reading": "おそらく",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "助宗",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代・16世紀",
+    "holder_text": "個人蔵",
+    "provenance": "武田信玄（と伝える）→本阿弥光甫→片桐孝利→片桐家",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.21「短刀 銘 助宗（号 おそらく）」室町・16世紀、「伝武田信玄・本阿弥光甫・片桐孝利所持 片桐家伝来」、個人。指定の欄に記号がない）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunimitsu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunimitsu",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・14世紀",
+    "blade_length_cm": 70.0,
+    "sori_cm": 2.4,
+    "holder_venue_id": "fukuyama-museum-of-art",
+    "holder_text": "ふくやま美術館",
+    "provenance": "徳川綱吉→柳沢吉保→大和郡山柳沢家→小松安弘コレクション→ふくやま美術館",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131744",
+        "title": "文化遺産オンライン「刀〈無銘伝来国光〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈無銘伝来国光／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131744",
+        "title": "文化遺産オンライン「刀〈無銘伝来国光〉」（指定・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 ふくやま美術館 広島県福山市西町2-4-3 重文指定年月日:19560628 国宝指定年月日: 登録年月日: 福山市"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「小松安弘コレクション寄贈記念 日本の名刀」（「重要文化財 太刀 無銘伝来国光 鎌倉時代（14世紀） 刃長70.0 反り2.4」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.70「重要文化財 刀 無銘 伝来国光」徳川綱吉・柳沢吉保所持、大和郡山柳沢家伝来、ふくやま美術館〔小松安弘コレクション〕）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sagami-no-kami-masatsune-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "相模守政常入道",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sagami-no-kami-masatsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "江戸時代・17世紀",
+    "blade_length_cm": 73.7,
+    "sori_cm": 1.7,
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川義宜（尾張家16代）→徳川家茂（14代将軍）→徳川宗家→徳川美術館",
+    "episodes": [
+      {
+        "text": "尾張徳川家の16代・義宜が、14代将軍の徳川家茂に献上した刀。のちに徳川宗家から譲られ、尾張家ゆかりの徳川美術館に入った。",
+        "source_urls": [
+          "https://www.gifu-kenpaku.jp/wp-content/uploads/2026/02/%E7%9B%AE%E9%8C%B2-%E3%80%8C%E5%B0%BE%E5%BC%B5%E5%BE%B3%E5%B7%9D%E5%AE%B6%E3%82%86%E3%81%8B%E3%82%8A%E3%81%AE%E7%BE%8E%E6%BF%83%E5%88%80%E3%80%8D.pdf",
+          "https://www.gifu-kenpaku.jp/wp-content/uploads/2026/05/%E3%80%8C%E5%B0%BE%E5%BC%B5%E5%BE%B3%E5%B7%9D%E5%AE%B6%E3%82%86%E3%81%8B%E3%82%8A%E3%81%AE%E7%BE%8E%E6%BF%83%E5%88%80%E3%80%8D%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A7%A3%E8%AA%AC.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gifu-kenpaku.jp/wp-content/uploads/2026/02/%E7%9B%AE%E9%8C%B2-%E3%80%8C%E5%B0%BE%E5%BC%B5%E5%BE%B3%E5%B7%9D%E5%AE%B6%E3%82%86%E3%81%8B%E3%82%8A%E3%81%AE%E7%BE%8E%E6%BF%83%E5%88%80%E3%80%8D.pdf",
+        "title": "岐阜県博物館 特別展「尾張徳川家ゆかりの美濃刀」目録（No.35「重要美術品 刀 銘 相模守政常入道」刃長73.7、反り1.7、尾張家16代義宜が14代将軍家茂へ献上）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.gifu-kenpaku.jp/wp-content/uploads/2026/05/%E3%80%8C%E5%B0%BE%E5%BC%B5%E5%BE%B3%E5%B7%9D%E5%AE%B6%E3%82%86%E3%81%8B%E3%82%8A%E3%81%AE%E7%BE%8E%E6%BF%83%E5%88%80%E3%80%8D%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A7%A3%E8%AA%AC.pdf",
+        "title": "岐阜県博物館 同展 オンライン解説（徳川美術館から出品。「尾張家16代義宜が14代家茂へ献上、徳川宗家より譲渡」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.11「重要美術品 刀 銘 相模守政常入道」江戸・17世紀、徳川義宜所持、徳川将軍家伝来、徳川美術館）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
