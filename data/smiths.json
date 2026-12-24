@@ -2313,5 +2313,31 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kinmichi",
+    "name": "来金道",
+    "reading": "らいきんみち",
+    "aliases": [
+      "和泉守来金道"
+    ],
+    "school": "三品派",
+    "province": "山城国",
+    "era": "江戸時代",
+    "description": "京都の三品派の刀工。「和泉守来金道」の銘に菊の紋を添える。同じ名は代々受け継がれたとみられるが、このデータの来金道がどの代かは確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2025_yamashiro/",
+        "title": "京都国立博物館 特集展示「新時代の山城鍛冶―三品派と堀川派―」（三品派の作品として「太刀 銘 （菊紋）和泉守来金道」を展示。三品派が新刀期の京都を代表する一派であること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/608063",
+        "title": "文化遺産オンライン「太刀 銘（菊紋）和泉守来金道／遥奉 鈞命…」（京都国立博物館）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘（菊紋）和泉守来金道／遥奉 鈞命享保庚戌年於京師二柄ヲ打一柄ハ献シ一柄ハ則是也"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

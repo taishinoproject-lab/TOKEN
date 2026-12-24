@@ -4294,15 +4294,18 @@
     "exhibits": [
       {
         "label": "短刀 銘 正宗",
+        "sword_id": "masamune-tanto-1",
         "smith_id": "masamune",
         "note": "京都国立博物館蔵（永美月氏寄贈）"
       },
       {
         "label": "重要美術品 太刀 正宗ト銘アリ（名物木下正宗）",
+        "sword_id": "kinoshita-masamune",
         "smith_id": "masamune"
       },
       {
         "label": "短刀 朱銘 元和二 正宗／光徳（花押）（名物朱判正宗）",
+        "sword_id": "shuhan-masamune",
         "smith_id": "masamune"
       },
       {
@@ -4313,10 +4316,14 @@
       },
       {
         "label": "太刀 銘 （菊紋） 和泉守来金道／遥奉鈞命享保庚戌年於京師二柄ヲ打一柄ハ献シ一柄ハ則是也",
+        "sword_id": "rai-kinmichi-tachi-1",
+        "smith_id": "rai-kinmichi",
         "note": "京都国立博物館蔵"
       },
       {
         "label": "薙刀 銘 大和尻懸住則長作／切付銘宮本能登守包則継之",
+        "sword_id": "shikkake-norinaga-naginata-1",
+        "smith_id": "shikkake-norinaga",
         "note": "京都国立博物館蔵（渡辺実氏寄贈）"
       },
       {
@@ -4340,7 +4347,7 @@
         "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-22",
     "confidence": "confirmed"
   },

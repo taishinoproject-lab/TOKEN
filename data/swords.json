@@ -11364,5 +11364,236 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "masamune-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "正宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・14世紀",
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "provenance": "本庄家→永美月氏→京都国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎に「正宗」の2字がある。本人の銘が入った正宗は、太刀1口と短刀4口の5例しかないとされ、その1口。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/33068.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://knmdb.kyohaku.go.jp/33068.html",
+    "sources": [
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+        "title": "京都国立博物館 2027年2月の展示「銘に刻む」展示作品リスト（「短刀 銘 正宗 1口 京都国立博物館（永美月氏寄贈）」。指定の欄は空欄）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/33068.html",
+        "title": "京都国立博物館 館蔵品データベース「短刀 銘正宗」（台帳番号E甲579、鎌倉時代・14世紀、在銘の作は5例だけであること、本庄家伝来、寄贈者は永美月氏）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kinoshita-masamune",
+    "go": "木下正宗",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "正宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要美術品",
+    "holder_text": "不明",
+    "sources": [
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+        "title": "京都国立博物館 2027年2月の展示「銘に刻む」展示作品リスト（「重美 太刀 正宗ト銘アリ（名物木下正宗） 1口」。所蔵者の欄は空欄）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shuhan-masamune",
+    "go": "朱判正宗",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "元和二　正宗／光徳（花押）",
+    "mei_kind": "朱銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・14世紀",
+    "holder_text": "不明",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎に朱で「元和二」（1616年）と「正宗」、本阿弥光徳の名と花押（サイン）が書かれている。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+          "https://www.kyohaku.go.jp/old/jp/theme/floor1_1/f1_1_koremade/token_2015.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+        "title": "京都国立博物館 2027年2月の展示「銘に刻む」展示作品リスト（「短刀 朱銘 元和二 正宗／光徳（花押）（名物朱判正宗） 1口」。指定と所蔵者の欄は空欄）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/theme/floor1_1/f1_1_koremade/token_2015.html",
+        "title": "京都国立博物館 特集陳列「刀剣を楽しむ─名物刀を中心に─」作品リスト（2015年。No.122「短刀 朱銘元和二 正宗／光徳（花押）（名物朱判正宗）」、鎌倉時代 14世紀）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kinmichi-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "（菊紋）和泉守来金道／遥奉　鈞命享保庚戌年於京師二柄ヲ打一柄ハ献シ一柄ハ則是也",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kinmichi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代・享保15年（1730）",
+    "blade_length_cm": 76.1,
+    "sori_cm": 1.0,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者名の上に菊の紋を彫る。裏には、この太刀が作られたいきさつが長く記されている。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/31462.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "銘文によると、享保15年（1730）、上からの命を受けて京都で2口を打ち、1口を献上した。残ったもう1口が、この太刀だという。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/31462.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://knmdb.kyohaku.go.jp/31462.html",
+    "sources": [
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+        "title": "京都国立博物館 2027年2月の展示「銘に刻む」展示作品リスト（「太刀 銘（菊紋） 和泉守来金道／遥奉鈞命享保庚戌年於京師二柄ヲ打一柄ハ献シ一柄ハ則是也 1口 京都国立博物館」。指定の欄は空欄）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/608063",
+        "title": "文化遺産オンライン「太刀 銘（菊紋）和泉守来金道／遥奉 鈞命…」（京都国立博物館）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘（菊紋）和泉守来金道／遥奉 鈞命享保庚戌年於京師二柄ヲ打一柄ハ献シ一柄ハ則是也"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/608063",
+        "title": "文化遺産オンライン「太刀 銘（菊紋）和泉守来金道／遥奉 鈞命…」（寸法）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長76.1cm:反り1cm"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/31462.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘（菊紋）和泉守来金道／遥奉 鈞命享保庚戌年…」（台帳番号E甲562、刃長76.1・反り1、銘文）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shikkake-norinaga-naginata-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "薙刀",
+    "mei": "大和尻懸住則長作／（切付銘）宮本能登守包則継之",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "shikkake-norinaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代",
+    "blade_length_cm": 52.2,
+    "sori_cm": 2.1,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "provenance": "渡辺実氏→京都国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "大和国の尻懸に住んだ則長の銘に加えて、後の刀工・宮本能登守包則が「これを継ぐ」と彫った銘がある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/576496"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "黒い漆を塗り、しぼのある革を使った、薙刀の外装が付属する。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/576496"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
+        "title": "京都国立博物館 2027年2月の展示「銘に刻む」展示作品リスト（「薙刀 銘 大和尻懸住則長作／切付銘宮本能登守包則継之 1口 京都国立博物館（渡辺実氏寄贈）」。指定の欄は空欄）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/576496",
+        "title": "文化遺産オンライン「薙刀 銘大和尻懸住則長作／宮本能登守包則継之 附黒漆皺皮薙刀拵」（京都国立博物館）",
+        "retrieved_at": "2026-12-24",
+        "quote": "薙刀 銘大和尻懸住則長作／宮本能登守包則継之 附黒漆皺皮薙刀拵"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/576496",
+        "title": "文化遺産オンライン「薙刀 銘大和尻懸住則長作…」（時代・寸法・銘文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長52.2cm:反り2.1cm"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
