@@ -40544,5 +40544,348 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "kanehira-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "包平",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "kanehira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代末期",
+    "blade_length_cm": 75.9,
+    "sori_cm": 2.8,
+    "holder_text": "藤島神社（福井市立郷土歴史博物館に寄託）",
+    "provenance": "徳川慶勝（旧尾張藩主）→藤島神社",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.1「太刀 銘 包平」、刃長75.9・反り2.8、藤島神社蔵、旧尾張藩主の徳川慶勝から藤島神社へ）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "toyohara-shimosaka-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "於豊原下坂／末世剣是也",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代末期〜安土桃山時代",
+    "blade_length_cm": 67.1,
+    "sori_cm": 1.5,
+    "holder_text": "下荒井八幡神社（福井市立郷土歴史博物館に寄託）",
+    "provenance": "下荒井八幡神社に奉納",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.3「刀 銘 於豊原下坂／末世剣是也」、刃長67.1・反り1.5、下荒井八幡神社の奉納刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-kunitsugu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "山城守藤原国次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "echizen-kunitsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代前期",
+    "blade_length_cm": 75.3,
+    "sori_cm": 0.4,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.4「刀 銘 山城守藤原国次」、刃長75.3・反り0.4、同館蔵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（国清と国次の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "norishige-katana-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "norishige",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代末期",
+    "blade_length_cm": 67.3,
+    "sori_cm": 2.0,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館",
+    "provenance": "山崎行栄氏旧蔵",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.6「刀 無銘（越中則重）」、刃長67.3・反り2.0、同館蔵、山崎行栄氏旧蔵）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikugonokami-kanenori-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "筑後守藤原包則",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代前期",
+    "blade_length_cm": 58.2,
+    "sori_cm": 1.1,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.7「脇指 銘 筑後守藤原包則」、刃長58.2・反り1.1、同館蔵）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mutsunokami-daido-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "陸奥守大道作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代末期",
+    "blade_length_cm": 71.2,
+    "sori_cm": 1.4,
+    "holder_text": "越葵文庫（福井市立郷土歴史博物館に寄託）",
+    "provenance": "徳川将軍家→越前松平家→越葵文庫",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.10「刀 銘 陸奥守大道作」、刃長71.2・反り1.4、越葵文庫、将軍家から越前松平家へ）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kanemitsu-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "備州長船兼光／延□□年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "南北朝時代",
+    "blade_length_cm": 26.6,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "provenance": "尾張徳川家（徳川義親。松平春嶽の子）→松平永芳（春嶽の孫）→福井市春嶽公記念文庫",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.13「短刀 銘 備州長船兼光/延□□年八月日」、刃長26.6・反り内反り、福井市春嶽公記念文庫〔同館所蔵〕、尾張徳川家の徳川義親から松平永芳へ）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/image/echizentokenmkuroku.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「越前の刀剣」出展資料一覧（No.17の同じ短刀。刃長は27cmと記載）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanemoto-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「兼元」を名のる刀工は何人もいる。どの兼元かは、確かめていない。",
+    "blade_type": "脇指",
+    "mei": "兼元",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代末期",
+    "blade_length_cm": 37.4,
+    "sori_cm": 0.6,
+    "holder_text": "越葵文庫（福井市立郷土歴史博物館に寄託）",
+    "provenance": "越前松平家→越葵文庫",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.14「脇指 銘 兼元」、刃長37.4・反り0.6、越葵文庫、越前松平家伝来）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/image/echizentokenmkuroku.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「越前の刀剣」出展資料一覧（No.23の同じ脇指。金梨子地葵紋高蒔絵の合口拵が付属。刃長は37.3cmと記載）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-eikyo-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "銘の「備州長船」より下が読めず、作者の名は分からない。",
+    "blade_type": "脇指",
+    "mei": "備州長船（以下判読不能）／永享六年二月日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代・永享6年（1434）",
+    "blade_length_cm": 60.0,
+    "sori_cm": 1.9,
+    "holder_text": "越葵文庫（福井市立郷土歴史博物館に寄託）",
+    "provenance": "越前松平家（松平春嶽の指料）→越葵文庫",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.15「脇指 銘 備州長船（以下判読不能）/永享六年二月日」、刃長60.0・反り1.9、越葵文庫、越前松平家伝来）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/153list.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「お殿様の御刀拝見」展示資料一覧（No.10「脇指 銘 備州長船□□／永享六年二月日」60.0cm、松平春嶽の所用、蝋色塗の小さ刀拵が付属）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-kunikiyo-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "山城守藤原国清",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "echizen-kunikiyo",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代前期",
+    "blade_length_cm": 70.6,
+    "sori_cm": 1.4,
+    "holder_text": "越葵文庫（福井市立郷土歴史博物館に寄託）",
+    "provenance": "越前松平家→越葵文庫",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「山城守藤原国清」の銘のほかに、菊の紋を刻む。朝廷から「山城守」の名のりを許されたあとの、初代国清の作。",
+        "source_urls": [
+          "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.16「刀 銘 山城守藤原国清」、刃長70.6・反り1.4、越葵文庫、越前松平家伝来）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（越葵文庫の「刀 銘（菊紋）山城守藤原国清」を、越前松平家に伝わる初代国清の作として写真で紹介。国清の経歴と菊の紋）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sagami-hiromasa-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "相州住広正／宝徳元年十月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sagami-hiromasa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代中期・宝徳元年（1449）",
+    "blade_length_cm": 35.4,
+    "sori_cm": 0.6,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "provenance": "越前松平家（松平春嶽の指料）→福井市春嶽公記念文庫",
+    "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14520",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.18「脇指 銘 相州住広正／宝徳元年十月日」、刃長35.4・反り0.6、福井市春嶽公記念文庫〔同館所蔵〕、松平春嶽の指料）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14520",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「脇差 銘（表）「相州住広正」（裏）「宝徳元年十月日」（第参番）」（写真）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/153list.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「お殿様の御刀拝見」展示資料一覧（No.9の同じ脇指。松平春嶽の所用。刃長は35.5cmと記載）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

@@ -4008,6 +4008,8 @@
     "exhibits": [
       {
         "label": "太刀 銘 包平",
+        "sword_id": "kanehira-tachi-2",
+        "smith_id": "kanehira",
         "note": "藤島神社 当館寄託"
       },
       {
@@ -4016,10 +4018,13 @@
       },
       {
         "label": "刀 銘 於豊原下坂／末世剣是也",
+        "sword_id": "toyohara-shimosaka-katana-1",
         "note": "下荒井八幡神社 当館寄託"
       },
       {
         "label": "刀 銘 山城守藤原国次",
+        "sword_id": "echizen-kunitsugu-katana-1",
+        "smith_id": "echizen-kunitsugu",
         "note": "当館"
       },
       {
@@ -4029,11 +4034,13 @@
       },
       {
         "label": "刀 無銘（越中則重）",
+        "sword_id": "norishige-katana-3",
         "smith_id": "norishige",
         "note": "当館"
       },
       {
         "label": "脇指 銘 筑後守藤原包則",
+        "sword_id": "chikugonokami-kanenori-wakizashi-1",
         "note": "当館"
       },
       {
@@ -4049,6 +4056,7 @@
       },
       {
         "label": "刀 銘 陸奥守大道作",
+        "sword_id": "mutsunokami-daido-katana-1",
         "note": "越葵文庫 当館寄託"
       },
       {
@@ -4063,19 +4071,24 @@
       },
       {
         "label": "短刀 銘 備州長船兼光/延□□年八月日",
+        "sword_id": "osafune-kanemitsu-tanto-1",
         "smith_id": "osafune-kanemitsu",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
         "label": "脇指 銘 兼元",
+        "sword_id": "kanemoto-wakizashi-1",
         "note": "越葵文庫 当館寄託"
       },
       {
         "label": "脇指 銘 備州長船（以下判読不能）/永享六年二月日",
+        "sword_id": "osafune-eikyo-wakizashi-1",
         "note": "越葵文庫 当館寄託"
       },
       {
         "label": "刀 銘 山城守藤原国清",
+        "sword_id": "echizen-kunikiyo-katana-1",
+        "smith_id": "echizen-kunikiyo",
         "note": "越葵文庫 当館寄託"
       },
       {
@@ -4086,6 +4099,8 @@
       },
       {
         "label": "脇指 銘 相州住広正／宝徳元年十月日",
+        "sword_id": "sagami-hiromasa-wakizashi-1",
+        "smith_id": "sagami-hiromasa",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {

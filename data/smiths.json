@@ -5919,5 +5919,64 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-kunikiyo",
+    "name": "国清",
+    "reading": "くにきよ",
+    "aliases": [
+      "山城守国清",
+      "越前国清"
+    ],
+    "generation": "初代",
+    "province": "越前国",
+    "era": "江戸時代前期",
+    "description": "康継と並ぶ、越前（福井県）の名工。信濃の松代の刀工の子で、堀川国広の晩年の弟子とされる。藩主の松平忠昌とともに越前へ移ったとみられ、寛永5年（1628）に「山城守」の名のりを許された。国清の名は幕末まで10代続いたが、ここでは初代だけを指す（福井市立郷土歴史博物館による）。",
+    "sources": [
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（国清と国次の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-kunitsugu",
+    "name": "国次",
+    "reading": "くにつぐ",
+    "aliases": [
+      "山城守国次"
+    ],
+    "province": "越前国",
+    "era": "江戸時代前期",
+    "description": "「山城守」を名のった越前（福井県）の刀工。康継の門下とされ、のちに福井から江戸へ出た。同じころ福井藩に仕えた「伊勢守国次」とは別人（福井市立郷土歴史博物館による）。",
+    "sources": [
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（国清と国次の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sagami-hiromasa",
+    "name": "広正",
+    "reading": "ひろまさ",
+    "aliases": [
+      "相州広正"
+    ],
+    "province": "相模国",
+    "era": "室町時代中期",
+    "description": "相模国（神奈川県）の刀工。宝徳元年（1449）の年号がある脇指が、福井市立郷土歴史博物館にある。同じ名の刀工が何人いたかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.18「脇指 銘 相州住広正／宝徳元年十月日」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
