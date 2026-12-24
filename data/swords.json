@@ -43814,10 +43814,9 @@
     "highlights": [
       {
         "part": "彫刻",
-        "text": "手元に、剣に巻きつく龍（倶利伽羅龍）を彫る。写真では、線がとぎれとぎれに見える。",
+        "text": "手元に、剣に巻きつく龍（倶利伽羅龍）を彫る。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/549178",
-          "https://colbase.nich.go.jp/collection_items/kyuhaku/F71?locale=ja"
+          "https://online.bunka.go.jp/heritages/detail/549178"
         ]
       },
       {
@@ -45038,13 +45037,6 @@
         ]
       },
       {
-        "part": "彫刻",
-        "text": "背に沿って、太い溝と細い溝が並んで通る。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/kyuhaku/F103?locale=ja"
-        ]
-      },
-      {
         "part": "作風",
         "text": "新田庄の刀は、細身で、低くまっすぐな刃文に小さな丁子や丸い山がまじる。",
         "source_urls": [
@@ -45185,7 +45177,7 @@
       },
       {
         "part": "地鉄",
-        "text": "きめがとても細かく、美しい。のちに隣の佐賀で作られた「肥前刀」にも通じるとされる。",
+        "text": "きめがとても細かく、美しい。美しい鉄で知られる、佐賀の「肥前刀」にも通じるとされる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/553635"
         ]
@@ -45327,23 +45319,9 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "長い茎に「来国次」の3字。作者の名が入った槍では、いちばん古いとされる。",
+        "text": "茎に「来国次」の3字。作者の名が入った槍では、いちばん古いとされる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/506463"
-        ]
-      },
-      {
-        "part": "彫刻",
-        "text": "写真の面の真ん中には、先のほうまで長い溝が通る。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/tnm/F-19969?locale=ja"
-        ]
-      },
-      {
-        "part": "姿",
-        "text": "両側に刃のある、まっすぐな槍。茎は、刃の部分に負けないほど長い。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/tnm/F-19969?locale=ja"
         ]
       }
     ],
@@ -45405,23 +45383,10 @@
     "provenance": "尾張徳川家→孝明天皇（献上）…東京国立博物館",
     "highlights": [
       {
-        "part": "姿",
-        "text": "両側に刃のある、まっすぐな剣。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/tnm/F-34?locale=ja"
-        ]
-      },
-      {
-        "part": "彫刻",
-        "text": "真ん中を、細い溝が切先の近くまで通る。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/tnm/F-34?locale=ja"
-        ]
-      },
-      {
         "part": "外装",
         "text": "鞘の模様は桐・竹・鳳凰・麒麟。天皇だけが着る装束と同じ組み合わせ。",
         "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/465782",
           "https://colbase.nich.go.jp/collection_items/tnm/F-34?locale=ja"
         ]
       }
@@ -45430,6 +45395,7 @@
       {
         "text": "文久3年（1863）、尾張徳川家が孝明天皇に献上した剣。翌年、この剣のために外装が新しく作られた。金の金具は、幕末の京都の名工・後藤一乗の作。",
         "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/465782",
           "https://colbase.nich.go.jp/collection_items/tnm/F-34?locale=ja"
         ]
       }
@@ -45445,6 +45411,12 @@
       "retrieved_at": "2026-12-25"
     },
     "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/465782",
+        "title": "文化遺産オンライン「剣 無銘 千手院 附 麒麟凰鳳文毛抜形横刀」（東京国立博物館の登録。孝明天皇への献上、外装の年・意匠・作者。書かれた時代と作者は外装のもの）",
+        "retrieved_at": "2026-12-25",
+        "quote": "剣 無銘 千手院 附 麒麟凰鳳文毛抜形横刀 その他 / 江戸 金具 後藤一乗作 江戸時代・元治元年(1864) 1口"
+      },
       {
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-34?locale=ja",
         "title": "ColBase「無銘 剣」（東京国立博物館、F-34。名称「剣 無銘 千手院 附 麒麟凰鳳文毛抜形横刀」、文久3年の献上、外装の説明。写真）",
@@ -45473,29 +45445,6 @@
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
     "provenance": "永美月→京都国立博物館（寄贈）",
-    "highlights": [
-      {
-        "part": "刃文",
-        "text": "ゆったりと大きく波打つ刃文。切先の手前で、ひときわ高く盛り上がる。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2580?locale=ja"
-        ]
-      },
-      {
-        "part": "茎",
-        "text": "下側がふくらみ、端へ向かって急に細くなる。魚の腹にたとえられる形。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2580?locale=ja"
-        ]
-      },
-      {
-        "part": "彫刻",
-        "text": "背に沿って、短めの太い溝が1本。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2580?locale=ja"
-        ]
-      }
-    ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2580?locale=ja",
     "image": {
       "file": "muramasa-tanto-2.jpg",
@@ -45537,22 +45486,9 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "「立命館義一作」。立命館大学にあった日本刀鍛錬所で作られた刀。",
+        "text": "「立命館義一作」と切る。立命館大学にあった日本刀鍛錬所の作。「乙酉年二月」は、昭和20年（1945）の2月。",
         "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2423?locale=ja"
-        ]
-      },
-      {
-        "part": "刃文",
-        "text": "大小の丸い山が、にぎやかに並ぶ。",
-        "source_urls": [
-          "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2423?locale=ja"
-        ]
-      },
-      {
-        "part": "彫刻",
-        "text": "背に沿って、太い溝が切先の近くまで通る。",
-        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/540424",
           "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2423?locale=ja"
         ]
       }
@@ -45561,12 +45497,14 @@
       {
         "text": "昭和のころ、立命館大学には刀を作る鍛錬所があった。所長は桜井正幸。作者は所員だった河合義一とされるが、くわしい経歴は分かっていない。",
         "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/540424",
           "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2423?locale=ja"
         ]
       },
       {
         "text": "多くの刀剣をこの館に寄贈した浅田幸一は、立命館大学の出身。自分の母校で生まれたこの太刀に、特別な思いがあったという。",
         "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/540424",
           "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2423?locale=ja"
         ]
       }
@@ -45583,8 +45521,14 @@
     },
     "sources": [
       {
+        "url": "https://online.bunka.go.jp/heritages/detail/540424",
+        "title": "文化遺産オンライン「太刀 銘立命館義一作／乙酉年二月日」（京都国立博物館の登録。銘、時代、日本刀鍛錬所、作者と寄贈者の説明）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘立命館義一作／乙酉年二月日 タチ メイリツメイカンヨシカズサク／キノトトリニガツジツ 金工 / 昭和以降 昭和時代・20世紀 1口"
+      },
+      {
         "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2423?locale=ja",
-        "title": "ColBase「太刀 銘 立命館義一作／乙酉年二月日」（京都国立博物館、E甲423。所蔵と番号、銘、時代、立命館大学の日本刀鍛錬所、作者と寄贈者の説明。写真）",
+        "title": "ColBase「太刀 銘 立命館義一作／乙酉年二月日」（京都国立博物館、E甲423。所蔵と番号、銘、時代、英語の名称で「乙酉年」を1945年とすること、立命館大学の日本刀鍛錬所、作者と寄贈者の説明。写真）",
         "retrieved_at": "2026-12-25"
       }
     ],
