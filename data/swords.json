@@ -40246,7 +40246,7 @@
     "sori_cm": 1.8,
     "holder_venue_id": "okayama-prefectural-museum",
     "holder_text": "岡山県立博物館",
-    "provenance": "個人→岡山県立博物館（2009年ごろ寄贈）",
+    "provenance": "2009年ごろ、岡山県立博物館に寄贈",
     "sources": [
       {
         "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
@@ -40368,7 +40368,7 @@
     "attributions": [
       {
         "smith_id": "ko-bizen-tomonari",
-        "basis": "極め"
+        "basis": "伝"
       }
     ],
     "designation": "不明",
@@ -40409,6 +40409,138 @@
         "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.19。銘、刃長71.3・反り2.2、名古屋刀剣博物館蔵）",
         "retrieved_at": "2026-12-25",
         "quote": "19 太刀 銘 真（以下切れ） 71.3 2.2 鎌倉時代初期（13世紀） 名古屋刀剣博物館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "岡山県の指定文化財「信国太刀」。昭和30年（1955）指定。",
+    "blade_type": "太刀",
+    "mei": "信国",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代末期〜室町時代初期",
+    "blade_length_cm": 68.0,
+    "sori_cm": 2.1,
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎に「信国」の2字を切る。京都の来派の流れをくむ刀工で、岡山県は2代目の信国の作とみている。",
+        "source_urls": [
+          "https://www.pref.okayama.lg.jp/uploaded/attachment/261334.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.okayama.lg.jp/uploaded/attachment/261334.pdf",
+    "sources": [
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/261334.pdf",
+        "title": "岡山県の指定文化財「信国太刀」（県指定重要文化財、昭和30年指定、刃長68.0・反り2.1、2代目信国とみる解説）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.okayama.jp/page/detail-50786.html",
+        "title": "岡山県「県指定文化財一覧（その3）重要文化財（工芸品）」（信国の太刀は1口だけ。ほかの信国は短刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
+        "title": "岡山県立博物館 出品目録（平常展「日本刀―備前と山城―」、No.25「太刀 銘 信国」、岡山県指定重要文化財、個人蔵、南北朝〜室町時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-tsuneie-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "経家",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-tsuneie",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代・永享11年（1439）",
+    "holder_venue_id": "okayama-prefectural-museum",
+    "holder_text": "岡山県立博物館",
+    "sources": [
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
+        "title": "岡山県立博物館 出品目録（平常展「日本刀―備前と山城―」、No.19「太刀 銘 経家」、永享11年〔1439〕、同館蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "genbeenojo-sukesada-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「祐定」を名乗る刀工は何人もいて、「源兵衛尉」という通称で区別される。",
+    "blade_type": "刀",
+    "mei": "源兵衛尉祐定",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "安土桃山時代・天正5年（1577）",
+    "holder_venue_id": "okayama-prefectural-museum",
+    "holder_text": "岡山県立博物館",
+    "sources": [
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
+        "title": "岡山県立博物館 出品目録（平常展「日本刀―備前と山城―」、No.20「刀 銘 源兵衛尉祐定」、天正5年〔1577〕、同館蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/598230",
+        "title": "文化遺産オンライン「刀 銘 備州長船源兵衛尉祐定作／天正五年八月日」（九州国立博物館の別の刀。祐定の同名の刀工と、源兵衛尉などの通称の説明）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀　銘　備州長船源兵衛尉祐定作／天正五年八月日"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "unji-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "雲次",
+    "mei_kind": "額銘",
+    "attributions": [
+      {
+        "smith_id": "unji",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代〜南北朝時代",
+    "holder_venue_id": "okayama-prefectural-museum",
+    "holder_text": "岡山県立博物館",
+    "sources": [
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
+        "title": "岡山県立博物館 出品目録（平常展「日本刀―備前と山城―」、No.18「刀 額銘 雲次」、同館蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"

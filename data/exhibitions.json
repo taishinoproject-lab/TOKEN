@@ -5247,15 +5247,19 @@
       },
       {
         "label": "刀 額銘 雲次",
+        "sword_id": "unji-katana-2",
         "smith_id": "unji",
         "note": "鎌倉〜南北朝時代。岡山県立博物館蔵"
       },
       {
         "label": "太刀 銘 経家",
+        "sword_id": "osafune-tsuneie-tachi-2",
+        "smith_id": "osafune-tsuneie",
         "note": "永享11年（1439）。岡山県立博物館蔵"
       },
       {
         "label": "刀 銘 源兵衛尉祐定",
+        "sword_id": "genbeenojo-sukesada-katana-1",
         "note": "天正5年（1577）。岡山県立博物館蔵"
       },
       {
@@ -5276,6 +5280,8 @@
       },
       {
         "label": "太刀 銘 信国",
+        "sword_id": "nobukuni-tachi-2",
+        "smith_id": "nobukuni",
         "note": "南北朝〜室町時代。岡山県指定重要文化財。個人蔵"
       }
     ],
