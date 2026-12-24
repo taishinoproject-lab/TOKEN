@@ -5749,5 +5749,26 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "yoshioka-suketsugu",
+    "name": "助次",
+    "reading": "すけつぐ",
+    "aliases": [
+      "吉岡助次"
+    ],
+    "school": "吉岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代末期",
+    "description": "備前国（岡山県）の、吉岡一文字派の刀工。延慶3年（1310）の年号のある作品が知られる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/23344",
+        "title": "文化遺産オンライン「太刀 銘一備前国○○住人左兵衛尉助次 金象嵌 袖の雪」（銘、読み、備前、吉岡一文字派の刀工であること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘一備前国○○住人左兵衛尉助次 金象嵌 袖の雪 たち めい びぜんのくにじゅうにんさへえのじょうすけつぐ"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

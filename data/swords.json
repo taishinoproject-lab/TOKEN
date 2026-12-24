@@ -39591,5 +39591,273 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ushikirimaru",
+    "go": "牛切丸",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "一",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "blade_length_cm": 81.8,
+    "holder_text": "那須神社（栃木県大田原市）",
+    "story": "鷹狩りの最中に飛び出してきた牛を、怒った持ち主が、この太刀で真っ二つにしたという。「牛切丸」の名は、この話からついたと伝わる。",
+    "provenance": "白川義親…那須神社（奉納と伝わる）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さは81.8cm。背が山の形をした、どっしりと力強い太刀。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「一」の1字だけを切る。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "白川義親（1541〜1626年）が鷹狩りをしていると、牛が急に現れ、驚いた鷹は逃げてしまった。腹を立てた義親は、その牛を両断したという。太刀はのちに、那須神社へ納められたと伝わる。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/",
+          "https://www.city.ohtawara.tochigi.jp/docs/2013082767516/"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "ふだんは公開されていません。",
+      "source_urls": [
+        "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/"
+      ]
+    },
+    "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%b8%80%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 一」（栃木県指定、刃長81.8cm、姿、「牛切丸」の由来、大関義親の奉納の伝え、非公開、所有者）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.ohtawara.tochigi.jp/docs/2013082767516/",
+        "title": "大田原市「太刀 銘 一」（栃木県指定、「牛切丸」の由来、奉納の伝え）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kogitsunemaru-hirotaka",
+    "go": "古狐丸",
+    "go_reading": "こぎつねまる",
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "日向伝左衛門広高作／古狐丸",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "江戸時代",
+    "sori_cm": 1.1,
+    "holder_text": "個人蔵（長野県佐久市）",
+    "story": "名工・三条宗近の「小狐丸」を手本にして作ったと伝わる。茎の裏に「古狐丸」と刻まれている。",
+    "provenance": "日向家（作者の生家の子孫）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "表に作者の名、裏に、この刀の名「古狐丸」を切る。",
+        "source_urls": [
+          "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c085.pdf"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "硬い鉄とやわらかい鉄を、ていねいに鍛え合わせてある。地肌が美しい。",
+        "source_urls": [
+          "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c085.pdf"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刀身は49.5cm。長い太刀より短い「小太刀」。",
+        "source_urls": [
+          "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c085.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "田野口藩（いまの佐久市）の、ある人からの注文で作られた。",
+        "source_urls": [
+          "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c085.pdf"
+        ]
+      },
+      {
+        "text": "作者の日向伝左衛門広高は、佐久の入沢の刀工。元文2年（1737）に生まれ、父に学んでから、美濃の関の刀匠にも入門した。新海三社神社などにも、刀を納めたという。",
+        "source_urls": [
+          "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c085.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c085.pdf",
+    "sources": [
+      {
+        "url": "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/shiteibunkazai.files/c085.pdf",
+        "title": "佐久市「小太刀古狐丸」（佐久市指定文化財、読み、銘、刀長49.5cm・反り1.1cm、作刀のいきさつ、作者の経歴、所有者）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kageboshi",
+    "go": "影法師",
+    "go_reading": "かげぼうし",
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "影法師／右衛門尉持之",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "南北朝時代",
+    "blade_length_cm": 68.2,
+    "sori_cm": 1.2,
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "story": "茎の表に「影法師」と刻まれている。この銘が、そのまま刀の名になっている。",
+    "provenance": "土屋昌次（武田家の家臣）か、弟の昌恒…土浦市立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "裏の「右衛門尉持之」は、「右衛門尉がこれを持つ」という、持ち主の名のり。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/402161"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "反りが浅く、切先が大きい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/402161"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "作者の名はない。作りの特徴から、筑前国（福岡県）の左文字派とみられる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/402161"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "持ち主の「右衛門尉」は、武田家に仕えた土屋昌次とされる。昭和9年（1934）の、土浦の旧藩士の会報には、弟の昌恒の刀として載った。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/402161"
+        ]
+      },
+      {
+        "text": "昭和29年（1954）の鑑定書では、相模国の行光の作とされていた。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/402161"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/402161",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/402161",
+        "title": "文化遺産オンライン「刀 銘 影法師」（号の読み、刃長68.2cm・反り1.2cm、左文字派の作とみられること、銘と持ち主についての説明、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 影法師 かたな めい かげぼうし"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/402161",
+        "title": "文化遺産オンライン「刀 銘 影法師」（寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刃長２尺２寸５分（68.2cm）／反り４分（1.2cm） １口 土浦市中央１－15－18 土浦市立博物館"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sode-no-yuki",
+    "go": "袖の雪",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "一備前国○○住人左兵衛尉助次／袖の雪（金象嵌）",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yoshioka-suketsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代",
+    "sori_cm": 2.2,
+    "holder_venue_id": "chido-museum",
+    "holder_text": "致道博物館",
+    "story": "茎に、金の象嵌で「袖の雪」と入っている。",
+    "provenance": "奥平信光（天正3年〔1575〕）…菅実秀（庄内藩中老）…酒井家（明治28年〔1895〕献上）…致道博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者の名のほかに、「袖の雪」の3字を金で埋め込む。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/23344"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い刃文に、小さな丸い山がまじる。模様は、斜めにかたむいて見える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/23344"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で高く反り、根元がしっかり張る。切先は小さい。長さは76.6cm。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/23344"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "鞘の書きつけによると、天正3年（1575）5月、長篠の合戦で武田信実が討ち死にしたときに、奥平信光が手に入れた。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/23344"
+        ]
+      },
+      {
+        "text": "のちに、庄内藩の中老・菅実秀の愛刀になった。明治28年（1895）、酒井忠次の三百年祭のときに、酒井家へ贈られた。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/23344"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/23344",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/23344",
+        "title": "文化遺産オンライン「太刀 銘一備前国○○住人左兵衛尉助次 金象嵌 袖の雪」（銘、長さ76.6cm・反り2.2cm、姿・刃文、鞘の書きつけ、菅実秀から酒井家へ献上されたこと、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘一備前国○○住人左兵衛尉助次 金象嵌 袖の雪 たち めい びぜんのくにじゅうにんさへえのじょうすけつぐ"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/23344",
+        "title": "文化遺産オンライン「太刀 銘一備前国○○住人左兵衛尉助次 金象嵌 袖の雪」（寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "長さ 76.6 反り 2.2 １口 山形県鶴岡市 致道博物館"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
