@@ -17246,7 +17246,7 @@
       },
       {
         "part": "刃文",
-        "text": "小さな模様が、高さをあまり変えずに続く。",
+        "text": "小さな丁子が、高さをあまり変えずに続く。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100471",
           "https://online.bunka.go.jp/heritages/detail/516939"
@@ -17306,7 +17306,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "手元に近いところで強く反る。鎌倉時代のはじめの太刀らしい形。",
+        "text": "手元に近いところで反る。鎌倉時代のはじめの太刀らしい形。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100473"
         ]
@@ -18479,30 +18479,42 @@
     ],
     "designation": "重要文化財",
     "era": "南北朝時代・14世紀",
+    "blade_length_cm": 68.5,
+    "sori_cm": 2.1,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
-    "story": "徳川家康の次男・結城秀康が用いた刀として、越前松平家に伝わった。朱塗りの鞘に銀の金具を付けた、鮮やかな拵が付く。",
     "provenance": "結城秀康→越前松平家→東京国立博物館",
     "highlights": [
       {
         "part": "刃文",
-        "text": "山が片側へ倒れるように続く「片落ち互の目」。元重の特色とされる。",
+        "text": "山がどれも同じ側に傾く「片落ち互の目」。元重らしさがよく出ているとされる。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/568422"
+          "https://online.bunka.go.jp/heritages/detail/568422",
+          "https://emuseum.nich.go.jp/detail?content_base_id=100491"
         ]
       },
       {
         "part": "姿",
-        "text": "幅が広く、反りは浅く、切先が大きい。南北朝時代に流行した、豪快な形。",
+        "text": "幅が広く、反りは浅く、切先が大きい。南北朝時代にはやった、豪快な形。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/568422"
+          "https://online.bunka.go.jp/heritages/detail/568422",
+          "https://emuseum.nich.go.jp/detail?content_base_id=100491"
         ]
       },
       {
         "part": "茎",
-        "text": "「大悲多」の文字が残り、神の名の一部とみられる。作者の銘は、後に短くされたときに失われた。",
+        "text": "「大悲多」と読める文字がある。神の称号の一部だったらしい。作者の銘は、後に短くされたときに失われた。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/568422"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "持ち主は徳川家康の次男、結城秀康だったと伝わる。付属の拵は、朱色の鞘と銀の金具の取り合わせ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/568422",
+          "https://emuseum.nich.go.jp/detail?content_base_id=100491"
         ]
       }
     ],
@@ -18522,6 +18534,11 @@
         "title": "文化遺産オンライン「刀（伝長船元重）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
         "retrieved_at": "2026-12-24",
         "quote": "南北朝時代・14世紀 1口 銘文：無銘 伝元重 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19992-1?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100491",
+        "title": "e国宝「刀 無銘元重 打刀拵」（東京国立博物館、F-19992。「刃長68.5 反り2.1」。結城秀康から越前松平家への伝来、姿・刃文、拵）",
+        "retrieved_at": "2026-12-24"
       },
       {
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19992-1?locale=ja",
@@ -18574,7 +18591,7 @@
     ],
     "episodes": [
       {
-        "text": "上杉家が「御重代三十五腰」と呼んで大切にした刀の一つ。武田信虎から上杉家へ贈られたと伝わる。",
+        "text": "上杉家が「御重代三十五腰」と呼んで大切にした刀の一つ。もとは武田信虎からの贈り物だったと伝わる。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100479"
         ]

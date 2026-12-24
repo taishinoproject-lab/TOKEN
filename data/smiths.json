@@ -3137,7 +3137,7 @@
     "school": "青江派",
     "province": "備中国",
     "era": "鎌倉時代末期",
-    "description": "備中国の青江で作った刀工。鎌倉時代の終わりごろの青江派（中青江）に数えられる。東京国立博物館に、元徳2年（1330）の銘の太刀がある。",
+    "description": "備中国の青江で作った刀工。鎌倉時代の終わりごろの青江派（中青江）に数えられる。東京国立博物館に、元徳2年（1330）の銘の太刀がある。「備州万寿住」と銘を切る吉次と同じ刀工かどうかは、確かめていない。",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/516939",
@@ -3163,7 +3163,7 @@
     "school": "古青江派",
     "province": "備中国",
     "era": "鎌倉時代",
-    "description": "平安時代の終わりから鎌倉時代の中ごろまでの青江派（古青江）を代表する刀工の一人。銘のある作は少ないとされる。",
+    "description": "平安時代の終わりから鎌倉時代の中ごろまでの青江派（古青江）を代表する刀工の一人。古青江には、銘のある作が少ないとされる。",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/464395",
@@ -3317,7 +3317,7 @@
     "school": "青江派",
     "province": "備中国",
     "era": "南北朝時代",
-    "description": "南北朝時代の青江派を代表する刀工の一人。鎌倉時代の青江派にも同じ名の刀工がいるが、別に扱う。",
+    "description": "南北朝時代に、青江派の中心となった刀工の一人とされる。鎌倉時代の中ごろの青江派にも守次がいるが、別に扱う。",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/413111",
@@ -3355,6 +3355,11 @@
       {
         "url": "https://emuseum.nich.go.jp/detail?content_base_id=100492",
         "title": "e国宝「短刀 銘光包」（作者の読み「らいみつかね」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19993?locale=ja",
+        "title": "ColBase「短刀」（東京国立博物館、列品番号 F-19993。近江国に住んだこと、「中堂来光包」の呼び名）",
         "retrieved_at": "2026-12-24"
       }
     ],
