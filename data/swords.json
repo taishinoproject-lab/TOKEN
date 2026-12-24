@@ -36033,5 +36033,375 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-tomonari-tachi-7",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "友成作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-tomonari",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代",
+    "holder_text": "高照神社（高岡の森弘前藩歴史館 所在）",
+    "provenance": "豊臣秀吉…津軽為信（弘前藩初代藩主）…津軽承昭（12代藩主）…高照神社（寄進）と伝わる",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "手元で強く反る。根元は幅広く、先へ向かって細くなる、どっしりした古備前らしい形。",
+        "source_urls": [
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_04.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような模様が、細かくきれいに並ぶ。",
+        "source_urls": [
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_04.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "弘前藩の初代藩主・津軽為信が豊臣秀吉からもらい、のちに12代藩主の承昭が神社へ納めたと伝わる。",
+        "source_urls": [
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_04.html"
+        ]
+      },
+      {
+        "text": "「友成」の名は、平安時代の終わりから鎌倉時代の初めにかけて、数人が受け継いだと考えられている。",
+        "source_urls": [
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_04.html"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "高岡の森弘前藩歴史館で、企画展の内容によって公開されます。",
+      "source_urls": [
+        "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_04.html"
+      ]
+    },
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/154018",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154018",
+        "title": "文化遺産オンライン「太刀〈銘友成作〉」（銘、時代、指定、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘友成作／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154018",
+        "title": "文化遺産オンライン「太刀〈銘友成作〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "1口 高岡の森弘前藩歴史館 弘前市大字高岡字獅子沢128番地112 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 高照神社"
+      },
+      {
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_04.html",
+        "title": "青森県庁「太刀 銘友成作」（時代、友成の説明、姿と地鉄、豊臣秀吉から津軽為信への伝来、津軽承昭の寄進、公開の状況）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5961",
+        "title": "国指定文化財等データベース「太刀〈銘友成作／〉」（指定番号01002、所有者 高照神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hatakeda-sanemori-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "真守",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hatakeda-sanemori",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_text": "高照神社（高岡の森弘前藩歴史館 所在）",
+    "provenance": "津軽信政（弘前藩4代藩主）…津軽信寿（5代藩主）…高照神社（寄進）と伝わる",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "手元の反りが高く、力強い。",
+        "source_urls": [
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_05.html"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "あとから手を加えられておらず、作られたときのままの形。",
+        "source_urls": [
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_05.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "金の粉を散らした鞘と、組み糸を巻いた柄。大名などが、正式な装いのときに身につけた太刀拵。",
+        "source_urls": [
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_05.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "弘前藩4代藩主の津軽信政が身につけた太刀といわれ、5代藩主の信寿が納めたと伝わる。信政は、この高照神社にまつられている。",
+        "source_urls": [
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_05.html",
+          "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/juho_kougei_24.html"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "高岡の森弘前藩歴史館で、企画展の内容によって公開されます。",
+      "source_urls": [
+        "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_05.html"
+      ]
+    },
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/209249",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209249",
+        "title": "文化遺産オンライン「太刀〈銘真守〉」（銘、時代、指定、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘真守／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209249",
+        "title": "文化遺産オンライン「太刀〈銘真守〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "1口 高岡の森弘前藩歴史館 弘前市大字高岡字獅子沢128番地112 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 高照神社"
+      },
+      {
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_05.html",
+        "title": "青森県庁「太刀 銘真守」（畠田派の真守の作、姿・茎・外装、津軽信政の所用と津軽信寿の寄進の伝え、公開の状況）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5962",
+        "title": "国指定文化財等データベース「太刀〈銘真守／〉」（指定番号01003、所有者 高照神社）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/juho_kougei_24.html",
+        "title": "青森県庁「高照神社刀剣類」（高照神社が津軽信政をまつる神社であること）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-yoshimitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船住義光／建武二二年十二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-yoshimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・建武4年（1337）",
+    "sori_cm": 2.7,
+    "holder_text": "亀岡八幡宮（宮城県仙台市）",
+    "provenance": "伊達綱村（仙台藩4代藩主）…亀岡八幡宮（寄進）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "裏の年号は「建武二二年」。「四」を「二二」と書いたもので、建武4年（1337）の12月にあたる。",
+        "source_urls": [
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/03tati.html",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5967"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、小さな乱れがまじる。",
+        "source_urls": [
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/03tati.html"
+        ]
+      },
+      {
+        "part": "作風",
+        "text": "長船の名工・景光の作に似ている。義光の、若いころの作とみられている。",
+        "source_urls": [
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/03tati.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "義光は、一説では景光の子で、兼光の弟。この太刀は、仙台藩4代藩主の伊達綱村が神社に納めた。",
+        "source_urls": [
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/03tati.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.miyagi.jp/soshiki/bunkazai/03tati.html",
+    "sources": [
+      {
+        "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/03tati.html",
+        "title": "宮城県「指定文化財〈重要文化財〉太刀（銘文 備州長船住義光）」（銘、長さ76.8cm・反り2.7cm、作者の説明、刃文、伊達綱村の寄進）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5967",
+        "title": "国指定文化財等データベース「太刀〈銘備州長船住義光／建武二二年十二月日〉」（指定番号01008、時代、所有者 亀岡八幡宮）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukezane-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "sukezane",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_text": "龍門寺（埼玉県さいたま市。埼玉県立歴史と民俗の博物館に寄託）",
+    "provenance": "大岡氏（岩槻城主）…龍門寺（寄進）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "がっしりと力強い。",
+        "source_urls": [
+          "https://www.city.saitama.lg.jp/004/005/006/001/017/004/001/p002182.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "はなやかな刃文。助真らしさがよく分かるところとされる。",
+        "source_urls": [
+          "https://www.city.saitama.lg.jp/004/005/006/001/017/004/001/p002182.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "作者の名はない。福岡一文字派の助真の作と伝わる。",
+        "source_urls": [
+          "https://www.city.saitama.lg.jp/004/005/006/001/017/004/001/p002182.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "岩槻（いまの埼玉県さいたま市）の城主だった大岡氏が、寺に納めた。",
+        "source_urls": [
+          "https://www.city.saitama.lg.jp/004/005/006/001/017/004/001/p002182.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/131174",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131174",
+        "title": "文化遺産オンライン「刀〈無銘伝助真〉」（名称「無銘伝助真」、時代、指定、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀〈無銘伝助真／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131174",
+        "title": "文化遺産オンライン「刀〈無銘伝助真〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "1口 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 竜門寺"
+      },
+      {
+        "url": "https://www.city.saitama.lg.jp/004/005/006/001/017/004/001/p002182.html",
+        "title": "さいたま市「文化財紹介 刀 無銘 伝助真」（助真の作との伝え、姿と刃文、岩槻城主大岡氏の寄進、寄託先）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6007",
+        "title": "国指定文化財等データベース「刀〈無銘伝助真／〉」（指定番号01057、所有者 竜門寺）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kagemitsu-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "南无薬師瑠璃光如来／備前国長船住景光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kagemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "sori_cm": 2.8,
+    "holder_text": "富士山本宮浅間大社",
+    "provenance": "武田信玄…富士山本宮浅間大社（奉納）と伝わる",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者の名と住んだ土地のほかに、「南无薬師瑠璃光如来」と、薬師如来の名も刻む。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021546.html"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "景光は、長船の名工・長光の子。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021546.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "甲斐国（山梨県）の武将・武田信玄が、この神社に納めたと伝わる。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021546.html"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "静岡県の文化財の案内では、一般公開は「無」とされています。",
+      "source_urls": [
+        "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021546.html"
+      ]
+    },
+    "official_image_url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021546.html",
+    "sources": [
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021546.html",
+        "title": "静岡県「しずおか文化財ナビ 太刀〈銘南无薬師瑠璃光如来／備前国長船住景光〉」（銘、長さ77.3cm・反り2.8cm、元応年間の作、国指定、所有者、武田信玄の奉納の伝え、一般公開は「無」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

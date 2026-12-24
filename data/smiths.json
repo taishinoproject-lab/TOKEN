@@ -5307,5 +5307,56 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "hatakeda-sanemori",
+    "name": "真守",
+    "reading": "さねもり",
+    "aliases": [
+      "畠田真守"
+    ],
+    "school": "畠田派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国（岡山県）の畠田派の刀工。畠田は、刀の産地・長船のとなり（青森県による）。「真守造」と切る刀工や、伯耆国の大原真守とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209249",
+        "title": "文化遺産オンライン「太刀〈銘真守〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘真守／〉"
+      },
+      {
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_05.html",
+        "title": "青森県庁「太刀 銘真守」（畠田派の刀工であること、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-yoshimitsu",
+    "name": "義光",
+    "reading": "よしみつ",
+    "aliases": [
+      "長船義光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代",
+    "description": "備前国（岡山県）の長船派の刀工。景光の子で、兼光の弟という説がある（宮城県による）。建武4年（1337）の太刀がある。",
+    "sources": [
+      {
+        "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/03tati.html",
+        "title": "宮城県「指定文化財〈重要文化財〉太刀（銘文 備州長船住義光）」（銘、作者の説明）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5967",
+        "title": "国指定文化財等データベース「太刀〈銘備州長船住義光／建武二二年十二月日〉」（読み、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
