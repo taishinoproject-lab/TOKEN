@@ -12511,7 +12511,7 @@
     "highlights": [
       {
         "part": "地鉄",
-        "text": "まっすぐな木目のような肌（柾目）が、すみずみまで整う。保昌派のいちばんの特徴。",
+        "text": "まっすぐな木目のような肌（柾目）が、すみずみまで整う。保昌派らしい特徴がよく分かる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/463",
           "https://online.bunka.go.jp/heritages/detail/148548"
@@ -12563,14 +12563,15 @@
       "直刀 黒漆平文大刀拵"
     ],
     "blade_type": "その他",
-    "mei": "不明",
+    "mei": "無銘",
+    "mei_kind": "無銘",
     "attributions": [],
     "designation": "国宝",
     "era": "平安時代",
     "blade_length_cm": 223.3,
     "sori_cm": 0.6,
     "holder_text": "鹿島神宮（茨城県立歴史館保管）",
-    "story": "鹿島神宮の神剣として、本殿の奥深くに納められてきた直刀。神宮のある鹿嶋市は、日本神話で武甕槌神（たけみかづちのかみ）の剣とされる「韴霊剣」として紹介している。",
+    "story": "鹿島神宮に伝わる、祭神・武甕槌神（たけみかづちのかみ）の神剣。長く本殿の奥にしまわれていた。鹿嶋市は、日本神話でこの神の刀として出てくる「韴霊剣」として紹介している。",
     "highlights": [
       {
         "part": "大きさ",
@@ -12582,7 +12583,7 @@
       },
       {
         "part": "外装",
-        "text": "黒い漆の面に、金属の薄い板で、草原を駆ける獅子を表した。いまは、はがれ落ちたところもある。",
+        "text": "柄と鞘は黒い漆塗り。草むらを走る獅子を、金属の薄い板で表した。いまは、はがれ落ちたところもある。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/467",
           "https://online.bunka.go.jp/heritages/detail/178092",
@@ -12600,9 +12601,10 @@
     ],
     "episodes": [
       {
-        "text": "8代将軍の徳川吉宗が見たいと求めたが、大きな岩の下に封じられ、「開けてはならない」と書かれていたので、あきらめたという。鹿島の学者の随筆『櫻齋随筆』にある話。",
+        "text": "8代将軍の徳川吉宗が見たいと求めたが、大きな岩の下に封じられ、「開けてはならない」と書かれていたので、あきらめたという。鹿島神宮の大宮司だった鹿島則孝の随筆『櫻齋随筆』にある話。",
         "source_urls": [
-          "https://www.city.kashima.ibaraki.jp/site/bunkazai/66587.html"
+          "https://www.city.kashima.ibaraki.jp/site/bunkazai/66587.html",
+          "https://www.city.kashima.ibaraki.jp/site/bunkazai/50238.html"
         ]
       }
     ],
@@ -12627,7 +12629,7 @@
       },
       {
         "url": "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-56/",
-        "title": "茨城県教育委員会「いばらきの文化財」直刀 黒漆平文大刀拵（長さ223.4cm、反り0.7cm、武甕槌大神の神剣として秘蔵されたこと、平文の獅子）",
+        "title": "茨城県教育委員会「いばらきの文化財」直刀 黒漆平文大刀拵（長さ223.4cm、反り0.7cm、無銘、武甕槌大神の神剣として秘蔵されたこと、平文の獅子）",
         "retrieved_at": "2026-12-24"
       },
       {
@@ -12648,6 +12650,11 @@
       {
         "url": "https://kashimajingu.jp/about/%E5%AE%9D%E7%89%A9/",
         "title": "鹿島神宮「宝物館（平成30年より休館中）」（国宝の直刀などを、茨城県立歴史館に寄託していること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.kashima.ibaraki.jp/site/bunkazai/50238.html",
+        "title": "鹿嶋市「櫻齋随筆」（江戸末期から明治初期の鹿島神宮大宮司、鹿島則孝の随筆集であること）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -12676,7 +12683,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "大きな丁子のところどころに、花びらを重ねたような丁子が交じる。福岡一文字派を代表する華やかさ。",
+        "text": "大きな丁子に、花びらを重ねたような丁子が交じる。吉房の作としても、福岡一文字派の作としても、代表作とされる。",
         "source_urls": [
           "https://www.city.okayama.jp/life/0000041591.html",
           "https://www.pref.okayama.jp/uploaded/attachment/260323.pdf"
@@ -12767,7 +12774,7 @@
       },
       {
         "part": "銘",
-        "text": "「友成作」と刻む。平安時代の銘のある短刀は、ほかにほとんど例がない。刀身は傷みが進んでいる。",
+        "text": "「友成作」と刻む。平安時代に銘を入れた短刀は、とても珍しい。刀身は傷みが進んでいる。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/592206.pdf"
         ]
