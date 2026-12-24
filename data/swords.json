@@ -2365,8 +2365,27 @@
       }
     ],
     "designation": "重要文化財",
+    "blade_length_cm": 62.3,
     "holder_venue_id": "bizen-osafune-token-museum",
     "holder_text": "備前長船刀剣博物館",
+    "provenance": "姫路酒井家（雅楽頭酒井家）→個人→瀬戸内市（備前長船刀剣博物館）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "細身で、反りが高い。作者の信房は、平安時代の終わりごろから備前で活躍した「古備前派」を代表する刀工。",
+        "source_urls": [
+          "https://prtimes.jp/main/html/rd/p/000000052.000184040.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "昭和15年（1940）の展覧会のあとは、公開された記録が見つかっていなかった。持ち主が瀬戸内市に寄贈し、86年ぶりに人前に出ることになったのは2026年12月。",
+        "source_urls": [
+          "https://prtimes.jp/main/html/rd/p/000000052.000184040.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
@@ -2379,6 +2398,11 @@
         "title": "備前長船刀剣博物館 【次回展示】冬季特別展「古備前―刀剣王国の黎明―」",
         "retrieved_at": "2026-11-16",
         "quote": "国宝「太刀 銘 信房作」（致道博物館蔵）の展示はございません。"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000052.000184040.html",
+        "title": "瀬戸内市役所のプレスリリース 2026-07-06「国指定重要文化財の備前刀「太刀 銘 信房作」が備前長船刀剣博物館に寄贈されました」（刃長62.3cm、姿の特徴、姫路酒井家の伝来、寄贈の経緯、86年ぶりの公開）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3892,6 +3916,13 @@
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%9b%bd%e7%b6%b1/"
         ]
+      },
+      {
+        "part": "茎",
+        "text": "茎は、作られたときの形のまま。国綱の作で、ここまで完全に残るものは珍しい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/154158"
+        ]
       }
     ],
     "episodes": [
@@ -3915,6 +3946,18 @@
         "title": "徳川美術館 作品検索「太刀 銘 国綱」（作者・指定・時代・寸法）",
         "retrieved_at": "2026-12-20",
         "quote": "作者名 国綱 文化財指定 重要文化財 作品分類 刀剣 国 日本 時代 鎌倉 世紀 13世紀 数量 1振 材質・技法 サイズ 刃長64.8cm 反り2.0cm 茎長20.8cm"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154158",
+        "title": "文化遺産オンライン「太刀〈銘国綱〉」（茎が作られたときのままで、国綱の完存する作が珍しいこと）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘国綱／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154158",
+        "title": "文化遺産オンライン「太刀〈銘国綱〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "長65.0 反2.0 （㎝） 1口 徳川美術館 愛知県名古屋市東区徳川町1017 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 公益財団法人徳川黎明会"
       }
     ],
     "confidence": "confirmed"
@@ -4912,12 +4955,26 @@
     "holder_venue_id": "shusui-museum-of-art",
     "holder_text": "秋水美術館",
     "provenance": "島津家",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "三条宗近の子と伝わる、京都の刀工。備前にも同じ名で作風の似た人がいるが、京都の吉家の作は、残る数がとても少ない。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%ae%b6%e4%bd%9c/"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
         "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
         "retrieved_at": "2026-12-18",
         "quote": "重要文化財 太刀 銘 吉家作 75.75 3.0 平安時代後期 山城国 島津家伝来 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%ae%b6%e4%bd%9c/",
+        "title": "秋水美術館 コレクション「太刀 銘 吉家作」（作者が三条宗近の子と伝わること、同名の刀工、作品の少なさ）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -4942,12 +4999,40 @@
     "sori_cm": 2.6,
     "holder_venue_id": "shusui-museum-of-art",
     "holder_text": "秋水美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「次忠」の銘は、裏側の面にある。備中の古い刀工たち（古青江派）に共通する特徴。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%ac%a1%e5%bf%a0/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "背の側（棟）が厚い。これも古青江派らしい作りで、古風な引きしまった姿とされる。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%ac%a1%e5%bf%a0/"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "次忠の刀は、これのほかに4口しか残っていない。国の指定を受けているのは、この太刀だけ。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%ac%a1%e5%bf%a0/"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
         "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
         "retrieved_at": "2026-12-18",
         "quote": "重要文化財 太刀 銘 次忠 79.0 2.6 鎌倉時代初期 備中国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%ac%a1%e5%bf%a0/",
+        "title": "秋水美術館 コレクション「太刀 銘 次忠」（姿と銘の特徴、残っている数）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -4972,12 +5057,26 @@
     "sori_cm": 1.4,
     "holder_venue_id": "shusui-museum-of-art",
     "holder_text": "秋水美術館",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "正宗は、日本刀の歴史でいちばん名の知られた刀工。明るく冴えた乱れ刃と、そのなかで光る筋が、作風の特徴。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97/"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
         "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録",
         "retrieved_at": "2026-12-18",
         "quote": "重要文化財 脇指 無銘 伝正宗 53.3 1.4 鎌倉時代末期 相模国 裏 表"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97/",
+        "title": "秋水美術館 コレクション「脇指 無銘 正宗」（正宗の作風の説明）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -5127,13 +5226,45 @@
     ],
     "designation": "重要文化財",
     "era": "平安〜鎌倉時代・12〜13世紀",
+    "blade_length_cm": 76.7,
+    "sori_cm": 1.9,
     "holder_text": "高松松平家歴史資料（香川県立ミュージアム保管）",
+    "provenance": "水戸徳川家→徳川光圀→松平頼重（高松松平家初代）→高松松平家",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "柄に近いところで、ぐっと反る。先は細い。あとから短くされておらず、作られたときの形を保っている。",
+        "source_urls": [
+          "https://www.kmuseum.pref.kagawa.lg.jp/collection-list/post-1726/"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "真守は伯耆（いまの鳥取県）の刀工。国宝の刀を残した名工・安綱の、弟子か子と考えられている。",
+        "source_urls": [
+          "https://www.kmuseum.pref.kagawa.lg.jp/collection-list/post-1726/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "水戸藩主の徳川光圀が、兄で高松藩主の松平頼重に譲った。由緒のある太刀は兄の手元にあるべきだ、というのがその理由だったという。",
+        "source_urls": [
+          "https://www.kmuseum.pref.kagawa.lg.jp/collection-list/post-1726/"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/exhibitions/%e5%90%8d%e5%88%80%e3%81%ae%e3%81%84%e3%82%8d%e3%81%af/",
         "title": "徳川美術館 特別展「とくびとさのび 名刀のいろは」展覧会ページ 主な展示作品",
         "retrieved_at": "2026-12-15",
         "quote": "重要文化財 太刀 銘 真守造 平安～鎌倉時代 12～13世紀 高松松平家歴史資料（香川県立ミュージアム保管）"
+      },
+      {
+        "url": "https://www.kmuseum.pref.kagawa.lg.jp/collection-list/post-1726/",
+        "title": "香川県立ミュージアム 主な収蔵品「太刀 銘 真守造」（刃長76.7cm・反り1.9cm、姿の特徴、作者、光圀から頼重への伝来）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -7222,11 +7353,27 @@
     "sori_cm": 2.6,
     "holder_venue_id": "saitama-rekimin",
     "holder_text": "埼玉県立歴史と民俗の博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "景光と景政、2人の刀工の名が並ぶ合作。関東の武士・大河原時基が注文して奉納したことも、銘から分かる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/154821"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな線が土台で、そこに丸い山（互の目）が交じる。鎌倉時代の終わりごろの、長船の刀らしい刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/154821"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/154821",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/154821",
-        "title": "文化遺産オンライン「太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日〉」",
+        "title": "文化遺産オンライン「太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日〉」（刃文の特徴、合作であることと注文主）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日／〉"
       },
@@ -8112,6 +8259,15 @@
     "era": "平安時代後期",
     "holder_text": "壺井八幡宮",
     "story": "江戸時代の名所案内『河内名所図会』に、壺井八幡宮の「天光丸太刀」として載っている。同じ鉄から作られた「鬼切丸」という太刀と、雌雄の一対だったと記されている。",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "安綱は、伯耆（いまの鳥取県）の刀工。日本刀が生まれてまもない時代を代表する一人とされる。",
+        "source_urls": [
+          "https://www.tousyoukai.jp/wordpress/wp-content/uploads/2025/01/%E6%97%A5%E6%9C%AC%E5%88%80%E5%B1%95%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B91207.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
@@ -8120,7 +8276,7 @@
       },
       {
         "url": "https://www.tousyoukai.jp/wordpress/wp-content/uploads/2025/01/%E6%97%A5%E6%9C%AC%E5%88%80%E5%B1%95%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B91207.pdf",
-        "title": "大阪歴史博物館 プレスリリース 2024-12-13「日本刀1000年の軌跡」（『河内名所図会』に「天光丸太刀」として載り、同じ鉄の「鬼切丸」と雌雄をなすと記されるとの説明。壺井八幡宮蔵）",
+        "title": "大阪歴史博物館 プレスリリース 2024-12-13「日本刀1000年の軌跡」（『河内名所図会』に「天光丸太刀」として載り、同じ鉄の「鬼切丸」と雌雄をなすと記されるとの説明。壺井八幡宮蔵。安綱が日本刀の草創期の刀工であること）",
         "retrieved_at": "2026-12-22"
       },
       {
@@ -8142,8 +8298,42 @@
     "attributions": [],
     "designation": "国宝",
     "era": "鎌倉時代（建暦頃）",
+    "blade_length_cm": 85.7,
+    "sori_cm": 3.5,
     "holder_venue_id": "hikaru-museum",
     "holder_text": "光ミュージアム",
+    "provenance": "足利義昭→島津義久→島津家→光ミュージアム",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃だけで85.7cm。備中の青江派の太刀で最も長いとされ、幅も広い。手元で高く反る、堂々とした形。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/459"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "表と裏で景色が違う。表は丁子が目立ち、裏は細かな乱れで、途中から二重に見えるところがある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/459"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表に龍（倶利迦羅）と梵字、裏に剣と、細い線で彫った不動明王。のちの時代に足されたものとみられている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/459"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "室町幕府の将軍だった足利義昭が、薩摩の島津義久に贈った太刀。そのあとも長く、島津家の持ち物だった。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/459"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
@@ -8154,6 +8344,11 @@
         "url": "https://nagano.art.museum/media/15718/PressRelease_%E5%9B%BD%E5%AE%9D%E3%80%81%E9%87%8D%E6%96%87%E3%81%8C%E7%B4%A1%E3%81%90%E5%90%8D%E5%88%80%E7%89%A9%E8%AA%9E_261201.pdf",
         "title": "長野県立美術館 プレスリリース 2026-12-01「善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語」の「主な展示作品」の表（「国宝 太刀 銘 康次 鎌倉時代・13世紀 光ミュージアム 後期」）",
         "retrieved_at": "2026-12-21"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/459",
+        "title": "国指定文化財等データベース「太刀〈銘康次〉」（国宝、身長85.7cm・反り3.5cm、所有者は宗教法人崇教真光。姿・刃文・彫刻の特徴、島津家の伝来）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -10623,10 +10818,33 @@
     "sori_cm": 3.5,
     "holder_venue_id": "shiogama-shrine-museum",
     "holder_text": "鹽竈神社",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "刃だけで92.1cm。茎が作られたときのまま残っており、短くされていない長い太刀。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5969"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐで、幅の広い刃文。ところどころに乱れが見える。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5969"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "黒い漆塗りの太刀の外装も、刀身と一緒に重要文化財に指定されている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5969"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5969",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘雲生／〉」（重要文化財、長さ92.1cm、反り3.5cm、鎌倉、所有者「塩竃神社」、附 黒漆太刀拵）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘雲生／〉」（重要文化財、長さ92.1cm、反り3.5cm、鎌倉、所有者「塩竃神社」、附 黒漆太刀拵。姿・刃文の特徴、附の黒漆太刀拵）",
         "retrieved_at": "2026-12-22"
       }
     ],

@@ -1421,6 +1421,15 @@
       "changed_at": "2026-12-24",
       "fetched_at": "2026-12-24",
       "sha256": "1d4e0db633db240c466aa5e09e541c19198e89872198830d3fe266a6f29f1f70"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/154158",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_154158-9f5e70a1.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "d96888cacfb010663f3f27daad4eeb7d4f9bbb7234f55f635c1c06f4896a51e0"
     }
   ]
 }
