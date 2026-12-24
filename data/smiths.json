@@ -5305,5 +5305,73 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-naganori",
+    "name": "長則",
+    "reading": "ながのり",
+    "aliases": [
+      "福岡住左兵衛尉長則"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国（岡山県）の刀工。銘に「福岡住」とある。弘安から嘉元（1278〜1306年）のころの人で、系図や住んだ場所は、はっきりしていない（山口県による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165265",
+        "title": "文化遺産オンライン「太刀〈銘備前国福岡住左兵衛尉長則嘉元（以下不明）〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘備前国福岡住左兵衛尉長則嘉元（以下不明）／〉"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70063&pid=bl",
+        "title": "山口県の文化財「太刀 銘備前国福岡住左兵衛尉長則」（長則の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "suketomo",
+    "name": "助友",
+    "reading": "すけとも",
+    "aliases": [],
+    "era": "平安時代",
+    "description": "野田神社（山口市）の太刀の作者と伝わる刀工。銘は「□友」で、上の字が読みにくい。国や流派は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70064&pid=bl",
+        "title": "山口県の文化財「太刀 銘□友（伝助友）」（読み、助友の作との伝え）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6361",
+        "title": "国指定文化財等データベース「太刀〈銘□友（伝助友）／〉」（作者 伝助友、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobuyoshi",
+    "name": "延吉",
+    "reading": "のぶよし",
+    "aliases": [],
+    "era": "鎌倉時代末期",
+    "description": "鎌倉時代の終わりごろの刀工。志都岐山神社（山口県萩市）に太刀がある。大和国の千手院派の延吉と同じ刀工かどうかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203380",
+        "title": "文化遺産オンライン「太刀〈銘延吉〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘延吉／〉"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70065&pid=bl",
+        "title": "山口県の文化財「太刀 銘延吉」（鎌倉時代末期の延吉の作）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
