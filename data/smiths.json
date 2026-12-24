@@ -5373,5 +5373,24 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-yasunawa",
+    "name": "安縄",
+    "reading": "やすなわ",
+    "aliases": [
+      "備前安縄"
+    ],
+    "province": "備前国",
+    "era": "平安時代",
+    "description": "備前国（岡山県）の刀工。秋葉山本宮秋葉神社（浜松市）に太刀がある。くわしい経歴は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6206",
+        "title": "国指定文化財等データベース「太刀〈銘安縄（備前）／〉」（読み、作者 備前安縄、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

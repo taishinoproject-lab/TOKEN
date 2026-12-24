@@ -37208,5 +37208,330 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-nagamitsu-tachi-6",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "長光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-nagamitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_text": "鶴岡八幡宮",
+    "provenance": "徳川家重（江戸幕府9代将軍）…鶴岡八幡宮（1753年奉納）",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "備前国（岡山県）の長光の作。備前は、よい砂鉄がとれる刀の名産地だった。",
+        "source_urls": [
+          "https://www.mlit.go.jp/tagengo-db/R2-01227.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "飾りの付いた拵も、太刀と一緒に納められた。",
+        "source_urls": [
+          "https://www.mlit.go.jp/tagengo-db/R2-01227.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸幕府の9代将軍・徳川家重が、1753年に奉納した。",
+        "source_urls": [
+          "https://www.mlit.go.jp/tagengo-db/R2-01227.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.mlit.go.jp/tagengo-db/R2-01227.html",
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/tagengo-db/R2-01227.html",
+        "title": "観光庁「地域観光資源の多言語解説文データベース 太刀 銘 長光」（鶴岡八幡宮。長光の説明、徳川家重の奉納）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6149",
+        "title": "国指定文化財等データベース「太刀〈銘長光／〉」（指定番号01251、時代、所有者 鶴岡八幡宮）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shintogo-kunimitsu-tanto-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "国光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "shintogo-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_text": "妙國寺（大阪府堺市。堺市博物館に寄託）",
+    "provenance": "妙國寺",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "引きしまった、まっすぐな刃文。刃の中に、見どころが多い。長さは24.2cm。",
+        "source_urls": [
+          "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/kougeihin/tantokunimitsu.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎に穴が3つあり、「国光」の「国」の上のほうは、その穴で欠けている。",
+        "source_urls": [
+          "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/kougeihin/tantokunimitsu.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "古いはばき（刃の根元の金具）の表と裏に、「妙」と「法」の字を透かし彫りにする。",
+        "source_urls": [
+          "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/kougeihin/tantokunimitsu.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "国光は「新藤五」の名で知られ、相州（神奈川県）の刀作りの祖とされる。粟田口派の国綱の子と伝わり、短刀の名手だった。",
+        "source_urls": [
+          "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/kougeihin/tantokunimitsu.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/183862",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183862",
+        "title": "文化遺産オンライン「短刀〈銘国光〉」（銘、時代、指定、所在地、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "短刀〈銘国光／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183862",
+        "title": "文化遺産オンライン「短刀〈銘国光〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "1口 堺市博物館 大阪府堺市堺区百舌鳥夕雲町2 重文指定年月日:19240415 国宝指定年月日: 登録年月日: 妙圀寺"
+      },
+      {
+        "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/kougeihin/tantokunimitsu.html",
+        "title": "堺市「短刀 銘国光」（新藤五国光の説明、長さ24.2cm、刃文、銘と目釘穴、はばき、所有者、寄託先）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6265",
+        "title": "国指定文化財等データベース「短刀〈銘国光／〉」（指定番号01390、所有者 妙圀寺）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-chikakage-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国長船住近景",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-chikakage",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 71.8,
+    "sori_cm": 1.8,
+    "holder_text": "神明神社（岐阜県中津川市。苗木遠山史料館 所在）",
+    "provenance": "遠山友清（苗木藩主）…神明神社（安永3年〔1774〕寄進）",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "長船の名工・長光の門下だった、近景の作。銘に「備前国長船住近景」と、住んだ土地から刻む。",
+        "source_urls": [
+          "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/bunkaka/2/3/933.html",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6182"
+        ]
+      },
+      {
+        "part": "刀身",
+        "text": "刃も地も、傷みが少なく、よい状態で残っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6182"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "安永3年（1774）、苗木の領主・遠山友清が神社に納めた。そのときの寄進状も残っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6182",
+          "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/bunkaka/2/3/933.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6182",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6182",
+        "title": "国指定文化財等データベース「太刀〈銘備前国長船住近景／〉」（指定番号01294、時代、刃長71.8cm、近景の説明、遠山友清の寄進、付属の寄進状、所在 中津川市苗木遠山史料館、所有者 神明神社）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/bunkaka/2/3/933.html",
+        "title": "中津川市「中津川市の指定文化財」（「太刀 銘 備前国長船住近景」。長さ72.5cm・反り1.8cm、長光門下の近景の作、遠山友清の寄進、所在地、所有者）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunimitsu-tachi-6",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "来国光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_text": "秋葉山本宮秋葉神社（浜松市）",
+    "provenance": "秋葉山本宮秋葉神社（奉納）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「来国光」の3字を切る。鎌倉時代の作。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004986/1021456.html",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6207"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "秋葉神社には、武運長久（戦での幸運が長く続くこと）を願う武士の信仰が集まった。この太刀も奉納されたもの。武田信玄、豊臣秀吉、加藤清正らが納めたという刀も、神社に伝わる。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/362/shizuokaisan2-3.pdf"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "静岡県の資料では、山頂の上社の社殿に展示されているとあります。",
+      "source_urls": [
+        "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/362/shizuokaisan2-3.pdf"
+      ]
+    },
+    "official_image_url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004986/1021456.html",
+    "sources": [
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004986/1021456.html",
+        "title": "静岡県「しずおか文化財ナビ 太刀＜銘来国光＞」（時代、国指定、所在地、公開の状況）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/362/shizuokaisan2-3.pdf",
+        "title": "静岡県「しずおか遺産 秋葉信仰と街道」（秋葉神社の安縄・弘次・来国光の太刀、武運長久を願う奉納、上社の社殿での展示、武田信玄らの奉納した刀が伝わること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6207",
+        "title": "国指定文化財等データベース「太刀〈銘来国光／〉」（指定番号01322、時代、所有者 秋葉神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-yasunawa-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "安縄",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-yasunawa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代",
+    "holder_text": "秋葉山本宮秋葉神社（浜松市）",
+    "provenance": "秋葉山本宮秋葉神社（奉納）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「安縄」の2字を切る。備前国（岡山県）の刀工。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6206"
+        ]
+      },
+      {
+        "part": "時代",
+        "text": "国の資料では、平安時代の作。静岡県の「しずおか遺産」の資料は、鎌倉時代のものと紹介している。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6206",
+          "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/362/shizuokaisan2-3.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "秋葉神社には、武運長久（戦での幸運が長く続くこと）を願う武士の信仰が集まった。この太刀も奉納されたもの。武田信玄、豊臣秀吉、加藤清正らが納めたという刀も、神社に伝わる。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/362/shizuokaisan2-3.pdf"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "静岡県の資料では、山頂の上社の社殿に展示されているとあります。",
+      "source_urls": [
+        "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/362/shizuokaisan2-3.pdf"
+      ]
+    },
+    "official_image_url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004986/1021458.html",
+    "sources": [
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004986/1021458.html",
+        "title": "静岡県「しずおか文化財ナビ 太刀〈銘安縄（備前）〉」（読み、平安時代、国指定、所在地、公開の状況）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/362/shizuokaisan2-3.pdf",
+        "title": "静岡県「しずおか遺産 秋葉信仰と街道」（秋葉神社の安縄・弘次・来国光の太刀、武運長久を願う奉納、上社の社殿での展示、武田信玄らの奉納した刀が伝わること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6206",
+        "title": "国指定文化財等データベース「太刀〈銘安縄（備前）／〉」（指定番号01321、時代、所有者 秋葉神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
