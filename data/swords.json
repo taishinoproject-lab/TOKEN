@@ -285,6 +285,15 @@
       ]
     },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-133?locale=ja",
+    "image": {
+      "file": "okanehira.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19932?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://intojapanwaraku.com/craft/104143/",
@@ -316,6 +325,11 @@
         "url": "https://online.bunka.go.jp/heritages/detail/192523",
         "title": "文化遺産オンライン「太刀〈銘備前国包平作（名物大包平）〉」（身幅の広い形、棒樋、作品の評価）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19932?locale=ja",
+        "title": "ColBase「太刀（名物 大包平）」（東京国立博物館、列品番号 F-19932、国宝、銘「備前国包平作」。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -1853,6 +1867,16 @@
     "holder_text": "東京国立博物館",
     "story": "能楽の観世家に伝わったことから、この名で呼ばれる。その観世家から徳川家康に献上され、明治になって徳川慶喜が有栖川宮熾仁親王に献上した。",
     "provenance": "観世家→徳川家康→徳川慶喜→有栖川宮熾仁親王→東京国立博物館",
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19916?locale=ja",
+    "image": {
+      "file": "kanze-masamune.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19916?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8467&lang=ja",
@@ -1870,6 +1894,11 @@
         "title": "文化遺産オンライン「刀（名物 観世正宗）」（東京国立博物館の登録。号の由来と伝来）",
         "retrieved_at": "2026-12-22",
         "quote": "刀（名物 観世正宗）"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19916?locale=ja",
+        "title": "ColBase「刀（名物 観世正宗）」（東京国立博物館、列品番号 F-19916、国宝。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -8588,6 +8617,15 @@
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/545575",
+    "image": {
+      "file": "kuwana-go.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2181?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/545575",
@@ -8605,6 +8643,11 @@
         "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
         "title": "京都国立博物館 特別展「京のかたな」（2018年）出品一覧（「123 重文 刀 金象嵌銘本多美濃守所持／義弘本阿（花押）（名物桑名江） 南北朝時代 14世紀 京都国立博物館」）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2181?locale=ja",
+        "title": "ColBase「刀 金象嵌銘 義弘 本阿（花押）／本多美濃守所持」（京都国立博物館、E甲181、重要文化財、名物 桑名江、刃長69.4cm。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -8659,6 +8702,15 @@
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/509187",
+    "image": {
+      "file": "mutsunokami-yoshiyuki-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/M%E7%94%B2158?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/509187",
@@ -8685,6 +8737,11 @@
         "url": "https://ryoma-kinenkan.jp/document/",
         "title": "高知県立坂本龍馬記念館「所蔵品」（龍馬の「吉行」が釧路の大火にあい、反りがほとんどないこと。慶応3年6月24日の手紙）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/M%E7%94%B2158?locale=ja",
+        "title": "ColBase「刀 吉行作 坂本龍馬遺物」（京都国立博物館、M甲158。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -9036,6 +9093,15 @@
       }
     ],
     "official_image_url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0",
+    "image": {
+      "file": "akita-toshiro.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2459?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/584723",
@@ -9052,6 +9118,11 @@
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0",
         "title": "e国宝「短刀 銘吉光（名物秋田藤四郎）」（京都国立博物館、E甲459。号の由来と伝来）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2459?locale=ja",
+        "title": "ColBase「短刀 銘吉光（名物秋田藤四郎）」（京都国立博物館、E甲459、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -10200,6 +10271,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/598559",
+    "image": {
+      "file": "unsho-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-168-1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6602",
@@ -10211,6 +10291,11 @@
         "title": "文化遺産オンライン「太刀 銘 雲生 附変り塗長鎖太刀拵」",
         "retrieved_at": "2026-12-22",
         "quote": "太刀 銘 雲生 附変り塗長鎖太刀拵 その他 1口 重要文化財"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-168-1?locale=ja",
+        "title": "ColBase「太刀」（東京国立博物館、列品番号 F-168-1、備前雲生、重要文化財、銘「雲生」。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -10236,6 +10321,15 @@
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/589959",
+    "image": {
+      "file": "unsho-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2220?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/589959",
@@ -10247,6 +10341,11 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6637",
         "title": "国指定文化財等データベース（文化庁）「太刀〈銘雲生／〉」（重要文化財、1960年6月9日指定、鎌倉、京都国立博物館）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2220?locale=ja",
+        "title": "ColBase「太刀 銘雲生 付黒塗鞘刀拵」（京都国立博物館、E甲220、重要文化財、刃長68.2cm。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -10413,6 +10512,15 @@
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/589909",
+    "image": {
+      "file": "unji-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2209?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "向きを180度回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/589909",
@@ -10424,6 +10532,11 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6492",
         "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国住雲次／建武乙亥二年十一月〉」（重要文化財、建武2年、1335年、京都国立博物館）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2209?locale=ja",
+        "title": "ColBase「太刀 銘備前国住雲次／建武乙亥二年十一月」（京都国立博物館、E甲209、重要文化財、刃長71.5cm。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -10557,12 +10670,26 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/564028",
+    "image": {
+      "file": "suishinshi-masahide-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20272?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/564028",
         "title": "文化遺産オンライン「刀」（水心子正秀、東京国立博物館）",
         "retrieved_at": "2026-12-22",
         "quote": "水心子正秀 江戸時代・文化5年(1808) 鍛鉄製 刃長73.3 反り2.0 1口 銘文：水心子正秀（花押） 文化五年二月日 応中木維長需造之"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-20272?locale=ja",
+        "title": "ColBase「刀」（東京国立博物館、列品番号 F-20272、水心子正秀、刃長73.3cm。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -10646,6 +10773,15 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/536770",
+    "image": {
+      "file": "hizen-tadahiro-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19997?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/536770",
@@ -10657,6 +10793,11 @@
         "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
         "title": "京都国立博物館 特別展「京のかたな」出品一覧（No.130、重美、「1口 江戸時代 寛永6年（1629） 東京国立博物館」。この一覧では種別を「脇差」とする）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19997?locale=ja",
+        "title": "ColBase「刀」（東京国立博物館、列品番号 F-19997、肥前忠広、重要美術品、寛永6年の銘。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -10680,6 +10821,15 @@
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/604353",
+    "image": {
+      "file": "nankai-taro-choson-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2555?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/604353",
@@ -10691,6 +10841,11 @@
         "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
         "title": "京都国立博物館 特別展「京のかたな」出品一覧（No.188「短刀 銘山城国幡枝寓朝尊 1口 江戸時代 19世紀」。指定の欄は空欄）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2555?locale=ja",
+        "title": "ColBase「短刀 銘山城国幡枝寓朝尊」（京都国立博物館、E甲555。写真）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
