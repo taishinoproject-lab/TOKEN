@@ -11270,5 +11270,62 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-masatsune-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "正恒",
+    "mei_kind": "折返銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-masatsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "平安時代・12世紀",
+    "blade_length_cm": 67.8,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "provenance": "仙台藩主伊達家→京都国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "平安時代の末に太刀として造られ、のちに短く詰めて刀に仕立て直された。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/543264",
+          "https://knmdb.kyohaku.go.jp/33060.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2570?locale=ja",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/543264",
+        "title": "文化遺産オンライン「刀 折返銘正恒」（京都国立博物館の登録。古備前派の正恒の太刀を磨り上げたこと、伊達家伝来）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 折返銘正恒"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/543264",
+        "title": "文化遺産オンライン「刀 折返銘正恒」（時代・刃長・指定）",
+        "retrieved_at": "2026-12-24",
+        "quote": "平安時代・12世紀 刃長67.8cm 1口 重要美術品"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/33060.html",
+        "title": "京都国立博物館 館蔵品データベース「刀 折返銘正恒」（重美、平安・12世紀、刃長67.8cm、伊達家伝来）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
+        "title": "京都国立博物館「館外での作品公開」（長野県立美術館「名刀物語」への出品に「刀 折返銘正恒」、E甲570）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

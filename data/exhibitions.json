@@ -3424,6 +3424,23 @@
         "label": "重要美術品 刀 源清麿",
         "smith_id": "minamoto-kiyomaro",
         "note": "展覧会ページの「みどころ」に、太刀と並ぶ重要美術品の刀として載る（作品リストは未発表）。展示日は未発表"
+      },
+      {
+        "label": "短刀 銘 正宗",
+        "smith_id": "masamune",
+        "note": "京都国立博物館蔵（E甲579）。同館の「館外での作品公開」に出品として載る。展示日は未発表"
+      },
+      {
+        "label": "刀 金象嵌銘 義弘／薫山（花押）",
+        "smith_id": "go-yoshihiro",
+        "note": "京都国立博物館蔵（E甲466）。同館の「館外での作品公開」に出品として載る。展示日は未発表"
+      },
+      {
+        "label": "重要美術品 刀 折返銘 正恒",
+        "sword_id": "ko-bizen-masatsune-katana-1",
+        "smith_id": "ko-bizen-masatsune",
+        "dates_unconfirmed": true,
+        "note": "京都国立博物館蔵（E甲570）。同館の「館外での作品公開」に出品として載る。展示日は未発表"
       }
     ],
     "sources": [
@@ -3446,8 +3463,8 @@
       },
       {
         "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
-        "title": "京都国立博物館 館外での作品公開（長野県立美術館への出品作品の一覧に、重文「短刀 銘吉光（名物秋田藤四郎）」、E甲459。展示期間の記載はない）",
-        "retrieved_at": "2026-12-22"
+        "title": "京都国立博物館 館外での作品公開（長野県立美術館への出品作品の一覧に、重文「短刀 銘吉光（名物秋田藤四郎）」E甲459、「短刀 銘正宗」E甲579、「刀 金象嵌銘義弘／薫山（花押）」E甲466、国宝「太刀 銘則国」E甲204、「刀 折返銘正恒」E甲570。展示期間の記載はない）",
+        "retrieved_at": "2026-12-24"
       },
       {
         "url": "https://nagano.art.museum/exhibition/exhibit2027_meitomonogatari",
