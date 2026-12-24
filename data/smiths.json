@@ -2229,5 +2229,131 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "satsuma-masafusa",
+    "name": "正房",
+    "reading": "まさふさ",
+    "aliases": [
+      "丸田正房"
+    ],
+    "province": "薩摩国",
+    "era": "江戸時代",
+    "description": "薩摩の刀工。丸田備後守氏房の次男で、初めは氏房と名乗り、のちに伊豆守を受領した。藩主の命で相州伝の鍛え方を学び、門流から正清などが出た。同じ名の刀工が数代続くが、代は出典に書かれていない。",
+    "sources": [
+      {
+        "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/005ken2.pdf",
+        "title": "鹿児島市の文化財（冊子PDF）県指定の文化財 47ページ「刀 銘 薩州住藤原正房」（作者の経歴、同名が数代続くこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "http://www.pref.kagoshima.jp/reimeikan/josetsu/bumon/art/katana/index.html",
+        "title": "鹿児島県歴史・美術センター黎明館「薩摩刀」（新刀期の刀工「丸田正房」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mondonosho-masakiyo",
+    "name": "正清",
+    "reading": "まさきよ",
+    "aliases": [
+      "主水正正清",
+      "宮原正清",
+      "主水正藤原正清"
+    ],
+    "province": "薩摩国",
+    "era": "江戸時代中期",
+    "description": "薩摩の刀工で、惣左衛門正房の弟子。享保6年（1721）に江戸へ招かれ、将軍・徳川吉宗のために刀を鍛えて、茎に一葉葵の紋を切ることを許された。その帰り道に主水正に任じられている。",
+    "sources": [
+      {
+        "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/005ken2.pdf",
+        "title": "鹿児島市の文化財（冊子PDF）県指定の文化財 49ページ「刀 銘（一葉葵紋）主水正藤原正清」（正房の弟子であること、享保6年の江戸での鍛刀、一葉葵紋）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "http://www.pref.kagoshima.jp/reimeikan/josetsu/bumon/art/katana/index.html",
+        "title": "鹿児島県歴史・美術センター黎明館「薩摩刀」（新刀期の刀工「宮原正清」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shumenokami-yasuyo",
+    "name": "安代",
+    "reading": "やすよ",
+    "aliases": [
+      "主馬首一平安代",
+      "一平安代",
+      "玉置安代"
+    ],
+    "province": "薩摩国",
+    "era": "江戸時代中期",
+    "description": "薩摩の刀工で、山城守安貞の長男。玉置小市ともいう。享保6年（1721）に江戸へ招かれ、浜御殿で刀を鍛えて、茎に一葉葵の紋を切ることを許された。その後、主馬首に任じられた。",
+    "sources": [
+      {
+        "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/005ken2.pdf",
+        "title": "鹿児島市の文化財（冊子PDF）県指定の文化財 47・48ページ「刀 銘 主馬首一平安代」「刀 銘（一葉葵紋）主馬首一平藤原安代」（作者の経歴、別名の玉置小市、一葉葵紋）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "http://www.pref.kagoshima.jp/reimeikan/josetsu/bumon/art/katana/index.html",
+        "title": "鹿児島県歴史・美術センター黎明館「薩摩刀」（新刀期の刀工「玉置安代」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "oku-motohira",
+    "name": "元平",
+    "reading": "もとひら",
+    "aliases": [
+      "奥元平",
+      "奥大和守元平"
+    ],
+    "province": "薩摩国",
+    "era": "江戸時代後期",
+    "description": "薩摩の刀工。延享元年（1744）の生まれで、大和守を受領した。江戸の水心子正秀と並び称され、会津や尾張からも弟子が集まったという。幅の広い堂々とした姿と、互の目の刃文を得意とした。",
+    "sources": [
+      {
+        "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/005ken2.pdf",
+        "title": "鹿児島市の文化財（冊子PDF）県指定の文化財 48ページ「刀 銘 奥大和守平朝臣元平」（生年、受領、作風、入門者）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "http://www.pref.kagoshima.jp/reimeikan/josetsu/bumon/art/katana/index.html",
+        "title": "鹿児島県歴史・美術センター黎明館「薩摩刀」（新々刀期の刀工「奥元平」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "naminohira-tomoyasu",
+    "name": "友安",
+    "reading": "ともやす",
+    "aliases": [
+      "波平友安"
+    ],
+    "school": "波平派",
+    "province": "薩摩国",
+    "era": "南北朝時代ごろ",
+    "description": "薩摩の古い刀工集団・波平の一人。作とされる短刀は、慶長より前の、南北朝時代ごろのものと推定されている。",
+    "sources": [
+      {
+        "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/008si1.pdf",
+        "title": "鹿児島市の文化財（冊子PDF）市指定の文化財 97ページ「短刀 銘 波平友安作「八月吉日」」（古刀の波平で、南北朝期ごろと推定されること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "http://www.pref.kagoshima.jp/reimeikan/josetsu/bumon/art/katana/index.html",
+        "title": "鹿児島県歴史・美術センター黎明館「薩摩刀」（古刀期の中心が波平刀工であること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

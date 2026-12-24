@@ -3855,19 +3855,29 @@
     "periods": [],
     "exhibits": [
       {
-        "label": "鹿児島市指定有形文化財 短刀 銘 波平友安作"
+        "label": "鹿児島市指定有形文化財 短刀 銘 波平友安作",
+        "sword_id": "naminohira-tomoyasu-tanto-1",
+        "smith_id": "naminohira-tomoyasu"
       },
       {
-        "label": "鹿児島県指定有形文化財 刀 銘 薩州住藤原正房"
+        "label": "鹿児島県指定有形文化財 刀 銘 薩州住藤原正房",
+        "sword_id": "masafusa-katana-1",
+        "smith_id": "satsuma-masafusa"
       },
       {
-        "label": "鹿児島県指定有形文化財 刀 銘（一ツ葉葵紋）主水正藤原正清"
+        "label": "鹿児島県指定有形文化財 刀 銘（一ツ葉葵紋）主水正藤原正清",
+        "sword_id": "mondonosho-masakiyo-katana-1",
+        "smith_id": "mondonosho-masakiyo"
       },
       {
-        "label": "鹿児島県指定有形文化財 刀 銘（一ツ葉葵紋）主馬首一平藤原安代"
+        "label": "鹿児島県指定有形文化財 刀 銘（一ツ葉葵紋）主馬首一平藤原安代",
+        "sword_id": "shumenokami-yasuyo-katana-1",
+        "smith_id": "shumenokami-yasuyo"
       },
       {
-        "label": "鹿児島県指定有形文化財 刀 銘 奥大和守平朝臣元平 寛政十午春"
+        "label": "鹿児島県指定有形文化財 刀 銘 奥大和守平朝臣元平 寛政十午春",
+        "sword_id": "oku-motohira-katana-1",
+        "smith_id": "oku-motohira"
       }
     ],
     "sources": [
@@ -3882,7 +3892,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
