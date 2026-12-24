@@ -2237,5 +2237,41 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "okayama-prefectural-museum",
+    "name": "岡山県立博物館",
+    "short_name": "岡山県立博物館",
+    "prefecture": "岡山県",
+    "city": "岡山市北区",
+    "address": "岡山県岡山市北区後楽園1-5",
+    "lat": 34.668472,
+    "lng": 133.933731,
+    "official_url": "https://www.pref.okayama.lg.jp/site/kenhaku/",
+    "exhibitions_page_url": "https://www.pref.okayama.lg.jp/site/kenhaku/861138.html",
+    "guide_url": "https://www.pref.okayama.lg.jp/site/kenhaku/",
+    "access_url": "https://www.pref.okayama.lg.jp/site/kenhaku/628022.html",
+    "nearest_station": {
+      "text": "JR岡山駅 後楽園口（東口）から徒歩約25分",
+      "source": {
+        "url": "https://www.pref.okayama.lg.jp/site/kenhaku/628022.html",
+        "title": "岡山県立博物館 アクセス（「JR岡山駅 後楽園口（東口）から 徒歩 約２５分」）",
+        "retrieved_at": "2026-12-24"
+      }
+    },
+    "verified_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.pref.okayama.lg.jp/site/kenhaku/628022.html",
+        "title": "岡山県立博物館 アクセス（住所「岡山市北区後楽園1-5」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E5%BE%8C%E6%A5%BD%E5%9C%921-5",
+        "title": "国土地理院 住所検索（「岡山県岡山市北区後楽園１番」の代表点の緯度経度、「133.933731,34.668472」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

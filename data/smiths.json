@@ -4739,5 +4739,358 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kuniyasu",
+    "name": "国安",
+    "reading": "くにやす",
+    "aliases": [
+      "粟田口国安"
+    ],
+    "school": "粟田口派",
+    "province": "山城国",
+    "era": "鎌倉時代",
+    "description": "鎌倉時代に京都で栄えた粟田口派の刀工。後鳥羽院に仕えた番鍛冶の一人と伝わり、銘のある作は少ない（東京国立博物館の解説による）。堀川国安、千代鶴国安とは別の刀工。読みは出典になく、一般的な読みを入れた。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/516909",
+        "title": "文化遺産オンライン「太刀 銘 国安」（作者の表記「粟田口国安」、時代、銘、国安の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 国安 その他 / 鎌倉 粟田口国安 鎌倉時代・13世紀 1口 銘文：銘 国安"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sanjo-chikamura",
+    "name": "近村",
+    "reading": "ちかむら",
+    "aliases": [
+      "三条近村"
+    ],
+    "school": "三条派",
+    "province": "山城国",
+    "era": "平安時代",
+    "description": "京都の三条派の刀工。宗近は、同じ派の先輩にあたる（東京国立博物館の解説による）。徳川美術館の太刀に銘のある「近村」と同じ人かどうかは、確認できていない。読みは出典になく、一般的な読みを入れた。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/388327",
+        "title": "文化遺産オンライン「太刀」（作者の表記「三条近村」、時代、三条派の刀工という説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 平安 三条近村 平安時代・12世紀 1口 銘文：銘 宗近村上"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-13?locale=ja",
+        "title": "ColBase「太刀 銘 宗近村上」（近村は京都の三条派の刀工で、宗近は同派の先達という説明）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-sukehisa",
+    "name": "助久",
+    "reading": "すけひさ",
+    "aliases": [
+      "福岡一文字助久"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国の福岡を拠点とした、福岡一文字派の刀工。一派のなかでは時期がやや下る。はなやかな刃文で、とくに目立つ一人とされる（京都国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/582550",
+        "title": "文化遺産オンライン「太刀 銘助久」（作者の説明、読み、時代）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘助久 タチ メイ スケヒサ 金工 / 鎌倉 助久 鎌倉時代・13世紀 刃長71cm:反り2.5cm 1口 銘文：佩表に「助久」二字刻銘"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "heianjo-nagayoshi",
+    "name": "長吉",
+    "reading": "ながよし",
+    "aliases": [
+      "三条長吉",
+      "平安城長吉"
+    ],
+    "province": "山城国",
+    "era": "室町時代",
+    "description": "室町時代の終わりごろの、京都の刀工。三河国（愛知県）などに移って刀を作った時期もある（東京国立博物館の解説による）。大和国の千手院長吉とは別の刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/488711",
+        "title": "文化遺産オンライン「短刀 銘 三条長吉作」（読み、時代、長吉の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘 三条長吉作 たんとう ながよし その他 / 室町 室町時代・16世紀 1口"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/E0042735",
+        "title": "東京国立博物館 画像検索「短刀」（F-38、作者の表記「平安城長吉」、銘「三条長吉作」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-sukemune",
+    "name": "助宗",
+    "reading": "すけむね",
+    "aliases": [
+      "福岡一文字助宗"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "鎌倉時代の初めごろ、備前国（岡山県）の福岡にいた刀工。一文字派の祖とされる則宗とともに、後鳥羽上皇のために刀を打つ「御番鍛冶」になったという（東京国立博物館の解説による）。駿河国の島田助宗とは別の刀工。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/502156",
+        "title": "文化遺産オンライン「太刀 銘 助宗」（作者の表記「福岡一文字助宗」、時代、助宗の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 助宗 その他 / 鎌倉 福岡一文字助宗 鎌倉時代・13世紀 1口 銘文：銘 助宗"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-nobufusa",
+    "name": "延房",
+    "reading": "のぶふさ",
+    "aliases": [
+      "福岡一文字延房"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "福岡一文字派の、早い時期の刀工。後鳥羽上皇の御番鍛冶の一人と伝わる（東京国立博物館の解説による）。古備前の信房とは別に登録している。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/514311",
+        "title": "文化遺産オンライン「太刀」（作者の表記「福岡一文字延房」、時代、延房の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 鎌倉 福岡一文字延房 鎌倉時代・13世紀 1口 銘文：銘 延房作"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanabo-masanaga",
+    "name": "政長",
+    "reading": "まさなが",
+    "aliases": [
+      "金房政長"
+    ],
+    "school": "金房派",
+    "province": "大和国",
+    "era": "室町時代",
+    "description": "大和国（奈良県）の金房派の刀工。一派は、室町時代の後期に勢いがあった。永正3年（1506）の太刀がある（東京国立博物館の解説による）。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/516959",
+        "title": "文化遺産オンライン「太刀」（作者の表記「金房政長」、時代、政長の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 室町 金房政長 室町時代・永正3年(1506) 鉄製 刃長 75.0 反り 2.5 1口 銘文：銘 大和国住藤原政長作／永正三年十一月日"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "unju-korekazu",
+    "name": "是一",
+    "reading": "これかず",
+    "aliases": [
+      "運寿是一",
+      "石堂運寿是一",
+      "石堂是一"
+    ],
+    "school": "石堂派",
+    "era": "江戸時代",
+    "description": "江戸時代の終わりに活躍した刀工。出羽国米沢（山形県）の刀工・加藤綱俊の甥で、江戸に出て石堂是一の7代目を継いだ。亡くなったのは明治24年（1891）、73歳のとき（東京国立博物館の解説による）。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/412541",
+        "title": "文化遺産オンライン「刀」（作者の表記「運寿是一」、時代、是一の経歴）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 かたな その他 / 江戸 運寿是一 江戸時代・嘉永6年(1853) 1口 銘文：銘 石堂運寿是一作/ 嘉永六年八月日"
+      }
+    ],
+    "confidence": "confirmed",
+    "generation": "七代"
+  },
+  {
+    "id": "ko-bizen-tsuneto",
+    "name": "恒遠",
+    "reading": "つねとお",
+    "aliases": [
+      "古備前恒遠"
+    ],
+    "school": "古備前派",
+    "province": "備前国",
+    "era": "平安時代",
+    "description": "平安時代の終わりごろの、古備前の刀工。名前の字から、正恒に近い関係の人とみられている。残っている作は少ない（東京国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/464787",
+        "title": "文化遺産オンライン「太刀」（作者の表記「古備前恒遠」、時代、読み、恒遠の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 平安 古備前恒遠 平安時代・12世紀 刃長78.0 反2.6 1口 銘文：銘 恒遠"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-yasutsugu-2",
+    "name": "康継",
+    "reading": "やすつぐ",
+    "aliases": [
+      "越前康継",
+      "二代康継"
+    ],
+    "school": "下坂派",
+    "province": "越前国",
+    "era": "江戸時代",
+    "description": "康継の2代目。康継の家は、はじめ「下坂」と銘を切っていたが、徳川家の仕事をするようになると、家康の「康」の字と、葵の紋を使うことを許された（東京国立博物館の解説による）。初代とは別に登録している。流派は、もとの銘「下坂」による。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/490357",
+        "title": "文化遺産オンライン「脇指」（作者の表記「越前康継（二代）」、時代、康継の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "脇指 わきざし その他 / 江戸 越前康継（二代） 江戸時代・17世紀 1口 銘文：銘 (葵紋)以南蛮鉄於武州江戸／越前康継"
+      }
+    ],
+    "confidence": "confirmed",
+    "generation": "二代"
+  },
+  {
+    "id": "shimosaka-magojiro",
+    "name": "下坂孫次郎",
+    "reading": "しもさかまごじろう",
+    "aliases": [],
+    "school": "下坂派",
+    "province": "越前国",
+    "era": "江戸時代",
+    "description": "下坂派の刀工。慶長16年（1611）の槍がある。下坂派は越前国（福井県）の刀工の一派で、江戸時代には各地に広がった（東京国立博物館の解説による）。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/413827",
+        "title": "文化遺産オンライン「大笹穂槍」（作者の表記「下坂孫次郎」、時代、下坂派の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "大笹穂槍 おおささほやり その他 / 江戸 下坂孫次郎 江戸時代・慶長16年(1611) 1本 銘文：銘 下坂孫次郎/慶長拾六伏見三年在番之時 長坂茶利九郎 ウタスル也"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-tadamitsu",
+    "name": "忠光",
+    "reading": "ただみつ",
+    "aliases": [
+      "長船忠光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "備前国（岡山県）の長船派の刀工。槍を作るのがうまかった。長享3年（1489）の槍がある（東京国立博物館の解説による）。同じ名の刀工が何人いたかは、確かめていない。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/506163",
+        "title": "文化遺産オンライン「大身槍」（作者の表記「長船忠光」、時代、忠光の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "大身槍 おおみのやり その他 / 室町 長船忠光 室町時代・長享3年(1489) 1本 銘文：銘 備州長船忠光／長享三年二月日"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-munemitsu",
+    "name": "宗光",
+    "reading": "むねみつ",
+    "aliases": [
+      "長船宗光",
+      "左京進宗光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "室町時代後期の備前国（岡山県）の刀工。右京亮勝光とともに長船派を率い、播磨国（兵庫県）の赤松政則のもとで勢いをふるった（東京国立博物館の解説による）。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/455593",
+        "title": "文化遺産オンライン「脇指」（作者の表記「長船宗光」、時代、宗光の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "脇指 わきざし その他 / 室町 長船宗光 室町時代・文明13年(1481) 1口 銘文：銘 備前国靫負郷住長船左京進宗光作／文明十三年八月吉日"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanabo-masatsugu",
+    "name": "政次",
+    "reading": "まさつぐ",
+    "aliases": [
+      "金房政次"
+    ],
+    "school": "金房派",
+    "province": "大和国",
+    "era": "安土桃山時代",
+    "description": "大和国（奈良県）の金房派を代表する刀工。天正18年（1590）の脇指がある。一派は槍を作るのが得意だった（東京国立博物館の解説による）。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/472173",
+        "title": "文化遺産オンライン「脇指」（作者の表記「金房政次」、時代、政次の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "脇指 わきざし その他 / 安土・桃山 金房政次 安土桃山時代・天正18年(1590) 鉄製 刃長43.1 反1.0 1口 銘文：銘 南都住金房兵衛尉政次 天正十八年八月吉日"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-20159?locale=ja",
+        "title": "ColBase「脇指 銘 南都住金房兵衛尉政次」（金房派は槍を得意としたという説明）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "omi-daijo-tadahiro",
+    "name": "忠広",
+    "reading": "ただひろ",
+    "aliases": [
+      "近江大掾忠広",
+      "近江大掾藤原忠広"
+    ],
+    "province": "肥前国",
+    "era": "江戸時代",
+    "description": "肥前国（佐賀県など）の刀工で、初代忠吉（のちの武蔵大掾忠広）の末の子。まっすぐな刃文から丁子の刃文まで、作風は幅広い。残っている作も、わりに多い（東京国立博物館の解説による）。父の「武蔵大掾忠広」とは別に登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/579620",
+        "title": "文化遺産オンライン「刀」（作者の表記「近江大掾忠広」、読み、時代、忠広の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 かたな その他 / 江戸 近江大掾忠広 江戸時代・17世紀 鍛鉄製 刃長 76.2 反 1.3 1口 銘文：銘 肥前国住近江大掾藤原忠広"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tosa-yoshimitsu",
+    "name": "吉光",
+    "reading": "よしみつ",
+    "aliases": [
+      "土佐吉光"
+    ],
+    "province": "土佐国",
+    "era": "室町時代前期",
+    "description": "土佐国（高知県）の刀工。文献で確かめられる、土佐でいちばん古い刀工とされる。大和国の手掻派の流れをくみ、残っている作のほとんどは短刀。京都の粟田口吉光（藤四郎吉光）とは別の刀工だが、取り違えられることがある（九州国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/526294",
+        "title": "文化遺産オンライン「短刀 銘 吉光」（読み、時代、土佐吉光の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘 吉光 たんとう めい よしみつ その他 吉光 室町時代前期 14～15世紀 鉄・鍛造 平造 庵棟 総長24.9 刃長16.9 反なし 元幅1.9 元重1.0 1口"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
