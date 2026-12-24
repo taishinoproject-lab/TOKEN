@@ -4131,6 +4131,7 @@
     "exhibits": [
       {
         "label": "剣 銘 國永",
+        "sword_id": "kuninaga-ken-1",
         "smith_id": "gojo-kuninaga",
         "note": "杭全神社所蔵。一般公開は初めて"
       }
@@ -4145,9 +4146,14 @@
         "url": "https://www.osakamushis.jp/",
         "title": "大阪歴史博物館 トップページ（会期は「予定」と表記、「(2027/1/6～2027/2/23予定)」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.osakamushis.jp/news/2026/tenjigae/261105.html",
+        "title": "大阪歴史博物館 展示更新情報「杭全神社所蔵「剣 銘 國永」を初公開」（2026-12-07更新。会期「令和9年（2027）1月6日（水）～2月23日（火・祝）」、7階 出口側特設ケース）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },

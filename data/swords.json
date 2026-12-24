@@ -11425,5 +11425,59 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "kuninaga-ken-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "剣",
+    "mei": "國永",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "gojo-kuninaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代",
+    "blade_length_cm": 26.4,
+    "holder_text": "杭全神社（大阪歴史博物館寄託）",
+    "story": "2021年8月、大阪・平野の杭全神社で、築300年の土蔵を片付けていたときに見つかった剣。錆に覆われていたため、寄付を募って研ぎ直した。専門家が調べ、平安時代の五条国永の作とみて矛盾しない、という結論になった。",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "文字の形や鏨（たがね）の使い方が、国永のほかの作とほぼ同じ。確かな国永の作は、数口しか知られていない。",
+        "source_urls": [
+          "https://ocm.osaka/press-release/27357/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "両側に刃のある、長さ約26cmの小さな剣。重要文化財に指定された国永の剣（個人蔵）と、上品な形が通じるという。",
+        "source_urls": [
+          "https://ocm.osaka/sys/wp-content/uploads/2026/11/%E3%80%90%E6%9B%B8%E5%BC%8F%E3%80%91%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%9D%AD%E5%85%A8%E5%85%AC%E9%96%8B-_20261106.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ocm.osaka/press-release/27357/",
+        "title": "大阪市博物館機構 プレスリリース 2026-11-05「杭全神社所蔵「剣 銘 國永」を初公開します」（発見の経緯、研磨、鑑定の結果、大阪歴史博物館への寄託）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://ocm.osaka/sys/wp-content/uploads/2026/11/%E3%80%90%E6%9B%B8%E5%BC%8F%E3%80%91%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%9D%AD%E5%85%A8%E5%85%AC%E9%96%8B-_20261106.pdf",
+        "title": "大阪歴史博物館・杭全神社 プレスリリースPDF（「刃長は２６．４センチ」、平安時代、重要文化財の剣との比較、国永の説明）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.osakamushis.jp/news/2026/tenjigae/261105.html",
+        "title": "大阪歴史博物館 展示更新情報「杭全神社所蔵「剣 銘 國永」を初公開」（会期、国永の真作が数口しかないこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

@@ -106,8 +106,15 @@
     "school": "五条派",
     "province": "山城国",
     "era": "平安時代",
-    "sources": [],
-    "confidence": "unverified"
+    "description": "京都の刀工。五条に住んだとされることから「五条国永」と呼ばれ、三条宗近に始まる三条派に連なる。御物の鶴丸国永の作者として知られ、確かな作は数口しか残っていない（大阪歴史博物館による）。",
+    "sources": [
+      {
+        "url": "https://ocm.osaka/sys/wp-content/uploads/2026/11/%E3%80%90%E6%9B%B8%E5%BC%8F%E3%80%91%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%9D%AD%E5%85%A8%E5%85%AC%E9%96%8B-_20261106.pdf",
+        "title": "大阪歴史博物館・杭全神社 プレスリリースPDF（国永の説明。平安時代、山城国、「五条国永」の呼び名、鶴丸国永の作者）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   },
   {
     "id": "horikawa-kunihiro",
