@@ -2358,9 +2358,11 @@
     "go_reading": "ごんどうしげのり",
     "aliases": [],
     "blade_type": "薙刀",
-    "mei": "不明",
+    "mei": "平鎮教／（金象嵌銘）権藤",
+    "mei_kind": "銘",
     "attributions": [],
     "designation": "未指定",
+    "era": "室町時代",
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "「権藤」という武士の名に由来し、江戸時代の記録に二つの話がある。朝鮮出兵のときに黒田如水を襲った虎を、家臣の権藤がこの薙刀で仕留めたという話と、関ヶ原の戦いのころに日向の城を守って討ち死にした権藤平左衛門の薙刀で、敵方から如水に贈られたという話である。",
@@ -2386,6 +2388,16 @@
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html",
         "title": "福岡市博物館 アーカイブズ No.165「刀と能面－黒田家伝来品を中心に－」（『名物三作』にある虎退治の話と、『御当家御重宝故実』にある権藤平左衛門の話の記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/exhibition/2002/20020913_kurodake/index10.html",
+        "title": "福岡市博物館「黒田家 その歴史と名宝展」出品目録（2002年。No.68「薙刀 名物「権藤鎮教」 銘「平鎮教」 金象嵌銘「権藤」」、作者は鎮教）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/060/index02.html",
+        "title": "福岡市博物館 アーカイブズ No.060「黒田資料名品展４」（No.18「薙刀 名物権藤鎮教長刀 1口 室町時代」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -7980,9 +7992,16 @@
     "go_reading": "からかしわ",
     "aliases": [],
     "blade_type": "太刀",
-    "mei": "不明",
-    "attributions": [],
+    "mei": "長谷部国信",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hasebe-kuninobu",
+        "basis": "在銘"
+      }
+    ],
     "designation": "重要美術品",
+    "era": "南北朝時代・14世紀",
     "holder_text": "個人蔵",
     "story": "刀身の全体に広がる刃文が、「唐柏」とも呼ばれる唐胡麻の葉や実の模様に似ていることから付いた名とされる。上杉謙信・景勝の愛刀で、上杉家の名刀を選んだ「上杉三十五腰」の一つ。",
     "provenance": "上杉謙信→上杉景勝→上杉家→個人",
@@ -8001,6 +8020,16 @@
         "url": "https://intojapanwaraku.com/rock/craft-rock/101219/",
         "title": "和樂web（皆焼の刃文が唐胡麻の葉や実に似ることによる号、上杉謙信・景勝の愛刀、上杉三十五腰の一つとの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展「郷土刀の世界」チラシPDF（「太刀 銘 長谷部国信（号 唐柏）」「個人、重要美術品」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館 特別展「京のかたな」出品一覧（2018年。No.98「重美 太刀 銘長谷部国信（号からかしわ） 1口 南北朝時代 14世紀」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"

@@ -3477,6 +3477,7 @@
       },
       {
         "label": "太刀 無銘 伝 三条宗近",
+        "smith_id": "sanjo-munechika",
         "period_ids": [
           "11月19日〜12月27日"
         ],
@@ -3523,7 +3524,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -3818,6 +3819,7 @@
       {
         "label": "重要美術品 太刀 長谷部国信（号 唐柏）",
         "sword_id": "karakashiwa",
+        "smith_id": "hasebe-kuninobu",
         "dates_unconfirmed": true,
         "note": "個人蔵。上杉家伝来刀剣。特別出品"
       },
