@@ -1461,7 +1461,7 @@
       },
       {
         "part": "姿",
-        "text": "幅が広く、手元で大きく反って、根元がどっしりと広がる。表と裏に太い溝（棒樋）が通る。",
+        "text": "幅が広い。手元のほうで反り、先もわずかに反る。根元はどっしりと広がり、表と裏に太い溝（棒樋）が通る。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/368"
         ]
@@ -13532,24 +13532,25 @@
     "go_reading": "しちしとう",
     "aliases": [],
     "blade_type": "その他",
-    "mei": "不明",
+    "mei": "泰□四年□月十六日",
+    "mei_kind": "金象嵌銘",
     "attributions": [],
     "designation": "国宝",
     "era": "古墳時代",
     "blade_length_cm": 74.9,
     "holder_text": "石上神宮",
-    "story": "左右に枝が3本ずつ出た形から、「七支刀」と呼ばれる。石上神宮に伝わり、『日本書紀』の神功皇后の時代に贈られたとある「七枝刀」にあたるとも考えられている。",
+    "story": "刀身の左右に、枝が3本ずつ出た刀。石上神宮に伝わる。『日本書紀』に、神功皇后の時代に贈られたとある「七枝刀」にあたるとも考えられている。",
     "highlights": [
       {
         "part": "姿",
-        "text": "まっすぐな刀身の左右から、3本ずつ枝が出る。ほかの刀には見られない形。",
+        "text": "まっすぐな刀身の左右から、3本ずつ枝が出る。ほかではなかなか見られない、珍しい形。",
         "source_urls": [
           "https://www.city.tenri.nara.jp/kakuka/kyouikuiinkai/bunkazaika/bunkazai/1391413782942.html"
         ]
       },
       {
         "part": "銘",
-        "text": "表と裏に、金の象嵌で文字が入る。読み方には諸説があるが、百済の王が倭の王のために作らせたことが記されている。",
+        "text": "表と裏に、金の象嵌で文字が入る。読み方には諸説があるが、百済の王が倭の王のために作らせた、という内容とされる。",
         "source_urls": [
           "https://www.city.tenri.nara.jp/kakuka/kyouikuiinkai/bunkazaika/bunkazai/1391413782942.html",
           "https://www.nabunken.go.jp/nabunkenblog/2016/10/tanken149.html"
