@@ -3442,5 +3442,51 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "shizu-kaneuji",
+    "name": "兼氏",
+    "reading": "かねうじ",
+    "aliases": [
+      "志津三郎兼氏",
+      "志津"
+    ],
+    "province": "美濃国",
+    "era": "南北朝時代",
+    "description": "大和国（奈良県）の出身で、のちに美濃国（岐阜県）の志津に移り住んだ刀工。住んだ土地の名から「志津三郎兼氏」と呼ばれる。作品も、土地の名で「志津」とよばれる。",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e5%bf%97%e6%b4%a5%e3%80%80%e5%90%8d%e7%89%a9-%e6%88%b8%e5%b7%9d%e5%bf%97%e6%b4%a5/",
+        "title": "徳川美術館 作品検索「短刀 無銘 志津 名物 戸川志津」（兼氏の経歴）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作品名 短刀 無銘 志津 名物 戸川志津"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "samonji-yasuyoshi",
+    "name": "安吉",
+    "reading": "やすよし",
+    "aliases": [
+      "左安吉"
+    ],
+    "school": "左文字派",
+    "province": "筑前国",
+    "era": "南北朝時代",
+    "description": "筑前の名工・左文字の子と伝えられる刀工。正平12年（1357）と17年（1362）の年号を刻んだ作がある。のちに長州へ移ったとされる。",
+    "sources": [
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100507",
+        "title": "e国宝「短刀 銘左安吉（名物一柳安吉）」（左文字の子と伝えられること、正平12年・17年の銘）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F101?locale=ja",
+        "title": "ColBase「短刀 銘 安吉」（左の子といわれ、のちに長州へ移住したとされること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
