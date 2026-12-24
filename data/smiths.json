@@ -3126,5 +3126,57 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "umetada-myoju",
+    "name": "明寿",
+    "reading": "みょうじゅ",
+    "aliases": [
+      "埋忠明寿"
+    ],
+    "school": "埋忠派",
+    "province": "山城国",
+    "era": "桃山時代〜江戸時代初期",
+    "description": "京の西陣に住んだ刀工。新刀の時代の刀鍛冶の祖とたたえられ、鐔などの金工や、刀身の彫刻にも優れた。長い刀は、現存するものが少ない（京都国立博物館による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/581340",
+        "title": "文化遺産オンライン「刀 銘山城国西陣住人埋忠明寿／慶長三年八月日他江不可渡之」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 銘山城国西陣住人埋忠明寿／慶長三年八月日他江不可渡之"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/4381.html",
+        "title": "京都国立博物館 館蔵品データベース「刀 銘山城国西陣住人埋忠明寿／慶長三年八月日他江不可渡之」（読み「ウメタダミョウジュ」、西陣に住んだこと、新刀鍛冶の祖とされること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-naritaka",
+    "name": "成高",
+    "reading": "なりたか",
+    "aliases": [
+      "古備前成高"
+    ],
+    "school": "古備前派",
+    "province": "備前国",
+    "era": "鎌倉時代前期",
+    "description": "古備前の刀工。現存する作はごく少ない（京都国立博物館による）。文化庁は、作を平安時代としている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/534728",
+        "title": "文化遺産オンライン「太刀 銘成高」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘成高 タチ メイナリタカ"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8062.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘成高」（鎌倉時代前期の古備前の刀工、読み「なりたか」、現存する作が少ないこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
