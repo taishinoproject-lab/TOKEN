@@ -5862,5 +5862,62 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "fujiwara-toshimitsu",
+    "name": "俊光",
+    "reading": "としみつ",
+    "aliases": [
+      "藤原俊光"
+    ],
+    "province": "備前国",
+    "era": "昭和時代",
+    "description": "昭和30年（1955）の年号と「備前国長船住藤原俊光造」の銘がある太刀を残した、長船（岡山県瀬戸内市）の刀工（備前長船刀剣博物館の展示品一覧による）。",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.2の銘と年代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "2 太刀 銘 備前国長船住藤原俊光造／昭和三十年十一月吉祥日 68.5 2.1 昭和30年（1955年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshii-kiyonori",
+    "name": "清則",
+    "reading": "きよのり",
+    "aliases": [
+      "吉井清則"
+    ],
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "備前国の吉井に住んだと銘に記した刀工。寛正3年（1462）の年号がある刀が、備前長船刀剣博物館にある。同じ名の刀工がほかにいるかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.10の銘と年代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "10 刀 銘 備前国吉井住清則／寛正三年二月日 64.2 1.5 室町時代中期（1462年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikafusa",
+    "name": "近房",
+    "reading": "ちかふさ",
+    "aliases": [],
+    "era": "平安時代末期〜鎌倉時代初期",
+    "description": "岡山県立博物館の太刀に「近房」の銘がある刀工。備前長船刀剣博物館の特別展「古備前」に、その太刀が出品された。くわしい系統は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.18の銘と年代、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "18 太刀 銘 近房 68.7 1.8 平安時代末期～鎌倉時代初期 （12世紀） 岡山県立博物館蔵"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

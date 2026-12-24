@@ -915,10 +915,13 @@
       },
       {
         "label": "太刀 銘 備前国長船住藤原俊光造／昭和三十年十一月吉祥日",
+        "sword_id": "fujiwara-toshimitsu-tachi-1",
+        "smith_id": "fujiwara-toshimitsu",
         "note": "備前長船刀剣博物館蔵"
       },
       {
         "label": "小太刀 銘 吉房",
+        "sword_id": "fukuoka-yoshifusa-tachi-5",
         "smith_id": "fukuoka-yoshifusa",
         "note": "備前長船刀剣博物館蔵"
       },
@@ -951,10 +954,14 @@
       },
       {
         "label": "刀 銘 備前国吉井住清則／寛正三年二月日",
+        "sword_id": "yoshii-kiyonori-katana-1",
+        "smith_id": "yoshii-kiyonori",
         "note": "備前長船刀剣博物館蔵"
       },
       {
         "label": "脇指 銘 備州長船盛景",
+        "sword_id": "osafune-morikage-wakizashi-2",
+        "smith_id": "osafune-morikage",
         "note": "備前長船刀剣博物館蔵"
       },
       {
@@ -964,6 +971,8 @@
       },
       {
         "label": "短刀 銘 備州住長船勝光 長享二年九月日／於御陣作之",
+        "sword_id": "osafune-katsumitsu-tanto-1",
+        "smith_id": "osafune-katsumitsu",
         "note": "備前長船刀剣博物館蔵"
       },
       {
@@ -976,20 +985,25 @@
       },
       {
         "label": "太刀 銘 正恒",
+        "sword_id": "masatsune-tachi-9",
         "smith_id": "ko-bizen-masatsune",
         "note": "岡山県立博物館蔵"
       },
       {
         "label": "太刀 無銘（包平）",
+        "sword_id": "kanehira-tachi-1",
         "smith_id": "kanehira",
         "note": "林原美術館蔵"
       },
       {
         "label": "太刀 銘 近房",
+        "sword_id": "chikafusa-tachi-1",
+        "smith_id": "chikafusa",
         "note": "岡山県立博物館蔵"
       },
       {
         "label": "太刀 銘 真（以下切れ）",
+        "sword_id": "bizen-shin-tachi-1",
         "note": "名古屋刀剣博物館蔵"
       },
       {
@@ -999,6 +1013,8 @@
       },
       {
         "label": "刀 無銘（利恒）",
+        "sword_id": "toshitsune-katana-1",
+        "smith_id": "ko-bizen-toshitsune",
         "note": "備前長船刀剣博物館蔵"
       },
       {
@@ -1008,6 +1024,7 @@
       },
       {
         "label": "太刀 朱銘 友成",
+        "sword_id": "ko-bizen-tomonari-tachi-9",
         "smith_id": "ko-bizen-tomonari",
         "note": "名古屋刀剣博物館蔵"
       },
@@ -1031,6 +1048,7 @@
       },
       {
         "label": "太刀 銘 信房",
+        "sword_id": "nobufusa-tachi-5",
         "note": "林原美術館蔵"
       },
       {

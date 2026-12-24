@@ -40025,5 +40025,392 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "fujiwara-toshimitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国長船住藤原俊光造／昭和三十年十一月吉祥日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fujiwara-toshimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和30年（1955）",
+    "blade_length_cm": 68.5,
+    "sori_cm": 2.1,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.2。銘、刃長68.5・反り2.1、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "2 太刀 銘 備前国長船住藤原俊光造／昭和三十年十一月吉祥日 68.5 2.1 昭和30年（1955年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-yoshifusa-tachi-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "小太刀 吉房"
+    ],
+    "blade_type": "太刀",
+    "mei": "吉房",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-yoshifusa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代中期",
+    "blade_length_cm": 55.0,
+    "sori_cm": 1.4,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃長55.0cm。ふつうの太刀より短い「小太刀」。",
+        "source_urls": [
+          "https://www.city.setouchi.lg.jp/site/token/1315.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.3。銘、刃長55.0・反り1.4、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "3 小太刀 銘 吉房 55.0 1.4 鎌倉時代中期（13世紀） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshii-kiyonori-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "備前国吉井住清則／寛正三年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yoshii-kiyonori",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代中期・寛正3年（1462）",
+    "blade_length_cm": 64.2,
+    "sori_cm": 1.5,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.10。銘、刃長64.2・反り1.5、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "10 刀 銘 備前国吉井住清則／寛正三年二月日 64.2 1.5 室町時代中期（1462年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-morikage-wakizashi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "備州長船盛景",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-morikage",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "南北朝時代",
+    "blade_length_cm": 34.0,
+    "sori_cm": 0.7,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.11。銘、刃長34.0・反り0.7、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "11 脇指 銘 備州長船盛景 34.0 0.7 南北朝時代（14世紀） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-katsumitsu-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "備州住長船勝光 長享二年九月日／於御陣作之",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-katsumitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代後期・長享2年（1488）",
+    "blade_length_cm": 23.4,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "裏に「於御陣作之」（御陣で、これを作った）と刻む。戦の陣中で作ったことを伝える銘。",
+        "source_urls": [
+          "https://www.city.setouchi.lg.jp/site/token/1315.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.13。銘、刃長23.4、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "13 短刀 銘 備州住長船勝光 長享二年九月日／於御陣作之 23.4 なし 室町時代後期（1488年） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "toshitsune-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-toshitsune",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代初期",
+    "blade_length_cm": 80.0,
+    "sori_cm": 2.9,
+    "holder_venue_id": "bizen-osafune-token-museum",
+    "holder_text": "備前長船刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.21。無銘、刃長80.0・反り2.9、当館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "21 刀 無銘 （利恒） 80.0 2.9 鎌倉時代初期（13世紀） 当館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masatsune-tachi-9",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "岡山県立博物館には、作者の違う「正恒」の太刀がもう1口ある（古青江派。岡山県の指定文化財）。",
+    "blade_type": "太刀",
+    "mei": "正恒",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-masatsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "平安時代後期",
+    "blade_length_cm": 76.4,
+    "sori_cm": 1.8,
+    "holder_venue_id": "okayama-prefectural-museum",
+    "holder_text": "岡山県立博物館",
+    "provenance": "個人→岡山県立博物館（2009年ごろ寄贈）",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.16。銘、刃長76.4・反り1.8、岡山県立博物館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "16 太刀 銘 正恒 76.4 1.8 平安時代後期（12世紀） 岡山県立博物館蔵"
+      },
+      {
+        "url": "https://www.pref.okayama.jp/img/kenhaku/data/publish/dayori073.pdf",
+        "title": "岡山県立博物館だより73号（2010年3月。「正恒」銘の太刀の寄贈と記念の特別陳列、古備前の刀工、重要美術品の認定）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/419471.pdf",
+        "title": "岡山県立博物館 出品目録（2023年4月〜5月。同館所蔵の「太刀 銘 正恒（古備前）」、重要美術品の印）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/261312.pdf",
+        "title": "岡山県の指定文化財「太刀正恒（古青江）」（岡山県立博物館にある、もう1口の正恒。刃長73.1）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikafusa-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "近房",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "chikafusa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代末期〜鎌倉時代初期",
+    "blade_length_cm": 68.7,
+    "sori_cm": 1.8,
+    "holder_venue_id": "okayama-prefectural-museum",
+    "holder_text": "岡山県立博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.18。銘、刃長68.7・反り1.8、岡山県立博物館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "18 太刀 銘 近房 68.7 1.8 平安時代末期～鎌倉時代初期 （12世紀） 岡山県立博物館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanehira-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "kanehira",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代後期",
+    "blade_length_cm": 75.1,
+    "sori_cm": 2.0,
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.17。無銘、刃長75.1・反り2.0、林原美術館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "17 太刀 無銘 （包平） 75.1 2.0 平安時代後期（12世紀） 林原美術館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobufusa-tachi-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "信房",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "鎌倉時代前期",
+    "blade_length_cm": 68.0,
+    "sori_cm": 2.2,
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.28。銘、刃長68.0・反り2.2、林原美術館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "28 太刀 銘 信房 68.0 2.2 鎌倉時代前期（13世紀） 林原美術館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-tomonari-tachi-9",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "友成",
+    "mei_kind": "朱銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-tomonari",
+        "basis": "極め"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代末期",
+    "blade_length_cm": 74.9,
+    "sori_cm": 2.6,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.23。朱銘、刃長74.9・反り2.6、名古屋刀剣博物館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "23 太刀 朱銘 友成 74.9 2.6 平安時代末期（12世紀） 名古屋刀剣博物館蔵"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-shin-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "銘の「真」より下が切れているため、作者の名は分からない。",
+    "blade_type": "太刀",
+    "mei": "真（以下切れ）",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "鎌倉時代初期",
+    "blade_length_cm": 71.3,
+    "sori_cm": 2.2,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」展示品一覧（No.19。銘、刃長71.3・反り2.2、名古屋刀剣博物館蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "19 太刀 銘 真（以下切れ） 71.3 2.2 鎌倉時代初期（13世紀） 名古屋刀剣博物館蔵"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
