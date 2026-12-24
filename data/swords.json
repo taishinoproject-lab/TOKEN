@@ -39955,7 +39955,7 @@
       },
       {
         "part": "姿",
-        "text": "幅が広く、脇指としては長め。そのわりに、とても薄く作られている。",
+        "text": "幅が広く、長さものびた、南北朝時代らしい姿。刀身はとても薄く作られている。",
         "source_urls": [
           "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e9%95%b7%e8%b0%b7%e9%83%a8%e5%9b%bd%e4%bf%a1/"
         ]
@@ -40428,7 +40428,7 @@
         "basis": "在銘"
       }
     ],
-    "designation": "未指定",
+    "designation": "不明",
     "era": "南北朝時代末期〜室町時代初期",
     "blade_length_cm": 68.0,
     "sori_cm": 2.1,
@@ -40514,33 +40514,6 @@
         "title": "文化遺産オンライン「刀 銘 備州長船源兵衛尉祐定作／天正五年八月日」（九州国立博物館の別の刀。祐定の同名の刀工と、源兵衛尉などの通称の説明）",
         "retrieved_at": "2026-12-25",
         "quote": "刀　銘　備州長船源兵衛尉祐定作／天正五年八月日"
-      }
-    ],
-    "confidence": "confirmed"
-  },
-  {
-    "id": "unji-katana-2",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "刀",
-    "mei": "雲次",
-    "mei_kind": "額銘",
-    "attributions": [
-      {
-        "smith_id": "unji",
-        "basis": "在銘"
-      }
-    ],
-    "designation": "不明",
-    "era": "鎌倉時代〜南北朝時代",
-    "holder_venue_id": "okayama-prefectural-museum",
-    "holder_text": "岡山県立博物館",
-    "sources": [
-      {
-        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
-        "title": "岡山県立博物館 出品目録（平常展「日本刀―備前と山城―」、No.18「刀 額銘 雲次」、同館蔵。寸法の記載なし）",
-        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -40809,6 +40782,7 @@
     "go": null,
     "go_reading": null,
     "aliases": [],
+    "name_note": "「国清」の名は、幕末まで10代受け継がれた。どの代かは、展示の一覧に書かれていない。",
     "blade_type": "刀",
     "mei": "山城守藤原国清",
     "mei_kind": "銘",
@@ -40824,15 +40798,6 @@
     "sori_cm": 1.4,
     "holder_text": "越葵文庫（福井市立郷土歴史博物館に寄託）",
     "provenance": "越前松平家→越葵文庫",
-    "highlights": [
-      {
-        "part": "銘",
-        "text": "「山城守藤原国清」の銘のほかに、菊の紋を刻む。朝廷から「山城守」の名のりを許されたあとの、初代国清の作。",
-        "source_urls": [
-          "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf"
-        ]
-      }
-    ],
     "sources": [
       {
         "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
@@ -40841,7 +40806,7 @@
       },
       {
         "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/165.pdf",
-        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（越葵文庫の「刀 銘（菊紋）山城守藤原国清」を、越前松平家に伝わる初代国清の作として写真で紹介。国清の経歴と菊の紋）",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.165「福井城下の刀鍛冶」（国清の経歴と、国清の名が10代続いたこと）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -40928,7 +40893,7 @@
     "aliases": [],
     "name_note": "「安吉」を名のる刀工は複数いる。どの安吉かは、出品リストに書かれていない。",
     "blade_type": "脇指",
-    "mei": "安𠮷",
+    "mei": "安吉",
     "mei_kind": "銘",
     "attributions": [],
     "designation": "未指定",
@@ -41012,7 +40977,7 @@
     "go_reading": null,
     "aliases": [],
     "blade_type": "脇指",
-    "mei": "虎徹興里作／寛文五年三月𠮷日",
+    "mei": "虎徹興里作／寛文五年三月吉日",
     "mei_kind": "銘",
     "attributions": [
       {
@@ -41105,7 +41070,7 @@
     "go_reading": null,
     "aliases": [],
     "blade_type": "太刀",
-    "mei": "濃州関住人奈良太郎藤原兼永／耐錆鋼以作之（葵紋）献上 名古屋市ヨリ皇太子殿下髙砂御太刀寫 昭和九年二月𠮷日 彫刻同作",
+    "mei": "濃州関住人奈良太郎藤原兼永／耐錆鋼以作之（葵紋）献上 名古屋市ヨリ皇太子殿下髙砂御太刀寫 昭和九年二月吉日 彫刻同作",
     "mei_kind": "銘",
     "attributions": [],
     "designation": "未指定",
@@ -41165,7 +41130,7 @@
     "aliases": [],
     "name_note": "「祐定」を名のる刀工は何人もいて、「与三左衛門尉」という通称で区別される。",
     "blade_type": "刀",
-    "mei": "備前國住長船与三左衛門尉祐定／天文亖年二月𠮷日",
+    "mei": "備前國住長船与三左衛門尉祐定／天文亖年二月吉日",
     "mei_kind": "銘",
     "attributions": [],
     "designation": "未指定",
@@ -41176,29 +41141,6 @@
       {
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
         "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.10「刀 銘 備前國住長船与三左衛門尉祐定 天文亖年二月吉日」、天文4年、佐野美術館。指定の印なし。寸法の記載なし）",
-        "retrieved_at": "2026-12-25"
-      }
-    ],
-    "confidence": "confirmed"
-  },
-  {
-    "id": "yasuyoshi-wakizashi-2",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "name_note": "「安吉」を名のる刀工は複数いる。どの安吉かは、出品リストに書かれていない。",
-    "blade_type": "脇指",
-    "mei": "安𠮷",
-    "mei_kind": "銘",
-    "attributions": [],
-    "designation": "未指定",
-    "era": "南北朝時代・14世紀",
-    "holder_venue_id": "sano-art-museum",
-    "holder_text": "佐野美術館",
-    "sources": [
-      {
-        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
-        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.46「脇指 銘 安吉」、南北朝時代、佐野美術館。指定の印なし。寸法の記載なし）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -41262,30 +41204,6 @@
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
         "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.37「刀 銘 奉納熱田神宮大前 皇紀弐千六百七拾四年八月朔日 倣 一 周防國杉田善昭作之 平成二十四年三月日筑州住光代銘」、平成24年、熱田神宮。指定の印なし。寸法の記載なし）",
         "retrieved_at": "2026-12-25"
-      }
-    ],
-    "confidence": "confirmed"
-  },
-  {
-    "id": "sunshu-yasutsugu-katana-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "name_note": "「康継」の名は、何代も受け継がれた。どの代かは、作品リストに書かれていない。",
-    "blade_type": "刀",
-    "mei": "以南蛮鉄於駿州越前康継",
-    "mei_kind": "銘",
-    "attributions": [],
-    "designation": "未指定",
-    "era": "江戸時代・17世紀",
-    "holder_venue_id": "tokugawa-art-museum",
-    "holder_text": "徳川美術館",
-    "sources": [
-      {
-        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
-        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日。No.15「刀 銘 以南蛮鉄於駿州越前康継」、江戸・17世紀。指定の印なし。寸法の記載なし）",
-        "retrieved_at": "2026-12-25",
-        "quote": "15 刀 銘 以南蛮鉄於駿州越前康継 江戸 17"
       }
     ],
     "confidence": "confirmed"
@@ -41427,10 +41345,8 @@
     "id": "tonbo-kiri-utsushi",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "蜻蛉切写"
-    ],
-    "name_note": "名槍「蜻蛉切」の写し。本物の蜻蛉切とは別の槍。",
+    "aliases": [],
+    "name_note": "東京国立博物館での名は「大笹穂槍（蜻蛉切写）」。名槍「蜻蛉切」を写したもので、本物とは別の槍。",
     "blade_type": "槍",
     "mei": "世傳蜻蛉切効正真作　形摸而固山備前介藤原宗次鋳之／于時弘化四年丁未年八月　同年十月三日於千住眉間数多突通返良業突手山田吉利",
     "mei_kind": "銘",
@@ -41515,7 +41431,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/466309",
-        "title": "文化遺産オンライン「刀 銘筑州住源信国吉包 以南蛮鉄之作」（作者、時代、銘文、東京国立博物館）",
+        "title": "文化遺産オンライン「刀 銘筑州住源信国吉包 以南蛮鉄之作」（作者、時代、銘文、東京国立博物館。ColBase へのリンクの列品番号は F-334）",
         "retrieved_at": "2026-12-25",
         "quote": "信国吉包 江戸時代・17世紀 1口 銘文：銘 筑州住源信国吉包 ; 以南蛮鉄之作"
       },
@@ -41581,108 +41497,6 @@
       {
         "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
         "title": "京都国立博物館「館外での作品公開」（長野県立美術館「名刀物語」に E甲466 を出品）",
-        "retrieved_at": "2026-12-25"
-      }
-    ],
-    "confidence": "confirmed"
-  },
-  {
-    "id": "naritaka-tachi-2",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "name_note": "静岡県の指定文化財。平成26年（2014）指定。",
-    "blade_type": "太刀",
-    "mei": "成高",
-    "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "ko-bizen-naritaka",
-        "basis": "在銘"
-      }
-    ],
-    "designation": "未指定",
-    "era": "鎌倉時代初期",
-    "blade_length_cm": 78.2,
-    "sori_cm": 3.2,
-    "holder_text": "静岡県磐田市（所有者の記載なし）",
-    "highlights": [
-      {
-        "part": "姿",
-        "text": "腰（手元に近いところ）で大きく反る。鎌倉時代の初めごろの備前（岡山県）の太刀らしい姿。",
-        "source_urls": [
-          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041884/1004985/1021404.html"
-        ]
-      },
-      {
-        "part": "茎",
-        "text": "持ち手に入る茎は、作られたときの形のまま。目釘の穴は1つで、「成高」の銘がある。",
-        "source_urls": [
-          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041884/1004985/1021404.html"
-        ]
-      }
-    ],
-    "official_image_url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041884/1004985/1021404.html",
-    "sources": [
-      {
-        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041884/1004985/1021404.html",
-        "title": "静岡県「しずおか文化財ナビ 太刀 銘 成高」（県指定、磐田市、刃長78.2・反り3.2・茎長20.8、姿と茎、鎌倉時代初期の備前の作とする説明。普段は公開していない）",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
-        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「成高」太刀、刃長78.2・反り3.2、鎌倉時代）",
-        "retrieved_at": "2026-12-25"
-      }
-    ],
-    "confidence": "confirmed"
-  },
-  {
-    "id": "ogoma-sota-tachi-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "name_note": "静岡県の指定文化財。昭和39年（1964）指定。",
-    "blade_type": "太刀",
-    "mei": "小駒宗太平胤長造／弘化丙午冬爲小川爲綏",
-    "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "ogoma-sota",
-        "basis": "在銘"
-      }
-    ],
-    "designation": "未指定",
-    "era": "江戸時代・弘化3年（1846）",
-    "blade_length_cm": 80.6,
-    "sori_cm": 1.8,
-    "holder_text": "静岡県藤枝市（所有者の記載なし）",
-    "highlights": [
-      {
-        "part": "刃文",
-        "text": "丁子の実のような形が、いくつも重なって続く華やかな刃文。",
-        "source_urls": [
-          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html"
-        ]
-      },
-      {
-        "part": "銘",
-        "text": "弘化3年（1846）の冬に、小川為綏という人のために作ったと刻む。",
-        "source_urls": [
-          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html"
-        ]
-      }
-    ],
-    "official_image_url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html",
-    "sources": [
-      {
-        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html",
-        "title": "静岡県「しずおか文化財ナビ 太刀 銘（小駒宗太平胤長造 弘化丙午冬爲小川爲綏）」（県指定、藤枝市、長さ80.6・反り1.8、刃文、作者。普段は公開していない）",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
-        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「小駒宗太平胤長造／弘化丙午冬為小川為綏」、分類は「刀」、刃長80.7・反り1.8）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -41972,7 +41786,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "「奉上」で始まる、神社へ納めたときの銘。国府（豊川市国府町）に住む国佐が、地元の大社神社に奉納した。",
+        "text": "「奉上」で始まる、神社へ納めたときの銘。国府（豊川市国府町）に住む国佐が作り、大社神社に奉納された太刀。",
         "source_urls": [
           "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
           "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html"
@@ -42082,53 +41896,6 @@
       {
         "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
         "title": "土浦市立博物館 今月の土屋家刀剣（資料番号55「刀 無銘（三原）」、備後、室町時代初期、松平伊予守定郷からの贈り物との見方、代金子拾五枚の折紙。寸法の記載なし）",
-        "retrieved_at": "2026-12-25"
-      }
-    ],
-    "confidence": "confirmed"
-  },
-  {
-    "id": "sanjo-munechika-tachi-3",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "太刀",
-    "mei": "無銘",
-    "mei_kind": "無銘",
-    "attributions": [
-      {
-        "smith_id": "sanjo-munechika",
-        "basis": "伝"
-      }
-    ],
-    "designation": "不明",
-    "era": "平安時代後期〜鎌倉時代初期",
-    "holder_text": "真清田神社（愛知県一宮市）",
-    "sources": [
-      {
-        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
-        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.43「太刀 無銘 伝 三条宗近」、真清田神社所蔵。寸法の記載なし）",
-        "retrieved_at": "2026-12-25"
-      }
-    ],
-    "confidence": "confirmed"
-  },
-  {
-    "id": "masumida-nagahiro-tachi-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "太刀",
-    "mei": "長廣作",
-    "mei_kind": "銘",
-    "attributions": [],
-    "designation": "不明",
-    "era": "室町時代・16世紀",
-    "holder_text": "真清田神社（愛知県一宮市）",
-    "sources": [
-      {
-        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
-        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.44「太刀 銘「長廣作」」、真清田神社所蔵。寸法の記載なし）",
         "retrieved_at": "2026-12-25"
       }
     ],

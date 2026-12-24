@@ -1907,7 +1907,6 @@
       },
       {
         "label": "刀 銘 以南蛮鉄於駿州越前康継",
-        "sword_id": "sunshu-yasutsugu-katana-1",
         "note": "目録の期間の欄（Ａ〜Ｃ）に記号がなく、会期を通して展示"
       },
       {
@@ -2188,7 +2187,6 @@
       },
       {
         "label": "脇指 銘 安吉",
-        "sword_id": "yasuyoshi-wakizashi-2",
         "note": "佐野美術館蔵"
       },
       {
@@ -3688,7 +3686,6 @@
       },
       {
         "label": "太刀 銘 成高",
-        "sword_id": "naritaka-tachi-2",
         "smith_id": "ko-bizen-naritaka",
         "note": "刀工: 成高"
       },
@@ -3704,7 +3701,6 @@
       },
       {
         "label": "刀 銘 小駒宗太平胤長造／弘化丙午冬為小川為綏",
-        "sword_id": "ogoma-sota-tachi-1",
         "smith_id": "ogoma-sota",
         "note": "刀工: 胤長"
       },
@@ -3851,7 +3847,6 @@
       },
       {
         "label": "太刀 無銘 伝 三条宗近",
-        "sword_id": "sanjo-munechika-tachi-3",
         "smith_id": "sanjo-munechika",
         "period_ids": [
           "11月19日〜12月27日"
@@ -3860,7 +3855,6 @@
       },
       {
         "label": "太刀 銘「長廣作」",
-        "sword_id": "masumida-nagahiro-tachi-1",
         "period_ids": [
           "11月19日〜12月27日"
         ],
@@ -5318,7 +5312,6 @@
       },
       {
         "label": "刀 額銘 雲次",
-        "sword_id": "unji-katana-2",
         "smith_id": "unji",
         "note": "鎌倉〜南北朝時代。岡山県立博物館蔵"
       },
