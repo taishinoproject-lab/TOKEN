@@ -1690,7 +1690,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "まっすぐに近い、幅の広い刃文が土台。そこに細かな乱れや丁子が加わり、華やかに見える。",
+        "text": "まっすぐに近い、幅の広い刃文が土台。そこに乱れや丁子が加わり、華やかに見える。",
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e5%85%89/",
           "https://online.bunka.go.jp/heritages/detail/209779"
@@ -1700,7 +1700,8 @@
         "part": "地鉄",
         "text": "木目のような模様のところどころに、大きくゆったりした肌が交じる。",
         "source_urls": [
-          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e5%85%89/"
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e5%85%89/",
+          "https://online.bunka.go.jp/heritages/detail/209779"
         ]
       }
     ],
@@ -1728,7 +1729,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/209779",
-        "title": "文化遺産オンライン「太刀〈銘来国光〉」（刃文の特徴）",
+        "title": "文化遺産オンライン「太刀〈銘来国光〉」（刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀〈銘来国光／）"
       },
@@ -2187,16 +2188,24 @@
     "provenance": "観世家→徳川家康→徳川慶喜→有栖川宮熾仁親王→東京国立博物館",
     "highlights": [
       {
-        "part": "刃文",
-        "text": "沸の粒の美しさが見どころ。正宗は、師の新藤五国光の作風をさらに進め、沸を生かした刀を完成させた。",
+        "part": "地鉄",
+        "text": "地鉄のよさと、沸（刃文を作る細かな粒）のきらめきが、とくに優れるとされる。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/452056"
+          "https://emuseum.nich.go.jp/detail?content_base_id=100185"
         ]
       },
       {
-        "part": "作者",
-        "text": "正宗の代表作の一つとされる。茎に銘は残っていない。",
+        "part": "姿",
+        "text": "もとの長い刀を短くしたもの。身幅は、やや細め。",
         "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100185"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "銘はないが、梵字などの彫りものが残っている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100185",
           "https://online.bunka.go.jp/heritages/detail/452056"
         ]
       }
@@ -2215,9 +2224,14 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/452056",
-        "title": "文化遺産オンライン「刀（名物 観世正宗）」（東京国立博物館の登録。号の由来と伝来。正宗の代表作の一つで、沸の表現に優れること）",
+        "title": "文化遺産オンライン「刀（名物 観世正宗）」（東京国立博物館の登録。号の由来と伝来。無銘であること）",
         "retrieved_at": "2026-12-22",
         "quote": "刀（名物 観世正宗）"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100185",
+        "title": "e国宝「刀 無銘正宗（名物観世正宗）」（東京国立博物館、列品番号F-19916。地鉄・沸・身幅・茎の彫物の特徴）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -2447,13 +2461,6 @@
     "story": "細川忠興の愛刀。家臣36人をこの刀で手討ちにしたことから、三十六歌仙にちなんで名づけられたと伝えられる（確かな史料はない）。黒い鮫革を研ぎ出した拵（外装）は「歌仙拵」と呼ばれ、肥後拵の手本になった。",
     "highlights": [
       {
-        "part": "作者",
-        "text": "作者は、二代目の兼定。室町時代の後期に、美濃国の関（いまの岐阜県関市）で活躍した名工で、「之定」とも呼ばれる。",
-        "source_urls": [
-          "https://www.eiseibunko.com/end_exhibition/2016.html"
-        ]
-      },
-      {
         "part": "外装",
         "text": "「歌仙拵」は、江戸時代の前期に作られた外装。黒い漆を塗った鮫革を、研ぎ出して仕上げている。刀身と別の時期に展示されたこともある。",
         "source_urls": [
@@ -2465,7 +2472,7 @@
     "sources": [
       {
         "url": "https://www.eiseibunko.com/end_exhibition/2016.html",
-        "title": "永青文庫 過去の展覧会（2016年度）夏季展「歌仙兼定登場」（「刀 銘 濃州関住兼定作（歌仙兼定） 室町時代（16世紀）」、二代兼定（之定）作・細川忠興の愛刀との記載。作者の二代兼定（之定）と、歌仙拵が肥後拵の手本になったこと）",
+        "title": "永青文庫 過去の展覧会（2016年度）夏季展「歌仙兼定登場」（「刀 銘 濃州関住兼定作（歌仙兼定） 室町時代（16世紀）」、二代兼定（之定）作・細川忠興の愛刀との記載。歌仙拵が黒漆の鮫革を研ぎ出したもので、肥後拵の手本になったこと）",
         "retrieved_at": "2026-11-16"
       },
       {
@@ -2527,7 +2534,7 @@
       },
       {
         "part": "刃文",
-        "text": "明るく、冴えわたる刃文。細かく整った地鉄とあわせて、虎徹の刀作りの総仕上げといえる出来とされる。",
+        "text": "明るく、冴えた刃文。きめの細かい地鉄と一緒に見たい。虎徹が作風を完成させた時期の作とされる。",
         "source_urls": [
           "https://www.shusui-museum.jp/collection/%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%bd%8f%e6%9d%b1%e5%8f%a1%e5%b1%b1%e5%bf%8d%e5%b2%a1%e8%be%ba%e9%95%b7%e6%9b%bd%e6%a0%b9%e8%99%8e%e5%85%a5%e9%81%93/"
         ]
@@ -2535,7 +2542,7 @@
     ],
     "episodes": [
       {
-        "text": "虎徹は、もとは越前（いまの福井県）で甲冑を作っていたとされる。刀工になったのは、50歳を過ぎてから。鉄の扱いのうまさが、よく切れて美しい刀につながった。",
+        "text": "虎徹は、もとは越前（いまの福井県）で甲冑を作っていたとされる。刀作りの道に入ったのは、50歳を過ぎてからだった。",
         "source_urls": [
           "https://www.shusui-museum.jp/collection/%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e4%bd%8f%e6%9d%b1%e5%8f%a1%e5%b1%b1%e5%bf%8d%e5%b2%a1%e8%be%ba%e9%95%b7%e6%9b%bd%e6%a0%b9%e8%99%8e%e5%85%a5%e9%81%93/"
         ]
@@ -2626,7 +2633,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "細身で、反りが高い。作者の信房は、平安時代の終わりごろから備前で活躍した「古備前派」を代表する刀工。",
+        "text": "ほっそりとした刀身が、大きく反る。古備前派の刀工・信房の作で、優美な太刀の形。",
         "source_urls": [
           "https://prtimes.jp/main/html/rd/p/000000052.000184040.html"
         ]
