@@ -35842,5 +35842,366 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-tomomitsu-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "備州長船倫光／応安二年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-tomomitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・応安2年（1369）",
+    "sori_cm": 0.15,
+    "holder_text": "恵林寺",
+    "provenance": "柳沢吉保…恵林寺（宝永2年〔1705〕奉納）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "幅が広くて薄く、反りはごくわずか。長さは27.4cm。南北朝時代の短刀らしい形。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0001.html"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表は、溝の下に、剣に竜が巻きつく姿（倶利伽羅）をくずした形で彫る。裏には、梵字と溝がある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6173"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "倫光は兼光の子と伝わる長船の名工。この短刀は出来がよく、兼光の優れた作にも見劣りしない。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0001.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "恵林寺で武田信玄の133回忌が営まれたとき、施主の柳沢吉保が、来国長の太刀と一緒に納めた。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0001.html",
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0002.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0001.html",
+    "sources": [
+      {
+        "url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0001.html",
+        "title": "山梨県「山梨の文化財ガイド 短刀 備州長船倫光 応安二年八月日」（銘、長さ27.4cm・反り0.15cm、姿、作者の説明、柳沢吉保の奉納）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0002.html",
+        "title": "山梨県「山梨の文化財ガイド 太刀 銘 来国長」（倫光の短刀が、信玄の133回忌に太刀と一緒に奉納されたこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6173",
+        "title": "国指定文化財等データベース「短刀〈銘備州長船倫光／応安二年八月日〉」（指定番号01284、時代、長27.4cm、刃文と彫刻、所有者 恵林寺）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kuninaga-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "来国長",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kuninaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_text": "恵林寺",
+    "provenance": "武田信玄（所用と伝わる）…柳沢吉保…恵林寺（宝永2年〔1705〕奉納）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、乱れがまじる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6172"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "鞘には、柳沢家の家紋・四ツ花菱を蒔絵で散らす。太刀を納めたころに作られたとみられる糸巻太刀拵。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0002.html"
+        ]
+      },
+      {
+        "part": "付属品",
+        "text": "奉納の目録1通と、本阿弥光忠の折紙（鑑定書）が付く。折紙は、奉納と同じ宝永2年のもの。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6172"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "武田信玄が身につけた太刀と伝わる。宝永2年（1705）、恵林寺で信玄の133回忌が営まれたとき、施主をつとめた柳沢吉保が、倫光の短刀とともに納めた。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0002.html",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6172"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0002.html",
+    "sources": [
+      {
+        "url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0002.html",
+        "title": "山梨県「山梨の文化財ガイド 太刀 銘 来国長 附糸巻太刀拵」（銘、長さ79.3cm・反り2.5cm、武田信玄の所用の伝え、柳沢吉保の奉納、拵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6172",
+        "title": "国指定文化財等データベース「太刀〈銘来国長／〉」（指定番号01283、時代、長79.4・反2.4、刃文と茎、武田晴信〔信玄〕所用・柳沢吉保寄進、付属の折紙と目録、所有者 恵林寺）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshioka-ichimonji-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "一",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yoshioka-ichimonji",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代末期",
+    "holder_text": "武田神社",
+    "provenance": "三条家…三条実美…武田神社（奉納）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「一」の1字だけを切る。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0003.html",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6170"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子の実の形が連なる刃文。姿と刃文、「一」の字の書きぶりから、吉岡一文字派の作と鑑定されている。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0003.html",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6170"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "金の蒔絵で花菱を描いた鞘の、糸巻太刀拵。刀身よりずっと新しく、近代に作られた。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0003.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "武田信玄の正室は、三条家の出の三条夫人。その縁で、明治時代の太政大臣・三条実美が、武田神社ができるよう願って、家に伝わるこの太刀を納めた。",
+        "source_urls": [
+          "https://www.takedajinja.or.jp/4_homotsu.html",
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0003.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0003.html",
+    "sources": [
+      {
+        "url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0003.html",
+        "title": "山梨県「山梨の文化財ガイド 太刀 銘 一」（銘、長さ64.5cm・反り2.88cm、吉岡一文字とする鑑定、拵、三条実美の奉納）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6170",
+        "title": "国指定文化財等データベース「太刀〈銘一／〉」（指定番号01281、長64.2・反2.8、刃文と茎、三条実美の寄進、所有者 武田神社）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.takedajinja.or.jp/4_homotsu.html",
+        "title": "甲斐 武田神社「宝物殿」（「吉岡一文字」の太刀、三条実美の奉納のいわれ、宝物殿の案内）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-tsuneie-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船経家／文安二年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-tsuneie",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・文安2年（1445）",
+    "sori_cm": 1.9,
+    "holder_text": "北口本宮冨士浅間神社",
+    "provenance": "秋元喬朝（谷村城主）…北口本宮冨士浅間神社（奉納）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "おだやかな、まっすぐの刃文。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0004.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "裏に「文安二年二月日」とある。この年号から、室町時代の、3代目の経家の作とみられている。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0004.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "桐の紋を蒔絵にした鞘の、糸巻太刀拵が付く。太刀が納められたころに作られたらしい。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0004.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "谷村城（山梨県）の城主だった秋元喬朝が、神社に納めた。",
+        "source_urls": [
+          "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0004.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0004.html",
+    "sources": [
+      {
+        "url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0004.html",
+        "title": "山梨県「山梨の文化財ガイド 太刀 備州長船経家 文安二年二月日 附糸巻太刀拵」（銘、長さ70.8cm・反り1.9cm、刃文、谷村城主秋元喬朝の奉納、拵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6171",
+        "title": "国指定文化財等データベース「太刀〈銘備州長船経家／文安二年二月日〉」（指定番号01282、時代、所有者 北口本宮富士浅間神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shida-otachi",
+    "go": "志田大太刀",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "大太刀",
+    "mei": "南無正八幡大菩薩右恵門烝家盛／南無唵麾利支天源定重応永廿二年十二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-iemori-oei",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・応永22年（1415）",
+    "blade_length_cm": 220.4,
+    "holder_text": "彌彦神社",
+    "story": "越後国の夏戸（新潟県）の城主・志田定重が作らせて、神社に納めた大太刀。奉納した人の名から「志田大太刀」と呼ばれる。",
+    "provenance": "志田定重…彌彦神社（応永22年〔1415〕奉納）",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "刃だけで220.4cm、手に持つ部分の茎も101.5cm。重要文化財の反りのある刀では、日本でいちばん大きい。",
+        "source_urls": [
+          "https://www.vill.yahiko.niigata.jp/culture/?content=573"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆったりと波打つ、変化のある刃文。表と裏に、太い溝を彫る。",
+        "source_urls": [
+          "https://www.vill.yahiko.niigata.jp/culture/?content=573"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "練った革を13枚重ねた、丸い鐔が残る。鉄のはばき（刃の根元の金具）も伝わる。",
+        "source_urls": [
+          "https://www.vill.yahiko.niigata.jp/culture/?content=573"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "慶長15年（1610）、越後を見回っていた佐渡金山の奉行・大久保長安が、神社でこの太刀に出会った。大きさと出来ばえに驚いて江戸へ運ばせ、2代将軍・徳川秀忠に見せたと伝わる。",
+        "source_urls": [
+          "https://www.yahiko-jinjya.or.jp/meguru/homotsuden/detail.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/131527",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131527",
+        "title": "文化遺産オンライン「大太刀〈銘南無正八幡大菩薩右恵門烝家盛／南無唵麾利支天源定重応永廿二年十二月日〉」（銘、時代、指定、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "大太刀〈銘南無正八幡大菩薩右恵門烝家盛／南無唵麾利支天源定重応永廿二年十二月日〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131527",
+        "title": "文化遺産オンライン「大太刀〈銘南無正八幡大菩薩右恵門烝家盛／南無唵麾利支天源定重応永廿二年十二月日〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "1口 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 弥彦神社"
+      },
+      {
+        "url": "https://www.yahiko-jinjya.or.jp/meguru/homotsuden/detail.html",
+        "title": "彌彦神社「彌彦神社の宝物」（「志田大太刀」の呼び名、銘、志田定重の奉納、徳川秀忠の上覧の伝え）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.vill.yahiko.niigata.jp/culture/?content=573",
+        "title": "弥彦村「国重要文化財 大太刀 附 革鐔」（刃渡り220.4cm、茎101.5cm、刃文と彫刻、奉納の経緯、付属の革鐔）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.yahiko-jinjya.or.jp/meguru/homotsuden/index.html",
+        "title": "彌彦神社「宝物殿」（拝観時間、休館日）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6160",
+        "title": "国指定文化財等データベース「大太刀〈銘南無正八幡大菩薩右恵門烝家盛／南無唵麾利支天源定重応永廿二年十二月日〉」（指定番号01266、時代、所有者 弥彦神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
