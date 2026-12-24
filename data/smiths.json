@@ -5724,5 +5724,143 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bitchu-moritoshi",
+    "name": "守利",
+    "reading": "もりとし",
+    "aliases": [],
+    "province": "備中国",
+    "era": "鎌倉時代初期",
+    "description": "秋水美術館の太刀に「守利」の銘がある刀工。館の目録は、備中国（岡山県西部）の鎌倉時代初期の作としている。国宝の太刀を作った守利と同じ刀工かどうかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 守利 77.2 2.5 鎌倉時代初期 備中国 裏 表"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-norinari",
+    "name": "則成",
+    "reading": "のりなり",
+    "aliases": [],
+    "province": "備前国",
+    "era": "鎌倉時代初期",
+    "description": "秋水美術館の太刀に「則成」の銘がある刀工。館の目録は、備前国（岡山県南東部）の鎌倉時代初期の作としている。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 則成 70.6 2.4 鎌倉時代初期 備前国 裏 表"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nakahara-kunimune",
+    "name": "中原国宗",
+    "reading": "なかはらくにむね",
+    "aliases": [],
+    "province": "備前国",
+    "era": "鎌倉時代後期",
+    "description": "嘉元4年（1306）の年号と「中原国宗」の銘がある太刀を残した、備前国（岡山県南東部）の刀工（秋水美術館の目録による）。「備前三郎」と呼ばれる国宗との関係は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 嘉元二二年五月日 中原国宗 76.1 2.7 鎌倉時代後期 備前国 秋田藩佐竹家伝来 裏 表"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "uda-kunimitsu",
+    "name": "国光",
+    "reading": "くにみつ",
+    "aliases": [
+      "宇多国光"
+    ],
+    "school": "宇多派",
+    "province": "越中国",
+    "era": "鎌倉時代末期",
+    "description": "越中国（富山県）の宇多派の刀工。秋水美術館に「宇多国光」と銘のある太刀がある。宇多派は、室町時代にも越中で活動した（同館による）。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "特別重要刀剣 太刀 銘 宇多国光 69.0 1.6 鎌倉時代末期 越中国 表 裏"
+      },
+      {
+        "url": "https://www.shusui-museum.jp/collection/",
+        "title": "秋水美術館「コレクション」（越中国の刀工と宇多派の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamashiro-kunimasa",
+    "name": "国正",
+    "reading": "くにまさ",
+    "aliases": [],
+    "province": "山城国",
+    "era": "江戸時代初期",
+    "description": "山城国（京都府）の刀工。秋水美術館に「国正」と銘のある刀がある。くわしい系統は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 国正 67.5 2.6 江戸時代初期 山城国 表 裏"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echigonokami-kanesada",
+    "name": "包貞",
+    "reading": "かねさだ",
+    "aliases": [
+      "越後守包貞"
+    ],
+    "province": "摂津国",
+    "era": "江戸時代前期",
+    "description": "「越後守包貞」と銘を切った、摂津国（大阪府など）の刀工（秋水美術館の目録による）。同じ名を継いだ刀工がいるかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 刀 銘 越後守包貞 76.6 0.9 江戸時代前期 摂津国 表 裏"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kawachinokami-kunisuke",
+    "name": "国助",
+    "reading": "くにすけ",
+    "aliases": [
+      "河内守国助"
+    ],
+    "province": "摂津国",
+    "era": "江戸時代前期",
+    "description": "「河内守国助」と銘を切った、摂津国（大阪府など）の刀工（秋水美術館の目録による）。代は確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "秋水美術館「ウラもオモテも―秋水の美―」展示作品目録（名前・国・時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "重要刀剣 刀 銘 河内守国助 76.0 1.0 江戸時代前期 摂津国 表 裏"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

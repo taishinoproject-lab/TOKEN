@@ -2910,6 +2910,8 @@
     "exhibits": [
       {
         "label": "特別重要刀剣 太刀 銘 守利",
+        "sword_id": "bitchu-moritoshi-tachi-1",
+        "smith_id": "bitchu-moritoshi",
         "period_ids": [
           "前期",
           "後期"
@@ -2918,6 +2920,8 @@
       },
       {
         "label": "特別重要刀剣 太刀 銘 則成",
+        "sword_id": "bizen-norinari-tachi-1",
+        "smith_id": "bizen-norinari",
         "period_ids": [
           "前期",
           "後期"
@@ -2926,6 +2930,7 @@
       },
       {
         "label": "特別重要刀剣 太刀 銘 延吉",
+        "sword_id": "senjuin-nobuyoshi-tachi-2",
         "smith_id": "senjuin-nobuyoshi",
         "period_ids": [
           "前期",
@@ -2935,6 +2940,7 @@
       },
       {
         "label": "特別重要刀剣 太刀 銘 定利",
+        "sword_id": "ayanokoji-sadatoshi-tachi-4",
         "smith_id": "ayanokoji-sadatoshi",
         "period_ids": [
           "前期",
@@ -2954,6 +2960,7 @@
       },
       {
         "label": "重要刀剣 太刀 銘 雲生",
+        "sword_id": "unsho-tachi-6",
         "smith_id": "unsho",
         "period_ids": [
           "前期",
@@ -2973,6 +2980,8 @@
       },
       {
         "label": "特別重要刀剣 太刀 銘 嘉元二二年五月日 中原国宗",
+        "sword_id": "nakahara-kunimune-tachi-1",
+        "smith_id": "nakahara-kunimune",
         "period_ids": [
           "前期",
           "後期"
@@ -2981,6 +2990,7 @@
       },
       {
         "label": "重要刀剣 短刀 銘 則重",
+        "sword_id": "norishige-tanto-4",
         "smith_id": "norishige",
         "period_ids": [
           "前期",
@@ -2990,6 +3000,7 @@
       },
       {
         "label": "重要刀剣 刀 無銘 則重 （金象嵌）二ツ胴落 中川勘左衛門正宜（花押）",
+        "sword_id": "norishige-katana-2",
         "smith_id": "norishige",
         "period_ids": [
           "前期",
@@ -3029,6 +3040,8 @@
       },
       {
         "label": "重要刀剣 脇指 銘 長谷部国信",
+        "sword_id": "hasebe-kuninobu-wakizashi-1",
+        "smith_id": "hasebe-kuninobu",
         "period_ids": [
           "前期",
           "後期"
@@ -3037,6 +3050,8 @@
       },
       {
         "label": "重要刀剣 脇指 銘 長谷部国信",
+        "sword_id": "hasebe-kuninobu-wakizashi-2",
+        "smith_id": "hasebe-kuninobu",
         "period_ids": [
           "前期",
           "後期"
@@ -3045,6 +3060,7 @@
       },
       {
         "label": "重要刀剣 短刀 銘 長谷部国重",
+        "sword_id": "hasebe-kunishige-tanto-2",
         "smith_id": "hasebe-kunishige",
         "period_ids": [
           "前期",
@@ -3054,6 +3070,7 @@
       },
       {
         "label": "特別重要刀剣 刀 金象嵌銘 長谷部国重",
+        "sword_id": "hasebe-kunishige-katana-1",
         "smith_id": "hasebe-kunishige",
         "period_ids": [
           "前期",
@@ -3063,6 +3080,7 @@
       },
       {
         "label": "重要刀剣 刀 無銘 伝江",
+        "sword_id": "go-yoshihiro-katana-2",
         "smith_id": "go-yoshihiro",
         "period_ids": [
           "前期",
@@ -3072,6 +3090,8 @@
       },
       {
         "label": "特別重要刀剣 太刀 銘 宇多国光",
+        "sword_id": "uda-kunimitsu-tachi-1",
+        "smith_id": "uda-kunimitsu",
         "period_ids": [
           "前期",
           "後期"
@@ -3090,6 +3110,8 @@
       },
       {
         "label": "特別重要刀剣 刀 銘 備州長船住盛景 永和元年十月日",
+        "sword_id": "osafune-morikage-katana-1",
+        "smith_id": "osafune-morikage",
         "period_ids": [
           "前期",
           "後期"
@@ -3098,6 +3120,7 @@
       },
       {
         "label": "特別重要刀剣 脇指 銘 備州長船倫光 貞治二年二月日",
+        "sword_id": "osafune-tomomitsu-wakizashi-1",
         "smith_id": "osafune-tomomitsu",
         "period_ids": [
           "前期",
@@ -3117,6 +3140,8 @@
       },
       {
         "label": "刀 銘 国正",
+        "sword_id": "yamashiro-kunimasa-katana-1",
+        "smith_id": "yamashiro-kunimasa",
         "period_ids": [
           "前期",
           "後期"
@@ -3125,6 +3150,7 @@
       },
       {
         "label": "重要刀剣 脇指 銘 武蔵大掾藤原忠廣 寛永六年二月吉日（切付銘）洛陽三条住定恒",
+        "sword_id": "hizen-tadahiro-wakizashi-1",
         "smith_id": "hizen-tadahiro",
         "period_ids": [
           "前期",
@@ -3134,6 +3160,8 @@
       },
       {
         "label": "重要刀剣 刀 銘 越後守包貞",
+        "sword_id": "echigonokami-kanesada-katana-1",
+        "smith_id": "echigonokami-kanesada",
         "period_ids": [
           "前期",
           "後期"
@@ -3142,6 +3170,8 @@
       },
       {
         "label": "重要刀剣 刀 銘 河内守国助",
+        "sword_id": "kawachinokami-kunisuke-katana-1",
+        "smith_id": "kawachinokami-kunisuke",
         "period_ids": [
           "前期",
           "後期"
