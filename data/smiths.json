@@ -2287,5 +2287,58 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "senjuin-nagayoshi",
+    "name": "長吉",
+    "reading": "ながよし",
+    "aliases": [
+      "千手院長吉"
+    ],
+    "school": "千手院派",
+    "province": "大和国",
+    "era": "南北朝時代",
+    "description": "奈良の東大寺の千手院谷に住んだ刀工集団、千手院派の刀工。残っている作は、ほとんど知られていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148488",
+        "title": "文化遺産オンライン「大太刀〈銘貞治五年丙午千手院長吉〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "大太刀〈銘貞治五年丙午千手院長吉／〉"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/166.html",
+        "title": "愛媛県「えひめの文化財」大太刀 銘 貞治五年丙午千手院長吉（千手院派の刀工、遺作が少ないこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-nagashige",
+    "name": "長重",
+    "reading": "ながしげ",
+    "aliases": [
+      "長船長重",
+      "備州長船住長重"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代",
+    "description": "備前長船の刀工。長義の一門とされる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197460",
+        "title": "文化遺産オンライン「短刀〈銘備州長船住長重／甲戌〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘備州長船住長重／甲戌〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/415",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘備州長船住長重／甲戌〉」（備前長義の一門）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

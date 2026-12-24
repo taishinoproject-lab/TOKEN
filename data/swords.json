@@ -11655,5 +11655,351 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "yoshioka-sukemitsu-naginata-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "薙刀",
+    "mei": "一備州吉岡住左近将監紀助光／元応二年〈庚申〉十一月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yoshioka-sukemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代・元応2年（1320）",
+    "blade_length_cm": 56.7,
+    "sori_cm": 2.7,
+    "holder_text": "個人蔵",
+    "provenance": "加賀前田家伝来",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "幅が広いまま、先が張り出さない。鎌倉時代の薙刀らしい形で、短く直されずに残る例は少ない。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/407",
+          "https://online.bunka.go.jp/heritages/detail/178032"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎は60cmあまりあり、刃よりも長い。その中央に、作者名と元応2年（1320）の年月を刻む。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/407"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子が中心で、互の目が少しだけ交じる。先のほうは、直刃に近い静かな刃文になる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/407"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/178032",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/178032",
+        "title": "文化遺産オンライン「薙刀〈銘一備州吉岡住左近将監紀助光／元応二年〈庚申〉十一月日〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "薙刀〈銘一備州吉岡住左近将監紀助光／元応二年〈庚申〉十一月日〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/178032",
+        "title": "文化遺産オンライン「薙刀〈銘一備州吉岡住左近将監紀助光／元応二年〈庚申〉十一月日〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長56.7 反り2.7 元幅3.3 茎長60.9 （㎝） 1口 重文指定年月日:19311214 国宝指定年月日:19530331 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/407",
+        "title": "国指定文化財等データベース（文化庁）「薙刀〈銘一備州吉岡住左近将監紀助光／元応二年〈庚申〉十一月日〉」（姿、刃文、彫物、茎の長さ、加賀前田家の伝来）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "senjuin-nagayoshi-otachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "大太刀",
+    "mei": "貞治五年丙午千手院長吉",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "senjuin-nagayoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "南北朝時代・貞治5年（1366）",
+    "blade_length_cm": 135.7,
+    "sori_cm": 4.8,
+    "holder_text": "大山祇神社",
+    "provenance": "後村上天皇の奉納と伝わる→大山祇神社",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "刃だけで135cmを超える。南北朝時代に流行した「野太刀」を代表する作とされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/403",
+          "https://online.bunka.go.jp/heritages/detail/148488"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "太い溝（棒樋）と細い溝が、表にも裏にも並んで通る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/403",
+          "https://www.pref.ehime.jp/ehimenotakara/166.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "腰に下げたとき、体の側になる面に、年と作者名を1行で刻む。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/403",
+          "https://www.pref.ehime.jp/ehimenotakara/166.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "後村上天皇が奉納したと、大山祇神社に伝わる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/403",
+          "https://online.bunka.go.jp/heritages/detail/148488",
+          "https://www.pref.ehime.jp/ehimenotakara/166.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/148488",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148488",
+        "title": "文化遺産オンライン「大太刀〈銘貞治五年丙午千手院長吉〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "大太刀〈銘貞治五年丙午千手院長吉／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148488",
+        "title": "文化遺産オンライン「大太刀〈銘貞治五年丙午千手院長吉〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長135.7 反り4.8 元幅4.1 先幅3.0 鋒長6.8 茎長37.6 （㎝） 1口 重文指定年月日:19110417 国宝指定年月日:19530331 登録年月日: 大山祇神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/403",
+        "title": "国指定文化財等データベース（文化庁）「大太刀〈銘貞治五年丙午千手院長吉〉」（大きさ、彫物、銘の位置、野太刀の代表作とされること、後村上天皇の奉納の伝え）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/166.html",
+        "title": "愛媛県「えひめの文化財」大太刀 銘 貞治五年丙午千手院長吉（大山祇神社蔵。刃長136cm・反り4.8cm、彫物、銘の位置、後村上天皇奉納の社伝）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "samonji-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "筑州住左",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "samonji",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "南北朝時代",
+    "blade_length_cm": 22.7,
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「筑州住左」と一続きに刻む。短刀ではこの一口だけで、太刀でも江雪左文字にしか見られない。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/413",
+          "https://online.bunka.go.jp/heritages/detail/148498"
+        ]
+      },
+      {
+        "part": "切先",
+        "text": "切先の刃文は、突き上げるようにとがり、強く折り返す。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/413"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波に互の目が交じる。刃と地の境が明るく冴え、光る筋も走る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/413"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/148498",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148498",
+        "title": "文化遺産オンライン「短刀〈銘筑州住左〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘筑州住左／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148498",
+        "title": "文化遺産オンライン「短刀〈銘筑州住左〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長22.7 反りほとんどなし 元幅2.1 茎長8.8 （㎝） 1口 重文指定年月日:19410703 国宝指定年月日:19531114 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/413",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘筑州住左〉」（銘の書き方、切先の刃文、刃文、姿）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-aoe-sadatsugu-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "貞次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-aoe-sadatsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 77.1,
+    "sori_cm": 2.4,
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "地鉄",
+        "text": "ちりめんの布にたとえられる、細かくしぼのある肌。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/414"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな線をもとに、丁子や小さな乱れが交じる。手元の側では、光る筋がしきりに走る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/414"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "後鳥羽院の番鍛冶と伝わる貞次の作とみられる。残っている数はごく少なく、これほど出来のよいものは珍しい。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/414",
+          "https://online.bunka.go.jp/heritages/detail/203729"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/203729",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203729",
+        "title": "文化遺産オンライン「太刀〈銘貞次〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘貞次／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203729",
+        "title": "文化遺産オンライン「太刀〈銘貞次〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長77.1 反り2.4 元幅2.8 先幅1.8 鋒長2.5 茎長19.0 （㎝） 1口 重文指定年月日:19330123 国宝指定年月日:19531114 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/414",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘貞次〉」（地鉄、刃文、銘、古青江の貞次の作とみられること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-nagashige-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "備州長船住長重／甲戌",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-nagashige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "南北朝時代・建武元年（1334）",
+    "blade_length_cm": 26.0,
+    "holder_text": "個人蔵",
+    "provenance": "本阿弥光徳の指料と伝わる",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "ゆるい波と互の目が交じり、細かな沸がむらなくつく。相模の刀工の作風を、備前の刀工が高い技で示した。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/415",
+          "https://online.bunka.go.jp/heritages/detail/197460"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "裏の「甲戌」は、年を表す干支。建武元年（1334）にあたる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/415",
+          "https://online.bunka.go.jp/heritages/detail/197460"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "豊臣秀吉に仕えた鑑定家、本阿弥光徳が、自分の腰に差していた短刀と伝わる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/415",
+          "https://online.bunka.go.jp/heritages/detail/197460"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/197460",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197460",
+        "title": "文化遺産オンライン「短刀〈銘備州長船住長重／甲戌〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘備州長船住長重／甲戌〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197460",
+        "title": "文化遺産オンライン「短刀〈銘備州長船住長重／甲戌〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長26.0 内反り 元幅2.5 茎長11.2 （㎝） 1口 重文指定年月日:19420626 国宝指定年月日:19531114 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/415",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘備州長船住長重／甲戌〉」（刃文、銘の干支、本阿弥光徳の指料の伝え、江戸時代初期の拵）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
