@@ -2548,6 +2548,25 @@
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "黒田長政が豊前の城井城の宇都宮鎮房を攻めたときに使用したと伝わる（福岡市博物館の解説による）。",
+    "provenance": "黒田長政→黒田長興（秋月藩の初代藩主）→黒田長重→黒田光之（福岡藩の3代藩主）…福岡市博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "幅が広く、切先も大きい、力強い形。反りは浅い。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=323"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "天正15年（1587）、黒田長政は城井谷の領主・城井（宇都宮）鎮房を攻めたが、敗れて和睦した。その後、中津城に来た鎮房を酒宴の席で討ち、そのときに自ら使ったのがこの刀と伝わる。よく切れる刀としても知られた。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=323",
+          "https://museum.city.fukuoka.jp/archives/leaflet/165/index.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html",
@@ -2566,6 +2585,16 @@
         "title": "福岡市博物館 企画展「黒田家の名宝 4」第Ⅱ期 出品リスト",
         "retrieved_at": "2026-11-16",
         "quote": "刀 名物 城井兼光"
+      },
+      {
+        "url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=323",
+        "title": "福岡市博物館 収蔵品データベース「刀 名物「城井兼光」」（長さ67.7cm・反り1.5cm。反りが浅く、切先が大きく、幅が広いこと、城井鎮房を討った話、展示期間 2026-10-20〜12-27）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/165/index.html",
+        "title": "福岡市博物館 アーカイブズ No.165「刀と能面」（『御当家御重宝故実』による城井鎮房の話、長政から秋月藩の長興へ渡り、長重が光之へ返したこと）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -3863,12 +3892,35 @@
     "sori_cm": 0.1,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
+    "provenance": "徳川秀忠→伊達光宗（寛永7年〔1630〕に拝領）→仙台藩伊達家…東京国立博物館",
     "highlights": [
       {
         "part": "銘",
         "text": "備中（いまの岡山県西部）の刀工・次直の名と、延文3年（1358）11月の日付が刻まれている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/203100"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子の形が、斜めに傾いて並ぶ（逆丁子）。小さな短刀に、華やかな刃文が入る。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100506&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "大きさ",
+        "text": "刃の長さ26.8cm。南北朝時代の短刀としては、小さいほう。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100506&content_part_id=0&content_pict_id=0"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "寛永7年（1630）、2代将軍をつとめた徳川秀忠から、伊達光宗に贈られた。その後は、仙台藩の伊達家に伝わった。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100506&content_part_id=0&content_pict_id=0"
         ]
       }
     ],
@@ -3903,8 +3955,8 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100506&content_part_id=0&content_pict_id=0",
-        "title": "e国宝「短刀 銘備中国住次直作 延文三年十一月日」（東京国立博物館、F-20114。刃長26.8cm・反り0.1cm）",
-        "retrieved_at": "2026-12-24"
+        "title": "e国宝「短刀 銘備中国住次直作 延文三年十一月日」（東京国立博物館、F-20114。刃長26.8cm・反り0.1cm）（小振りな姿、逆丁子の刃文、徳川秀忠から伊達光宗への拝領）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -4097,6 +4149,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/481061"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "幅は細めで、切先の大きさは中くらい。光忠の太刀には幅の広い豪快な形もあり、これはすらりとした形のほう。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100482&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目のような肌（板目）が細かくつまる。刃文の影のような白い「映り」が、はっきりと見える。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100482&content_part_id=0&content_pict_id=0"
+        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19968?locale=ja",
@@ -4124,8 +4190,8 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100482&content_part_id=0&content_pict_id=0",
-        "title": "e国宝「太刀 銘光忠」（東京国立博物館、F-19968。刃長68.4cm・反り1.8cm）",
-        "retrieved_at": "2026-12-24"
+        "title": "e国宝「太刀 銘光忠」（東京国立博物館、F-19968。刃長68.4cm・反り1.8cm）（細身で中鋒の姿、板目の地鉄と映り）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -13491,6 +13557,29 @@
     "sori_cm": 3.1,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さは79.1cm。反りの中心は、刀身の中ほどにある。短く詰められず、作られたときの長い姿のまま残る。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100470&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "輪郭のくっきりした、まっすぐな刃文（直刃）。備前の刀だが、となりの備中の青江派に似ている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100470&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "刃",
+        "text": "切先に近い、物を斬るときによく使う部分に、刃の欠けがある。実際に使われた跡とみられている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100470&content_part_id=0&content_pict_id=0"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/598559",
     "image": {
       "file": "unsho-tachi-1.jpg",
@@ -13520,8 +13609,8 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100470&content_part_id=0&content_pict_id=0",
-        "title": "e国宝「太刀 銘雲生」（東京国立博物館、F-168。刃長79.1cm・反り3.1cm）",
-        "retrieved_at": "2026-12-24"
+        "title": "e国宝「太刀 銘雲生」（東京国立博物館、F-168。刃長79.1cm・反り3.1cm）（中反りの長い姿、直刃、物打の刃こぼれ）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -13966,6 +14055,31 @@
     "blade_length_cm": 85.6,
     "sori_cm": 2.4,
     "holder_text": "鶴嶺神社",
+    "provenance": "島津忠重が奉納（昭和2年〔1927〕）→鶴嶺神社",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、小さな丁子がまじる。輪郭は、少し沈んだ調子に見える。",
+        "source_urls": [
+          "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/002kuni1.pdf"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "柄に入る部分（茎）が、短く詰められず、作られたときのまま残る。表に「備前国住雲次」と刻む。",
+        "source_urls": [
+          "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/002kuni1.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "昭和2年（1927）、薩摩藩主だった島津家の30代・忠重が、初代・忠久の七百年祭のときに鶴嶺神社へ納めた。",
+        "source_urls": [
+          "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/002kuni1.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6409",
@@ -13974,8 +14088,8 @@
       },
       {
         "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/002kuni1.pdf",
-        "title": "鹿児島市の文化財（冊子PDF）国指定の文化財 13ページ「太刀 銘 備前国住雲次」（鶴嶺神社、長さ85.6cm・反り2.4cm）",
-        "retrieved_at": "2026-12-24"
+        "title": "鹿児島市の文化財（冊子PDF）国指定の文化財 13ページ「太刀 銘 備前国住雲次」（鶴嶺神社、長さ85.6cm・反り2.4cm）（刃文、生ぶの茎、島津忠重の奉納）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -15400,6 +15514,16 @@
     "sori_cm": 2.1,
     "holder_venue_id": "atsuta-jingu",
     "holder_text": "熱田神宮",
+    "provenance": "大久保与九郎が奉納（元亀2年〔1571〕）→熱田神宮",
+    "highlights": [
+      {
+        "part": "刀身",
+        "text": "刀身に「元亀二年辛未八月八日大久保与九郎」と「熱田大名神奉進」の文字が入る。1571年に熱田神宮へ納めた記録とみられる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6225"
+        ]
+      }
+    ],
     "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
     "sources": [
       {
@@ -15407,6 +15531,11 @@
         "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
         "retrieved_at": "2026-12-24",
         "quote": "太刀 銘 真行（重要文化財） ・・・ 平安～鎌倉時代 刀長72.7cm・反り2.1cm（伯耆）"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6225",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘真行身ノ表ニ元亀二年辛未八月八日大久保与九郎、裏ニ熱田大名神奉進在銘〉」（重要文化財、鎌倉、所有者「熱田神宮」。刀身の奉納の銘）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -15431,6 +15560,23 @@
     "sori_cm": 2.2,
     "holder_venue_id": "atsuta-jingu",
     "holder_text": "熱田神宮",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「国友」の銘が入った確かな作は、この太刀のほかに2口しかないとされる。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/houmotukan/index02.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "作者の国友は、京都の粟田口派の刀工で、6人兄弟のいちばん上。後鳥羽上皇のもとで刀を打つ「御番鍛冶」に選ばれたと伝わる。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/houmotukan/index02.html"
+        ]
+      }
+    ],
     "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
     "sources": [
       {
@@ -15443,6 +15589,11 @@
         "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
         "title": "京都国立博物館 特別展「京のかたな」出品一覧（No.30「重文 太刀 銘国友 1口 鎌倉時代 13世紀 愛知・熱田神宮」）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/houmotukan/index02.html",
+        "title": "熱田神宮 宝物館「主な所蔵品」（「太刀 銘 国友」の「詳しくはこちら」。長75.8cm・反り2.2cm、6人兄弟の長兄、御番鍛冶、在銘の確かな作の数）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -20444,6 +20595,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "日枝神社は徳川家の守り神とされた。神社に残る31口の刀剣は、将軍やその跡継ぎが、初めての宮参りや、将軍になった報告で訪れたときなどに納めたものと説明されている。この刀を納めた人の名は、公式ページには書かれていない。",
+        "source_urls": [
+          "https://www.hiejinja.net/gallery/treasure/"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/131387",
     "sources": [
       {
@@ -20467,6 +20626,11 @@
         "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
         "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「太刀 銘 豊後国行平作」重要文化財）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/gallery/treasure/",
+        "title": "日枝神社「宝物殿ギャラリー」（刀剣31口〔国宝1口・重要文化財14口など〕が、将軍や世継ぎの初宮詣で・将軍宣下の奉告などのときに奉納されたとの説明）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -20498,6 +20662,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "日枝神社は徳川家の守り神とされた。神社に残る31口の刀剣は、将軍やその跡継ぎが、初めての宮参りや、将軍になった報告で訪れたときなどに納めたものと説明されている。この刀を納めた人の名は、公式ページには書かれていない。",
+        "source_urls": [
+          "https://www.hiejinja.net/gallery/treasure/"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/154078",
     "sources": [
       {
@@ -20521,6 +20693,11 @@
         "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
         "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「太刀 銘 備州万寿住右衛門尉吉次作」重要文化財）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/gallery/treasure/",
+        "title": "日枝神社「宝物殿ギャラリー」（刀剣31口〔国宝1口・重要文化財14口など〕が、将軍や世継ぎの初宮詣で・将軍宣下の奉告などのときに奉納されたとの説明）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -20552,6 +20729,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "日枝神社は徳川家の守り神とされた。神社に残る31口の刀剣は、将軍やその跡継ぎが、初めての宮参りや、将軍になった報告で訪れたときなどに納めたものと説明されている。この刀を納めた人の名は、公式ページには書かれていない。",
+        "source_urls": [
+          "https://www.hiejinja.net/gallery/treasure/"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/209309",
     "sources": [
       {
@@ -20575,6 +20760,11 @@
         "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
         "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「太刀 銘 高包」重要文化財）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/gallery/treasure/",
+        "title": "日枝神社「宝物殿ギャラリー」（刀剣31口〔国宝1口・重要文化財14口など〕が、将軍や世継ぎの初宮詣で・将軍宣下の奉告などのときに奉納されたとの説明）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -20592,6 +20782,23 @@
     "era": "鎌倉時代",
     "holder_venue_id": "hie-jinja",
     "holder_text": "日枝神社",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "柄と、鞘の上のほうを糸で巻いた「糸巻太刀拵」が付く。この外装も、国の指定に含まれている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6026"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "日枝神社は徳川家の守り神とされた。神社に残る31口の刀剣は、将軍やその跡継ぎが、初めての宮参りや、将軍になった報告で訪れたときなどに納めたものと説明されている。この刀を納めた人の名は、公式ページには書かれていない。",
+        "source_urls": [
+          "https://www.hiejinja.net/gallery/treasure/"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/198223",
     "sources": [
       {
@@ -20608,13 +20815,18 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6026",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘定利〉」（重要文化財、所有者「日枝神社」）",
-        "retrieved_at": "2026-12-24"
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘定利〉」（重要文化財、所有者「日枝神社」）（附指定「糸巻太刀拵」）",
+        "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
         "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「太刀 銘 定利」重要文化財）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/gallery/treasure/",
+        "title": "日枝神社「宝物殿ギャラリー」（刀剣31口〔国宝1口・重要文化財14口など〕が、将軍や世継ぎの初宮詣で・将軍宣下の奉告などのときに奉納されたとの説明）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -20637,6 +20849,14 @@
     "era": "鎌倉時代",
     "holder_venue_id": "hie-jinja",
     "holder_text": "日枝神社",
+    "episodes": [
+      {
+        "text": "日枝神社は徳川家の守り神とされた。神社に残る31口の刀剣は、将軍やその跡継ぎが、初めての宮参りや、将軍になった報告で訪れたときなどに納めたものと説明されている。この刀を納めた人の名は、公式ページには書かれていない。",
+        "source_urls": [
+          "https://www.hiejinja.net/gallery/treasure/"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/131407",
     "sources": [
       {
@@ -20660,6 +20880,11 @@
         "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
         "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「薙刀 無銘 伝当麻」重要文化財）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/gallery/treasure/",
+        "title": "日枝神社「宝物殿ギャラリー」（刀剣31口〔国宝1口・重要文化財14口など〕が、将軍や世継ぎの初宮詣で・将軍宣下の奉告などのときに奉納されたとの説明）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
