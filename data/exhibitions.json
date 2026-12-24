@@ -5163,5 +5163,78 @@
     "verified_at": "2026-12-24",
     "added_at": "2026-12-24",
     "confidence": "confirmed"
+  },
+  {
+    "id": "2026-okayama-prefectural-museum-bizen-to-yamashiro",
+    "title": "平常展「日本刀―備前と山城―」",
+    "venue_id": "okayama-prefectural-museum",
+    "room": "第3・4展示室",
+    "start_date": "2026-11-28",
+    "end_date": "2027-01-03",
+    "official_url": "https://www.pref.okayama.lg.jp/site/kenhaku/",
+    "list_url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
+    "admission": "大人 260円",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "太刀 銘 吉平",
+        "smith_id": "fukuoka-yoshihira",
+        "note": "鎌倉時代。岡山県立博物館蔵"
+      },
+      {
+        "label": "刀 無銘 伝長光",
+        "smith_id": "osafune-nagamitsu",
+        "note": "鎌倉時代。重要刀剣。岡山県立博物館蔵"
+      },
+      {
+        "label": "刀 額銘 雲次",
+        "smith_id": "unji",
+        "note": "鎌倉〜南北朝時代。岡山県立博物館蔵"
+      },
+      {
+        "label": "太刀 銘 経家",
+        "note": "永享11年（1439）。岡山県立博物館蔵"
+      },
+      {
+        "label": "刀 銘 源兵衛尉祐定",
+        "note": "天正5年（1577）。岡山県立博物館蔵"
+      },
+      {
+        "label": "脇差 銘 上野大掾祐定",
+        "note": "江戸時代。個人蔵"
+      },
+      {
+        "label": "刀 切付銘 吉家",
+        "note": "平安〜鎌倉時代。重要刀剣。個人蔵"
+      },
+      {
+        "label": "脇差 金象嵌銘 久国",
+        "smith_id": "awataguchi-hisakuni",
+        "note": "鎌倉時代。岡山県立博物館蔵"
+      },
+      {
+        "label": "刀 無銘 伝信国",
+        "note": "南北朝時代。岡山県立博物館蔵"
+      },
+      {
+        "label": "太刀 銘 信国",
+        "note": "南北朝〜室町時代。岡山県指定重要文化財。個人蔵"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426085.pdf",
+        "title": "岡山県立博物館 出品目録（会期「令和８年11月28日（土）～令和９年１月３日（日）」、第3・4展示室の「日本刀－備前と山城－」No.16〜25 の10口、所蔵者）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.okayama.lg.jp/site/kenhaku/1062898.html",
+        "title": "岡山県立博物館 同じ会期のテーマ展「あこがれの京都」のページ（会期、入館料「大人２６０円」、休館日）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "verified_at": "2026-12-24",
+    "added_at": "2026-12-24",
+    "confidence": "confirmed"
   }
 ]
