@@ -3674,6 +3674,7 @@
       },
       {
         "label": "太刀 銘 恒次",
+        "sword_id": "aoe-tsunetsugu-tachi-1",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
@@ -3687,10 +3688,13 @@
       },
       {
         "label": "脇指 銘 製此刀之時静修斎自傍観之大笑予亦唖然蓋酔／中児戯耳此日春寒風方屡而梅花如雪焉／（棟銘）鯨海酔侯",
+        "sword_id": "yamauchi-yodo-wakizashi-1",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
         "label": "脇指 銘 信国",
+        "sword_id": "nobukuni-wakizashi-1",
+        "smith_id": "nobukuni",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
@@ -3703,6 +3707,8 @@
       },
       {
         "label": "短刀 銘 兼道／天正三年八月日",
+        "sword_id": "kanemichi-tanto-1",
+        "smith_id": "seki-kanemichi",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
@@ -3724,6 +3730,8 @@
       },
       {
         "label": "脇指 銘 南蛮鉄於武州江戸／越前康継",
+        "sword_id": "echizen-yasutsugu-wakizashi-1",
+        "smith_id": "echizen-yasutsugu",
         "note": "福井市春嶽公記念文庫（当館所蔵）"
       },
       {
@@ -3732,6 +3740,8 @@
       },
       {
         "label": "脇指 無銘 「藤島陣」",
+        "sword_id": "fujishima-jin",
+        "smith_id": "fujishima-school",
         "note": "福井市春嶽公記念文庫（当館所蔵）。鑑賞台"
       }
     ],
@@ -3747,7 +3757,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },

@@ -11047,5 +11047,322 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-tsunetsugu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "作者の恒次は備中国青江の刀工。恒次を名乗る刀工は複数いて、どの恒次かは確かめていない。",
+    "blade_type": "太刀",
+    "mei": "恒次",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "鎌倉時代",
+    "blade_length_cm": 70.9,
+    "sori_cm": 2.3,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "provenance": "徳川家慶→松平春嶽（天保9年〔1838〕に拝領）→福井市春嶽公記念文庫",
+    "episodes": [
+      {
+        "text": "天保9年（1838）、11歳で福井藩主になった松平春嶽が、初めて江戸城に上がった日に、将軍の徳川家慶から授かった太刀。自分の差し料とは分けて、拝領の品として箱に納められていた。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14518"
+        ]
+      },
+      {
+        "text": "鑑定書（折紙）が一緒に伝わり、「金百枚」の値が付けられている。",
+        "source_urls": [
+          "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/153list.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14518",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.5「太刀 銘 恒次」、刃長70.9・反り2.3、福井市春嶽公記念文庫〔当館所蔵〕、鎌倉時代、「将軍家→松平春嶽」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14518",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「太刀 銘「恒次」（第壱番）」（刃長70.9・反り2.3、天保9年に徳川家慶から拝領、備中国青江の刀工、『御佩刀記録』の「一之御箱」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/153list.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「お殿様の御刀拝見」展示資料一覧（No.5「太刀 銘 恒次」70.9cm、「金百枚折紙 天保九戌年」、附の折紙）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fujishima-jin",
+    "go": "藤島陣",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "fujishima-school",
+        "basis": "極め"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代",
+    "blade_length_cm": 40.8,
+    "sori_cm": 0.7,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "story": "「藤島陣」と書かれた付箋が、刀に付いている（福井市立郷土歴史博物館の解説による）。",
+    "provenance": "松平春嶽→福井市春嶽公記念文庫",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丸い山が並ぶ刃文に、丁子の実のような形や、とがった山がまじる。砂を掃いたような筋も入る。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14522"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "陣太刀の形をした外装が付属する。松平春嶽が愛用した。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14522"
+        ]
+      }
+    ],
+    "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14522",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（鑑賞台「脇指 無銘 「藤島陣」」、刃長40.8・反り0.7、福井市春嶽公記念文庫〔当館所蔵〕、室町時代）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14522",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「藤島陣脇差 無銘」（刃長40.8・反り0.7、藤島派の作とする鑑定、付箋、刃文、松平春嶽の愛用、陣太刀拵）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamauchi-yodo-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "search_terms": [
+      "山内容堂",
+      "鯨海酔侯"
+    ],
+    "name_note": "土佐藩主の山内容堂が作り、松平春嶽に贈ったとされる脇指。",
+    "blade_type": "脇指",
+    "mei": "製此刀之時静修斎自傍観之大笑予亦唖然蓋酔／中児戯耳此日春寒風方屡而梅花如雪焉／（棟銘）鯨海酔侯",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代末期",
+    "blade_length_cm": 38.5,
+    "sori_cm": 0.4,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "provenance": "山内容堂→松平春嶽→福井市春嶽公記念文庫",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎の表と裏、さらに棟（峰）まで使って、長い文が彫られている。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14524"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、丸い山やとがった山がまじる。鉄の肌は、模様がほとんど見えないほど細かい。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14524"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "土佐藩主の山内容堂が、親しかった松平春嶽に贈った。銘文には、作るところを見ていた人に大笑いされた、酔ったうえの子どもの遊びだ、という意味のことが書かれている。容堂がどこまで自分で作ったかは分かっていない。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14524"
+        ]
+      }
+    ],
+    "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14524",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.8「脇指 銘 製此刀之時静修斎自傍観之大笑予亦唖然蓋酔／中児戯耳此日春寒風方屡而梅花如雪焉／（棟銘）鯨海酔侯」、刃長38.5・反り0.4、「土佐藩主山内容堂→松平春嶽」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14524",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「山内容堂作 脇指 棟銘「…鯨海酔候」」（刃長38.5・反り0.4、銘文、刃文と地鉄、容堂から春嶽への贈呈、容堂の関わりの程度は不明とする解説）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-yasutsugu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "以南蛮鉄於武州江戸／越前康継",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "echizen-yasutsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "安土桃山時代〜江戸時代初期",
+    "blade_length_cm": 33.6,
+    "sori_cm": 0.4,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "provenance": "尾張徳川家（徳川義親）→松平慶民（春嶽の子）→福井市春嶽公記念文庫",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「南蛮鉄」は、外国の船が運んできた鉄のこと。日本の鉄に混ぜて使った。舶来品がもてはやされた時代らしい銘。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆったり波打つ刃文に、丸い山がまじる。刃の中に金筋という光る線や、砂を掃いたような筋が入る。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527"
+        ]
+      }
+    ],
+    "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.17「脇指 銘 南蛮鉄於武州江戸／越前康継」、刃長33.6・反り0.4、「尾張徳川家（徳川義親（春嶽の子））→松平慶民（春嶽長子）」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「脇差 銘（表）「以南蛮鉄於武州江戸」（裏）「越前康継」（第二十八番）」（初代康継の作、刃文、南蛮鉄の説明、尾張徳川家から松平慶民への贈呈）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "信国",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "南北朝時代",
+    "blade_length_cm": 38.5,
+    "sori_cm": 1.0,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "provenance": "松平斉承→松平春嶽→福井市春嶽公記念文庫",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "切先から3分の2ほどは峰側の厚みを落として薄くし、手元には薙刀のような溝を彫る。薙刀に近い形。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=15850"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "大小の丸い山が並ぶ。峰のところどころにも、刃と同じ焼きが入っている。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=15850"
+        ]
+      }
+    ],
+    "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=15850",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.9「脇指 銘 信国」、刃長38.5・反り1.0、福井市春嶽公記念文庫〔当館所蔵〕、南北朝時代、「松平春嶽指料」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=15850",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「脇差 銘「信国」（第七番）」（冠落造の形、薙刀樋、刃文と棟焼き、南北朝時代後期頃の信国の作、松平春嶽の愛用）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/153list.pdf",
+        "title": "福井市立郷土歴史博物館 企画展「お殿様の御刀拝見」展示資料一覧（No.13「脇指 銘 信国」38.5cm、天梁院様〔斉承公〕御指料から春嶽公所用）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanemichi-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "兼道作／天正三年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "seki-kanemichi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代末期・天正3年（1575）",
+    "blade_length_cm": 28.3,
+    "holder_venue_id": "fukui-history-museum",
+    "holder_text": "福井市立郷土歴史博物館（福井市春嶽公記念文庫）",
+    "provenance": "越前松平家→福井市春嶽公記念文庫",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丸い山にとがった山がまじる。焼きの幅が広く、砂を掃いたような筋が入る。室町時代の終わりごろの、関の刀らしい作風。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=15851"
+        ]
+      }
+    ],
+    "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=15851",
+    "sources": [
+      {
+        "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073564_d/fil/190List.pdf",
+        "title": "福井市立郷土歴史博物館「日本刀入門」展示作品一覧PDF（No.12「短刀 銘 兼道／天正三年八月日」、刃長28.3・反りわずか、福井市春嶽公記念文庫〔当館所蔵〕、「越前松平家伝来」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=15851",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「短刀 銘（表）「兼道作」（裏）「天正三年八月日」（第二十二番）」（美濃国・関の兼道の作、刃文、末関の作風、越前松平家伝来）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

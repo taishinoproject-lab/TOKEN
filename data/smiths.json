@@ -2229,5 +2229,89 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-yasutsugu",
+    "name": "康継",
+    "reading": "やすつぐ",
+    "aliases": [
+      "越前康継"
+    ],
+    "generation": "初代",
+    "school": "下坂派",
+    "province": "越前国",
+    "era": "江戸時代初期",
+    "description": "近江国の下坂から越前に移った刀工集団「下坂派」の中心人物。徳川家康・秀忠に江戸へ招かれ、葵の紋と「康」の字を許された。大坂の陣で焼けた名刀の焼き直しと、名刀の写しでも知られる。康継の名は代々受け継がれたが、ここでは初代だけを指す（福井市立郷土歴史博物館による）。",
+    "sources": [
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/145.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.145「名刀工 越前康継」（初代の出身と下坂派、康の字と葵紋の拝領、再刃と写し、二代以降の継承）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni",
+    "name": "信国",
+    "reading": "のぶくに",
+    "aliases": [
+      "山城国信国"
+    ],
+    "province": "山城国",
+    "era": "南北朝時代",
+    "description": "京都の刀工。来派の了戒久信の子か孫と伝えられ、相州の貞宗に学んだともいわれる（e国宝による）。信国の名は南北朝時代から室町時代まで何代も続き、このデータの信国がどの代かは確かめていない。",
+    "sources": [
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101120&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「脇指 無銘信国」（京都国立博物館。山城国信国、読み「のぶくに」、了戒久信の子か孫という伝え、貞宗に師事したという伝え）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=15850",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「脇差 銘「信国」（第七番）」（信国の名が南北朝〜室町時代に複数代続くこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "seki-kanemichi",
+    "name": "兼道",
+    "reading": "かねみち",
+    "aliases": [
+      "関兼道"
+    ],
+    "province": "美濃国",
+    "era": "室町時代末期",
+    "description": "美濃国の関の刀工。天正3年（1575）の年号を入れた短刀が、越前松平家に伝わった（福井市立郷土歴史博物館による）。同じ名の刀工がほかにいるかは確かめていない。",
+    "sources": [
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=15851",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「短刀 銘（表）「兼道作」（裏）「天正三年八月日」（第二十二番）」（美濃国・関の兼道の作、末関の作風）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fujishima-school",
+    "kind": "school",
+    "name": "藤島派",
+    "reading": "ふじしまは",
+    "aliases": [
+      "藤島"
+    ],
+    "province": "加賀国",
+    "era": "室町時代",
+    "description": "遅くとも応永年間（1394〜1428）には越前から加賀へ移って活動したとみられる刀工の一派。「加州住藤嶋」の銘と応永の年号を入れた作が残る（福井市立郷土歴史博物館による）。",
+    "sources": [
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14522",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ「藤島陣脇差 無銘」（藤島派が越前から加賀へ移って活動したこと、応永年間の作が残ること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
