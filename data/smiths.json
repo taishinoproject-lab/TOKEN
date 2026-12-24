@@ -5092,5 +5092,637 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "satsuma-masayoshi",
+    "name": "正良",
+    "reading": "まさよし",
+    "aliases": [
+      "藤原正良"
+    ],
+    "province": "薩摩国",
+    "era": "江戸時代",
+    "description": "薩摩国の出水（鹿児島県）の刀工。「薩摩國出水藤原正良」と刻んだ脇差がある（九州国立博物館の解説による）。薩摩には「正良」を名乗った刀工が何人かいて、伯耆守正幸も初めはこの名だった。どの正良かは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/538421",
+        "title": "文化遺産オンライン「脇差 銘 薩摩國出水藤原正良」（作者の表記「藤原正良」、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "脇差 銘 薩摩國出水藤原正良 わきざし めい さつまこくいずみふじわらまさよし その他 藤原正良 江戸時代中期 17世紀後半～18世紀前半 鉄鍛造 鎬造 総長50.2 刃長36.6 反0.7 1口"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/591770",
+        "title": "文化遺産オンライン「刀 銘 伯耆守平朝臣正幸／文化四年卯二月七十五歳造」（正幸の家で、祖父・父も「正良」を名乗ったこと）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 伯耆守平朝臣正幸／文化四年卯二月七十五歳造 かたな めい ほうきのかみたいらのあそんまさゆき／ぶんかよねんうにがつななじゅうごさいぞう その他 伯耆守平朝臣正幸 江戸時代 文化4年(1807) 鉄・鍛造 鎬造 庵棟 刃長72.1 反2.0 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "seki-kaneyoshi",
+    "name": "兼吉",
+    "reading": "かねよし",
+    "aliases": [
+      "関兼吉"
+    ],
+    "era": "明治時代",
+    "description": "明治時代の刀工。明治36年（1903）の短刀に「関住人兼吉」と刻んでいる（九州国立博物館の解説による）。もっと古い時代の「兼吉」とのつながりは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/572382",
+        "title": "文化遺産オンライン「短刀 銘 関住人兼吉／明治三拾六年十月日」（作者の表記「兼吉」、読み、時代、銘）",
+        "retrieved_at": "2026-12-25",
+        "quote": "短刀 銘 関住人兼吉／明治三拾六年十月日 たんとう めい せきじゅうにんかねよし／めいじさんじゅうろくねんじゅうがつひ その他 兼吉 明治時代 明治36年(1903) 鉄・鍛造 片切刃造 刃長28.2 反（なし） 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hokinokami-masayuki",
+    "name": "正幸",
+    "reading": "まさゆき",
+    "aliases": [
+      "伯耆守正幸",
+      "伯耆守平朝臣正幸",
+      "正良"
+    ],
+    "province": "薩摩国",
+    "era": "江戸時代",
+    "description": "薩摩藩に仕えた刀工（1733〜1818）。通称は伊地知次右衛門。祖父や父と同じ「正良」を名乗っていたが、寛政元年（1789）に伯耆守の官名を受けたとき、「正良」の名を跡つぎの息子に譲り、「正幸」に改めた（九州国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/591770",
+        "title": "文化遺産オンライン「刀 銘 伯耆守平朝臣正幸／文化四年卯二月七十五歳造」（作者の表記、読み、生没年、改名のいきさつ）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 伯耆守平朝臣正幸／文化四年卯二月七十五歳造 かたな めい ほうきのかみたいらのあそんまさゆき／ぶんかよねんうにがつななじゅうごさいぞう その他 伯耆守平朝臣正幸 江戸時代 文化4年(1807) 鉄・鍛造 鎬造 庵棟 刃長72.1 反2.0 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hizen-shigetada",
+    "name": "鎮忠",
+    "reading": "しげただ",
+    "aliases": [
+      "藤原鎮忠",
+      "肥前守鎮忠"
+    ],
+    "province": "肥前国",
+    "era": "江戸時代",
+    "description": "豊後国（大分県）の高田派の流れをくみ、肥前国へ移った刀工。石堂派の作り方を身につけた。伊賀国名張（三重県）の藤堂家にも、兄の鎮政と2人で招かれている（九州国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/520147",
+        "title": "文化遺産オンライン「刀 銘 肥前守藤原鎮忠」（作者の表記「藤原鎮忠」、読み、時代、鎮忠の経歴）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 肥前守藤原鎮忠 かたな めい ひぜんのかみふじわらしげただ その他 藤原鎮忠 江戸時代 17世紀 鉄・鍛造 鎬造 庵棟 刃長70.0 反1.3 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takada-muneyuki-2",
+    "name": "統行",
+    "reading": "むねゆき",
+    "aliases": [
+      "藤原統行",
+      "高田統行"
+    ],
+    "school": "高田派",
+    "province": "豊後国",
+    "era": "江戸時代",
+    "description": "豊後国（大分県）の高田派の刀工。統行の名は2代あり、初代は天正（1573〜92）のころ、2代目は慶長から寛永（1596〜1644）のころに活動した（九州国立博物館の解説による）。ここでは2代目を登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/586943",
+        "title": "文化遺産オンライン「刀 銘 藤原統行」（作者の表記「藤原統行」、読み、時代、2人の統行の説明）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 藤原統行 かたな めい ふじわらむねゆき その他 藤原統行 江戸時代 17世紀 鉄・鍛造 鎬造 庵棟 刃長70.1 反1.6 1口"
+      }
+    ],
+    "confidence": "confirmed",
+    "generation": "二代"
+  },
+  {
+    "id": "oku-tadashige",
+    "name": "忠重",
+    "reading": "ただしげ",
+    "aliases": [
+      "奥忠重",
+      "奥和泉守忠重"
+    ],
+    "province": "薩摩国",
+    "era": "江戸時代",
+    "description": "江戸時代中期の薩摩国（鹿児島県）を代表する刀工（1720年没）。奥忠清の三男。大坂で二代助広に学んだと伝わり、元禄2年（1689）に和泉掾、のちに和泉守を名乗った（九州国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/520197",
+        "title": "文化遺産オンライン「刀 銘 奥和泉守忠重作」（作者の表記「奥忠重」、読み、時代、忠重の経歴）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 奥和泉守忠重作 かたな めい おくいずみのかみただしげさく その他 奥忠重 江戸時代 17～18世紀 鉄・鍛造 鎬造 庵棟 刃長78.3 反1.4 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hizen-yukimitsu",
+    "name": "行満",
+    "reading": "ゆきみつ",
+    "aliases": [
+      "藤原行満"
+    ],
+    "province": "肥前国",
+    "era": "江戸時代",
+    "description": "肥前国（佐賀県・長崎県）の刀工（1733年没）。通称は忠大夫。二代行広の弟子とされる。残っている作は、ごくわずか（九州国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/519914",
+        "title": "文化遺産オンライン「刀 銘 肥前國住藤原行満」（作者の表記「藤原行満」、読み、時代、行満の経歴）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 肥前國住藤原行満 かたな めい ひぜんこくじゅうふじわらゆきみつ その他 藤原行満 江戸時代 17～18世紀 鉄・鍛造 鎬造 庵棟 刃長69.6 反2.3 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "satsuma-naoyuki",
+    "name": "直行",
+    "reading": "なおゆき",
+    "aliases": [
+      "平直行"
+    ],
+    "province": "薩摩国",
+    "era": "江戸時代",
+    "description": "江戸時代の薩摩国（鹿児島県）にゆかりがあるとみられる刀工。「薩州住平直行」と刻んだ脇差がある。この脇差が紹介されるまで、ほとんど知られていなかった（九州国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/572402",
+        "title": "文化遺産オンライン「脇差 銘 薩州住直行」（作者の表記「直行」、読み、時代、直行の説明）",
+        "retrieved_at": "2026-12-25",
+        "quote": "脇差 銘 薩州住直行 わきざし めい さっしゅうじゅうなおゆき その他 直行 江戸時代 18世紀 鉄・鍛造 平造 庵棟 刃長32.2 反（なし） 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-iemori",
+    "name": "家守",
+    "reading": "いえもり",
+    "aliases": [
+      "長船家守"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "備前国（岡山県）の長船派の刀工。派の中では少数の「小反り」と呼ばれる一派に属する。応永元年（1394）の太刀がある（京都国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/581366",
+        "title": "文化遺産オンライン「太刀 銘備州長舩家守／應永元年十月日 附 牡丹金襴包鞘花唐草文金具毛抜形太刀拵」（読み、時代、家守の説明）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘備州長舩家守／應永元年十月日 附 牡丹金襴包鞘花唐草文金具毛抜形太刀拵 タチ メイビシュウオサフネイエモリ／オウエイガンネンジュウガツジツ ツケタリ ボタンキンランツツミサヤハナカラクサモンカナグケヌキガタタチゴシラエ 金工 / 室町 室町時代・14世紀 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-norimitsu-kyotoku",
+    "name": "則光",
+    "reading": "のりみつ",
+    "aliases": [
+      "長船則光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "享徳2年（1453）の年月が入った太刀を作った、長船派の刀工（京都国立博物館の解説による）。長禄3年（1459）の太刀を作った「則光」と同じ人かどうかは、出典で確かめられないので、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/606973",
+        "title": "文化遺産オンライン「黒漆太刀」（則光の説明、読み）",
+        "retrieved_at": "2026-12-25",
+        "quote": "黒漆太刀 クロウルシタチ"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hatakeda-sanemori",
+    "name": "真守",
+    "reading": "さねもり",
+    "aliases": [
+      "畠田真守"
+    ],
+    "school": "畠田派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国（岡山県）の畠田派の刀工。畠田は、刀の産地・長船のとなり（青森県による）。「真守造」と切る刀工や、伯耆国の大原真守とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209249",
+        "title": "文化遺産オンライン「太刀〈銘真守〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘真守／〉"
+      },
+      {
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_05.html",
+        "title": "青森県庁「太刀 銘真守」（畠田派の刀工であること、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-yoshimitsu",
+    "name": "義光",
+    "reading": "よしみつ",
+    "aliases": [
+      "長船義光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代",
+    "description": "備前国（岡山県）の長船派の刀工。景光の子で、兼光の弟という説がある（宮城県による）。建武4年（1337）の太刀がある。",
+    "sources": [
+      {
+        "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/03tati.html",
+        "title": "宮城県「指定文化財〈重要文化財〉太刀（銘文 備州長船住義光）」（銘、作者の説明）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5967",
+        "title": "国指定文化財等データベース「太刀〈銘備州長船住義光／建武二二年十二月日〉」（読み、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mitsufusa",
+    "name": "光房",
+    "reading": "みつふさ",
+    "aliases": [],
+    "era": "鎌倉時代",
+    "description": "弘安3年（1280）の太刀を作った刀工。相模国鎌倉（神奈川県）の行光の弟子と言い伝えられている（山口県による）。くわしい経歴は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155921",
+        "title": "文化遺産オンライン「太刀〈銘光房／弘安三年十月日〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘光房／弘安三年十月日〉"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70066&pid=bl",
+        "title": "山口県の文化財「太刀 銘光房 弘安三年十月日」（光房の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bitchu-yoshitsugu",
+    "name": "吉次",
+    "reading": "よしつぐ",
+    "aliases": [
+      "備中国住人吉次"
+    ],
+    "province": "備中国",
+    "era": "鎌倉時代",
+    "description": "備中国（岡山県）の刀工。鷲宮神社（埼玉県）に、刃の長さが1mをこえる太刀がある（久喜市による）。青江派の「吉次」や、「備州万寿住」と切る吉次と同じ刀工かどうかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/164905",
+        "title": "文化遺産オンライン「太刀〈銘備中国住人吉次〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘備中国住人吉次／〉"
+      },
+      {
+        "url": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/rekishi_dayori/1006309.html",
+        "title": "久喜市「第5回 鷲宮神社の太刀」（銘、大きさ、奉納の文字）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-katsumitsu",
+    "name": "勝光",
+    "reading": "かつみつ",
+    "aliases": [
+      "長船勝光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "室町時代の終わりごろの、備前国（岡山県）の長船派の刀工。宗光と兄弟で、播磨・美作・備前の3国を治めた赤松政則に重く用いられた（栃木県による）。同じ名の刀工が何人いたかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%89%8d%e5%9b%bd%e4%bd%8f%e9%95%b7%e8%88%b9%e5%8b%9d%e5%85%89%e5%ae%97%e5%85%89%e5%82%99%e4%b8%ad%e3%80%80%e6%96%bc%e8%8d%89%e5%a3%81/",
+        "title": "とちぎの文化財「脇指 銘 備前国住長船勝光宗光備中於草壁作」（読み、勝光と宗光の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kuninaga",
+    "name": "国長",
+    "reading": "くになが",
+    "aliases": [
+      "来国長"
+    ],
+    "era": "鎌倉時代",
+    "description": "「来国長」と銘を切る刀工。恵林寺（山梨県）に、武田信玄が身につけたと伝わる太刀がある。住んだ国や経歴は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0002.html",
+        "title": "山梨県「山梨の文化財ガイド 太刀 銘 来国長」（銘と読み）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6172",
+        "title": "国指定文化財等データベース「太刀〈銘来国長／〉」（作者 来国長、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshioka-ichimonji",
+    "kind": "school",
+    "name": "吉岡一文字派",
+    "reading": "よしおかいちもんじは",
+    "aliases": [
+      "吉岡一文字"
+    ],
+    "school": "吉岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "個人ではなく、備前国（岡山県）の吉岡に住んだ一文字派を表す登録。個人が特定できない作の帰属先として使う。",
+    "sources": [
+      {
+        "url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0003.html",
+        "title": "山梨県「山梨の文化財ガイド 太刀 銘 一」（鎌倉時代末期の吉岡一文字と鑑定されていること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/393",
+        "title": "国指定文化財等データベース「太刀〈銘備前国吉岡住左近将監紀助光…元亨二年三月日〉」（備前国吉岡の住人、「吉岡一文字」の呼び方）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-tsuneie",
+    "name": "経家",
+    "reading": "つねいえ",
+    "aliases": [
+      "長船経家"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "備前国（岡山県）の長船派の刀工。文安2年（1445）の太刀があり、作られた年から、3代目の経家の作とみられている（山梨県による）。同じ名の刀工のくわしい系図は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.pref.yamanashi.jp/bunka/bunkazaihogo/bunkazai_data/yamanashinobunkazai_kgb0004.html",
+        "title": "山梨県「山梨の文化財ガイド 太刀 備州長船経家 文安二年二月日」（銘と読み、三代目とみられること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6171",
+        "title": "国指定文化財等データベース「太刀〈銘備州長船経家／文安二年二月日〉」（作者、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-iemori-oei",
+    "name": "家盛",
+    "reading": "いえもり",
+    "aliases": [
+      "右恵門烝家盛"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "備前国（岡山県）の長船の刀工。応永22年（1415）に、彌彦神社（新潟県）へ納める大太刀を作った。同じ長船派の「家守」とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131527",
+        "title": "文化遺産オンライン「大太刀〈銘南無正八幡大菩薩右恵門烝家盛／南無唵麾利支天源定重応永廿二年十二月日〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "大太刀〈銘南無正八幡大菩薩右恵門烝家盛／南無唵麾利支天源定重応永廿二年十二月日〉"
+      },
+      {
+        "url": "https://www.vill.yahiko.niigata.jp/culture/?content=573",
+        "title": "弥彦村「国重要文化財 大太刀 附 革鐔」（長船の刀工 家盛、読み）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-tochika",
+    "name": "遠近",
+    "reading": "とおちか",
+    "aliases": [],
+    "province": "備前国",
+    "era": "鎌倉時代末期",
+    "description": "鎌倉時代の終わりごろの、備前国（岡山県）の刀工。残っている作品は少ない（栃木県による）。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e9%81%a0%e8%bf%91%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 遠近」（読み、遠近の説明）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5997",
+        "title": "国指定文化財等データベース「太刀〈銘遠近／〉」（作者、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bishu-kaneshige",
+    "name": "兼重",
+    "reading": "かねしげ",
+    "aliases": [
+      "備州住兼重"
+    ],
+    "era": "南北朝時代",
+    "description": "「備州住兼重作」と銘を切る、南北朝時代の刀工。備州（備前・備中・備後）のどの国かは、確かめていない。美濃国の兼重とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%b7%9e%e4%bd%8f%e5%85%bc%e9%87%8d%e4%bd%9c%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 備州住兼重作」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5998",
+        "title": "国指定文化財等データベース「太刀〈銘備州住兼重作／〉」（作者、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rikio",
+    "name": "力王",
+    "reading": "りきおう",
+    "aliases": [],
+    "era": "南北朝時代",
+    "description": "「力王」と銘を切る、南北朝時代の刀工。鶏足寺（栃木県足利市）に太刀がある。住んだ国や流派は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%8a%9b%e7%8e%8b%e3%80%80%e9%99%84%e3%80%80%e9%bb%92%e6%bc%86%e5%a4%aa%e5%88%80%e6%8b%b5%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 力王 附 黒漆太刀拵」（銘と読み）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6004",
+        "title": "国指定文化財等データベース「太刀〈銘力王／〉」（作者、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hisakuni-koan",
+    "name": "久国",
+    "reading": "ひさくに",
+    "aliases": [],
+    "era": "鎌倉時代",
+    "description": "弘安3年（1280）の剣を作った刀工。日向国か大隅国（宮崎県・鹿児島県）に住んだとされ、粟田口久国の子とみる説がある（栃木県による）。作風は、古い時代の波平の刀に近いという。粟田口派の久国とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%89%A3%E3%80%80%E9%8A%98%E3%80%80%E4%B9%85%E5%9B%BD%E3%80%80%E5%BC%98%E5%AE%89%E4%B8%89%E5%B9%B4%E4%B8%89%E6%9C%88%E6%97%A5%E3%80%80%E9%99%84%E3%80%80%E9%87%91%E9%8A%85%E5%AE%9D%E5%89%A3/",
+        "title": "とちぎの文化財「剣 銘 久国 弘安三年三月日 附 金銅宝剣拵」（読み、久国の説明）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5994",
+        "title": "国指定文化財等データベース「剣〈銘久国弘安三年三月日／〉」（作者、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-nagamoto",
+    "name": "長元",
+    "reading": "ながもと",
+    "aliases": [
+      "長船長元"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国（岡山県）の長船派の刀工。長光の弟子で、残っている作品は比較的少ない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154488",
+        "title": "文化遺産オンライン「太刀〈銘長元〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘長元／〉"
+      },
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041890/1004966/1020898.html",
+        "title": "静岡県「しずおか文化財ナビ 太刀＜銘長元＞」（長光の弟子であること、作品が少ないこと）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-naganori",
+    "name": "長則",
+    "reading": "ながのり",
+    "aliases": [
+      "福岡住左兵衛尉長則"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国（岡山県）の刀工。銘に「福岡住」とある。弘安から嘉元（1278〜1306年）のころの人で、系図や住んだ場所は、はっきりしていない（山口県による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165265",
+        "title": "文化遺産オンライン「太刀〈銘備前国福岡住左兵衛尉長則嘉元（以下不明）〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘備前国福岡住左兵衛尉長則嘉元（以下不明）／〉"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70063&pid=bl",
+        "title": "山口県の文化財「太刀 銘備前国福岡住左兵衛尉長則」（長則の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "suketomo",
+    "name": "助友",
+    "reading": "すけとも",
+    "aliases": [],
+    "era": "平安時代",
+    "description": "野田神社（山口市）の太刀の作者と伝わる刀工。銘は「□友」で、上の字が読みにくい。国や流派は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70064&pid=bl",
+        "title": "山口県の文化財「太刀 銘□友（伝助友）」（読み、助友の作との伝え）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6361",
+        "title": "国指定文化財等データベース「太刀〈銘□友（伝助友）／〉」（作者 伝助友、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobuyoshi",
+    "name": "延吉",
+    "reading": "のぶよし",
+    "aliases": [],
+    "era": "鎌倉時代末期",
+    "description": "鎌倉時代の終わりごろの刀工。志都岐山神社（山口県萩市）に太刀がある。大和国の千手院派の延吉と同じ刀工かどうかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203380",
+        "title": "文化遺産オンライン「太刀〈銘延吉〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘延吉／〉"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70065&pid=bl",
+        "title": "山口県の文化財「太刀 銘延吉」（鎌倉時代末期の延吉の作）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-yasunawa",
+    "name": "安縄",
+    "reading": "やすなわ",
+    "aliases": [
+      "備前安縄"
+    ],
+    "province": "備前国",
+    "era": "平安時代",
+    "description": "備前国（岡山県）の刀工。秋葉山本宮秋葉神社（浜松市）に太刀がある。くわしい経歴は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6206",
+        "title": "国指定文化財等データベース「太刀〈銘安縄（備前）／〉」（読み、作者 備前安縄、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
