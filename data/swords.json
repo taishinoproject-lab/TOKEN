@@ -208,6 +208,24 @@
     "holder_text": "北野天満宮",
     "story": "源氏の宝刀「髭切」が、鬼女の片腕を切り落としたことで「鬼切丸」と呼ばれるようになったという（『平家物語』の伝説）。最上家にあった江戸時代には、入れた箱の下をくぐると病をよけられるといわれ、参勤交代の道中に人が集まったという逸話も残る。",
     "provenance": "源頼朝ら源氏→新田義貞→斯波高経→大崎斯波家→最上家→北野天満宮（有志により奉納）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "切先は小さく、反りは手元のほうに付く。大覚寺の「薄緑（膝丸）」とも共通する、古い時代らしい太刀姿。",
+        "source_urls": [
+          "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "作者の名は、国の指定では「安綱」。京都国立博物館の展示（2015年・2026年）では「国綱」と紹介された。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6245",
+          "https://www.kyohaku.go.jp/old/jp/theme/floor1_1/f1_1_koremade/token_2015.html",
+          "https://www.kyohaku.go.jp/jp/torarin/blog/2026/05/260527.html"
+        ]
+      }
+    ],
     "episodes": [
       {
         "text": "名高い刀として、享保17年（1732）には8代将軍の徳川吉宗が、明治3年（1870）には明治天皇が、実物を見たと伝わる。",
@@ -233,6 +251,26 @@
         "url": "https://ja.kyoto.travel/event/single.php?event_id=15855",
         "title": "京都市観光協会「京の冬の旅」北野天満宮 宝物殿（髭切が鬼女の片腕を切り落として「鬼切丸」と改名されたという『平家物語』の話、源頼朝も所持したと伝わる、との記載。別名「髭切」の読み「ひげきり」）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6245",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘安綱（鬼切）〉」（重要文化財、作者「安綱」、所有者「北野天満宮」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/theme/floor1_1/f1_1_koremade/token_2015.html",
+        "title": "京都国立博物館 特集陳列「刀剣を楽しむ─名物刀を中心に─」（2015年）（「髭切」を「太刀 銘国綱」北野天満宮蔵と記載）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.daikakuji.or.jp/usumidori-hizamaru-official/",
+        "title": "大覚寺「薄緑(膝丸)公式HP」（北野天満宮の髭切と膝丸に共通する、小さな切先と、腰元で反る姿）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2026/05/260527.html",
+        "title": "京都国立博物館「虎ブログ」（2026年の特別展「北野天神」で「重要文化財 太刀 国綱ト銘ガアル（鬼切丸・髭切）」と紹介）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -543,6 +581,20 @@
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/touken2025/"
         ]
+      },
+      {
+        "part": "刃文",
+        "text": "大きく乱れる。ゆるい波に、角ばった形と丸い山（互の目）が交じる。刃から離れた、島のような焼き（飛焼）もある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/184252"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "長い溝（棒樋）が、表と裏の両方に通る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/184252"
+        ]
       }
     ],
     "access_note": {
@@ -559,7 +611,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/184252",
-        "title": "文化遺産オンライン「刀〈銘九州日向住国広作…平顕長（山姥切）〉」（長義の刀の写しと伝えること、「山姥切」のいわれは不明であること）",
+        "title": "文化遺産オンライン「刀〈銘九州日向住国広作…平顕長（山姥切）〉」（長義の刀の写しと伝えること、「山姥切」のいわれは不明であること。刃文と彫物の特徴）",
         "retrieved_at": "2026-12-22",
         "quote": "刀〈銘九州日向住国広作／天正十八年庚（刀）弐月吉日平顕長（山姥切）〉"
       },
@@ -773,6 +825,8 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 27.6,
+    "sori_cm": 0,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "刀身の長さや身幅に比べて、重ね（厚さ）が極端に厚いことに由来する。",
@@ -781,6 +835,20 @@
       {
         "part": "刃文",
         "text": "まっすぐな刃文（直刃）が、明るく冴える。飾りの少ない線の美しさを見たい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/542979"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長さ27.6cmの小さな短刀なのに、刀身はきわだって厚い。反りはない。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100183&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）が、細かく整っている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/542979"
         ]
@@ -807,7 +875,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/542979",
-        "title": "文化遺産オンライン（東京国立博物館の登録）「短刀（名物 厚藤四郎）」",
+        "title": "文化遺産オンライン（東京国立博物館の登録）「短刀（名物 厚藤四郎）」（刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "短刀（名物 厚藤四郎）"
       },
@@ -819,7 +887,7 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100183&content_part_id=0&content_pict_id=0",
-        "title": "e国宝「短刀 銘吉光（名物厚藤四郎）」（東京国立博物館。伝来）",
+        "title": "e国宝「短刀 銘吉光（名物厚藤四郎）」（東京国立博物館。伝来。寸法「長27.6 無反」、刀身の厚さ）",
         "retrieved_at": "2026-12-23"
       }
     ],
@@ -3162,10 +3230,25 @@
     "sori_cm": 2.1,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
+    "provenance": "因幡池田家→東京国立博物館",
     "highlights": [
       {
         "part": "刃文",
         "text": "華やかな丁子が続き、先のほうでは丸い山（互の目）が交じる。父の光忠の作風を継ぐとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178082"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "茎を切り詰めて短くしてあるが、それでも反りは高め。茎の先のほうに、「長光」の2文字が残る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178082"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "きめの細かい地に、乱れた白い影（映り）が立つ。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/178082"
         ]
@@ -3202,9 +3285,14 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/178082",
-        "title": "文化遺産オンライン「太刀〈銘長光〉」（指定・寸法・所蔵など）",
+        "title": "文化遺産オンライン「太刀〈銘長光〉」（指定・寸法・所蔵など。姿・地鉄・刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "身長68.8 反り2.1 元幅2.9 先幅2.2 鋒長3.4 茎長20.9 （㎝） 1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19400503 国宝指定年月日:19550202 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100191&content_part_id=0&content_pict_id=0&langId=ja",
+        "title": "e国宝「太刀 銘長光」（東京国立博物館、F-19989）（因幡の池田家に伝来したこと）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3282,6 +3370,7 @@
     "attributions": [],
     "designation": "重要文化財",
     "era": "奈良時代・8世紀",
+    "blade_length_cm": 62.3,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "もとは正倉院に伝わった奈良時代の直刀で、一説に聖武天皇の持ち物ともいう。明治時代に、金工の加納夏雄が水と龍の模様の金具で拵（外装）を作ったことから「水龍剣」と呼ばれる。",
@@ -3289,9 +3378,32 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "反りのない、奈良時代のまっすぐな刀。刀身に厚みがあり、よい状態で残っている。",
+        "text": "奈良時代の、ほぼまっすぐな刀。ごくわずかに刃のほうへ反る。刀身に厚みがあり、よい状態で残っている。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/577170"
+          "https://online.bunka.go.jp/heritages/detail/577170",
+          "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細くまっすぐな刃文（直刃）。根元の近くだけは、刃文が消えている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "茎の先に、大きな穴が一つあいている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "明治5年（1872）、正倉院にあったこの刀を、明治天皇が手元に取り寄せた。水と龍の拵ができたのは、その翌年。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
         ]
       }
     ],
@@ -3323,6 +3435,11 @@
         "title": "文化遺産オンライン「直刀 無銘（水龍剣）」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "刀身：奈良時代・8世紀、金具：明治6年（1873） 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-262?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja",
+        "title": "e国宝「直刀 無銘（号水龍剣）」（東京国立博物館、F-262）（刀身の刃長62.3cm、わずかな内反り、刃文、茎の穴、明治5年に明治天皇の元に取り寄せられたこと）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -4628,11 +4745,33 @@
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
     "provenance": "黒田長政→徳川秀忠→前田利常→徳川家光→徳川光友（尾張徳川家2代）→徳川美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "ゆるい波のなかに、細かな乱れが入る。刃の中には、掃いた砂のような筋（砂流し）も見え、変化に富む。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e9%83%b7%e7%be%a9%e5%bc%98%e3%80%80%e5%90%8d%e7%89%a9-%e4%ba%94%e6%9c%88%e9%9b%a8%e9%83%b7/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "肌のきめが細かい。そのなかに、黒く光る線（地景）が入る。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e9%83%b7%e7%be%a9%e5%bc%98%e3%80%80%e5%90%8d%e7%89%a9-%e4%ba%94%e6%9c%88%e9%9b%a8%e9%83%b7/"
+        ]
+      }
+    ],
     "episodes": [
       {
         "text": "寛永16年（1639）9月、3代将軍・徳川家光が、尾張徳川家2代の光友に贈った。このとき、国宝の短刀「後藤藤四郎」も一緒に渡っている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/41598"
+        ]
+      },
+      {
+        "text": "贈られたのは、婚礼の祝いとして。光友は、家光の長女・千代姫を妻に迎えた。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e9%83%b7%e7%be%a9%e5%bc%98%e3%80%80%e5%90%8d%e7%89%a9-%e4%ba%94%e6%9c%88%e9%9b%a8%e9%83%b7/"
         ]
       }
     ],
@@ -4646,7 +4785,7 @@
       },
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e9%83%b7%e7%be%a9%e5%bc%98%e3%80%80%e5%90%8d%e7%89%a9-%e4%ba%94%e6%9c%88%e9%9b%a8%e9%83%b7/",
-        "title": "徳川美術館 作品検索「刀 無銘 郷義弘 名物 五月雨郷」（作者・指定・時代・寸法）",
+        "title": "徳川美術館 作品検索「刀 無銘 郷義弘 名物 五月雨郷」（作者・指定・時代・寸法。刃文・地鉄の特徴、千代姫との婚礼の祝いとして贈られたこと）",
         "retrieved_at": "2026-12-20",
         "quote": "作者名 郷義弘 文化財指定 重要文化財 作品分類 刀剣 国 日本 時代 鎌倉 世紀 14世紀 数量 1振 材質・技法 サイズ 刃長71.8cm 反り1.5cm 茎長19.4cm"
       },
@@ -4774,7 +4913,7 @@
       },
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e5%90%89%e5%85%89%e3%80%80%e5%90%8d%e7%89%a9-%e5%ba%96%e4%b8%81%e8%97%a4%e5%9b%9b%e9%83%8e/",
-        "title": "徳川美術館 作品検索「短刀 銘 吉光 名物 庖丁藤四郎」（作者・指定・時代・寸法）",
+        "title": "徳川美術館 作品検索「短刀 銘 吉光 名物 庖丁藤四郎」（作者・指定・時代・寸法。姿と刃文の特徴、伝来）",
         "retrieved_at": "2026-12-20",
         "quote": "作者名 吉光 文化財指定 作品分類 刀剣 国 日本 時代 鎌倉 世紀 13世紀 数量 1振 材質・技法 サイズ 刃長21.8cm 反り無し 茎長8.5cm"
       },
@@ -4796,6 +4935,13 @@
       {
         "part": "刃文",
         "text": "まっすぐに近い線のなかに、細かな乱れが交じる。単調にならないところを見たい。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e5%90%89%e5%85%89%e3%80%80%e5%90%8d%e7%89%a9-%e5%ba%96%e4%b8%81%e8%97%a4%e5%9b%9b%e9%83%8e/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長さは21.8cm。幅が広く、刀身は薄い。反りはない。",
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e5%90%89%e5%85%89%e3%80%80%e5%90%8d%e7%89%a9-%e5%ba%96%e4%b8%81%e8%97%a4%e5%9b%9b%e9%83%8e/"
         ]
@@ -5309,6 +5455,23 @@
     "blade_length_cm": 43.6,
     "holder_text": "個人蔵",
     "story": "徳川家康に仕えた本多忠勝の槍。立ててあった穂先に飛んできたトンボが触れ、真っ二つになったことから名づけられたという。槍の名手の忠勝が振ればトンボも斬り落とす、という意味だとする説もある。",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "笹の葉のような形の「大笹穂槍」。穂先の刃だけで、43.6cmある。",
+        "source_urls": [
+          "https://sanobi.or.jp/exhibition/japaneseswords_2026/",
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "作者の藤原正真は、桑名（三重県）の刀工・村正の一派とされる。",
+        "source_urls": [
+          "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html"
+        ]
+      }
+    ],
     "reputation": {
       "kind": "title",
       "text": "「天下三名槍」の一つに数えられる。",
@@ -5340,8 +5503,13 @@
       },
       {
         "url": "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html",
-        "title": "桑名市観光サイト「刀剣をめぐる桑名旅」（「天下三名槍」の一つであること）",
+        "title": "桑名市観光サイト「刀剣をめぐる桑名旅」（「天下三名槍」の一つであること。作者の藤原正真が村正の一派であること）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html",
+        "title": "静岡県「しずおか文化財ナビ」槍 名物蜻蛉切（県指定の工芸品。長さ一尺四寸四分〔約43.6cm〕、藤原正真作、本多忠勝所持）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -5376,7 +5544,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/192583",
-        "title": "文化遺産オンライン「短刀〈無銘正宗（名物庖丁正宗）〉（永青文庫）」（指定・寸法・所蔵など）",
+        "title": "文化遺産オンライン「短刀〈無銘正宗（名物庖丁正宗）〉（永青文庫）」（指定・寸法・所蔵など。姿・地鉄・刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "長21.8 反僅か 元幅4.8 （㎝） 1口 公益財団法人永青文庫 東京都文京区目白台1-1-1 重文指定年月日:19370525 国宝指定年月日:19521122 登録年月日: 公益財団法人永青文庫"
       },
@@ -5403,6 +5571,20 @@
       {
         "part": "刃文",
         "text": "ゆるやかな波に、耳のような形の山が交じる。小さな沸がよくつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192583"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長さは約22cm、幅は5cm近い。刀身はとても薄く、反りはほんのわずか。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192583"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）に、光る粒が厚くつく。黒く光る線（地景）も入る。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192583"
         ]
@@ -5663,6 +5845,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "昭和と平成の研ぎは、祖父と孫が手がけた。昭和11年（1936）は平井千葉。平成30年（2018）の部分的な研ぎは、その孫で人間国宝の本阿弥光洲による。",
+        "source_urls": [
+          "https://www.ishikiri.or.jp/treasure/"
+        ]
+      }
+    ],
     "access_note": {
       "text": "石切劔箭神社の宝物館は、毎年4月15・16日と10月21・22日に一般公開されます。",
       "source_urls": [
@@ -5673,7 +5863,7 @@
     "sources": [
       {
         "url": "https://www.ishikiri.or.jp/treasure/",
-        "title": "石切劔箭神社 宝物館のページ（「重要美術品 太刀 石切丸 銘 有成 三條有成 作／平安時代」、昭和14年に重要美術品に認定との記載）",
+        "title": "石切劔箭神社 宝物館のページ（「重要美術品 太刀 石切丸 銘 有成 三條有成 作／平安時代」、昭和14年に重要美術品に認定との記載。昭和11年と平成30年の研ぎ）",
         "retrieved_at": "2026-12-20"
       },
       {
@@ -6675,6 +6865,8 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 70.6,
+    "sori_cm": 2.7,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "provenance": "豊臣秀吉→竹腰正信（以後、竹腰家に伝来）",
@@ -6684,6 +6876,21 @@
         "text": "刃の幅が、狭いところと広いところで大きく変わる。大小の丁子が次々に現れて、にぎやか。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/587810"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、全体に強く反る。堂々とした姿の太刀。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/539055",
+          "https://emuseum.nich.go.jp/detail?content_base_id=100180&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "刃文の上に、白い影のような模様（映り）が立つ。花やかな丁子とそろうところが、備前（岡山県）の刀らしい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/539055"
         ]
       }
     ],
@@ -6706,9 +6913,14 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/539055",
-        "title": "文化遺産オンライン「太刀 銘 吉房」",
+        "title": "文化遺産オンライン「太刀 銘 吉房」（幅の広い姿、映り）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-144?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100180&content_part_id=0&content_pict_id=0&langId=ja",
+        "title": "e国宝「太刀 銘吉房」（東京国立博物館、F-144）（刃長70.6cm、反り2.7cm、強く反った姿、竹腰家の伝来）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -8611,6 +8823,7 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・元亨3年（1323）",
+    "blade_length_cm": 28.3,
     "holder_venue_id": "saitama-rekimin",
     "holder_text": "埼玉県立歴史と民俗の博物館",
     "highlights": [
@@ -8620,6 +8833,20 @@
         "source_urls": [
           "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ",
           "https://www.city.saitama.lg.jp/en/sc/sightseeing-cp-omiya-2.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "山の片側だけが斜めに落ちる「片落ち互の目」が並ぶ。作者の景光ならではの、花やかな刃文。",
+        "source_urls": [
+          "https://saitama-rekimin.spec.ed.jp/%E5%8F%8E%E8%94%B5%E8%B3%87%E6%96%99/%E3%83%99%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/%E7%9F%AD%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%99%AF%E5%85%89"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "付属の拵は、上杉謙信が持っていたころのもの。",
+        "source_urls": [
+          "https://saitama-rekimin.spec.ed.jp/%E5%8F%8E%E8%94%B5%E8%B3%87%E6%96%99/%E3%83%99%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/%E7%9F%AD%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%99%AF%E5%85%89"
         ]
       }
     ],
@@ -8666,6 +8893,11 @@
         "title": "文化遺産オンライン「太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政…〉」（同じ注文主の別の太刀。大河原時基の名の表記）",
         "retrieved_at": "2026-12-22",
         "quote": "太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日／〉"
+      },
+      {
+        "url": "https://saitama-rekimin.spec.ed.jp/%E5%8F%8E%E8%94%B5%E8%B3%87%E6%96%99/%E3%83%99%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/%E7%9F%AD%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%99%AF%E5%85%89",
+        "title": "埼玉県立歴史と民俗の博物館 ベストコレクション「短刀 銘 景光」（国宝、長28.3cm、刃文、付属の拵の時代）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -10274,6 +10506,20 @@
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "もとは、柄の長い「長巻」の刀身。脇指に作り替えた形が、鯰の尾を思わせる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/"
+        ]
+      },
+      {
+        "part": "焼き直し",
+        "text": "いま見える刃文は、大坂城の落城で火にあったあと、初代の越前康継が焼き直したもの。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/"
+        ]
       }
     ],
     "episodes": [
@@ -10288,7 +10534,7 @@
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/",
-        "title": "徳川美術館 作品検索「脇指 銘 吉光 名物 鯰尾藤四郎」",
+        "title": "徳川美術館 作品検索「脇指 銘 吉光 名物 鯰尾藤四郎」（長巻からの作り替え、火災と焼き直し、直刃調の刃文）",
         "retrieved_at": "2026-12-22",
         "quote": "脇指 銘 吉光 名物 鯰尾藤四郎"
       },
@@ -10714,6 +10960,13 @@
         "source_urls": [
           "https://ryoma-kinenkan.jp/document/"
         ]
+      },
+      {
+        "part": "刃文",
+        "text": "もとの刃文は、釧路の大火の熱で消えてしまったという。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/jp/torarin/blog/2016/11/161118.html"
+        ]
       }
     ],
     "episodes": [
@@ -10764,6 +11017,11 @@
       {
         "url": "https://colbase.nich.go.jp/collection_items/kyohaku/M%E7%94%B2158?locale=ja",
         "title": "ColBase「刀 吉行作 坂本龍馬遺物」（京都国立博物館、M甲158。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2016/11/161118.html",
+        "title": "京都国立博物館「虎ブログ」（2016年。釧路の大火の熱で、反りが伸び、刃文が消えたこと）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -11136,6 +11394,20 @@
           "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0",
           "https://online.bunka.go.jp/heritages/detail/584723"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "数ある吉光の短刀のなかでも、とくに小さい。わずかに刃のほうへ反り、茎は着物の袖のような形をしている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）が基本。根元のすぐ上に、小さな丸い山（互の目）がいくつか並ぶ。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0"
+        ]
       }
     ],
     "official_image_url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0",
@@ -11162,7 +11434,7 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0",
-        "title": "e国宝「短刀 銘吉光（名物秋田藤四郎）」（京都国立博物館、E甲459。号の由来と伝来）",
+        "title": "e国宝「短刀 銘吉光（名物秋田藤四郎）」（京都国立博物館、E甲459。号の由来と伝来。姿・刃文の特徴）",
         "retrieved_at": "2026-12-22"
       },
       {
@@ -11811,18 +12083,47 @@
     "holder_text": "久能山東照宮",
     "story": "刀身に切り付けられた「妙純傳持ソハヤノツルキ」「ウツスナリ」の文字が、呼び名のもとになった。文字の正確な意味は分かっていない。",
     "provenance": "徳川家康→久能山東照宮",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "根元の幅は3.9cm、先でも2.8cm。まっすぐな刃文（直刃）の太刀で、茎は短く切り詰められている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6185"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "太い溝（樋）と、それに沿う細い溝が、表と裏の両方に彫られている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6185"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "鞘は黒い漆塗りで、柄には藍色の革を巻く。柄に付く小さな金具（目貫）は、水鳥の形。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6185"
+        ]
+      }
+    ],
     "episodes": [
       {
         "text": "徳川家康の愛刀。江戸時代には、久能山東照宮で、ご神体と同じように扱われていたという。",
         "source_urls": [
           "https://www.toshogu.or.jp/kt_museum/exhibi/"
         ]
+      },
+      {
+        "text": "家康は晩年、この刀を枕元に置いた。自分が死んだあとは、自分の体と同じように扱ってほしいと願い、子孫を守る誓いを込めたという。",
+        "source_urls": [
+          "https://www.mlit.go.jp/tagengo-db/R3-00058.html"
+        ]
       }
     ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6185",
-        "title": "国指定文化財等データベース「革柄蝋色鞘刀〈無銘（伝三池光世作）／裏ニ「妙純傳持ソハヤノツルキ」／表ニ「ウツスナリ」ト刻ス〉」（刀身 長67.6cm、反2.5cm、重要文化財、伝徳川家康所用、久能山東照宮）",
+        "title": "国指定文化財等データベース「革柄蝋色鞘刀〈無銘（伝三池光世作）／裏ニ「妙純傳持ソハヤノツルキ」／表ニ「ウツスナリ」ト刻ス〉」（刀身 長67.6cm、反2.5cm、重要文化財、伝徳川家康所用、久能山東照宮。刀身の幅・刃文・彫物と、拵の作り）",
         "retrieved_at": "2026-12-22"
       },
       {
@@ -11866,6 +12167,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/197520"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "切先は、中くらいより少し長い。もとの刀を大きく切り詰めていて、銘は残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197520"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目のような肌が、とても細かく詰まる。光る粒も厚くつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197520"
+        ]
       }
     ],
     "reputation": {
@@ -11878,7 +12193,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/197520",
-        "title": "文化遺産オンライン「刀〈無銘義弘（名物富田江）／〉」（号の読み、寸法、所有者、号の由来と伝来、稲葉江と並ぶ出来、「江戸第一」の称）",
+        "title": "文化遺産オンライン「刀〈無銘義弘（名物富田江）／〉」（号の読み、寸法、所有者、号の由来と伝来、稲葉江と並ぶ出来、「江戸第一」の称。姿・刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-22",
         "quote": "刀〈無銘義弘（名物富田江）／〉"
       },
@@ -12034,6 +12349,12 @@
         "source_urls": [
           "https://www.ishikiri.or.jp/treasure/"
         ]
+      },
+      {
+        "text": "この太刀の姿は、のちに「元帥刀」の手本になった。考案したのは、刀工の初代・月山貞一。",
+        "source_urls": [
+          "https://www.ishikiri.or.jp/treasure/"
+        ]
       }
     ],
     "sources": [
@@ -12045,7 +12366,7 @@
       },
       {
         "url": "https://www.ishikiri.or.jp/treasure/",
-        "title": "石切劔箭神社「宝物館」（石切丸、小狐丸、小烏丸の説明）",
+        "title": "石切劔箭神社「宝物館」（石切丸、小狐丸、小烏丸の説明。月山貞一が小烏丸を模して元帥刀を考案したこと）",
         "retrieved_at": "2026-12-23"
       }
     ],
@@ -12171,6 +12492,20 @@
         "source_urls": [
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/"
         ]
+      },
+      {
+        "part": "銘",
+        "text": "茎に朱で書かれた「末之青江」は、作者の鑑定。江戸時代に研いだときに、書き入れられたと考えられている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "朱塗りの鞘に、真鍮の金具。実戦用ではなく、祭りの行列で見せるために、江戸時代に作られたとみられる。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
       }
     ],
     "episodes": [
@@ -12178,6 +12513,12 @@
         "text": "姉川の合戦を描いた屏風には、ひときわ長い刀で戦う武将の姿がある。越前の朝倉家に仕えた真柄十郎左衛門（直隆）で、大太刀の使い手として名をはせた。",
         "source_urls": [
           "https://www.pref.fukui.lg.jp/doc/brandeigyou/sengokuhiwa007_d/fil/rekisihiwa007.pdf"
+        ]
+      },
+      {
+        "text": "江戸時代の熱田神宮では、5月と8月の祭りの行列に、真柄太刀が捧げ持たれた。その様子は、当時の祭りの絵にも描かれている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
         ]
       }
     ],
@@ -12204,6 +12545,11 @@
         "url": "https://www.pref.fukui.lg.jp/doc/brandeigyou/sengokuhiwa007_d/fil/rekisihiwa007.pdf",
         "title": "福井県「戦国歴史秘話」第7号（2017年。姉川合戦図屏風に描かれた真柄十郎左衛門（直隆）と大太刀）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html",
+        "title": "熱田神宮 剣の宝庫 草薙館 福井款彦「真柄の大太刀 太郎・次郎・そして三郎」（『熱田の杜』連載第4回）（茎の「末之青江」が朱銘で、享保3年の研磨のときのものと考えられること、拵の作りと用途、祭礼の行列）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -12244,6 +12590,28 @@
         "source_urls": [
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/"
         ]
+      },
+      {
+        "part": "銘",
+        "text": "刀身に、奉納の記録が刻まれている。元亀元年（1570）8月、織田信長の家中の「熊若夫婦」が熱田に納めたとある。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "朱塗りの鞘に、真鍮の金具。実戦用ではなく、祭りの行列で見せるために、江戸時代に作られたとみられる。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸時代の熱田神宮では、5月と8月の祭りの行列に、真柄太刀が捧げ持たれた。その様子は、当時の祭りの絵にも描かれている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
       }
     ],
     "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
@@ -12263,6 +12631,11 @@
         "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/08/m-exhbt/20171011AM/images/paneru-taroujirou.pdf",
         "title": "福井県文書館 展示パネル「太郎太刀 次郎太刀」（真柄直隆の子の隆基が用いたと伝わる大太刀の通称が次郎太刀。長いほうを太郎、短いほうを次郎と呼ぶ習慣による。号の読み「じろうだち」）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html",
+        "title": "熱田神宮 剣の宝庫 草薙館 福井款彦「真柄の大太刀 太郎・次郎・そして三郎」（『熱田の杜』連載第4回）（刀身の奉納の切付銘「元亀元年八月吉日」、拵の作りと用途、祭礼の行列）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -15333,6 +15706,30 @@
     "holder_venue_id": "fukuyama-museum-of-art",
     "holder_text": "ふくやま美術館",
     "provenance": "徳川綱吉→柳沢吉保→大和郡山柳沢家→小松安弘コレクション→ふくやま美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）が基本。同じ来派の先輩、国行や国俊の刀より、光る粒（沸）が強い。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目のような肌が、くっきりと見える。黒く光る線（地景）も目立つ。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "元禄13年（1700）9月6日、5代将軍の徳川綱吉が、側近の柳沢吉保の病気が治ったお祝いに贈った。鞘に、そのいきさつが書かれている。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/131744",
@@ -15354,6 +15751,11 @@
       {
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
         "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.70「重要文化財 刀 無銘 伝来国光」徳川綱吉・柳沢吉保所持、大和郡山柳沢家伝来、ふくやま美術館〔小松安弘コレクション〕）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（ふくやま美術館）（重要文化財「刀 無銘 伝来国光」70.0cmの刃文・地鉄の特徴と、鞘書にある元禄13年の拝領）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -16216,6 +16618,24 @@
     "holder_venue_id": "kasugataisha-museum",
     "holder_text": "春日大社",
     "story": "古備前の友成の銘がある、春日大社の太刀。刀身よりあとの時代、室町時代に作られた外装が付く。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "革で包んだ「革包太刀」という形。飾りよりも使いやすさを重んじた、戦いのための外装。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2024/12/%E5%9B%BD%E5%AE%9D%E6%AE%BF_%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE%E3%81%AB%E4%BC%9D%E3%82%8F%E3%82%8B%E4%BE%8D%E3%81%AE%E9%AD%82-%E5%BC%93%E9%A6%AC%E3%81%A8%E5%88%80%E5%89%A3A4%E4%B8%A1%E9%9D%A2.pdf",
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "源義経が春日大社に奉納した太刀だと、神社では伝えられている。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2024/12/%E5%9B%BD%E5%AE%9D%E6%AE%BF_%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE%E3%81%AB%E4%BC%9D%E3%82%8F%E3%82%8B%E4%BE%8D%E3%81%AE%E9%AD%82-%E5%BC%93%E9%A6%AC%E3%81%A8%E5%88%80%E5%89%A3A4%E4%B8%A1%E9%9D%A2.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6288",
@@ -16229,7 +16649,12 @@
       },
       {
         "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
-        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.22「赤銅造太刀 銘 友成 拵・身」）",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.22「赤銅造太刀 銘 友成 拵・身」。革包太刀を実用の太刀とする解説）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2024/12/%E5%9B%BD%E5%AE%9D%E6%AE%BF_%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE%E3%81%AB%E4%BC%9D%E3%82%8F%E3%82%8B%E4%BE%8D%E3%81%AE%E9%AD%82-%E5%BC%93%E9%A6%AC%E3%81%A8%E5%88%80%E5%89%A3A4%E4%B8%A1%E9%9D%A2.pdf",
+        "title": "春日大社国宝殿 冬季特別展「侍の魂 弓馬と刀剣」チラシ（2024年12月〜2025年3月）（赤銅造太刀〔革包太刀〕に源義経奉納の社伝があること）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -16307,6 +16732,15 @@
     "holder_venue_id": "kasugataisha-museum",
     "holder_text": "春日大社",
     "story": "太刀に添えて腰に差した「腰刀」。菊をかたどった金具で飾られ、外装も刀身と同じ南北朝時代のもの。",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者の名と一緒に、貞和3年（1347）3月の日付が刻まれている。",
+        "source_urls": [
+          "https://kasugataisha.or.jp/wp-content/uploads/2024/12/20241221_%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%9B%AE%E9%8C%B2%EF%BC%89%E6%97%A5%E6%9C%AC%E8%AA%9E.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6290",
@@ -16439,6 +16873,15 @@
     "holder_venue_id": "kasugataisha-museum",
     "holder_text": "春日大社",
     "story": "腰に吊るす部分に鎖を使った「兵庫鎖太刀」。外装には金色の金具で柏の模様が表され、「康次」と銘のある刀身が入る。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "中の刀身は鎌倉時代、外装は次の南北朝時代。作られた時期の違うものが組み合わさっている。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
@@ -19356,6 +19799,15 @@
     "era": "鎌倉時代",
     "holder_venue_id": "hie-jinja",
     "holder_text": "日枝神社",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "柄と、鞘の上のほうを糸で巻いた「糸巻太刀拵」が付く。この外装も、国の指定に含まれている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6020"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/131387",
     "sources": [
       {
@@ -19372,7 +19824,7 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6020",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘豊後国行平作〉」（重要文化財、所有者「日枝神社」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘豊後国行平作〉」（重要文化財、所有者「日枝神社」。附指定「糸巻太刀拵」）",
         "retrieved_at": "2026-12-24"
       },
       {
@@ -19401,6 +19853,15 @@
     "era": "鎌倉時代",
     "holder_venue_id": "hie-jinja",
     "holder_text": "日枝神社",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "柄と、鞘の上のほうを糸で巻いた「糸巻太刀拵」が付く。この外装も、国の指定に含まれている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6021"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/154078",
     "sources": [
       {
@@ -19417,7 +19878,7 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6021",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備州万寿住右衛門尉吉次作〉」（重要文化財、所有者「日枝神社」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備州万寿住右衛門尉吉次作〉」（重要文化財、所有者「日枝神社」。附指定「糸巻太刀拵」）",
         "retrieved_at": "2026-12-24"
       },
       {
@@ -19446,6 +19907,15 @@
     "era": "平安時代",
     "holder_venue_id": "hie-jinja",
     "holder_text": "日枝神社",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "柄と、鞘の上のほうを糸で巻いた「糸巻太刀拵」が付く。この外装も、国の指定に含まれている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6022"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/209309",
     "sources": [
       {
@@ -19462,7 +19932,7 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6022",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘高包〉」（重要文化財、所有者「日枝神社」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘高包〉」（重要文化財、所有者「日枝神社」。附指定「糸巻太刀拵」）",
         "retrieved_at": "2026-12-24"
       },
       {
@@ -22748,6 +23218,1915 @@
       {
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19888?locale=ja",
         "title": "ColBase「太刀 銘 弘 附 黒漆打刀」（東京国立博物館、列品番号 F-19888、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-nagamitsu-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "長光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-nagamitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 71.8,
+    "sori_cm": 2.5,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子の花が並ぶような、華やかな刃文。おたまじゃくしに似た形（蛙子丁子）も交じる。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4404.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かくつまった肌の上に、白くかすむような影（映り）が、乱れた形で浮かぶ。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4404.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅はやや広め。刀身の真ん中あたりで、強く反っている。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4404.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/532368",
+    "image": {
+      "file": "osafune-nagamitsu-tachi-4.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2210?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/532368",
+        "title": "文化遺産オンライン「太刀 銘長光」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘長光 タチ メイナガミツ"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/532368",
+        "title": "文化遺産オンライン「太刀 銘長光」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・13世紀 刃長71.8cm:反り2.5cm 1口 銘文：佩表「長光」二字銘 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲210?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183712",
+        "title": "文化遺産オンライン「太刀〈銘長光〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘長光／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183712",
+        "title": "文化遺産オンライン「太刀〈銘長光〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2210?locale=ja",
+        "title": "ColBase「太刀 銘長光」（京都国立博物館、E甲210、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/4404.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘長光」（E甲210。姿・地鉄・刃文の特徴）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "umetada-myoju-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "山城国西陣住人埋忠明寿（花押）／慶長三年八月日他江不可渡之",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "umetada-myoju",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "桃山時代・慶長3年（1598）",
+    "blade_length_cm": 64.7,
+    "sori_cm": 1.4,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "片面に不動明王、もう片面に竜を、浮き彫りで表す。明寿は、鐔などの金工でも腕をふるった。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4381.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101110&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "反りは浅く、切先は長め。太刀に代わって、短めの打刀が好まれるようになる時代の形をしている。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4381.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101110&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「他江不可渡之」（よそへ渡してはならない）と切る。会心の作を、一門に残したものとみられている。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4381.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101110&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/581340",
+    "image": {
+      "file": "umetada-myoju-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2187?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/581340",
+        "title": "文化遺産オンライン「刀 銘山城国西陣住人埋忠明寿／慶長三年八月日他江不可渡之」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 銘山城国西陣住人埋忠明寿／慶長三年八月日他江不可渡之"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/581340",
+        "title": "文化遺産オンライン「刀 銘山城国西陣住人埋忠明寿／慶長三年八月日他江不可渡之」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "桃山時代・16世紀 刃長64.7cm:反り1.4cm 1口 銘文：佩表「山城国西陣住人埋忠明寿（花押）」佩裏「慶長三年八月日他江不可渡之」 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲187?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131294",
+        "title": "文化遺産オンライン「太刀〈銘山城国西陣住人埋忠明寿（花押）／慶長三年八月日他江不可渡之〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘山城国西陣住人埋忠明寿（花押）／慶長三年八月日他江不可渡之〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131294",
+        "title": "文化遺産オンライン「太刀〈銘山城国西陣住人埋忠明寿（花押）／慶長三年八月日他江不可渡之〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "長64.7 反1.4 （㎝） 1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2187?locale=ja",
+        "title": "ColBase「刀 銘山城国西陣住人埋忠明寿／慶長三年八月日他江不可渡之」（京都国立博物館、E甲187、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/4381.html",
+        "title": "京都国立博物館 館蔵品データベース「刀 銘山城国西陣住人埋忠明寿／慶長三年八月日他江不可渡之」（E甲187。姿・彫刻・銘の意味）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101110&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「刀 銘山城国西陣住人埋忠明寿／慶長三年八月日他江不可渡之」（京都国立博物館、E甲187。姿・彫刻・銘の意味）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshiie-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "吉家作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sanjo-yoshiie",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代・12〜13世紀",
+    "blade_length_cm": 74.7,
+    "sori_cm": 2.6,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "細身で、先のほうはうつむくように伸びる。たおやかな形の太刀。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8059.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れる刃文に、丁子が交じる。古い京都の刀に通じる、落ち着いた作風。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8059.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101118&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "吉家は京都の三条派のほか、備前の一文字派にもいて、銘もよく似る。どちらの作か、見分けは難しいとされる。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8059.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101118&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/577793",
+    "image": {
+      "file": "yoshiie-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2214?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/577793",
+        "title": "文化遺産オンライン「太刀 銘吉家作」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘吉家作"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/577793",
+        "title": "文化遺産オンライン「太刀 銘吉家作」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "平安時代・12世紀～13世紀 刃長74.7cm:反り2.6cm 1口 銘文：銘は棟寄りに「吉家作」三字銘あり 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲214?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198263",
+        "title": "文化遺産オンライン「太刀〈銘吉家作〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘吉家作／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198263",
+        "title": "文化遺産オンライン「太刀〈銘吉家作〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長74.5 反り2.3 元幅2.7 先幅1.9 （㎝） 1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2214?locale=ja",
+        "title": "ColBase「太刀 銘吉家作」（京都国立博物館、E甲214、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8059.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘吉家作」（E甲214。姿・刃文、備前の同名の刀工のこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101118&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘吉家作」（京都国立博物館、E甲214。姿・刃文、三条派か備前一文字派かの見方）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "naritaka-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "成高",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-naritaka",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代前期",
+    "blade_length_cm": 80.4,
+    "sori_cm": 3.3,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "茎",
+        "text": "短くされず、作られたときの形のまま残る。「成高」の銘もあり、作の少ないこの刀工を知る大切な手がかり。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8062.html",
+          "https://online.bunka.go.jp/heritages/detail/154748"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かな乱れに、小さな丁子が交じる。古備前らしい、古風な刃文。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8062.html",
+          "https://online.bunka.go.jp/heritages/detail/154748"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃の長さは80cmを超え、反りが高い。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8062.html",
+          "https://online.bunka.go.jp/heritages/detail/154748"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/534728",
+    "image": {
+      "file": "naritaka-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2217?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/534728",
+        "title": "文化遺産オンライン「太刀 銘成高」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘成高 タチ メイナリタカ"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/534728",
+        "title": "文化遺産オンライン「太刀 銘成高」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代 前期 刃長80.4cm:反り3.3cm 1口 銘文：表の中程目釘孔にかけて「成高」二字刻銘ある 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲217?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154748",
+        "title": "文化遺産オンライン「太刀〈銘成高〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘成高／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154748",
+        "title": "文化遺産オンライン「太刀〈銘成高〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19800606 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2217?locale=ja",
+        "title": "ColBase「太刀 銘成高」（京都国立博物館、E甲217、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8062.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘成高」（E甲217。刃文・茎、現存する作が少ないこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kiku-gosaku-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "菊御作"
+    ],
+    "blade_type": "太刀",
+    "mei": "（菊紋）",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 78.1,
+    "sori_cm": 2.2,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "story": "後鳥羽上皇が自ら鍛え、菊の紋を刻んだと伝わる刀を「菊御作」と呼ぶ。この太刀も、その1口。",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "手元の金具（鎺）で隠れるあたりに、花びら12枚の菊の紋が刻まれている。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4405.html"
+        ]
+      },
+      {
+        "part": "作風",
+        "text": "上皇の刀作りは、山城・備前・備中の名工が手伝ったとされる。この太刀は、山城（京都）の特色が強い。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101117&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "後鳥羽上皇が名工を集めて刀を打たせた背景には、神器のことがあったともいわれる。即位のときに皇位のしるしの神器がそろわず、のちに宝剣の草薙剣も、壇ノ浦の戦いで失ったためという。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4405.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/576583",
+    "image": {
+      "file": "kiku-gosaku-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2211?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "向きを180度回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/576583",
+        "title": "文化遺産オンライン「太刀 銘（菊紋）菊御作」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘（菊紋）菊御作"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/576583",
+        "title": "文化遺産オンライン「太刀 銘（菊紋）菊御作」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・13世紀 刃長78.1cm:反り2.2cm 1口 銘文：佩表はばき元に菊紋 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲211?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155671",
+        "title": "文化遺産オンライン「太刀〈菊御作〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈菊御作／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155671",
+        "title": "文化遺産オンライン「太刀〈菊御作〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2211?locale=ja",
+        "title": "ColBase「太刀 銘（菊紋）菊御作」（京都国立博物館、E甲211、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/4405.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘（菊紋）菊御作」（E甲211。十二弁の菊の紋、菊御作の意味、後鳥羽天皇と御番鍛冶）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101117&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘（菊紋）菊御作」（京都国立博物館、E甲211。菊御作の言い伝え、作風）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasukiyo-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "安清",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yasukiyo",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 80.6,
+    "sori_cm": 3.0,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さは80cmを超えるが、切先は小さく、先のほうはあまり反らない。古い備前の刀らしい形。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4400.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子に、丸い山（互の目）が交じる。地には、白くかすむような影（映り）が乱れて浮かぶ。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4400.html"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "作風は備前の刀だが、安清の名は刀工の名簿に見えない。伯耆（鳥取県）の刀工とみる説もある。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4400.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/545565",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/545565",
+        "title": "文化遺産オンライン「太刀 銘安清」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘安清 タチ メイヤスキヨ"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/545565",
+        "title": "文化遺産オンライン「太刀 銘安清」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・13世紀 刃長80.6cm:反り3cm 1口 銘文：佩表表「安清」二字銘 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲206?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155991",
+        "title": "文化遺産オンライン「太刀〈銘安清〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘安清／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155991",
+        "title": "文化遺産オンライン「太刀〈銘安清〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19520329 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2206?locale=ja",
+        "title": "ColBase「太刀 銘安清」（京都国立博物館、E甲206、重要文化財）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/4400.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘安清」（E甲206。姿・地鉄・刃文、作者についての説）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101113&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘安清」（京都国立博物館、E甲206。寸法と作風）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "toshitsune-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "利恒",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-toshitsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代後期・12世紀",
+    "blade_length_cm": 83.7,
+    "sori_cm": 3.2,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "いまも83.7cmある大作。もとは3尺（約91cm）を超え、国宝の大包平をしのぐ豪壮な太刀だったとみられている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131854",
+          "https://knmdb.kyohaku.go.jp/4377.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元に向かって幅が広がり、腰のあたりで強く反る。切先は小さい。平安時代らしい形。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4377.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れる刃文。その中に、縦の線のような模様（足・葉）が見える。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/4377.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/533658",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/533658",
+        "title": "文化遺産オンライン「太刀 銘利恒」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘利恒 タチ メイトシツネ"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/533658",
+        "title": "文化遺産オンライン「太刀 銘利恒」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "平安時代 後期 ・12世紀 刃長83.7cm:反り3.2cm 1口 銘文：表茎尻「利恒」と大振りの刻銘 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲183?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131854",
+        "title": "文化遺産オンライン「太刀〈銘利恒〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘利恒／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131854",
+        "title": "文化遺産オンライン「太刀〈銘利恒〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19760605 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2183?locale=ja",
+        "title": "ColBase「太刀 銘利恒」（京都国立博物館、E甲183、重要文化財）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/4377.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘利恒」（E甲183。姿・地鉄・刃文の特徴）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101108&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘利恒」（京都国立博物館、E甲183。寸法と作風）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-naotsugu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備中国住人左兵衛尉直次作／建武二年十一月",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "aoe-naotsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・建武2年（1335）",
+    "blade_length_cm": 70.7,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者の名と、建武2年（1335）の年が、はっきり残る。直次の作風を知る基準になる太刀。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/29284.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101360&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅は広め、厚みは少し控えめ。鎌倉から南北朝へと時代が変わるころの、刀の形をよく示す。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/29284.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101360&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "刃の中に現れる模様が、細やかで変化に富む。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101360&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/581196",
+    "image": {
+      "file": "aoe-naotsugu-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2446?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/581196",
+        "title": "文化遺産オンライン「太刀 銘備中国住人左兵衛尉直次作／建武二年十一月」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘備中国住人左兵衛尉直次作／建武二年十一月"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/581196",
+        "title": "文化遺産オンライン「太刀 銘備中国住人左兵衛尉直次作／建武二年十一月」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・14世紀 全長91.4cm:刃長70.7cm 1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲446?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2446?locale=ja",
+        "title": "ColBase「太刀 銘備中国住人左兵衛尉直次作／建武二年十一月」（京都国立博物館、E甲446、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/29284.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘備中国住人左兵衛尉直次作／建武二年十一月」（E甲446。作者、年紀、姿の特徴）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101360&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘備中国住人左兵衛尉直次作／建武二年十一月」（京都国立博物館、E甲446。基準作とされること、磨上げ、刃文の特徴）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sagami-akihiro-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "相州住秋広／永和二",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sagami-akihiro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・永和2年（1376）",
+    "blade_length_cm": 28.8,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "provenance": "永藤一→京都国立博物館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "片面に剣と蓮の台、もう片面に梵字と2本の溝を彫る。相州の刀工が受けついだ図柄。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/29667.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "刃の中に、明るく光る筋（金筋）や、稲妻に似た線がくっきり見える。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/29667.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「永和二」と、元号と年だけを切る。秋広には年の入った作が多く、35年にわたる活動をたどれる。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/29667.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/581296",
+    "image": {
+      "file": "sagami-akihiro-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2460?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/581296",
+        "title": "文化遺産オンライン「短刀 銘相州住秋広／永和二 附 金梨地桐紋蒔絵鞘短刀拵」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘相州住秋広／永和二 附 金梨地桐紋蒔絵鞘短刀拵"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/581296",
+        "title": "文化遺産オンライン「短刀 銘相州住秋広／永和二 附 金梨地桐紋蒔絵鞘短刀拵」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・14世紀 1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲460?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2460?locale=ja",
+        "title": "ColBase「短刀 銘相州住秋広／永和二 附 金梨地桐紋蒔絵鞘短刀拵」（京都国立博物館、E甲460、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/29667.html",
+        "title": "京都国立博物館 館蔵品データベース「短刀 銘相州住秋広／永和二 附 金梨地桐紋蒔絵鞘短刀拵」（E甲460。地鉄・彫刻・銘の特徴）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101362&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「短刀 銘相州住秋広／永和二 附 金梨地桐紋蒔絵鞘短刀拵」（京都国立博物館、E甲460。寸法、地鉄・彫刻・銘の特徴）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/theme/floor1_5/f1_5_koremade/kinko_20141118.html",
+        "title": "京都国立博物館「永藤一コレクション」（2014年11月〜2015年3月の展示。作品リストに「重文 短刀 銘相州住秋広 永和二 附金梨地桐紋蒔絵短刀拵」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "samonji-tanto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "左／筑州住",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "samonji",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 23.1,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "provenance": "永藤一→京都国立博物館",
+    "highlights": [
+      {
+        "part": "地鉄",
+        "text": "きめが細かく、明るく冴えた鉄。それまでの九州の刀の素朴さとは違う、洗練された作風。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/29682.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波に、丸い山（互の目）が交じる。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/29682.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「左」の1文字から、作者は左文字と呼ばれる。「左衛門三郎」の頭の字をとった、という説がある。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/29682.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/542401",
+    "image": {
+      "file": "samonji-tanto-3.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2475?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/542401",
+        "title": "文化遺産オンライン「短刀 銘左／筑州住」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘左／筑州住"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/542401",
+        "title": "文化遺産オンライン「短刀 銘左／筑州住」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・14世紀 1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲475?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2475?locale=ja",
+        "title": "ColBase「短刀 銘左／筑州住」（京都国立博物館、E甲475、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/29682.html",
+        "title": "京都国立博物館 館蔵品データベース「短刀 銘左／筑州住」（E甲475。地鉄・刃文の特徴、「左」の銘）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101363&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「短刀 銘左／筑州住」（京都国立博物館、E甲475。寸法、地鉄・刃文の特徴）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/theme/floor1_5/f1_5_koremade/kinko_20141118.html",
+        "title": "京都国立博物館「永藤一コレクション」（2014年11月〜2015年3月の展示。作品リストに「重文 短刀 銘左筑州住」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kuniyoshi-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国吉",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "awataguchi-kuniyoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 72.3,
+    "sori_cm": 2.4,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "刃文が二重に見える「二重刃」。国吉の持ち味で、切先までよく現れている。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/30661.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101392&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "国吉の作は短刀が多く、太刀はあまり残っていない。これは、その代表とされる1口。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/30661.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101392&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/595919",
+    "image": {
+      "file": "awataguchi-kuniyoshi-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2548?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/595919",
+        "title": "文化遺産オンライン「太刀 銘国吉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘国吉 タチ メイクニヨシ"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/595919",
+        "title": "文化遺産オンライン「太刀 銘国吉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・13世紀 1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲548?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2548?locale=ja",
+        "title": "ColBase「太刀 銘国吉」（京都国立博物館、E甲548、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/30661.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘国吉」（E甲548。二重刃、太刀の作例が少ないこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101392&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘国吉」（京都国立博物館、E甲548。寸法（身長72.3・反2.4）、二重刃）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-yoshikage-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国長船住義景",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-yoshikage",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・14世紀",
+    "blade_length_cm": 74.2,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "provenance": "仙台藩主・伊達家→京都国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "もとは、長い柄をつけて振るう薙刀か長巻。のちに短くして、腰に下げる太刀に作り替えた。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/33057.html",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101408&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "作風",
+        "text": "備前の刀工だが、相州（神奈川県）の刀の影響を受け、刃文の粒（沸）が強い。「相伝備前」と呼ばれる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101408&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/610253",
+    "image": {
+      "file": "osafune-yoshikage-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2568?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/610253",
+        "title": "文化遺産オンライン「太刀 銘備前国長船住義景」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘備前国長船住義景"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/610253",
+        "title": "文化遺産オンライン「太刀 銘備前国長船住義景」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・14世紀 刃長74.2cm 1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲568?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2568?locale=ja",
+        "title": "ColBase「太刀 銘備前国長船住義景」（京都国立博物館、E甲568、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/33057.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘備前国長船住義景」（E甲568。もとの形、伊達家に伝わったこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101408&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘備前国長船住義景」（京都国立博物館、E甲568。作者の作風、もとの形、伊達家に伝わったこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備中（以下切）",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "aoe",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉〜南北朝時代・14世紀",
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "provenance": "福岡藩主・黒田家→京都国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "長い太刀を短くしたため、「備中」より下の文字は残っていない。作風から、青江派の名工の作とみられている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101406&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "大小の丁子が、斜めに傾きながら続く。この時代の青江派らしい刃文。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101406&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2569?locale=ja",
+    "image": {
+      "file": "aoe-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2569?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2569?locale=ja",
+        "title": "ColBase「太刀 銘備中以下切」（京都国立博物館、E甲569、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/33058.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘備中以下切」（E甲569。青江派の作、黒田家に伝わったこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101406&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘備中以下切」（京都国立博物館、E甲569。銘が切れた理由、青江派とみる理由、地鉄と刃文、黒田家に伝わったこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunimitsu-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "来国光／（切付銘）埋忠磨上之",
+    "mei_kind": "額銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 71.6,
+    "sori_cm": 2.1,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "もとは長い太刀。江戸時代の初めに埋忠明寿が短くしたとされ、茎にそのことを示す「埋忠磨上之」の銘がある。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8060.html",
+          "https://online.bunka.go.jp/heritages/detail/578813"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "幅の広い、まっすぐな刃文。刃の中に、線や点のような模様（足・葉）が入る。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8060.html",
+          "https://online.bunka.go.jp/heritages/detail/209979"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "両面に太い溝（棒樋）を彫る。片面には、その下に梵字もある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/209979"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/578813",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/578813",
+        "title": "文化遺産オンライン「刀 額銘来国光切付銘埋忠磨上之」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 額銘来国光切付銘埋忠磨上之"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/578813",
+        "title": "文化遺産オンライン「刀 額銘来国光切付銘埋忠磨上之」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代 1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲215?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209979",
+        "title": "文化遺産オンライン「刀〈額銘来国光切付銘埋忠磨上之〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈額銘来国光切付銘埋忠磨上之／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209979",
+        "title": "文化遺産オンライン「刀〈額銘来国光切付銘埋忠磨上之〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長71.6 反2.1 元幅3.25 先幅2.5 鋒長3.5 茎長19.2 （㎝） 1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19800606 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2215?locale=ja",
+        "title": "ColBase「刀 額銘来国光切付銘埋忠磨上之」（京都国立博物館、E甲215、重要文化財）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8060.html",
+        "title": "京都国立博物館 館蔵品データベース「刀 額銘来国光切付銘埋忠磨上之」（E甲215。刃文、埋忠明寿が短くしたこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101119&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「刀 額銘来国光切付銘埋忠磨上之」（京都国立博物館、E甲215。刃文、埋忠明寿が短くしたこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanetsugu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "包次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-aoe-kanetsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "地鉄",
+        "text": "縮緬の布のように細かな肌。「縮緬肌」と呼ばれ、古青江の刀の特徴とされる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101125&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "細身で、切先は小さい。腰のあたりで強く反る。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101125&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "腰に下げたとき、体に向く側（佩裏）に名を切る。これも古青江によく見られる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101125&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/510047",
+    "image": {
+      "file": "kanetsugu-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2243?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/510047",
+        "title": "文化遺産オンライン「太刀 銘包次」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘包次 タチ メイカネツグ"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/510047",
+        "title": "文化遺産オンライン「太刀 銘包次」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代 1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲243?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165475",
+        "title": "文化遺産オンライン「太刀〈銘包次〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘包次／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165475",
+        "title": "文化遺産オンライン「太刀〈銘包次〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19560628 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2243?locale=ja",
+        "title": "ColBase「太刀 銘包次」（京都国立博物館、E甲243、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/17463.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘包次」（E甲243。名称と指定）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101125&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘包次」（京都国立博物館、E甲243。姿・地鉄・刃文・銘の位置）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sanemitsu-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国長船住人真光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sanemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 74.8,
+    "sori_cm": 2.4,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "真光は、長船長光の弟子と伝わる刀工。銘のある作はごくわずかしか残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/198713"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子に、丸い山（互の目）が交じり、明るく冴える。師の長光の作かと思わせる出来ばえ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/198713",
+          "https://knmdb.kyohaku.go.jp/8064.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎の先のほう、棟に寄せて、住んだ土地と名を並べた「備前国長船住人真光」の長い銘を切る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/198713",
+          "https://knmdb.kyohaku.go.jp/8064.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/576503",
+    "image": {
+      "file": "sanemitsu-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2219?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/576503",
+        "title": "文化遺産オンライン「太刀 銘備前国長船住人真光」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘備前国長船住人真光"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/576503",
+        "title": "文化遺産オンライン「太刀 銘備前国長船住人真光」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代 刃長74.8cm:反り2.4cm 1口 銘文：茎先棟寄りに「備前国長船住人真光」と長銘に切る 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲219?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198713",
+        "title": "文化遺産オンライン「太刀〈銘備前国長船住人真光〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備前国長船住人真光／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198713",
+        "title": "文化遺産オンライン「太刀〈銘備前国長船住人真光〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "長74.8 反2.4 元幅3.1 先幅1.9 茎長21.5 （㎝） 1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19540320 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2219?locale=ja",
+        "title": "ColBase「太刀 銘備前国長船住人真光」（京都国立博物館、E甲219、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8064.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘備前国長船住人真光」（E甲219。地鉄・刃文・茎）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101123&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘備前国長船住人真光」（京都国立博物館、E甲219。寸法）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukemura-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "備前助村",
+    "mei_kind": "折返銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-sukemura",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代前期",
+    "blade_length_cm": 73.1,
+    "sori_cm": 2.2,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "刀を短くするとき、銘の部分を切り捨てず、折り返して茎に残した。「折返銘」と呼ばれる。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8063.html",
+          "https://online.bunka.go.jp/heritages/detail/575463"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れる刃文。その上に、離れ島のような焼き（飛焼）が見える。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8063.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/575463",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/575463",
+        "title": "文化遺産オンライン「刀 折返銘備前助村」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 折返銘備前助村"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/575463",
+        "title": "文化遺産オンライン「刀 折返銘備前助村」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代 前期 刃長73.1cm:反り2.2cm 1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲218?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/156111",
+        "title": "文化遺産オンライン「刀〈折返銘備前助村〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈折返銘備前助村／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/156111",
+        "title": "文化遺産オンライン「刀〈折返銘備前助村〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19550622 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2218?locale=ja",
+        "title": "ColBase「刀 折返銘備前助村」（京都国立博物館、E甲218、重要文化財）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8063.html",
+        "title": "京都国立博物館 館蔵品データベース「刀 折返銘備前助村」（E甲218。刃文・茎）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101122&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「刀 折返銘備前助村」（京都国立博物館、E甲218。寸法）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hasebe-kunishige-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "長谷部国重",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hasebe-kunishige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 37.3,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "1尺（約30cm）を超える、大ぶりの短刀。幅が広くて薄く、わずかに反る。南北朝時代らしい形。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101381&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目に似た大きな模様。棟の側では、まっすぐな木目が交じる。長谷部派の刀に見られる特徴。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101381&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波が中心。粒（沸）がよくつき、相州（神奈川県）の刀に似た趣がある。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101381&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/595829",
+    "image": {
+      "file": "hasebe-kunishige-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2557?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "向きを180度回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/595829",
+        "title": "文化遺産オンライン「短刀 銘長谷部国重」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘長谷部国重"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/595829",
+        "title": "文化遺産オンライン「短刀 銘長谷部国重」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・14世紀 全長47cm:刃長37.3cm 1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲557?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2557?locale=ja",
+        "title": "ColBase「短刀 銘長谷部国重」（京都国立博物館、E甲557、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/31163.html",
+        "title": "京都国立博物館 館蔵品データベース「短刀 銘長谷部国重」（E甲557。寸法）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101381&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「短刀 銘長谷部国重」（京都国立博物館、E甲557。姿・地鉄・刃文、在銘の作が少ないこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukezane-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "sukezane",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 70.3,
+    "sori_cm": 2.5,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大きな丁子が重なり合う、華やかな刃文。おたまじゃくしに似た形（蛙子）も交じる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/209859"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かくつまった肌に、刃文の影のような白い模様（映り）が乱れて浮かぶ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/209859"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/517654",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/517654",
+        "title": "文化遺産オンライン「太刀 無銘助真」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 無銘助真"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/517654",
+        "title": "文化遺産オンライン「太刀 無銘助真」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲276?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209859",
+        "title": "文化遺産オンライン「刀〈無銘助真〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈無銘助真／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209859",
+        "title": "文化遺産オンライン「刀〈無銘助真〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長70.3 反2.5 元幅3.0 先幅2.2 鋒長3.3 茎長20.3 （㎝） 1口 京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19560628 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2276?locale=ja",
+        "title": "ColBase「太刀 無銘助真」（京都国立博物館、E甲276、重要文化財）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/23929.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 無銘助真」（E甲276。名称と指定）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tadatsuna-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "粟田口一竿子忠綱彫同作／宝永六年八月吉",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ikkanshi-tadatsuna",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "江戸時代・宝永6年（1709）",
+    "blade_length_cm": 90.3,
+    "sori_cm": 3.9,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "表に剣、裏に竜を彫る。銘の「彫同作」は、刀も彫刻も同じ人の手になるという印。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101128&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "大波が逆巻いて打ち寄せるような、動きのある刃文。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101128&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "大きさ",
+        "text": "刃の長さは90.3cm。忠綱の晩年の作で、残る作の中で最も大きいとされる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101128&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+          "https://knmdb.kyohaku.go.jp/24941.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/517914",
+    "image": {
+      "file": "tadatsuna-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2313?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "向きを180度回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/517914",
+        "title": "文化遺産オンライン「太刀 銘粟田口一竿子忠綱彫同作／宝永六年八月吉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘粟田口一竿子忠綱彫同作／宝永六年八月吉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/517914",
+        "title": "文化遺産オンライン「太刀 銘粟田口一竿子忠綱彫同作／宝永六年八月吉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "江戸時代・17世紀 刃長90.3cm:反り3.9cm 1口 銘文：銘粟田口一竿子忠綱彫同作 宝永六年八月吉 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲313?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198463",
+        "title": "文化遺産オンライン「太刀〈銘粟田口一竿子忠綱彫同作／宝永六年八月吉〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘粟田口一竿子忠綱彫同作／宝永六年八月吉〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198463",
+        "title": "文化遺産オンライン「太刀〈銘粟田口一竿子忠綱彫同作／宝永六年八月吉〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "長三尺二分 元幅一寸四分五厘 先幅一寸七厘 反一寸三分五厘 1口 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 個人"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2313?locale=ja",
+        "title": "ColBase「太刀 銘粟田口一竿子忠綱彫同作／宝永六年八月吉」（京都国立博物館、E甲313、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/24941.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘粟田口一竿子忠綱彫同作／宝永六年八月吉」（E甲313。寸法、年紀、銘）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101128&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘粟田口一竿子忠綱彫同作／宝永六年八月吉」（京都国立博物館、E甲313。最大作であること、刃文・彫刻・銘の特徴）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 38.2,
+    "sori_cm": 0.8,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "表には、天蓋・梵字・蓮の台・鍬形・剣が縦に並ぶ。裏は、溝の中に2つの梵字と剣を彫る。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8061.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波を中心に乱れる。信国が学んだともいわれる、相州の貞宗に似た刃文。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101120&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "もとは幅の広い脇指。短くしたときに銘が失われたとみられ、信国の作と伝わっている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101120&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/534678",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/534678",
+        "title": "文化遺産オンライン「短刀 無銘（信国）」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 無銘（信国）"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/534678",
+        "title": "文化遺産オンライン「短刀 無銘（信国）」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・14世紀 刃長38.2cm:反り0.8cm 1口 銘文：表に朱書銘があるが、現在摩滅して判読できない 重要文化財 所蔵館のウェブサイト: 京都国立博物館 https://colbase.nich.go.jp/collection_items/kyohaku/E甲216?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2216?locale=ja",
+        "title": "ColBase「短刀 無銘（信国）」（京都国立博物館、E甲216、重要文化財）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8061.html",
+        "title": "京都国立博物館 館蔵品データベース「短刀 無銘（信国）」（E甲216。彫刻、朱書きの銘の跡、貞宗の影響）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101120&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「短刀 無銘（信国）」（京都国立博物館、E甲216。もとの形、刃文、信国の作という伝え）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "samonji-tanto-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "左／筑州住",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "samonji",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 25.4,
+    "sori_cm": 0.25,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "明るく光る筋（金筋）や、砂を掃いたような筋（砂流し）が強く出る。豪快で華やかな刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/574695",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101404&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "切先",
+        "text": "切先の刃文は、鋭く突き上げる。勢いのあるとがった形は、左文字の大きな特徴。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=101404&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      },
+      {
+        "part": "大きさ",
+        "text": "左の短刀は小ぶりなものが多いが、これは刃の長さ25.4cm。同じ作者の短刀の中では大ぶり。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/574695",
+          "https://emuseum.nich.go.jp/detail?content_base_id=101404&content_part_id=000&content_pict_id=0&langId=ja&webView="
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/574695",
+    "image": {
+      "file": "samonji-tanto-4.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F100?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/574695",
+        "title": "文化遺産オンライン「短刀 銘 左／筑州住」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘 左／筑州住"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/574695",
+        "title": "文化遺産オンライン「短刀 銘 左／筑州住」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代 14世紀 鉄 鍛造 総長35.3 刃長25.4 反0.25 1口 重要文化財 所蔵館のウェブサイト: 九州国立博物館 https://colbase.nich.go.jp/collection_items/kyuhaku/F100?locale=ja"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F100?locale=ja",
+        "title": "ColBase「短刀 銘 左／筑州住」（九州国立博物館、F100、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101404&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「短刀 銘 左／筑州住」（九州国立博物館、F100。寸法、姿・刃文・切先の特徴）",
         "retrieved_at": "2026-12-24"
       }
     ],
