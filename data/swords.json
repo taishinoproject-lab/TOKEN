@@ -11390,7 +11390,7 @@
     "era": "南北朝時代・貞治4年（1365）",
     "holder_venue_id": "kasugataisha-museum",
     "holder_text": "春日大社",
-    "story": "金色の外装に、24個の花押（サイン）が墨で書かれた国宝の太刀。花押の形から足利一門のものとみられ、足利義満が奉納したと伝わる。刀身には作者の名がなく、「貞治四年卯月日」という年だけが刻まれている。",
+    "story": "金色の外装に、24個の花押（サイン）が墨で書かれた国宝の太刀。書いたのは足利一門の人とみられ、足利義満が奉納したと伝わる。刀身には作者の名がなく、「貞治四年卯月日」という年だけが刻まれている。",
     "highlights": [
       {
         "part": "外装",
@@ -11453,7 +11453,7 @@
     "era": "平安時代",
     "blade_length_cm": 26.4,
     "holder_text": "杭全神社（大阪歴史博物館寄託）",
-    "story": "2021年8月、大阪・平野の杭全神社で、築300年の土蔵を片付けていたときに見つかった剣。錆に覆われていたため、寄付を募って研ぎ直した。専門家が調べ、平安時代の五条国永の作とみて矛盾しない、という結論になった。",
+    "story": "2021年8月、大阪・平野の杭全神社で、築300年の土蔵を片付けていたときに見つかった剣。錆に覆われていたため、寄付を募って研ぎ直した。専門家が銘や刃文などを調べ、平安時代の国永の作と考えて矛盾はないとした。",
     "highlights": [
       {
         "part": "銘",
@@ -11788,6 +11788,308 @@
       {
         "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
         "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.24「重要美術品 黒漆山金作太刀 拵・身（古伯耆）」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-sadatsugu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "aoe-sadatsugu",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "南北朝時代",
+    "blade_length_cm": 70.6,
+    "sori_cm": 1.8,
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "story": "土浦藩主の土屋家に伝わった刀。長い刀を大きく短く直したもので、作者の銘は残っていない。正徳4年（1714）、刀の鑑定をつとめた本阿弥家の光忠が、700貫の値を記した鑑定書（折紙）を付けた。",
+    "provenance": "土浦藩主・土屋家→土浦市立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、ゆるい波が交じる。南北朝時代の青江派らしい作風とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/429772",
+          "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "短く直されたのに、反りは深いまま。幅は、手元から先まであまり変わらない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/429772"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/429772",
+        "title": "文化遺産オンライン「刀 無銘（貞次）」（名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 無銘（貞次）"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/429772",
+        "title": "文化遺産オンライン「刀 無銘（貞次）」（指定・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長２尺３寸３分弱（70.6cm）／反り６分１厘（1.8ｃｍ）"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+        "title": "土浦市立博物館 今月の土屋家刀剣（資料番号10「刀 無銘（貞次）」。青江派の典型的な作風、「七百貫折紙付」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/data/doc/1717566800_doc_44_0.pdf",
+        "title": "土浦市立博物館 リーフレットPDF（主な刀剣の表。10番「無銘（貞次）」は重要美術品、備中、南北朝時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-tsunetsugu-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "恒次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "aoe-tsunetsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代初期",
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "story": "後鳥羽天皇の御番鍛冶をつとめた、青江の恒次の作とみられている太刀。徳川光圀が隠居するときに、水戸少将から土屋家へ贈られた。",
+    "provenance": "水戸少将→土浦藩主・土屋家→土浦市立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "細身で、切先は小さい。手元で強く反る、優美な形。長さは約77cm。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html",
+          "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-68/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い刃文に、細かな乱れがわずかに交じる。",
+        "source_urls": [
+          "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-68/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209409",
+        "title": "文化遺産オンライン「太刀〈銘恒次〉」（名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘恒次／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209409",
+        "title": "文化遺産オンライン「太刀〈銘恒次〉」（指定・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "土浦市立博物館 茨城県土浦市中央1-15-18 重文指定年月日:19500829"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html",
+        "title": "土浦市「土浦藩土屋家の刀剣（国宝・国指定）」（重要文化財 太刀「恒次」。番鍛冶の恒次の作とみられること、水戸からの贈り物）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-68/",
+        "title": "茨城県教育委員会「太刀 銘 恒次」（刃長2尺5寸3分半、反り7分6厘、姿と刃文）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobufusa-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "信房作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代初期",
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "story": "信房という刀工は、古備前と古一文字の2人が知られ、この太刀は古一文字のほうの作とみられている。享保3年（1718）、土屋政直が老中をやめて隠居するときに、松平新太郎から贈られた。",
+    "provenance": "松平新太郎→土屋政直→土浦藩主・土屋家→土浦市立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "細かく乱れた「小乱れ」が中心。ところどころに、小さな丁子が顔を出す。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が細く、切先は小さい。手元で高く反る。",
+        "source_urls": [
+          "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-67/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154178",
+        "title": "文化遺産オンライン「太刀〈銘信房作〉」（名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘信房作／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154178",
+        "title": "文化遺産オンライン「太刀〈銘信房作〉」（指定・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "土浦市立博物館 茨城県土浦市中央1-15-18 重文指定年月日:19500829"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html",
+        "title": "土浦市「土浦藩土屋家の刀剣（国宝・国指定）」（重要文化財 太刀「信房作」。2人の信房、刃文、享保3年の贈り物）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-67/",
+        "title": "茨城県教育委員会「太刀 銘 信房作」（刃長2尺3寸6分余、反り6分8厘、鎌倉時代初期、姿）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-moriie-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "守家造",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-moriie",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代中期",
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "story": "元禄7年（1694）4月10日、土浦藩の屋敷を訪れた5代将軍・徳川綱吉から、藩主の土屋政直が受け取った太刀。",
+    "provenance": "徳川綱吉→土屋政直→土浦藩主・土屋家→土浦市立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "頭が丸く、根元のくびれた山が目につく。「蛙子丁子（かわずこちょうじ）」と呼ばれ、守家らしさがよく出るところ。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/194626",
+        "title": "文化遺産オンライン「太刀〈銘守家造〉」（名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘守家造／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/194626",
+        "title": "文化遺産オンライン「太刀〈銘守家造〉」（指定・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "土浦市立博物館 茨城県土浦市中央1-15-18 重文指定年月日:19500829"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html",
+        "title": "土浦市「土浦藩土屋家の刀剣（国宝・国指定）」（重要文化財 太刀「守家造」。蛙子丁子の刃文、元禄7年に綱吉から拝領したこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-66/",
+        "title": "茨城県教育委員会「太刀 銘 守家造」（刃長2尺3寸弱、反り5分5厘）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shintogo-kunimitsu-tanto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "國光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "shintogo-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代末期",
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "story": "新藤五国光の短刀。土浦藩主の土屋家が、ほかの名刀とともに代々守ってきた。",
+    "provenance": "土浦藩主・土屋家→土浦市立博物館",
+    "highlights": [
+      {
+        "part": "切先",
+        "text": "切先のあたりで、沸が筋のように黒い地へこぼれ出る。「翁の髭」と呼ばれる、国光の作の見どころ。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃の側へわずかに反る「内反り」。幅と長さの釣り合いがよい。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131634",
+        "title": "文化遺産オンライン「短刀〈銘国光〉」（名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘国光／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131634",
+        "title": "文化遺産オンライン「短刀〈銘国光〉」（指定・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "土浦市立博物館 茨城県土浦市中央1-15-18 重文指定年月日:19530331"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html",
+        "title": "土浦市「土浦藩土屋家の刀剣（国宝・国指定）」（重要文化財 短刀「國光」（新藤五）。姿と「翁の髭」、鎌倉時代末期）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/data/doc/1717566800_doc_44_0.pdf",
+        "title": "土浦市立博物館 リーフレットPDF（主な刀剣の表。2番「國光（新藤五）」は重要文化財、相模）",
         "retrieved_at": "2026-12-24"
       }
     ],

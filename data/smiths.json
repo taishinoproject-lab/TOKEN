@@ -2246,7 +2246,7 @@
     ],
     "province": "薩摩国",
     "era": "江戸時代",
-    "description": "薩摩の刀工。丸田備後守氏房の次男で、初めは氏房と名乗り、のちに伊豆守を受領した。藩主の命で相州伝の鍛え方を学び、門流から正清などが出た。同じ名の刀工が数代続くが、代は出典に書かれていない。",
+    "description": "薩摩の刀工。丸田備後守氏房の次男で、初めは氏房と名乗り、のちに伊豆守の官名を受けた。相州伝の鍛え方は、藩主に命じられて学んだもの。門流から正清などが出た。同じ名の刀工が数代続くが、代は出典に書かれていない。",
     "sources": [
       {
         "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/005ken2.pdf",
@@ -2323,7 +2323,7 @@
     ],
     "province": "薩摩国",
     "era": "江戸時代後期",
-    "description": "薩摩の刀工。延享元年（1744）の生まれで、大和守を受領した。江戸の水心子正秀と並び称され、会津や尾張からも弟子が集まったという。幅の広い堂々とした姿と、互の目の刃文を得意とした。",
+    "description": "薩摩の刀工。延享元年（1744）の生まれで、大和守を受領した。江戸の水心子正秀と肩を並べる名工とされ、会津や尾張からも弟子が集まったという。幅の広い堂々とした姿と、互の目の刃文を得意とした。",
     "sources": [
       {
         "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/005ken2.pdf",
@@ -2531,7 +2531,7 @@
     ],
     "province": "遠江国",
     "era": "室町時代",
-    "description": "高天神城（いまの静岡県掛川市）に武器を納めた刀工。もとは美濃に住み、のちに城下へ移った。兼明の名は3代続き、初代と2代は今川家に、3代は武田家に仕えたという。このサイトでは代を区別していない。",
+    "description": "高天神城（いまの静岡県掛川市）に武器を納めた刀工。もとは美濃に住み、のちに城下へ移った。兼明を名乗った刀工は3代いて、今川家（初代・2代）と武田家（3代）に仕えたという。このサイトでは代を区別していない。",
     "sources": [
       {
         "url": "https://www.city.kakegawa.shizuoka.jp/fs/1/2/7/0/3/4/_/P22.pdf",
@@ -2667,6 +2667,54 @@
       {
         "url": "https://kasugataisha.or.jp/wp-content/uploads/2024/12/20241221_%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%9B%AE%E9%8C%B2%EF%BC%89%E6%97%A5%E6%9C%AC%E8%AA%9E.pdf",
         "title": "春日大社国宝殿 2024年12月からの特別展の出品目録（No.37「菊造腰刀 銘 備州長船住元重 貞和三年三月日」、南北朝時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-sadatsugu",
+    "name": "貞次",
+    "reading": "さだつぐ",
+    "aliases": [
+      "青江貞次"
+    ],
+    "school": "青江派",
+    "province": "備中国",
+    "era": "南北朝時代",
+    "description": "備中の青江派の刀工。土浦市立博物館にある、南北朝時代の刀の作者とされる貞次だけを登録している。鎌倉時代の「古青江貞次」と同じ刀工かどうかは、出典で確認できていない。",
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+        "title": "土浦市立博物館 今月の土屋家刀剣（資料番号10「刀 無銘（貞次）」、備中、南北朝時代。「貞次は青江派の刀工です」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/429772",
+        "title": "文化遺産オンライン「刀 無銘（貞次）」（作者の読み「さだつぐ」、備中国）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 無銘（貞次）"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-moriie",
+    "name": "守家",
+    "reading": "もりいえ",
+    "aliases": [],
+    "province": "備前国",
+    "era": "鎌倉時代中期",
+    "description": "備前の刀工。頭が丸く、根元がくびれた「蛙子丁子」の刃文を特色とする。",
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/rekishi-bunkazai-maizobunkazai/shitei-touroku/page001139.html",
+        "title": "土浦市「土浦藩土屋家の刀剣（国宝・国指定）」（守家の作風、鎌倉時代中期）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/data/doc/1717566800_doc_44_0.pdf",
+        "title": "土浦市立博物館 リーフレットPDF（主な刀剣の表。「守家造」は備前、鎌倉時代。読み「もりいえぞう」）",
         "retrieved_at": "2026-12-24"
       }
     ],

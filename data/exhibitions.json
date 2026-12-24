@@ -4505,7 +4505,9 @@
     "exhibits": [
       {
         "label": "刀 無銘（貞次）",
-        "note": "備中、南北朝時代"
+        "sword_id": "aoe-sadatsugu-katana-1",
+        "smith_id": "aoe-sadatsugu",
+        "note": "資料番号10。備中、南北朝時代。重要美術品"
       },
       {
         "label": "刀 無銘（正家）",
