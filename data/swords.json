@@ -39859,5 +39859,342 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "heki-yasuyoshi",
+    "go": "日置安吉",
+    "go_reading": "へきやすよし",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "安吉",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "samonji-yasuyoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代",
+    "blade_length_cm": 29.5,
+    "sori_cm": 0.2,
+    "holder_venue_id": "seikado-bunko-art-museum",
+    "holder_text": "静嘉堂文庫美術館",
+    "story": "池田光政の家老・日置豊前の持ち物だったと伝わり、その名を付けて呼ばれる。",
+    "provenance": "日置豊前（池田光政の家老。蔵刀と伝わる）…静嘉堂",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丸い山が連なる刃文。切先に近づくほど、刃の幅が広くなる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6142"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏で彫りが違う。表は溝を1本、裏は細い2本の線（護摩箸）。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6142"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "薄く、わずかに反った短刀。長さを切り詰めていない。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6142"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸時代の名刀の一覧『享保名物帳』に、「日置豊前安吉」として載っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6142"
+        ]
+      }
+    ],
+    "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6142",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6142",
+        "title": "国指定文化財等データベース「短刀〈銘安吉〉」（指定番号01242、左安吉の作、姿・刃文・彫刻、「日置豊前安吉」にあたること、日置豊前の蔵刀との伝え、所有者 静嘉堂）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E7%AD%91%E5%89%8D%E5%B7%A6%E6%96%87%E5%AD%97%E3%81%AE%E5%90%8D%E5%88%80%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "刀剣博物館「筑前左文字の名刀」目録（2019年。「安吉（名物 日置安吉）」、重要文化財、刃長29.5cm・反り0.2cm、静嘉堂文庫美術館）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "futatsumei-norimune",
+    "go": "二ツ銘則宗",
+    "go_reading": "ふたつめいのりむね",
+    "aliases": [
+      "笹丸"
+    ],
+    "blade_type": "太刀",
+    "mei": "□前国則宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-norimune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 80.1,
+    "sori_cm": 2.71,
+    "holder_text": "愛宕神社（京都市。京都国立博物館で保管）",
+    "provenance": "足利尊氏（所持と伝わる）…足利将軍家…愛宕神社",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「備前国則宗」と切ったとみられるが、はじめの2字は、読みにくくなっている。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/old/jp/theme/img/touken_guide_2016.pdf"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "革で包んだ太刀拵が付く。この拵は「笹丸」の号で呼ばれ、刀身と合わせて重要文化財になっている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6261",
+          "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "則宗は、備前国（岡山県）の一文字派を開いた刀工。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/old/jp/theme/img/touken_guide_2016.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "足利尊氏が持っていたと伝わり、足利将軍家の宝とされた。同じ京都の神社に残る「骨喰藤四郎」にも、尊氏が持っていたという言い伝えがある。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/old/jp/theme/img/touken_guide_2016.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.kyohaku.go.jp/old/jp/theme/img/touken_guide_2016.pdf",
+    "sources": [
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/theme/img/touken_guide_2016.pdf",
+        "title": "京都国立博物館「刀剣を楽しむ─名物刀を中心に─」リーフレット（名物二ツ銘則宗、読み、刃長80.1cm・反り2.71cm、足利尊氏の所持の伝え、銘の説明、愛宕神社蔵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6261",
+        "title": "国指定文化財等データベース「革包太刀〈（笹丸）則宗ノ銘アリ〉」（指定番号01382、「笹丸」の読み、時代、所有者 愛宕神社、京都国立博物館）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館「京のかたな」出品一覧（「革包太刀（号笹丸）」の中身が、名物二ツ銘則宗であること）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kurama-kokushitsuken",
+    "go": "黒漆剣",
+    "go_reading": "こくしつけん",
+    "aliases": [],
+    "blade_type": "その他",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "平安時代",
+    "holder_text": "鞍馬寺（京都市）",
+    "provenance": "坂上田村麻呂（所用と寺に伝わる）…鞍馬寺",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "反りのない、まっすぐな刀（直刀）。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2026_sword/"
+        ]
+      },
+      {
+        "part": "時代",
+        "text": "平安時代の、9世紀の作とされる。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "作者の名は、刻まれていない。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2026_sword/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "平安時代の武将・坂上田村麻呂が、腰につけた刀だと、鞍馬寺に伝わる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6254"
+        ]
+      }
+    ],
+    "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6254",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6254",
+        "title": "国指定文化財等データベース「黒漆剣（寺伝坂上田村麻呂佩剣）」（指定番号01373、読み、時代、所有者 鞍馬寺）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2026_sword/",
+        "title": "京都国立博物館「縁を結ぶかたな」（2026年。「直刀 無銘（黒漆剣の中身）」、鞍馬寺）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館「京のかたな」出品一覧（「黒漆剣」、平安時代9世紀、鞍馬寺）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hida-kogarasumaru",
+    "go": "小烏丸",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_text": "国分寺（飛騨国分寺。岐阜県高山市）",
+    "story": "平家に代々伝わった宝の太刀「小烏丸」だと、寺で伝えられてきた。皇室にある小烏丸（御物）とは、別の太刀。",
+    "provenance": "平家（重宝と伝わる）…金森可重…飛騨国分寺（慶長7年〔1602〕寄進）",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "黒い漆を塗った太刀拵が付く。刀身と一緒に、重要文化財に指定されている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6177",
+          "https://www.pref.gifu.lg.jp/page/355392.html"
+        ]
+      },
+      {
+        "part": "時代",
+        "text": "国の資料では、鎌倉時代の作。作者の名は刻まれていない。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6177"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "慶長7年（1602）、金森可重が、この太刀を飛騨国分寺に納めた。",
+        "source_urls": [
+          "https://www.hidakokubunji.jp/html/kokubunji.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.hidakokubunji.jp/html/kokubunji.html",
+    "sources": [
+      {
+        "url": "https://www.hidakokubunji.jp/html/kokubunji.html",
+        "title": "飛騨国分寺「寺院のご案内」（年表。慶長7年に金森可重が、平家の重宝と伝わる小烏丸の太刀〔重要文化財〕を寄進したこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6177",
+        "title": "国指定文化財等データベース「太刀〈無銘〉」（指定番号01288、時代、付属の黒漆太刀拵、所有者 国分寺）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.pref.gifu.lg.jp/page/355392.html",
+        "title": "岐阜県「太刀 無銘 附黒漆太刀拵」（重要文化財、高山市、所有者 国分寺）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "basaiken",
+    "go": "禡祭剣",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "剣",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "室町時代",
+    "holder_text": "上杉神社（山形県米沢市）",
+    "story": "「禡祭」とは、軍が陣をはった土地で、戦の神をまつること。上杉謙信の剣と伝わる。",
+    "provenance": "上杉謙信（所用と伝わる）…上杉神社",
+    "highlights": [
+      {
+        "part": "刀身",
+        "text": "七曜（7つの星）と、100字をこえる梵字（仏をあらわす文字）を、金や銀で埋め込む。",
+        "source_urls": [
+          "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1054"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "鞘の表と裏に6つずつ、十二支を蒔絵で描く。",
+        "source_urls": [
+          "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1054"
+        ]
+      },
+      {
+        "part": "時代",
+        "text": "国の資料では室町時代。上杉家の刀を集めた2017年の展覧会では、平安時代とされた。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5972",
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/101meitou/mokuroku.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "星を刻んだ「七星剣」は、日本に少ししか残っていない。この剣はその1つに数えられる。",
+        "source_urls": [
+          "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1054"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "上杉神社で、期間を限って公開されます。",
+      "source_urls": [
+        "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1054"
+      ]
+    },
+    "official_image_url": "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1054",
+    "sources": [
+      {
+        "url": "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1054",
+        "title": "山形の宝 検索navi「剣 無銘 身に梵字及び七星の金銀象嵌がある 附 十二支蒔絵鞘（伝上杉謙信所持）」（長さ41.5cm、象嵌の文字と星、鞘、名の意味、時代、公開の状況）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5972",
+        "title": "国指定文化財等データベース「剣〈無銘、身に梵字及七星の金銀象嵌がある〉」（指定番号01014、時代、付属の十二支蒔絵鞘、所有者 上杉神社）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/101meitou/mokuroku.pdf",
+        "title": "米沢市上杉博物館「上杉家の名刀と三十五腰」展示資料一覧（2017年。「剣 無銘 禡祭剣」、上杉神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
