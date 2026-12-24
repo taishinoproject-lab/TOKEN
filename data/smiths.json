@@ -3126,5 +3126,31 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-yoshitsugu",
+    "name": "吉次",
+    "reading": "よしつぐ",
+    "aliases": [
+      "青江吉次"
+    ],
+    "school": "青江派",
+    "province": "備中国",
+    "era": "鎌倉時代末期",
+    "description": "備中国の青江で作った刀工。鎌倉時代の終わりごろの青江派（中青江）に数えられる。東京国立博物館に、元徳2年（1330）の銘の太刀がある。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/516939",
+        "title": "文化遺産オンライン「太刀 銘 備中国青江住右衛門尉平吉次作 元徳二年五月日」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・元徳2年(1330) 1口 銘文：銘 備中国青江住右衛門尉平吉次作／元徳二年五月日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-217?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100471",
+        "title": "e国宝「太刀 銘備中国青江住右衛門尉平吉次作 元徳弐年五月日」（作者の読み「あおえよしつぐ」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
