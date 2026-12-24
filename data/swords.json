@@ -31515,5 +31515,160 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bungo-masamune",
+    "go": "豊後正宗",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "鎌倉時代・14世紀",
+    "holder_venue_id": "mitsui-memorial-museum",
+    "holder_text": "三井記念美術館",
+    "provenance": "多賀豊後守高忠（所持）…北三井家→三井記念美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎に作者の名はない。正宗の作とされ、「名物」と呼ばれる名刀の一つに数えられる。",
+        "source_urls": [
+          "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "三井記念美術館の目録は、持ち主として、多賀豊後守高忠の名を挙げている。",
+        "source_urls": [
+          "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+    "sources": [
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+        "title": "三井記念美術館 展覧会の出品目録（2025年。1-1「重要美術品 短刀 無銘正宗 名物豊後正宗」、所持者は多賀豊後守高忠、鎌倉時代・14世紀、旧蔵は北三井家）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.mitsuipr.com/news/2025/0320-3/",
+        "title": "三井広報委員会「国宝の名刀と甲冑・武者絵」開催（重要美術品の短刀「名物豊後正宗」を三井記念美術館で展示）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yaehime-sadamune",
+    "go": "八重姫貞宗",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "貞宗",
+    "mei_kind": "朱銘",
+    "attributions": [
+      {
+        "smith_id": "sadamune",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉〜南北朝時代・14世紀",
+    "holder_venue_id": "mitsui-memorial-museum",
+    "holder_text": "三井記念美術館",
+    "provenance": "八重姫（所持）…鷹司家→三井記念美術館（寄贈）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「貞宗」の名は、朱い字で書かれている。",
+        "source_urls": [
+          "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "葵の紋を蒔絵で表した拵が付いている。江戸時代、18世紀のもの。",
+        "source_urls": [
+          "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "三井記念美術館の目録は、短刀と拵の両方に、持ち主として八重姫の名を挙げている。美術館へは、鷹司家が寄贈した。",
+        "source_urls": [
+          "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+          "https://www.mitsuipr.com/news/2025/0320-3/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+    "sources": [
+      {
+        "url": "https://www.mitsui-museum.jp/exhibition/images/250412/catalog250412.pdf",
+        "title": "三井記念美術館 展覧会の出品目録（2025年。1-6-1「短刀 朱銘貞宗 八重姫貞宗」、所持者は八重姫、鎌倉〜南北朝時代・14世紀、旧蔵は鷹司家。1-6-2「葵紋蒔絵合口」は、この短刀の拵で江戸時代・18世紀。指定の欄は空欄）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.mitsuipr.com/news/2025/0320-3/",
+        "title": "三井広報委員会「国宝の名刀と甲冑・武者絵」開催（鷹司家が寄贈した短刀「八重姫貞宗」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukezane-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "助真",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sukezane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 77.3,
+    "sori_cm": 2.9,
+    "holder_text": "岩手県立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "手元で高く反り、根元がしっかり張る。茎を短く詰めておらず、助真の作で完全に残る、まれな1口。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5966"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子の実のような形が乱れて並ぶ。焼きの幅に、高いところと低いところがある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5966"
+        ]
+      }
+    ],
+    "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5966",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5966",
+        "title": "国指定文化財等データベース「太刀〈銘助真〉」（重要文化財、鎌倉時代、77.3cm・反り2.9cm、所有者は岩手県、岩手県立博物館。銘は表に「助眞」、姿・刃文・茎）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
