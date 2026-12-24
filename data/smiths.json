@@ -3172,6 +3172,12 @@
         "quote": "太刀 銘成高 タチ メイナリタカ"
       },
       {
+        "url": "https://online.bunka.go.jp/heritages/detail/154748",
+        "title": "文化遺産オンライン「太刀〈銘成高〉」（文化庁。時代を平安とすること）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘成高／〉"
+      },
+      {
         "url": "https://knmdb.kyohaku.go.jp/8062.html",
         "title": "京都国立博物館 館蔵品データベース「太刀 銘成高」（鎌倉時代前期の古備前の刀工、読み「なりたか」、現存する作が少ないこと）",
         "retrieved_at": "2026-12-24"
@@ -3189,13 +3195,19 @@
     "school": "古備前派",
     "province": "備前国",
     "era": "平安時代後期",
-    "description": "古備前派の刀工。作風から、正恒の系統とされる。現存する作は少ない（京都国立博物館、文化庁による）。",
+    "description": "古備前派の刀工。切先の刃文の形から、正恒の系統とされる。現存する作は少ない（京都国立博物館、文化庁による）。",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/533658",
         "title": "文化遺産オンライン「太刀 銘利恒」",
         "retrieved_at": "2026-12-24",
         "quote": "太刀 銘利恒 タチ メイトシツネ"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131854",
+        "title": "文化遺産オンライン「太刀〈銘利恒〉」（文化庁。古備前正恒派の刀工で、現存する作が少ないこと）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘利恒／〉"
       },
       {
         "url": "https://knmdb.kyohaku.go.jp/4377.html",
@@ -3237,7 +3249,7 @@
     "school": "相州伝",
     "province": "相模国",
     "era": "南北朝時代",
-    "description": "国光、正宗、貞宗と続いた相州鍛冶の流れをくむ刀工。広光と並び、南北朝時代の相州鍛冶を代表する。延文2年（1357）から明徳3年（1392）までの、年の入った作が残る（京都国立博物館による）。",
+    "description": "正宗や貞宗の系統に連なる、相州（神奈川県）の刀工。南北朝時代の相州では、広光とともに代表的な刀工とされる。延文2年（1357）から明徳3年（1392）までの、年の入った作が残る（京都国立博物館による）。",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/581296",
@@ -3263,7 +3275,7 @@
     "school": "長船派",
     "province": "備前国",
     "era": "14世紀",
-    "description": "長船派の中では主流から外れた刀工。相州鍛冶の影響を受けた「相伝備前」の作風で知られる（京都国立博物館による）。",
+    "description": "長船派の中では主流から外れた刀工。沸の強い刃文に相州（神奈川県）の刀の影響がみられ、「相伝備前」の一人とされる（京都国立博物館による）。",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/610253",
@@ -3347,6 +3359,12 @@
         "title": "文化遺産オンライン「刀 折返銘備前助村」",
         "retrieved_at": "2026-12-24",
         "quote": "刀 折返銘備前助村"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/156111",
+        "title": "文化遺産オンライン「刀〈折返銘備前助村〉」（文化庁。時代を平安とすること）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈折返銘備前助村／〉"
       },
       {
         "url": "https://knmdb.kyohaku.go.jp/8063.html",
