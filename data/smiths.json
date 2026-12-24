@@ -4258,7 +4258,7 @@
     ],
     "province": "美濃国",
     "era": "室町時代・16世紀",
-    "description": "美濃国（岐阜県）の関で活動した刀工（東京国立博物館の解説による）。読みは出典になく、一般的な読みを入れた。",
+    "description": "美濃国（岐阜県）の関で活動した刀工（東京国立博物館の解説による）。",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/490164",
@@ -4268,7 +4268,7 @@
       },
       {
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-15920?locale=ja",
-        "title": "ColBase「大身槍 銘 兼重作」（関で活動した16世紀の刀工という説明）",
+        "title": "ColBase「大身槍 銘 兼重作」（関で活動した16世紀の刀工という説明、作者の英語表記「Kaneshige」）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -4311,7 +4311,7 @@
     ],
     "province": "伊勢国",
     "era": "室町時代",
-    "description": "伊勢国の桑名（三重県）の刀工。同じ名が数代続いたともいわれる（東京国立博物館の解説による）。このデータでは、代の区別はしていない。",
+    "description": "伊勢国の桑名（三重県）の刀工。名を継いだ刀工が、何代かいたともいわれる（東京国立博物館の解説による）。このデータでは、代の区別はしていない。",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/511290",

@@ -27205,10 +27205,9 @@
     "attributions": [],
     "designation": "未指定",
     "era": "室町時代・16世紀",
-    "blade_length_cm": 32.7,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
-    "provenance": "加藤清正→瑤林院→紀州徳川家→徳川茂承→東京国立博物館（寄贈）",
+    "provenance": "加藤清正（所用とされる）→瑤林院→紀州徳川家→徳川茂承→東京国立博物館（寄贈）",
     "highlights": [
       {
         "part": "姿",
@@ -27219,7 +27218,7 @@
       },
       {
         "part": "銘",
-        "text": "柄に入る茎に、朱い漆の字がある。加藤清正の娘・瑤林院が嫁ぐときに持ってきた、という内容。",
+        "text": "柄に入る茎に、朱い字で書き入れがある。加藤清正の娘・瑤林院が嫁ぐときに持ってきた、という内容。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/523895",
           "https://colbase.nich.go.jp/collection_items/tnm/F-15921?locale=ja"
@@ -27264,7 +27263,7 @@
       },
       {
         "url": "https://webarchives.tnm.jp/imgsearch/show/C0090727",
-        "title": "東京国立博物館 画像検索「片鎌槍」（F-15921、長32.7）",
+        "title": "東京国立博物館 画像検索「片鎌槍」（F-15921、時代。寸法は「長32.7」とだけあり、刃長かどうかは書かれていない）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -27612,9 +27611,10 @@
     "highlights": [
       {
         "part": "彫刻",
-        "text": "手元の溝（樋）の中に、「大悲多門天」という仏の名が、文字で彫られている。",
+        "text": "手元の溝（樋）の中に、「大悲多門天」の文字が彫られている。仏教で、北を守るとされる神の名。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/455173"
+          "https://online.bunka.go.jp/heritages/detail/455173",
+          "https://colbase.nich.go.jp/collection_items/tnm/F-171?locale=ja"
         ]
       },
       {
@@ -27644,7 +27644,7 @@
       },
       {
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-171?locale=ja",
-        "title": "ColBase「太刀 銘 備州長船秀光／明徳二二年二月日」（東京国立博物館、F-171。所蔵と番号。写真）",
+        "title": "ColBase「太刀 銘 備州長船秀光／明徳二二年二月日」（東京国立博物館、F-171。所蔵と番号、彫られた神の名の説明。写真）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -27687,7 +27687,7 @@
     ],
     "episodes": [
       {
-        "text": "徳川家康や、その父と子が、村正の刀で命を落としたりけがをしたりしたため、徳川家にたたる刀とされた。江戸時代には「妖刀」の伝説が生まれた。",
+        "text": "徳川家康の一族には、村正の刀で死んだり傷を負ったりした人がいるとされ、徳川家にたたる刀といわれた。江戸時代には「妖刀」の伝説が生まれた。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/511290"
         ]
