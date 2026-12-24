@@ -12374,7 +12374,7 @@
     "sori_cm": 0,
     "holder_text": "東建コーポレーション株式会社",
     "story": "織田信長の弟、織田有楽（長益）が愛用したことから、この名で呼ばれる。『享保名物帳』に載る名物の一つ。",
-    "provenance": "織田有楽→前田家",
+    "provenance": "豊臣秀頼→織田有楽→前田利常→前田家",
     "highlights": [
       {
         "part": "姿",
@@ -12397,6 +12397,14 @@
         "text": "表と裏に、背に寄せて剣を深く彫る。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/460"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "織田有楽は、茶人としても名高い。この短刀は豊臣秀頼から授かったもので、のちに前田利常へ譲ったと伝わる。",
+        "source_urls": [
+          "https://prtimes.jp/main/html/rd/p/000000075.000023091.html"
         ]
       }
     ],
@@ -12768,7 +12776,7 @@
     "sori_cm": 1.8,
     "holder_text": "公益財団法人前田育徳会",
     "story": "もとの持ち主、水野太郎作の名にちなむ。『享保名物帳』に載る名物の一つ。",
-    "provenance": "水野太郎作→前田家（前田育徳会）",
+    "provenance": "水野太郎作→前田育徳会",
     "highlights": [
       {
         "part": "刃文",
@@ -13076,6 +13084,441 @@
       {
         "url": "https://www.vill.hidaka.kochi.jp/kankou/spot_26_watch.html",
         "title": "日高村 観光情報「小村神社」（国宝「金銅荘環頭大刀拵・大刀身」が御神体であること、毎年11月15日の秋例大祭のときにだけ一般の拝観ができること、村の駅のレプリカ）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "moritoshi-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "守利",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "moritoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "holder_text": "個人蔵",
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/125917",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125917",
+        "title": "文化遺産オンライン「太刀〈銘守利〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘守利／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125917",
+        "title": "文化遺産オンライン「太刀〈銘守利〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:19340130 国宝指定年月日:19590627 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/522",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘守利〉」（国宝、鎌倉時代、所有者「個人」。寸法と作風の記載はない）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-yoshihira-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "吉平",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-yoshihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 73.8,
+    "sori_cm": 2.9,
+    "holder_text": "不明",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子を中心に、はなやかに乱れる。福岡一文字派の典型で、並ぶもののない出来とされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/531",
+          "https://online.bunka.go.jp/heritages/detail/189066"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "刀身の根元、金具（鎺）で隠れるあたりに、菊の紋が細い線で彫られている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/531"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/189066",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/189066",
+        "title": "文化遺産オンライン「太刀〈銘吉平〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘吉平／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/189066",
+        "title": "文化遺産オンライン「太刀〈銘吉平〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長73.8 反2.9 （㎝） 1口 重文指定年月日:19350430 国宝指定年月日:19630701 登録年月日:"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/531",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘吉平〉」（刃文、菊の紋の毛彫り、福岡一文字派の典型とされること。所有者の欄は空欄）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-kunimune-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-kunimune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 81.3,
+    "sori_cm": 2.6,
+    "holder_text": "照国神社（鹿児島県歴史・美術センター黎明館保管）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子や互の目が、次々に形を変える。先のほうでは、本体の刃文から離れた、島のような焼き（飛焼）が並ぶ。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/541"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、手元で強く反って根元が広がる。堂々とした形が、よい状態で残っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/541",
+          "https://online.bunka.go.jp/heritages/detail/189076"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "国宗の国宝の太刀は、日光東照宮などにもある。この太刀は、それと肩を並べる最高の出来とされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/541",
+          "https://online.bunka.go.jp/heritages/detail/189076"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/189076",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/189076",
+        "title": "文化遺産オンライン「太刀〈銘国宗〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘国宗／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/189076",
+        "title": "文化遺産オンライン「太刀〈銘国宗〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "長81.3cm 反2.6cm 元幅3.3cm 先幅2.2cm 切先長3.6cm 茎長23cm 1口 鹿児島県歴史資料センター黎明館 鹿児島県鹿児島市城山町7-2 重文指定年月日:19270721 国宝指定年月日:19640526 登録年月日: 照国神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/541",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘国宗〉」（刃文、姿、日光東照宮の国宝と並ぶ出来とされること、保管「鹿児島県歴史資料センター黎明館」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.kagoshima.jp/ab24/shihou.html",
+        "title": "鹿児島県「黎明館の至宝」（「【国宝】太刀：銘国宗（照國神社蔵，黎明館保管）」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kikuzukuri-koshigatana",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "菊造腰刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "きくづくりこしがたな",
+        "source_url": "https://online.bunka.go.jp/heritages/detail/125544",
+        "source_text": "きくづくりこしがたな〈とうしんむめいでんたいま〉",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "taima",
+        "basis": "伝"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 26.5,
+    "holder_text": "公益財団法人防府毛利報公会（毛利博物館）",
+    "story": "腰に差して使う、鐔のない短い刀。鎌倉時代の軍記物語に出てくる「筒金入りの腰刀」にあたり、実物が残る例は少ない。刀身は、大和の当麻派の作と伝わる。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "柄も鞘も、金の粉をまいた梨の実の肌のような地。柄の金具には、枝に咲く菊が高く彫り出されている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/348"
+        ]
+      },
+      {
+        "part": "刀身",
+        "text": "反りのない、厚みのある短い刀。まっすぐな木目のような肌は、大和の刀工に多い特徴。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/348",
+          "https://online.bunka.go.jp/heritages/detail/125544"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "幅の広い直刃。ところどころで沸が崩れ、砂を掃いたような筋がしきりにかかる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/348"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/125544",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125544",
+        "title": "文化遺産オンライン「菊造腰刀〈刀身無銘伝当麻〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "菊造腰刀〈刀身無銘伝当麻／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125544",
+        "title": "文化遺産オンライン「菊造腰刀〈刀身無銘伝当麻〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "総長40.9 中身長26.5 元幅2.6 （㎝） 1口 毛利博物館 山口県防府市多々良1-15-1 重文指定年月日:19330123 国宝指定年月日:19520329 登録年月日: 公益財団法人防府毛利報公会"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/348",
+        "title": "国指定文化財等データベース（文化庁）「菊造腰刀〈刀身無銘伝当麻〉」（外装の菊の金具、刀身の形と地鉄、当麻の作と伝えること、筒金入りの腰刀の遺品が少ないこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ikakeji-katabamimon-hyogogusari-tachi",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "沃懸地酢漿紋兵庫鎖太刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "いかけじかたばみもんひょうごぐさりたち",
+        "source_url": "https://online.bunka.go.jp/heritages/detail/148568",
+        "source_text": "いかけじかたばみもんひょうごぐさりたち〈なかみむめい〉",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "腰に吊るす部分に鎖を使った「兵庫鎖太刀」。春日大社には、酢漿草（かたばみ）の紋をもつ国宝の兵庫鎖太刀が2口ある。こちらは全長98.2cmの、短いほう。",
+    "highlights": [
+      {
+        "part": "鎖",
+        "text": "銀の鎖を3本合わせて使う。鎖の真ん中には、酢漿草の形を透かし彫りにした金具が付く。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/483",
+          "https://online.bunka.go.jp/heritages/detail/148568"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "金の粉をまいた鞘に、酢漿草の紋が並ぶ。金具も、腰に結ぶ紐の主な部分も、当時のものがそろって残る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/483",
+          "https://online.bunka.go.jp/heritages/detail/148568"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/148568",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148568",
+        "title": "文化遺産オンライン「沃懸地酢漿紋兵庫鎖太刀〈中身無銘〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "沃懸地酢漿紋兵庫鎖太刀〈中身無銘／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148568",
+        "title": "文化遺産オンライン「沃懸地酢漿紋兵庫鎖太刀〈中身無銘〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "総長98.2 鞘長79.1 柄長21.0 （㎝） 1口 重文指定年月日:19560628 国宝指定年月日:19560628 登録年月日: 春日大社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/483",
+        "title": "国指定文化財等データベース（文化庁）「沃懸地酢漿紋兵庫鎖太刀〈中身無銘〉」（外装の鎖と酢漿草の金具、装具と吊り紐が残ること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.18「沃懸地酢漿紋兵庫鎖太刀・拵」国宝、鎌倉時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hishizukuri-uchigatana",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "菱作打刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "ひしつくりうちがたな",
+        "source_url": "https://online.bunka.go.jp/heritages/detail/150071",
+        "source_text": "ひしつくりうちがたな〈なかみむめい〉",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "国宝",
+    "era": "平安時代後期（外装は南北朝時代・至徳2年〔1385〕奉納）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "箱の蓋の裏に、「菱作打刀」の名と、至徳2年（1385）に前の参議・葉室長宗が奉納したことが書かれている。室町時代に広まる打刀の、早い時期の例。",
+    "provenance": "葉室長宗が奉納（至徳2年〔1385〕）→春日大社",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "黒漆の柄と鞘に、花びらを菱形に組んだ紋（花菱）を散らす。金具にも、同じ紋を金の象嵌や透かし彫りで入れる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/486"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/150071",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/150071",
+        "title": "文化遺産オンライン「菱作打刀〈中身無銘〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "菱作打刀〈中身無銘／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/150071",
+        "title": "文化遺産オンライン「菱作打刀〈中身無銘〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "総長72.7 鞘長52.4 柄長20.3 （㎝） 1口 重文指定年月日:19560628 国宝指定年月日:19560628 登録年月日: 春日大社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/486",
+        "title": "国指定文化財等データベース（文化庁）「菱作打刀〈中身無銘〉」（奉納の箱書き、打刀の先駆けとされること、外装の菱の紋）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.33「菱作打刀 拵・身」国宝、[刀身]平安時代後期・[拵]南北朝時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shichishito",
+    "go": "七支刀",
+    "go_reading": "しちしとう",
+    "aliases": [],
+    "blade_type": "その他",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "国宝",
+    "era": "古墳時代",
+    "blade_length_cm": 74.9,
+    "holder_text": "石上神宮",
+    "story": "左右に枝が3本ずつ出た形から、「七支刀」と呼ばれる。石上神宮に伝わり、『日本書紀』の神功皇后の時代に贈られたとある「七枝刀」にあたるとも考えられている。",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "まっすぐな刀身の左右から、3本ずつ枝が出る。ほかの刀には見られない形。",
+        "source_urls": [
+          "https://www.city.tenri.nara.jp/kakuka/kyouikuiinkai/bunkazaika/bunkazai/1391413782942.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "表と裏に、金の象嵌で文字が入る。読み方には諸説があるが、百済の王が倭の王のために作らせたことが記されている。",
+        "source_urls": [
+          "https://www.city.tenri.nara.jp/kakuka/kyouikuiinkai/bunkazaika/bunkazai/1391413782942.html",
+          "https://www.nabunken.go.jp/nabunkenblog/2016/10/tanken149.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/197890",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197890",
+        "title": "文化遺産オンライン「七支刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "七支刀 しちしとう"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197890",
+        "title": "文化遺産オンライン「七支刀」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:19490530 国宝指定年月日:19531114 登録年月日:"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/847",
+        "title": "国指定文化財等データベース（文化庁）「七支刀」（国宝、考古資料、古墳時代、「泰□四年□月十六日在銘」、所在「奈良県」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.tenri.nara.jp/kakuka/kyouikuiinkai/bunkazaika/bunkazai/1391413782942.html",
+        "title": "天理市「七支刀・鉄盾」（石上神宮の国宝。刀身の長さ74.9cm、左右3本の枝、両面の金象嵌の銘文、『日本書紀』の「七枝刀」との関係）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.nabunken.go.jp/nabunkenblog/2016/10/tanken149.html",
+        "title": "奈良文化財研究所「なぶんけんブログ」（石上神宮に伝わる国宝の七支刀。遅くとも4世紀代のもので、百済王が倭王のために作らせたと銘文にあること）",
         "retrieved_at": "2026-12-24"
       }
     ],

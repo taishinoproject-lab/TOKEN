@@ -2439,5 +2439,75 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "moritoshi",
+    "name": "守利",
+    "reading": "もりとし",
+    "aliases": [],
+    "era": "鎌倉時代",
+    "description": "国宝の太刀に「守利」と銘を切る刀工。出典に国や流派の記載がないため、入れていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125917",
+        "title": "文化遺産オンライン「太刀〈銘守利〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘守利／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-yoshihira",
+    "name": "吉平",
+    "reading": "よしひら",
+    "aliases": [
+      "福岡一文字吉平"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代中期",
+    "description": "福岡一文字派の刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/189066",
+        "title": "文化遺産オンライン「太刀〈銘吉平〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘吉平／〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/531",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘吉平〉」（鎌倉中期の福岡一文字派の刀匠）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "taima",
+    "kind": "school",
+    "name": "当麻派",
+    "reading": "たいまは",
+    "aliases": [
+      "当麻"
+    ],
+    "school": "当麻派",
+    "province": "大和国",
+    "era": "鎌倉時代",
+    "description": "個人ではなく、大和の刀工の一派（当麻派）を表す登録。「当麻」とだけ伝わり、作者個人が分からない作の帰属先として使う。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125544",
+        "title": "文化遺産オンライン「菊造腰刀〈刀身無銘伝当麻〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "菊造腰刀〈刀身無銘伝当麻／〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/348",
+        "title": "国指定文化財等データベース（文化庁）「菊造腰刀〈刀身無銘伝当麻〉」（当麻作と伝え、典型的な大和物とあること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
