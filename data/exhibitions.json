@@ -3549,7 +3549,9 @@
       },
       {
         "label": "刀 金象嵌銘 義弘／薫山（花押）",
+        "sword_id": "go-yoshihiro-katana-3",
         "smith_id": "go-yoshihiro",
+        "dates_unconfirmed": true,
         "note": "京都国立博物館蔵（E甲466）。同館の「館外での作品公開」に出品として載る。展示日は未発表"
       },
       {
@@ -5358,10 +5360,13 @@
         "smith_id": "osafune-nagamitsu"
       },
       {
-        "label": "太刀 山城（あるいは福岡一文字）吉家"
+        "label": "太刀 山城（あるいは福岡一文字）吉家",
+        "sword_id": "yoshiie-tachi-3"
       },
       {
         "label": "大笹穂槍（蜻蛉切写） 固山宗次",
+        "sword_id": "tonbo-kiri-utsushi",
+        "smith_id": "koyama-munetsugu",
         "note": "江戸時代に作られた、蜻蛉切の写し"
       },
       {
@@ -5507,6 +5512,8 @@
       },
       {
         "label": "刀 銘 筑州住源信国吉包／以南蛮鉄之作",
+        "sword_id": "nobukuni-yoshikane-katana-1",
+        "smith_id": "nobukuni-yoshikane",
         "note": "東京国立博物館蔵"
       }
     ],

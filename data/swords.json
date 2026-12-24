@@ -41422,5 +41422,168 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "tonbo-kiri-utsushi",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "蜻蛉切写"
+    ],
+    "name_note": "名槍「蜻蛉切」の写し。本物の蜻蛉切とは別の槍。",
+    "blade_type": "槍",
+    "mei": "世傳蜻蛉切効正真作　形摸而固山備前介藤原宗次鋳之／于時弘化四年丁未年八月　同年十月三日於千住眉間数多突通返良業突手山田吉利",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "koyama-munetsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・弘化4年（1847）",
+    "blade_length_cm": 43.9,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "世に伝わる「蜻蛉切」の本物にならい、形を写して作った、と刻む。作ったのは弘化4年（1847）8月。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/536834"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "同じ年の10月3日に、千住（東京都）で山田吉利が試し突きをしたことも、銘に記されている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/536834"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/536834",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/536834",
+        "title": "文化遺産オンライン「大笹穂槍（蜻蛉切写）」（作者、年代、銘文、東京国立博物館）",
+        "retrieved_at": "2026-12-25",
+        "quote": "固山宗次 江戸時代・弘化4年(1847)"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/536834",
+        "title": "文化遺産オンライン「大笹穂槍（蜻蛉切写）」（刃長）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刃長43.9 元幅3.2"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8431&lang=ja",
+        "title": "東京国立博物館「武士の装い―平安～江戸」展示作品リスト（大笹穂槍（蜻蛉切写）、固山宗次、弘化4年、列品番号 F-19797-41）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-yoshikane-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "筑州住源信国吉包／以南蛮鉄之作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni-yoshikane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・17世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「以南蛮鉄之作」は、南蛮鉄で作ったという意味。南蛮鉄は、外国から船で運ばれてきた鉄のこと。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/466309",
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/466309",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/466309",
+        "title": "文化遺産オンライン「刀 銘筑州住源信国吉包 以南蛮鉄之作」（作者、時代、銘文、東京国立博物館）",
+        "retrieved_at": "2026-12-25",
+        "quote": "信国吉包 江戸時代・17世紀 1口 銘文：銘 筑州住源信国吉包 ; 以南蛮鉄之作"
+      },
+      {
+        "url": "https://collection.kyuhaku.jp/exhibition/202702.html",
+        "title": "九州国立博物館 文化交流展示室 作品（令和9年2月・3月。J室の刀 銘 筑州住源信国吉包/以南蛮鉄之作、東京国立博物館蔵、「2/9～4/4」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527",
+        "title": "福井市立郷土歴史博物館 デジタル画像アーカイブ（別の刀の解説。「南蛮鉄」は、南蛮船が運んできた鉄のこと）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshiie-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "作者は吉家。山城国（京都府）の吉家か、備前国（岡山県）の福岡一文字派の吉家か、館は両方の可能性を挙げている。",
+    "blade_type": "太刀",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "不明",
+    "era": "平安時代〜鎌倉時代・12〜13世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "sources": [
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8431&lang=ja",
+        "title": "東京国立博物館「武士の装い―平安～江戸」展示作品リスト（太刀、「山城（あるいは福岡一文字）吉家」、平安～鎌倉時代・12～13世紀、列品番号 F-1-1。拵は F-1-2）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "go-yoshihiro-katana-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "義弘／薫山（花押）",
+    "mei_kind": "金象嵌銘",
+    "attributions": [
+      {
+        "smith_id": "go-yoshihiro",
+        "basis": "極め"
+      }
+    ],
+    "designation": "不明",
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "official_image_url": "https://knmdb.kyohaku.go.jp/29673.html",
+    "sources": [
+      {
+        "url": "https://knmdb.kyohaku.go.jp/29673.html",
+        "title": "京都国立博物館 館蔵品データベース「刀 金象嵌銘義弘／薫山（花押）」（台帳番号 E甲466、指定区分は空欄、写真）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
+        "title": "京都国立博物館「館外での作品公開」（長野県立美術館「名刀物語」に E甲466 を出品）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

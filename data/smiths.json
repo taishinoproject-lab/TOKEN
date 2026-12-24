@@ -5978,5 +5978,45 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "koyama-munetsugu",
+    "name": "宗次",
+    "reading": "むねつぐ",
+    "aliases": [
+      "固山宗次",
+      "備前介宗次"
+    ],
+    "era": "江戸時代末期",
+    "description": "江戸時代の終わりごろの刀工。「固山備前介藤原宗次」と銘を切った、弘化4年（1847）の槍が東京国立博物館にある。名槍「蜻蛉切」の写しで、銘には試し突きのことも記されている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/536834",
+        "title": "文化遺産オンライン「大笹穂槍（蜻蛉切写）」（作者、年代、銘文、東京国立博物館）",
+        "retrieved_at": "2026-12-25",
+        "quote": "固山宗次 江戸時代・弘化4年(1847)"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-yoshikane",
+    "name": "吉包",
+    "reading": "よしかね",
+    "aliases": [
+      "信国吉包"
+    ],
+    "province": "筑前国",
+    "era": "江戸時代前期",
+    "description": "「筑州住源信国吉包」と銘を切った、筑前国（福岡県）の刀工。南蛮鉄（外国から運ばれた鉄）を使ったと記す刀が、東京国立博物館にある。平安時代の古備前の「吉包」とは別人。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/466309",
+        "title": "文化遺産オンライン「刀 銘筑州住源信国吉包 以南蛮鉄之作」（作者、時代、銘文、東京国立博物館）",
+        "retrieved_at": "2026-12-25",
+        "quote": "信国吉包 江戸時代・17世紀 1口 銘文：銘 筑州住源信国吉包 ; 以南蛮鉄之作"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
