@@ -25964,5 +25964,474 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kagen-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船住（一字不明）長作／嘉元二二年十月日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・嘉元4年（1306）",
+    "blade_length_cm": 89.2,
+    "sori_cm": 3.4,
+    "holder_text": "厳島神社",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者の名は1字が読めず、神社では「則長」の作と伝える。裏の「二二」は4のことで、嘉元4年の作を示す。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6344"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃の長さは90cmに近い。鎌倉時代の備前の、長い太刀。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（太刀 備州長船住（一字不明）長作。寸法、地鉄・刃文、則長の作との言い伝え）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6344",
+        "title": "国指定文化財等データベース「太刀〈表ニ備州長船住（一字不明）長作／裏ニ嘉元二二年十月日ノ銘アリ（社伝則長作）〉」（重要文化財。所有者は厳島神社）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-ichimonji-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "一",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-ichimonji",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 86.5,
+    "holder_text": "厳島神社",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「一」の1字だけを刻む。鎌倉時代に栄えた、備前の一文字派の作。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子の花が連なるような、丁子の刃文。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "桃山時代から後に大名が身に着けた、「糸巻太刀」の形の拵が付く。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（太刀 銘一、明治44年指定。刃長、刃文、備前一文字派の作とすること、拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6345",
+        "title": "国指定文化財等データベース「太刀〈銘一〉」（重要文化財。所有者は厳島神社）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-kawazutsumi-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "不明",
+    "attributions": [
+      {
+        "smith_id": "aoe",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・貞和2年（1346）",
+    "blade_length_cm": 91.2,
+    "sori_cm": 3.3,
+    "holder_text": "厳島神社",
+    "provenance": "棚守房顕→厳島神社（奉納と伝わる）",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "備中の青江派の、助次と助豪が2人で作ったとされる。貞和2年（1346）の年が刻まれている。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6347"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）に、乱れが交じる。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "「革包太刀」の名のとおり、皮で包んだ拵が付く。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "戦国時代に厳島神社の神職を務めた、棚守房顕が納めたと伝わる。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（革包太刀 中身貞和二年云々。寸法、刃文、青江助次・助豪の合作とすること、棚守房顕の奉納）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6347",
+        "title": "国指定文化財等データベース「革包太刀〈中身貞和二年云々トアリ〉」（重要文化財。所有者は厳島神社）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備中国住（以下不明）／延文三年六月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "aoe",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・延文3年（1358）",
+    "blade_length_cm": 101.7,
+    "sori_cm": 3.6,
+    "holder_text": "厳島神社",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さが1mを超える大きな太刀。反りは、長さのわりに浅い。このころの青江派は、大太刀を多く残した。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "棟（背）に近い側に、細い線で長い銘を刻む。作者の名のところは朽ちて、読み取れない。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かな木目の肌の所々に、「鯰肌」と呼ばれる模様が交じる。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（太刀 銘備中国住（以下不明）延文三年六月日。寸法、姿・地鉄・刃文、青江派の作とすること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6353",
+        "title": "国指定文化財等データベース「太刀〈銘備中国住（以下不明）／延文三年六月日〉」（重要文化財。所有者は厳島神社）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "goami-nagayuki-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州尾道五阿弥長行天文廿四年六月吉日／吉備津宮奉寄進御太刀（二字不明）次郎左エ門尉忠吉",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "goami-nagayuki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・天文24年（1555）",
+    "blade_length_cm": 60.8,
+    "sori_cm": 2.3,
+    "holder_text": "吉備津神社（広島県福山市。岡山県立博物館に寄託）",
+    "highlights": [
+      {
+        "part": "茎",
+        "text": "柄にあたる茎に、毛抜きの形の透かしがある。平安時代の「毛抜形太刀」にならって、後の時代に作られたもの。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "尾道の刀工・長行が、天文24年6月に作ったことと、吉備津宮へ納めたことを刻む。納めた人の名の「忠吉」も残る。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6358"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（毛抜形太刀 銘備州尾道五阿弥長行…次郎左エ門尉忠吉。寸法、茎の透かし、寄託先）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6358",
+        "title": "国指定文化財等データベース「毛抜形太刀〈銘備州尾道五阿弥長行天文廿四年六月吉日／吉備津宮奉寄進御太刀（二字不明）次郎左エ門尉忠吉／拵付〉」（重要文化財。所有者は吉備津神社）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "goami-nagayuki-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州尾道五阿弥長行天文廿四年六月吉日／吉備津宮奉寄進御太刀（以下不明）",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "goami-nagayuki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・天文24年（1555）",
+    "blade_length_cm": 60.2,
+    "sori_cm": 2.8,
+    "holder_text": "吉備津神社（広島県福山市。岡山県立博物館に寄託）",
+    "highlights": [
+      {
+        "part": "茎",
+        "text": "柄にあたる茎に、毛抜きの形の透かしがある。平安時代の「毛抜形太刀」にならって、後の時代に作られたもの。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "尾道の刀工・長行が、天文24年6月に作り、吉備津宮へ納めたことを刻む。終わりの部分は読めない。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6357"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（毛抜形太刀 銘備州尾道五阿弥長行…（以下不明）。寸法、茎の透かし、寄託先）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6357",
+        "title": "国指定文化財等データベース「毛抜形太刀〈銘備州尾道五阿弥長行天文廿四年六月吉日／吉備津宮奉寄進御太刀（以下不明）／拵付〉」（重要文化財。所有者は吉備津神社）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mihara-masamitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "正光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "mihara-masamitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代",
+    "blade_length_cm": 61.6,
+    "sori_cm": 2.5,
+    "holder_text": "吉備津神社（広島県福山市。岡山県立博物館に寄託）",
+    "highlights": [
+      {
+        "part": "茎",
+        "text": "柄にあたる茎に、毛抜きの形の透かしがある。平安時代の「毛抜形太刀」にならって、後の時代に作られたもの。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "時代",
+        "text": "文化庁は南北朝時代の作、広島県は戦国時代（16世紀）の作としていて、見方が分かれる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6359",
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（毛抜形太刀 銘正光、刃長61.6cm。寸法、茎の透かし、三原鍛冶の作とすること、寄託先。時代は戦国時代（16世紀）と記載）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6359",
+        "title": "国指定文化財等データベース「毛抜形太刀〈銘正光／拵付〉」（重要文化財。所有者は吉備津神社）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mihara-masamitsu-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "正光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "mihara-masamitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代",
+    "blade_length_cm": 61.5,
+    "sori_cm": 2.3,
+    "holder_text": "吉備津神社（広島県福山市。岡山県立博物館に寄託）",
+    "highlights": [
+      {
+        "part": "茎",
+        "text": "柄にあたる茎に、毛抜きの形の透かしがある。平安時代の「毛抜形太刀」にならって、後の時代に作られたもの。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）。腰のあたりで強く反る。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（毛抜形太刀 銘正光、刃長61.5cm。寸法、茎の透かし、三原鍛冶の作とすること、寄託先）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6360",
+        "title": "国指定文化財等データベース「毛抜形太刀〈銘正光／拵付〉」（重要文化財。所有者は吉備津神社）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "horikawa-kunihiro-tanto-1",
+    "go": "堀川國廣",
+    "go_reading": null,
+    "aliases": [
+      "堀川国広"
+    ],
+    "blade_type": "短刀",
+    "mei": "國廣",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "horikawa-kunihiro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "桃山時代",
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "作った年は刻まれていない。作風から、国広の腕が円熟した慶長7〜8年ごろの作とみられている。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（短刀 銘國廣（号堀川國廣）。号、作られた時期の見方）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6542",
+        "title": "国指定文化財等データベース「短刀〈銘国広〉」（重要文化財。所有者は個人）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

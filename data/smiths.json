@@ -4195,5 +4195,53 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "goami-nagayuki",
+    "name": "長行",
+    "reading": "ながゆき",
+    "aliases": [
+      "五阿弥長行"
+    ],
+    "province": "備後国",
+    "era": "室町時代（戦国時代）",
+    "description": "尾道に住んだ刀工。天文24年（1555）に、備後の吉備津宮へ納める毛抜形太刀を作った（広島県・文化庁による）。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（毛抜形太刀。尾道の刀工、五阿弥長行の作）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6358",
+        "title": "国指定文化財等データベース「毛抜形太刀〈銘備州尾道五阿弥長行天文廿四年六月吉日…〉」（作者と、読みの「ながゆき」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mihara-masamitsu",
+    "name": "正光",
+    "reading": "まさみつ",
+    "aliases": [
+      "三原正光"
+    ],
+    "school": "三原派",
+    "province": "備後国",
+    "description": "備後国の三原鍛冶の一人とされる刀工。吉備津神社（広島県福山市）に、毛抜形太刀が2口伝わる。時代は、文化庁が南北朝時代、広島県が戦国時代としていて、分かれている。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（毛抜形太刀 銘正光。三原鍛冶の一人とすること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6360",
+        "title": "国指定文化財等データベース「毛抜形太刀〈銘正光／拵付〉」（作者と、読みの「まさみつ」、南北朝時代とすること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
