@@ -1345,7 +1345,7 @@
         "quote": "第72回重要刀剣等新指定展 2027年1月9日(土) ～ 3月7日(日) 次回展示"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1366,7 +1366,7 @@
         "quote": "3月20日(土) ～ 5月23日(日) 刀剣博物館 館蔵名品展(仮) 刀剣博物館の館蔵品を中心に、刀剣・刀装・刀装具その他工芸分野の枠を越えた様々な作品を展示します。"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1921,7 +1921,7 @@
         "quote": "17 小脇指 銘 正宗 徳川頼宣(紀伊家初代)･徳川義直(尾張家初代)所持 鎌倉 14"
       }
     ],
-    "verified_at": "2026-12-18",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-18",
     "confidence": "confirmed"
   },
@@ -2810,7 +2810,7 @@
         "quote": "【新刀・東西の巨匠 虎徹と助広】 2027年1月24日（日）～3月22日（月・休） 前期：2月21日（日）まで、後期：2月23日（火・祝）から"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -2878,6 +2878,7 @@
       },
       {
         "label": "特別重要刀剣 太刀 銘 延吉",
+        "smith_id": "senjuin-nobuyoshi",
         "period_ids": [
           "前期",
           "後期"
@@ -2886,6 +2887,7 @@
       },
       {
         "label": "特別重要刀剣 太刀 銘 定利",
+        "smith_id": "ayanokoji-sadatoshi",
         "period_ids": [
           "前期",
           "後期"
@@ -3013,6 +3015,7 @@
       },
       {
         "label": "重要刀剣 刀 無銘 伝江",
+        "smith_id": "go-yoshihiro",
         "period_ids": [
           "前期",
           "後期"
@@ -3047,6 +3050,7 @@
       },
       {
         "label": "特別重要刀剣 脇指 銘 備州長船倫光 貞治二年二月日",
+        "smith_id": "osafune-tomomitsu",
         "period_ids": [
           "前期",
           "後期"
@@ -3073,6 +3077,7 @@
       },
       {
         "label": "重要刀剣 脇指 銘 武蔵大掾藤原忠廣 寛永六年二月吉日（切付銘）洛陽三条住定恒",
+        "smith_id": "hizen-tadahiro",
         "period_ids": [
           "前期",
           "後期"
@@ -3284,7 +3289,7 @@
         "quote": "重要刀剣 刀 銘 河内守国助 76.0 1.0 江戸時代前期 摂津国 表 裏"
       }
     ],
-    "verified_at": "2026-12-18",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-18",
     "confidence": "confirmed"
   },
@@ -3782,7 +3787,7 @@
         "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4130,7 +4135,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4376,7 +4381,7 @@
         "quote": "令和9年 1月9日(土曜日) 2月28日(日曜日) 新春企画展「昭和の名ランナー 瀬古利彦 ―栄光の足跡―」 【特集陳列】刀剣セレクションⅣ"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4398,7 +4403,7 @@
         "quote": "3月13日(土曜日) 5月9日(日曜日) 春の企画展「沼波弄山没後250年記念 華やぐ器 ―色絵と古萬古―」 【特集陳列】刀剣セレクションⅤ"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
