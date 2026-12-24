@@ -11327,5 +11327,43 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "nagasone-kotetsu-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "長曾禰興里入道乕徹",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nagasone-kotetsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "江戸時代",
+    "holder_text": "個人蔵（京都国立博物館保管）",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131784",
+        "title": "文化遺産オンライン「刀〈銘長曾禰興里入道乕徹〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈銘長曾禰興里入道乕徹／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131784",
+        "title": "文化遺産オンライン「刀〈銘長曾禰興里入道乕徹〉」（指定・保管場所）",
+        "retrieved_at": "2026-12-24",
+        "quote": "京都国立博物館 京都府京都市東山区茶屋町527 重文指定年月日:19590627"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
+        "title": "京都国立博物館「館外での作品公開」（ふくやま美術館「虎徹と助広」への出品に、重文「刀 銘長曾禰興里入道乕徹」1口、個人蔵）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

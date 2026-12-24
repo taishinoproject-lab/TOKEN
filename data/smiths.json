@@ -2278,5 +2278,31 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "tsuda-sukehiro",
+    "name": "助広",
+    "reading": "すけひろ",
+    "aliases": [
+      "津田越前守助広",
+      "津田助広"
+    ],
+    "province": "摂津国",
+    "era": "江戸時代前期",
+    "description": "大坂で活躍した刀工。大きな波が寄せるような「濤瀾」の刃文を生み出した（刀剣博物館、東京国立博物館の解説による）。国は「大坂」の記載による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/436858",
+        "title": "文化遺産オンライン（東京国立博物館）「刀」（津田助広。江戸時代前期に大坂で作刀、濤瀾刃を創始）",
+        "retrieved_at": "2026-12-24",
+        "quote": "銘文：銘 津田越前守助広／延宝五年八月日 重要美術品 所蔵館のウェブサイト: 東京国立博物館"
+      },
+      {
+        "url": "https://www.touken.or.jp/museum/exhibition/exhibition.html",
+        "title": "刀剣博物館 特別展「新刀・東西の巨匠 虎徹と助広」（津田越前守助広。大阪を拠点に活動し、濤瀾の刃文を創始）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
