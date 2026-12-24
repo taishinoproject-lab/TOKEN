@@ -831,10 +831,19 @@
     "holder_text": "北野天満宮",
     "story": "慶長12年（1607）、豊臣秀頼が北野天満宮の本殿を造営したときに、守り刀として奉納した。",
     "provenance": "豊臣秀頼→北野天満宮",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎に長い銘がある。豊臣秀頼が北野天満宮を建て直したときの作であることと、慶長12年（1607）11月の日付が読める。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/155801"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/155801",
-        "title": "文化遺産オンライン「刀〈銘北野天満天神豊臣秀頼公御造営…信濃守国広造（豊臣秀頼寄進）〉」（銘に記された造営の年と寄進）",
+        "title": "文化遺産オンライン「刀〈銘北野天満天神豊臣秀頼公御造営…信濃守国広造（豊臣秀頼寄進）〉」（銘に記された造営の年と寄進。茎の銘の全文）",
         "retrieved_at": "2026-12-22",
         "quote": "刀〈銘北野天満天神豊臣秀頼公御造営之時于時／慶長十二丁未十一月日信濃守国広造（豊臣秀頼寄進）〉"
       },
@@ -1364,11 +1373,41 @@
     "holder_text": "徳川美術館",
     "story": "備前鍛冶の黎明期を代表する名工・正恒の作。8代将軍吉宗から尾張徳川家へ下賜された古雅な一振。",
     "provenance": "徳川吉宗→徳川宗睦(尾張徳川家)→徳川美術館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "大きさは控えめ。手元で高く反り、切先は小さくまとまる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125634"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "焼きの幅が広い小乱れに、小さな丁子が交じる。刃のふちは明るく見える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125634"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "目釘孔の下に、太い線で「正恒」の2文字。正恒を名乗る刀工は何人かいるが、この書きぶりは最も古風とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125634"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/125634",
-        "title": "文化遺産オンライン 太刀〈銘正恒〉（徳川美術館。身長71.8cm、反り2.7cm）",
-        "retrieved_at": "2026-10-07"
+        "title": "文化遺産オンライン 太刀〈銘正恒〉（徳川美術館。身長71.8cm、反り2.7cm。姿・刃文・銘の特徴）",
+        "retrieved_at": "2026-10-07",
+        "quote": "太刀〈銘正恒／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125634",
+        "title": "文化遺産オンライン「太刀〈銘正恒〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長71.8 反2.7 元幅2.9 先幅1.7 鋒長2.6 茎長14.5 （㎝） 1口 徳川美術館 愛知県名古屋市東区徳川町1017 重文指定年月日:19531114 国宝指定年月日:19540320 登録年月日: 公益財団法人徳川黎明会"
       }
     ],
     "confidence": "confirmed"
@@ -1501,11 +1540,36 @@
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
     "provenance": "徳川家光→徳川義直(尾張徳川家)→徳川美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い、幅の広い刃文が土台。そこに細かな乱れや丁子が加わり、華やかに見える。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e5%85%89/",
+          "https://online.bunka.go.jp/heritages/detail/209779"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目のような模様のところどころに、大きくゆったりした肌が交じる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e5%85%89/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "尾張家の徳川義直が、3代将軍・家光からもらった太刀。家光は京都で将軍になったばかりで、江戸への帰り道に名古屋城へ寄っていた（元和9年・1623）。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e5%85%89/"
+        ]
+      }
+    ],
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e5%85%89/",
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e5%85%89/",
-        "title": "徳川美術館「太刀 銘 来国光」",
+        "title": "徳川美術館「太刀 銘 来国光」（刃文と地鉄の特徴、家光から義直への下賜）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀 銘 来国光"
       },
@@ -1517,7 +1581,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/209779",
-        "title": "文化遺産オンライン「太刀〈銘来国光〉」",
+        "title": "文化遺産オンライン「太刀〈銘来国光〉」（刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀〈銘来国光／）"
       },
@@ -1546,15 +1610,47 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代（正応5年）",
+    "blade_length_cm": 77.3,
+    "sori_cm": 3.0,
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
     "story": "来国俊が孫太郎と称していた頃の作。年紀と花押がある極めて珍しい作例。",
     "provenance": "徳川家康→徳川義直(尾張徳川家)→徳川美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "手元の側は細かく乱れ、先の側はゆるく波打つまっすぐに近い線。1口のなかで景色が変わる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/150021"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表の溝（棒樋）の根元に、小さな剣が添えられている。その上には、梵字だったらしい跡も残る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/150021"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「来孫太郎」と刻まれた刀は、ほかに知られていない。正応5年（1292）の年と、花押（サイン）もある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/150021"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/150021",
-        "title": "文化遺産オンライン 太刀〈銘来孫太郎作／（花押）正応五□辰八月十三日以下不明〉",
-        "retrieved_at": "2026-10-07"
+        "title": "文化遺産オンライン 太刀〈銘来孫太郎作／（花押）正応五□辰八月十三日以下不明〉（刃長・反り、刃文・彫刻・銘の特徴）",
+        "retrieved_at": "2026-10-07",
+        "quote": "太刀〈銘来孫太郎作／（花押）正応五□辰八月十三日以下不明〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/150021",
+        "title": "文化遺産オンライン「太刀〈銘来孫太郎作／（花押）正応五□辰八月十三日以下不明〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長77.3 反り3.0 元幅3.1 先幅1.9 鋒長2.9 茎長20.9 （㎝） 1口 徳川美術館 愛知県名古屋市東区徳川町1017 重文指定年月日:19531114 国宝指定年月日:19540320 登録年月日: 公益財団法人徳川黎明会"
       }
     ],
     "confidence": "confirmed"
@@ -1575,10 +1671,35 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代",
+    "blade_length_cm": 67.0,
+    "sori_cm": 1.7,
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
     "story": "池田備中守（長吉）が持っていたことから、この名で呼ばれる。のちに徳川将軍家に渡り、尾張徳川家に贈られた。",
     "provenance": "伊達政宗→池田長吉→池田長幸→徳川秀忠→徳川家光→徳川義直（尾張徳川家初代）→徳川美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波に、丸い山（互の目）が交じる。刃文から離れて、島のように焼きの入ったところもある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203510"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "もとの長い刀を大きく短くした姿。反りは浅く、切先が長めに伸びる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203510"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎の金の文字は、銘のない刀を正宗の作とみた、本阿弥光徳の鑑定。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203510"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/名刀正宗と相模伝_展示作品リスト.pdf",
@@ -1592,7 +1713,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/203510",
-        "title": "文化遺産オンライン「刀〈金象嵌銘正宗磨上／本阿弥花押〉（名物池田正宗）」（池田備中守の所持による号）",
+        "title": "文化遺産オンライン「刀〈金象嵌銘正宗磨上／本阿弥花押〉（名物池田正宗）」（池田備中守の所持による号。刃長・反り、姿・刃文・銘の特徴）",
         "retrieved_at": "2026-12-22",
         "quote": "刀〈／金象嵌銘正宗磨上／本阿弥花押〉（名物池田正宗）"
       },
@@ -1625,10 +1746,44 @@
     "holder_text": "徳川美術館",
     "story": "刀身に彫られた不動明王が名の由来。",
     "provenance": "豊臣秀次→徳川家康→加賀前田家→徳川家康→徳川義直(尾張徳川家)→徳川美術館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "表は、四角く彫り下げたなかに、浮き彫りの不動明王。裏には、2本の溝（護摩箸）がある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131847"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丸い山（互の目）が交じり、沸がよくつく。切先に近いほうはとくに激しく、光る筋が走る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131847",
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%8d%e5%8b%95%e6%ad%a3%e5%ae%97/"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "正宗の銘が残る刀は、ごくわずか。この2文字は、正宗を知るための大事な手がかりとされる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%8d%e5%8b%95%e6%ad%a3%e5%ae%97/",
+          "https://online.bunka.go.jp/heritages/detail/131847"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "本阿弥光二という刀の鑑定家がいた。刀身に不動明王を彫ったのは、この人の好みだったという話が伝わる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%8d%e5%8b%95%e6%ad%a3%e5%ae%97/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%8d%e5%8b%95%e6%ad%a3%e5%ae%97/",
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%8d%e5%8b%95%e6%ad%a3%e5%ae%97/",
-        "title": "徳川美術館「短刀 銘 正宗 名物 不動正宗」",
+        "title": "徳川美術館「短刀 銘 正宗 名物 不動正宗」（刃文と銘、彫刻の言い伝え）",
         "retrieved_at": "2026-12-20",
         "quote": "短刀 銘 正宗 名物 不動正宗"
       },
@@ -1640,7 +1795,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/131847",
-        "title": "文化遺産オンライン「短刀〈銘正宗（名物不動正宗）〉」",
+        "title": "文化遺産オンライン「短刀〈銘正宗（名物不動正宗）〉」（刃文・彫刻・銘の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "短刀〈銘正宗（名物不動正宗）／〉"
       },
@@ -1651,8 +1806,7 @@
         "quote": "身長24.9 内反 （㎝）"
       }
     ],
-    "confidence": "confirmed",
-    "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%8d%e5%8b%95%e6%ad%a3%e5%ae%97/"
+    "confidence": "confirmed"
   },
   {
     "id": "monoyoshi-sadamune",
@@ -2330,6 +2484,25 @@
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "黒田長政が碇の下に隠れた敵を碇ごと切ったことに由来するという（福岡市博物館の解説による。別の話も伝わる）。",
+    "provenance": "黒田長政→黒田忠之→黒田家→福岡市博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "はじめから脇指だったわけではない。福岡藩の2代藩主・黒田忠之が、長かった刀を短く直させたという。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "もう一つの由来では、主役は長政の父の黒田如水。港を出るときに、この刀で碇を切って船を進めたと伝わる。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html",
+          "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html",
@@ -2348,6 +2521,16 @@
         "title": "福岡市博物館 企画展示「黒田家の名宝4」解説",
         "retrieved_at": "2026-11-16",
         "quote": "現蔵の圧切長谷部（図12）、日光一文字（図11）、城井兼光（図13）、権藤鎮教（史料48）、一国長吉、碇切（史料63）"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html",
+        "title": "福岡市博物館 アーカイブズ No.165「刀と能面－黒田家伝来品を中心に－」（『名物三作』にある如水が碇を切って出港した話と、2代藩主の忠之が脇指に短くしたとの記載）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/exhibition/2002/20020913_kurodake/index10.html",
+        "title": "福岡市博物館「黒田家 その歴史と名宝展」（2002年）出品目録（「脇差 名物「碇切」 黒田長政・忠之所用」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -2358,12 +2541,24 @@
     "go_reading": "ごんどうしげのり",
     "aliases": [],
     "blade_type": "薙刀",
-    "mei": "不明",
+    "mei": "平鎮教",
     "attributions": [],
     "designation": "未指定",
+    "mei_kind": "銘",
+    "era": "室町時代",
+    "blade_length_cm": 69.0,
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "「権藤」という武士の名に由来し、江戸時代の記録に二つの話がある。朝鮮出兵のときに黒田如水を襲った虎を、家臣の権藤がこの薙刀で仕留めたという話と、関ヶ原の戦いのころに日向の城を守って討ち死にした権藤平左衛門の薙刀で、敵方から如水に贈られたという話である。",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎には、作者の銘「平鎮教」のほかに、金の象嵌で「権藤」の2文字が入っている。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/exhibition/2002/20020913_kurodake/index10.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://museum.city.fukuoka.jp/topics/pdf/kuroda_list03.pdf",
@@ -2386,6 +2581,21 @@
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html",
         "title": "福岡市博物館 アーカイブズ No.165「刀と能面－黒田家伝来品を中心に－」（『名物三作』にある虎退治の話と、『御当家御重宝故実』にある権藤平左衛門の話の記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/060/index02.html",
+        "title": "福岡市博物館 アーカイブズ No.060「黒田資料名品展４」（「薙刀 名物権藤鎮教長刀 1口 室町時代 長さ69.0」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/045/index02.html",
+        "title": "福岡市博物館 アーカイブズ No.045「黒田資料名品展３」（「薙刀 名物権藤鎮教長刀 室町時代 豊後国鎮教作」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/exhibition/2002/20020913_kurodake/index10.html",
+        "title": "福岡市博物館「黒田家 その歴史と名宝展」（2002年）出品目録（「薙刀 名物「権藤鎮教」 銘「平鎮教」 金象嵌銘「権藤」」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3668,11 +3878,35 @@
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
     "provenance": "徳川吉宗→徳川将軍家→徳川美術館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "手元で高く反り、先にいくほど細くなる。気品のある姿とされる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%9b%bd%e7%b6%b1/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い刃文。ところどころに、砂を掃いたような細い筋が見える。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%9b%bd%e7%b6%b1/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "8代将軍・徳川吉宗が自ら腰に差した太刀で、その後も将軍家で受け継がれた。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%9b%bd%e7%b6%b1/"
+        ]
+      }
+    ],
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%9b%bd%e7%b6%b1/",
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%9b%bd%e7%b6%b1/",
-        "title": "徳川美術館 作品検索「太刀 銘 国綱」",
+        "title": "徳川美術館 作品検索「太刀 銘 国綱」（吉宗の指料だったこと、姿・刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "作品名 太刀 銘 国綱"
       },
@@ -3894,11 +4128,43 @@
     "sori_cm": 2.1,
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
+    "provenance": "徳川家重→徳川宗勝（尾張徳川家）→徳川美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "正和4年（1315）の年と、「歳七十五」の文字がある。作った年と作者の年齢が両方分かる、貴重な銘。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e4%bf%8a-%e6%ad%a3%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%9b%9b%e5%b9%b4%e5%8d%81%e6%9c%88%e5%bb%bf%e4%b8%89%e6%97%a5%e2%96%a1%e2%96%a1-%e6%ad%b3/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "細身で、切先は小さい。「来国俊」と銘を切った刀によくある、おだやかな姿。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e4%bf%8a-%e6%ad%a3%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%9b%9b%e5%b9%b4%e5%8d%81%e6%9c%88%e5%bb%bf%e4%b8%89%e6%97%a5%e2%96%a1%e2%96%a1-%e6%ad%b3/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い、静かな刃文。よく冴えて見えるとされる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e4%bf%8a-%e6%ad%a3%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%9b%9b%e5%b9%b4%e5%8d%81%e6%9c%88%e5%bb%bf%e4%b8%89%e6%97%a5%e2%96%a1%e2%96%a1-%e6%ad%b3/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "9代将軍の徳川家重が宝暦10年（1760）に将軍の座を退いたとき、尾張徳川家の宗勝に贈られた。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e4%bf%8a-%e6%ad%a3%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%9b%9b%e5%b9%b4%e5%8d%81%e6%9c%88%e5%bb%bf%e4%b8%89%e6%97%a5%e2%96%a1%e2%96%a1-%e6%ad%b3/"
+        ]
+      }
+    ],
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e4%bf%8a-%e6%ad%a3%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%9b%9b%e5%b9%b4%e5%8d%81%e6%9c%88%e5%bb%bf%e4%b8%89%e6%97%a5%e2%96%a1%e2%96%a1-%e6%ad%b3/",
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e6%9d%a5%e5%9b%bd%e4%bf%8a-%e6%ad%a3%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%9b%9b%e5%b9%b4%e5%8d%81%e6%9c%88%e5%bb%bf%e4%b8%89%e6%97%a5%e2%96%a1%e2%96%a1-%e6%ad%b3/",
-        "title": "徳川美術館 作品検索「太刀 銘 来国俊 正和二二年十月廿三日…」",
+        "title": "徳川美術館 作品検索「太刀 銘 来国俊 正和二二年十月廿三日…」（拝領の経緯、姿・刃文・銘の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "作品名 太刀 銘 来国俊 正和二二年十月廿三日□□ 歳七十五"
       },
@@ -3941,11 +4207,43 @@
     "sori_cm": 2.3,
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
+    "provenance": "徳川忠長→徳川義直（尾張徳川家）→徳川美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "手元の金具（鎺）がはまるあたりに、菊の紋がかすかに残る。作者の名前はない。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e8%8f%8a%e7%b4%8b%e3%80%80%ef%bc%88%e8%8f%8a%e4%b8%80%e6%96%87%e5%ad%97%ef%bc%89/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "細身で、切先は小さい。手元で高く反る、優美な姿。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e8%8f%8a%e7%b4%8b%e3%80%80%ef%bc%88%e8%8f%8a%e4%b8%80%e6%96%87%e5%ad%97%ef%bc%89/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "華やかな丁子の刃文。大きな山も交じる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e8%8f%8a%e7%b4%8b%e3%80%80%ef%bc%88%e8%8f%8a%e4%b8%80%e6%96%87%e5%ad%97%ef%bc%89/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "菊の紋のある刀は、後鳥羽上皇が自ら作ったものと昔から伝わる。ただしこの太刀には、上皇に仕えた刀工が多くいた、備前の一文字派の特徴が表れている。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e8%8f%8a%e7%b4%8b%e3%80%80%ef%bc%88%e8%8f%8a%e4%b8%80%e6%96%87%e5%ad%97%ef%bc%89/"
+        ]
+      }
+    ],
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e8%8f%8a%e7%b4%8b%e3%80%80%ef%bc%88%e8%8f%8a%e4%b8%80%e6%96%87%e5%ad%97%ef%bc%89/",
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e8%8f%8a%e7%b4%8b%e3%80%80%ef%bc%88%e8%8f%8a%e4%b8%80%e6%96%87%e5%ad%97%ef%bc%89/",
-        "title": "徳川美術館 作品検索「太刀 銘（菊紋）（菊一文字）」",
+        "title": "徳川美術館 作品検索「太刀 銘（菊紋）（菊一文字）」（忠長から義直への贈与、姿・刃文・菊紋の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "作品名 太刀 銘（菊紋） （菊一文字）"
       },
