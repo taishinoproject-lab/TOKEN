@@ -39,6 +39,13 @@
           "https://online.bunka.go.jp/heritages/detail/516167",
           "https://online.bunka.go.jp/heritages/detail/125494"
         ]
+      },
+      {
+        "part": "外装",
+        "text": "鞘は桃山時代のもの。五七の桐の紋が金の蒔絵で入り、金具には三日月と雲、桐があしらわれている。柄は残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125494"
+        ]
       }
     ],
     "reputation": {
@@ -78,7 +85,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/125494",
-        "title": "文化遺産オンライン「太刀〈銘三条（名物三日月宗近）〉」（室町時代以来「天下五剣」の一つに数えられること）",
+        "title": "文化遺産オンライン「太刀〈銘三条（名物三日月宗近）〉」（室町時代以来「天下五剣」の一つに数えられること。附の鞘の意匠）",
         "retrieved_at": "2026-12-22",
         "quote": "太刀〈銘三条（名物三日月宗近）／〉"
       },
@@ -133,6 +140,13 @@
           "https://emuseum.nich.go.jp/detail?content_base_id=100186",
           "https://online.bunka.go.jp/heritages/detail/125697"
         ]
+      },
+      {
+        "part": "外装",
+        "text": "桐の紋をつけた金具に、茶色の糸を巻いた太刀拵が付く。葵の紋を蒔絵で散らした豪華な太刀箱もあり、江戸時代の初めごろの作とみられる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125697"
+        ]
       }
     ],
     "reputation": {
@@ -170,7 +184,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/125697",
-        "title": "文化遺産オンライン「太刀〈銘安綱（名物童子切安綱）〉」（細身で反りの高い姿、小乱れの刃文）",
+        "title": "文化遺産オンライン「太刀〈銘安綱（名物童子切安綱）〉」（細身で反りの高い姿、小乱れの刃文。附の太刀拵と太刀箱）",
         "retrieved_at": "2026-12-22",
         "quote": "太刀〈銘安綱（名物童子切安綱）／〉"
       },
@@ -603,6 +617,20 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "同じ天正18年（1590）、国広は足利学校でも「布袋国広」と呼ばれる脇指を鍛えた。2017年の足利市立美術館の展覧会で、2口は作られてから初めて並べて展示された。",
+        "source_urls": [
+          "https://www.city.ashikaga.tochigi.jp/facility/000100/000508/p000879.html"
+        ]
+      },
+      {
+        "text": "近代にこの刀を見いだしたのは、大正時代に国学院大学で刀について論じた研究者、杉原祥造だった。",
+        "source_urls": [
+          "https://museum.kokugakuin.ac.jp/event/detail/2023_toukengaku_yamanbakiri.html"
+        ]
+      }
+    ],
     "access_note": {
       "text": "足利市では、2017年・2022年・2025年に展示されました。",
       "source_urls": [
@@ -635,6 +663,16 @@
         "url": "https://www.tokugawa-art-museum.jp/touken2025/",
         "title": "徳川美術館「時をかける名刀」特設ページ（本作長義の姿と銘文、山姥切国広の手本と考えられること）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.city.ashikaga.tochigi.jp/facility/000100/000508/p000879.html",
+        "title": "足利市 特別展「今、超克のとき。山姥切国広 いざ、足利。」（2017年）（足利学校で鍛えた脇指「布袋国広」も天正18年の作で、2口を初めて同時に展示したこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://museum.kokugakuin.ac.jp/event/detail/2023_toukengaku_yamanbakiri.html",
+        "title": "國學院大學博物館 特集展示「近代刀剣学序説－『山姥切國廣』発見の頃－」（2023年）（杉原祥造が見いだしたこと）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -939,12 +977,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/22914"
         ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏の両方に、護摩箸と呼ばれる2本の細い溝が彫られている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/22914"
+        ]
       }
     ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/22914",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/22914",
-        "title": "文化遺産オンライン（致道博物館の登録）「短刀 銘 吉光 名物信濃藤四郎吉光 黒漆塗合口拵え」",
+        "title": "文化遺産オンライン（致道博物館の登録）「短刀 銘 吉光 名物信濃藤四郎吉光 黒漆塗合口拵え」（護摩箸の彫刻）",
         "retrieved_at": "2026-12-20",
         "quote": "短刀 銘 吉光 名物信濃藤四郎吉光 黒漆塗合口拵え"
       },
@@ -955,8 +1001,7 @@
         "quote": "長8寸2分5厘（25.0cm）"
       }
     ],
-    "confidence": "confirmed",
-    "official_image_url": "https://online.bunka.go.jp/heritages/detail/22914"
+    "confidence": "confirmed"
   },
   {
     "id": "norishige-katana-1",
@@ -2601,6 +2646,7 @@
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "織田信長が膳棚の下に隠れた茶坊主を圧し切ったことに由来。黒田孝高（如水）が信長から拝領した（福岡市博物館の解説による）。",
+    "provenance": "織田信長→黒田孝高（如水）→福岡藩主黒田家→福岡市博物館",
     "highlights": [
       {
         "part": "刃文",
@@ -2624,6 +2670,15 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "天正3年（1575）、播磨の小寺家に仕えていた黒田孝高（官兵衛）は、みずから使者となって岐阜城の織田信長を訪ね、中国地方を攻める策を説いた。その褒美として与えられたのが、この刀だという。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=317",
+          "https://museum.city.fukuoka.jp/archives/leaflet/411/index.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html",
@@ -2642,6 +2697,16 @@
         "title": "福岡市博物館 企画展「黒田家の名宝 4」第Ⅲ期 出品リスト",
         "retrieved_at": "2026-11-16",
         "quote": "⦿刀 名物 圧切長谷部"
+      },
+      {
+        "url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=317",
+        "title": "福岡市博物館 収蔵品データベース「国宝 刀 名物「へし切長谷部」」（天正3年に、黒田孝高が岐阜城で織田信長から授けられたこと。黒田資料の一つ）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/411/index.html",
+        "title": "福岡市博物館 アーカイブズ No.411（小寺家の使者として岐阜城を訪れた孝高が、褒美に信長から与えられたこと）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -4201,6 +4266,7 @@
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "刀身の根元に、剣に巻きつく倶利伽羅龍が彫られている。のちに刀を短く詰めたため、柄をつけると龍の一部が隠れて小さく見えることから「小龍」と呼ばれる。楠木正成が帯びたという伝えから「楠公景光」の名もある。",
+    "provenance": "（楠木正成と伝える）…山田浅右衛門家（幕末）→明治天皇（献上）→東京国立博物館",
     "highlights": [
       {
         "part": "彫刻",
@@ -4223,6 +4289,14 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/483462",
           "https://online.bunka.go.jp/heritages/detail/203669"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "根元から龍がのぞいて見えることから、「のぞき龍景光」とも呼ばれた。幕末には山田浅右衛門の家にあり、のちに明治天皇へ献上された。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100178&content_part_id=0&content_pict_id=0&langId=ja"
         ]
       }
     ],
@@ -4260,6 +4334,11 @@
         "title": "文化遺産オンライン「太刀〈銘備前国長船住景光（小竜景光）／元亨二年五月日〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "身長73.6 反り3.0 元幅3.0 先幅2.0 鋒長3.2 茎長17.3 （㎝） 1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19490218 国宝指定年月日:19521122 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100178&content_part_id=0&content_pict_id=0&langId=ja",
+        "title": "e国宝「太刀 銘備前国長船住景光 元享二年五月 日(号小龍景光)」（「のぞき龍景光」の呼び名、幕末に山田浅右衛門家の所有となり明治天皇に献上されたこと）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -5515,6 +5594,7 @@
     "blade_length_cm": 43.6,
     "holder_text": "個人蔵",
     "story": "徳川家康に仕えた本多忠勝の槍。立ててあった穂先に飛んできたトンボが触れ、真っ二つになったことから名づけられたという。槍の名手の忠勝が振ればトンボも斬り落とす、という意味だとする説もある。",
+    "provenance": "本多忠勝（所持）…個人蔵（佐野美術館に寄託）",
     "highlights": [
       {
         "part": "姿",
@@ -5527,6 +5607,14 @@
       {
         "part": "作者",
         "text": "作者の藤原正真は、桑名（三重県）の刀工・村正の一派とされる。",
+        "source_urls": [
+          "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "持ち主の本多忠勝は、生涯に一度も傷を負わなかったと語られる武将。初代藩主となった桑名（三重県）には、長い槍を持つ忠勝の像が立つ。",
         "source_urls": [
           "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html"
         ]
@@ -5563,12 +5651,12 @@
       },
       {
         "url": "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html",
-        "title": "桑名市観光サイト「刀剣をめぐる桑名旅」（「天下三名槍」の一つであること。作者の藤原正真が村正の一派であること）",
+        "title": "桑名市観光サイト「刀剣をめぐる桑名旅」（「天下三名槍」の一つであること。作者の藤原正真が村正の一派であること。忠勝が一度も傷を負わなかったとされること、本多忠勝像）",
         "retrieved_at": "2026-12-23"
       },
       {
         "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html",
-        "title": "静岡県「しずおか文化財ナビ」槍 名物蜻蛉切（県指定の工芸品。長さ一尺四寸四分〔約43.6cm〕、藤原正真作、本多忠勝所持）",
+        "title": "静岡県「しずおか文化財ナビ」槍 名物蜻蛉切（県指定の工芸品。長さ一尺四寸四分〔約43.6cm〕、藤原正真作、本多忠勝所持。佐野美術館への寄託）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -11309,6 +11397,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "前田利政は能登の七尾城主だったが、関ヶ原の戦いで徳川家康に従わず、領地を失った。その後は、娘が嫁いだ縁で、京都・嵯峨にある豪商・角倉家の屋敷で静かに暮らした。短刀は、息子の直之に受け継がれた。",
+        "source_urls": [
+          "https://www.ishibi.pref.ishikawa.jp/wp-content/upload/2024/04/486.pdf"
+        ]
+      }
+    ],
     "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6107",
     "sources": [
       {
@@ -11318,7 +11414,7 @@
       },
       {
         "url": "https://www.ishibi.pref.ishikawa.jp/wp-content/upload/2024/04/486.pdf",
-        "title": "石川県立美術館だより 第486号（重要文化財「短刀 銘 吉光（名物 前田藤四郎）」前田育徳会蔵。号の由来と伝来）",
+        "title": "石川県立美術館だより 第486号（重要文化財「短刀 銘 吉光（名物 前田藤四郎）」前田育徳会蔵。号の由来と伝来。利政が関ヶ原の戦いのあと領地を失い、嵯峨の角倉邸に隠棲したこと）",
         "retrieved_at": "2026-12-22"
       },
       {
