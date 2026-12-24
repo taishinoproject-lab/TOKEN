@@ -1064,7 +1064,7 @@
     ],
     "school": "古青江派",
     "era": "鎌倉時代",
-    "description": "東京国立博物館の表記「古青江貞次」に当たる刀工だけを登録している。ほかの「貞次」と同じ刀工かどうかは確認していない。読みは出典になく、一般的な読みを入れた。",
+    "description": "備中国の古青江派の刀工。東京国立博物館が「古青江貞次」と表記する太刀と、文化庁の解説が古青江の貞次の作とみる国宝の太刀を結び付けている。ほかの「貞次」と同じ刀工かどうかは確認していない。読みは出典になく、一般的な読みを入れた。",
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja",
@@ -3122,6 +3122,368 @@
       {
         "url": "https://www.city.tsuchiura.lg.jp/data/doc/1717566800_doc_44_0.pdf",
         "title": "土浦市立博物館 リーフレットPDF（主な刀剣の表。「守家造」は備前、鎌倉時代。読み「もりいえぞう」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-norimune",
+    "name": "則宗",
+    "reading": "のりむね",
+    "aliases": [
+      "福岡一文字則宗"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代初期",
+    "description": "福岡一文字派の祖とされる刀工。後鳥羽院の番鍛冶の一人として知られるが、確かな銘のある作は少ない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125687",
+        "title": "文化遺産オンライン「太刀〈銘則宗〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘則宗／〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/291",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘則宗〉」（福岡一文字派の始祖、後鳥羽院番鍛冶の一人）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/gallery/treasure/",
+        "title": "日枝神社「宝物殿ギャラリー」（鎌倉初期の刀工、備前国福岡に住んだこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshioka-sukemitsu",
+    "name": "助光",
+    "reading": "すけみつ",
+    "aliases": [
+      "吉岡一文字助光",
+      "紀助光"
+    ],
+    "school": "吉岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国吉岡に住んだ刀工。銘に「左近将監紀助光」と名のる。元応・元亨（1320年ごろ）の年の入った作がある。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148478",
+        "title": "文化遺産オンライン「太刀〈銘備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/393",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国吉岡住左近将監紀助光…元亨二年三月日〉」（「吉岡一文字助光の作」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "senjuin-nagayoshi",
+    "name": "長吉",
+    "reading": "ながよし",
+    "aliases": [
+      "千手院長吉"
+    ],
+    "school": "千手院派",
+    "province": "大和国",
+    "era": "南北朝時代",
+    "description": "奈良の東大寺の千手院谷に住んだ刀工集団、千手院派の刀工。今も残る作は、ごくわずかとされる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148488",
+        "title": "文化遺産オンライン「大太刀〈銘貞治五年丙午千手院長吉〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "大太刀〈銘貞治五年丙午千手院長吉／〉"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/166.html",
+        "title": "愛媛県「えひめの文化財」大太刀 銘 貞治五年丙午千手院長吉（千手院派の刀工、遺作が少ないこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-nagashige",
+    "name": "長重",
+    "reading": "ながしげ",
+    "aliases": [
+      "長船長重",
+      "備州長船住長重"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代",
+    "description": "備前長船の刀工。長義の一門とされる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197460",
+        "title": "文化遺産オンライン「短刀〈銘備州長船住長重／甲戌〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘備州長船住長重／甲戌〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/415",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘備州長船住長重／甲戌〉」（備前長義の一門）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-chikakage",
+    "name": "近景",
+    "reading": "ちかかげ",
+    "aliases": [
+      "長船近景"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前長船の刀工。長光の門人とみられている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192643",
+        "title": "文化遺産オンライン「太刀〈銘備前国長船住近景／嘉暦二二年□月日〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備前国長船住近景／嘉暦二二年□月日〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/418",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国長船住近景／嘉暦二二年□月日〉」（長光の門と思われること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hosho-sadayoshi",
+    "name": "貞吉",
+    "reading": "さだよし",
+    "aliases": [
+      "保昌貞吉"
+    ],
+    "school": "保昌派",
+    "province": "大和国",
+    "era": "鎌倉時代",
+    "description": "大和国高市郡に住んだ保昌派の刀工。保昌派の祖とされる国光の子で、住んだ場所や年を刻んだ作がいくつか残る。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148548",
+        "title": "文化遺産オンライン「短刀〈銘高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日〉（名物桑山保昌）」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日〉（名物桑山保昌）"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/463",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘高市□住金吾藤貞吉…〉（名物桑山保昌）」（高市郡に住んだ保昌派、国光の子）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukekane",
+    "name": "助包",
+    "reading": "すけかね",
+    "aliases": [],
+    "era": "鎌倉時代",
+    "description": "国宝の太刀に「助包」と銘を切る刀工。愛媛県の東雲神社にも「助包」銘の重要文化財の太刀（古備前とされる）があるが、同じ刀工かどうかは確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192733",
+        "title": "文化遺産オンライン「太刀〈銘助包〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘助包／〉"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/172.html",
+        "title": "愛媛県「えひめの文化財」太刀（銘 助包）（東雲神社蔵の重要文化財。鎌倉時代、古備前）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bungo-tomoyuki",
+    "name": "友行",
+    "reading": "ともゆき",
+    "aliases": [
+      "豊後友行"
+    ],
+    "province": "豊後国",
+    "era": "南北朝時代",
+    "description": "豊後国の刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192743",
+        "title": "文化遺産オンライン「大太刀〈無銘伝豊後友行〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "大太刀〈無銘伝豊後友行／〉"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/169.html",
+        "title": "愛媛県「えひめの文化財」大太刀 無銘 伝豊後友行（南北朝時代の豊後国の刀工）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "moritoshi",
+    "name": "守利",
+    "reading": "もりとし",
+    "aliases": [],
+    "era": "鎌倉時代",
+    "description": "国宝の太刀に「守利」と銘を切る刀工。どの国の、どの流派の刀工かは、確かめられていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125917",
+        "title": "文化遺産オンライン「太刀〈銘守利〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘守利／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-yoshihira",
+    "name": "吉平",
+    "reading": "よしひら",
+    "aliases": [
+      "福岡一文字吉平"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代中期",
+    "description": "福岡一文字派の刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/189066",
+        "title": "文化遺産オンライン「太刀〈銘吉平〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘吉平／〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/531",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘吉平〉」（鎌倉中期の福岡一文字派の刀匠）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "taima",
+    "kind": "school",
+    "name": "当麻派",
+    "reading": "たいまは",
+    "aliases": [
+      "当麻"
+    ],
+    "school": "当麻派",
+    "province": "大和国",
+    "era": "鎌倉時代",
+    "description": "個人ではなく、大和の刀工の一派（当麻派）を表す登録。「当麻」とだけ伝わり、作者個人が分からない作の帰属先として使う。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125544",
+        "title": "文化遺産オンライン「菊造腰刀〈刀身無銘伝当麻〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "菊造腰刀〈刀身無銘伝当麻／〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/348",
+        "title": "国指定文化財等データベース（文化庁）「菊造腰刀〈刀身無銘伝当麻〉」（当麻作と伝え、典型的な大和物とあること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "manju-yoshitsugu",
+    "name": "吉次",
+    "reading": "よしつぐ",
+    "aliases": [
+      "万寿吉次"
+    ],
+    "era": "鎌倉時代",
+    "description": "銘に「備州万寿住右衛門尉」と名のる刀工。備中国青江の「吉次」と同じ刀工かどうかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154078",
+        "title": "文化遺産オンライン「太刀〈銘備州万寿住右衛門尉吉次作〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備州万寿住右衛門尉吉次作／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takakane",
+    "name": "高包",
+    "reading": "たかかね",
+    "aliases": [],
+    "era": "平安時代",
+    "description": "重要文化財の太刀に「高包」と銘を切る刀工。どの国の、どの流派の刀工かは、確かめられていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209309",
+        "title": "文化遺産オンライン「太刀〈銘高包〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘高包／〉"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shizu-kaneuji",
+    "name": "兼氏",
+    "reading": "かねうじ",
+    "aliases": [
+      "志津三郎兼氏",
+      "志津"
+    ],
+    "province": "美濃国",
+    "era": "南北朝時代",
+    "description": "大和国（奈良県）の出身で、のちに美濃国（岐阜県）の志津に移り住んだ刀工。住んだ土地の名から「志津三郎兼氏」と呼ばれる。作品も、土地の名で「志津」とよばれる。",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e5%bf%97%e6%b4%a5%e3%80%80%e5%90%8d%e7%89%a9-%e6%88%b8%e5%b7%9d%e5%bf%97%e6%b4%a5/",
+        "title": "徳川美術館 作品検索「短刀 無銘 志津 名物 戸川志津」（兼氏の経歴）",
+        "retrieved_at": "2026-12-24",
+        "quote": "作品名 短刀 無銘 志津 名物 戸川志津"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "samonji-yasuyoshi",
+    "name": "安吉",
+    "reading": "やすよし",
+    "aliases": [
+      "左安吉"
+    ],
+    "school": "左文字派",
+    "province": "筑前国",
+    "era": "南北朝時代",
+    "description": "筑前の名工・左文字の子と伝えられる刀工。正平12年（1357）と17年（1362）の年号を刻んだ作がある。のちに長州へ移ったとされる。",
+    "sources": [
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100507",
+        "title": "e国宝「短刀 銘左安吉（名物一柳安吉）」（左文字の子と伝えられること、正平12年・17年の銘）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F101?locale=ja",
+        "title": "ColBase「短刀 銘 安吉」（左の子といわれ、のちに長州へ移住したとされること）",
         "retrieved_at": "2026-12-24"
       }
     ],
