@@ -4519,5 +4519,26 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kuniyasu",
+    "name": "国安",
+    "reading": "くにやす",
+    "aliases": [
+      "粟田口国安"
+    ],
+    "school": "粟田口派",
+    "province": "山城国",
+    "era": "鎌倉時代",
+    "description": "鎌倉時代に京都で栄えた粟田口派の刀工。後鳥羽院の番鍛冶を務めたとされ、銘のある作は少ない（東京国立博物館の解説による）。堀川国安、千代鶴国安とは別の刀工。読みは出典になく、一般的な読みを入れた。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/516909",
+        "title": "文化遺産オンライン「太刀 銘 国安」（作者の表記「粟田口国安」、時代、銘、国安の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 国安 その他 / 鎌倉 粟田口国安 鎌倉時代・13世紀 1口 銘文：銘 国安"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
