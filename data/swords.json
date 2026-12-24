@@ -35257,5 +35257,363 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "satsuma-masayoshi-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "薩摩國出水藤原正良",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "satsuma-masayoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代中期・17世紀後半〜18世紀前半",
+    "blade_length_cm": 36.6,
+    "sori_cm": 0.7,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "上村重継…九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "短いのに、切先が大きい。厚みもあって、小さくてもたくましい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/538421"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "手元は広いまっすぐな刃文。先へ進むと大きく波打ち、切先の近くで白い部分がさらに広がる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/538421"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "背に沿って、太い溝（棒樋）が表と裏の両方に通る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/538421"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F55?locale=ja",
+    "image": {
+      "file": "satsuma-masayoshi-wakizashi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F55?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/538421",
+        "title": "文化遺産オンライン「脇差 銘 薩摩國出水藤原正良」（銘、時代、寸法、姿・溝・刃文）",
+        "retrieved_at": "2026-12-25",
+        "quote": "脇差 銘 薩摩國出水藤原正良 わきざし めい さつまこくいずみふじわらまさよし その他 藤原正良 江戸時代中期 17世紀後半～18世紀前半 鉄鍛造 鎬造 総長50.2 刃長36.6 反0.7 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F55?locale=ja",
+        "title": "ColBase「脇指 銘 薩摩國出水藤原正良」（九州国立博物館、F55。所蔵と番号、上村重継の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "seki-kaneyoshi-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "関住人兼吉／明治三拾六年十月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "seki-kaneyoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "明治時代・明治36年（1903）",
+    "blade_length_cm": 28.2,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "Steven Albert Zeff・稲田理加…九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "刀身の裏は、びっしりと文字で埋まる。平安時代の歌の名人「三十六歌仙」の歌36首と、36人の姿と名前。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/572382"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "表の刃文は、浜に寄せる大波のよう。そばに彫られた和歌の題も「新年海」。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/572382"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "作者の兼吉のほかに、文字や絵を彫った職人「河田秋幸」の名も、刀身の根元に入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/572382"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "彫られているのは、明治36年（1903）の宮中の歌会始で選ばれた歌。選ばれた本人が、記念に地元の刀工へ頼んで作らせたとみられている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/572382"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F60?locale=ja",
+    "image": {
+      "file": "seki-kaneyoshi-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F60?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/572382",
+        "title": "文化遺産オンライン「短刀 銘 関住人兼吉／明治三拾六年十月日」（銘、時代、寸法、和歌と三十六歌仙の彫り物、作られたいきさつの推定）",
+        "retrieved_at": "2026-12-25",
+        "quote": "短刀 銘 関住人兼吉／明治三拾六年十月日 たんとう めい せきじゅうにんかねよし／めいじさんじゅうろくねんじゅうがつひ その他 兼吉 明治時代 明治36年(1903) 鉄・鍛造 片切刃造 刃長28.2 反（なし） 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F60?locale=ja",
+        "title": "ColBase「短刀 銘 関住人兼吉／明治三拾六年十月日」（九州国立博物館、F60。所蔵と番号、2人の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hokinokami-masayuki-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "伯耆守平朝臣正幸／文化四年卯二月七十五歳造",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hokinokami-masayuki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代・文化4年（1807）",
+    "blade_length_cm": 72.1,
+    "sori_cm": 2.0,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "薩摩藩主 島津家…九州国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「七十五歳造」とある。文化4年（1807）、75歳のときに打った刀。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/591770"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、厚みもたっぷり。反りはやや深い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/591770"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆったりした波に、丸い山がまじる。刃の中には、砂を掃いたような筋や、光る線が見える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/591770"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "薩摩藩主の島津家に伝わった刀。正幸は薩摩藩のお抱えの刀工だった。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/591770"
+        ]
+      },
+      {
+        "text": "正幸は、もとは「正良」と名乗っていた。伯耆守の官名を受けた寛政元年（1789）に、名を長男へ譲っている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/591770"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F62?locale=ja",
+    "image": {
+      "file": "hokinokami-masayuki-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F62?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/591770",
+        "title": "文化遺産オンライン「刀 銘 伯耆守平朝臣正幸／文化四年卯二月七十五歳造」（銘、時代、寸法、姿・刃文、島津家の伝来、正幸の経歴）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 伯耆守平朝臣正幸／文化四年卯二月七十五歳造 かたな めい ほうきのかみたいらのあそんまさゆき／ぶんかよねんうにがつななじゅうごさいぞう その他 伯耆守平朝臣正幸 江戸時代 文化4年(1807) 鉄・鍛造 鎬造 庵棟 刃長72.1 反2.0 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F62?locale=ja",
+        "title": "ColBase「刀 銘 伯耆守平朝臣正幸／文化四年卯二月七十五歳造」（九州国立博物館、F62。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hizen-shigetada-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "肥前守藤原鎮忠",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hizen-shigetada",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代・17世紀",
+    "blade_length_cm": 70.0,
+    "sori_cm": 1.3,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "飯田慶雄…九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子の実のような形と丸い山が、にぎやかに並ぶ。鎌倉時代の一文字派を手本にした、はなやかな刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/520147"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "手元の側だけに短い溝（樋）を彫り、その両脇に平らな面を細く残している。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/520147"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "鎮忠は、豊後・肥前・伊賀と、土地を移りながら刀を作った。伊賀の名張へは、兄の鎮政といっしょに藤堂家に呼ばれている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/520147"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F63?locale=ja",
+    "image": {
+      "file": "hizen-shigetada-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F63?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/520147",
+        "title": "文化遺産オンライン「刀 銘 肥前守藤原鎮忠」（銘、時代、寸法、刃文・溝、鎮忠の経歴）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 肥前守藤原鎮忠 かたな めい ひぜんのかみふじわらしげただ その他 藤原鎮忠 江戸時代 17世紀 鉄・鍛造 鎬造 庵棟 刃長70.0 反1.3 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F63?locale=ja",
+        "title": "ColBase「刀 銘 肥前守藤原鎮忠」（九州国立博物館、F63。所蔵と番号、飯田慶雄の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takada-muneyuki-2-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "藤原統行",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "takada-muneyuki-2",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代・17世紀",
+    "blade_length_cm": 70.1,
+    "sori_cm": 1.6,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "飯田慶雄…九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "渦を巻くような丁子の刃文。白く焼いた部分がとても広く、背のほうにまで飛び散っている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/586943"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "短く詰められたことがなく、作られたときの長さのまま。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/586943"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「藤原統行」の4文字。この4字の銘と刀の形から、2人いた統行のうち2代目の作とみられている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/586943"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F64?locale=ja",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/586943",
+        "title": "文化遺産オンライン「刀 銘 藤原統行」（銘、時代、寸法、2代目の作とみられること、刃文と茎）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 藤原統行 かたな めい ふじわらむねゆき その他 藤原統行 江戸時代 17世紀 鉄・鍛造 鎬造 庵棟 刃長70.1 反1.6 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F64?locale=ja",
+        "title": "ColBase「刀 銘 藤原統行」（九州国立博物館、F64。所蔵と番号、飯田慶雄の寄贈）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
