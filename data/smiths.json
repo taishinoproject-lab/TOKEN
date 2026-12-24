@@ -2229,5 +2229,36 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-norimune",
+    "name": "則宗",
+    "reading": "のりむね",
+    "aliases": [
+      "福岡一文字則宗"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代初期",
+    "description": "福岡一文字派の祖とされる刀工。後鳥羽院の番鍛冶の一人として知られるが、確かな銘のある作は少ない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125687",
+        "title": "文化遺産オンライン「太刀〈銘則宗〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘則宗／〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/291",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘則宗〉」（福岡一文字派の始祖、後鳥羽院番鍛冶の一人）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/gallery/treasure/",
+        "title": "日枝神社「宝物殿ギャラリー」（鎌倉初期の刀工、備前国福岡に住んだこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

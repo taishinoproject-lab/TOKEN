@@ -10942,5 +10942,376 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "norimune-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "則宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-norimune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 78.5,
+    "sori_cm": 2.7,
+    "holder_text": "日枝神社",
+    "provenance": "徳川徳松（のちの5代将軍・徳川綱吉）が奉納（正保3年〔1646〕）→日枝神社",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "切先がとても小さく、反りは手元のほうで深い。ほっそりとした、平安時代の名残を感じる輪郭。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/291",
+          "https://www.hiejinja.net/gallery/treasure/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かな乱れに、小さな丁子が交じる。きらりと光る線も入る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/291"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "則宗は、福岡一文字派を開いた刀工。名の入った確かな作は、わずかしか残っていない。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/291",
+          "https://online.bunka.go.jp/heritages/detail/125687",
+          "https://www.hiejinja.net/gallery/treasure/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "正保3年（1646）、のちに5代将軍となる徳川綱吉が、幼名の徳松と呼ばれていたころ、初めての宮参りで奉納した。そのときに作られた、葵の紋の入った拵も残る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/291",
+          "https://online.bunka.go.jp/heritages/detail/125687",
+          "https://www.hiejinja.net/gallery/treasure/"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/125687",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125687",
+        "title": "文化遺産オンライン「太刀〈銘則宗〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘則宗／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125687",
+        "title": "文化遺産オンライン「太刀〈銘則宗〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長78.5 反り2.7 元幅2.6 先幅1.6 鋒1.4 （㎝） 1口 重文指定年月日:19100420 国宝指定年月日:19510609 登録年月日: 日枝神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/291",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘則宗〉」（姿、刃文、作者、徳川徳松の寄進、当時の糸巻太刀拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/gallery/treasure/",
+        "title": "日枝神社「宝物殿ギャラリー」（「太刀 銘 則宗」国宝。初宮参りの奉納、姿の特徴、公開の時期の目安）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-mitsutada-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "光忠／光徳花押",
+    "mei_kind": "金象嵌銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-mitsutada",
+        "basis": "極め"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 72.5,
+    "sori_cm": 2.4,
+    "holder_text": "個人蔵",
+    "provenance": "織田信長→徳川家康→徳川頼房（水戸徳川家）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大きな丁子に、おたまじゃくしのような形（蛙子丁子）が交じる。光忠のなかでも、とりわけ華やかとされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/310",
+          "https://online.bunka.go.jp/heritages/detail/188846"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、切先は短く詰まる。もとは長い太刀で、茎の側から大きく切り詰められている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/310"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎の金色の文字は、本阿弥光徳による鑑定のしるし。片面に「光忠」、もう片面に光徳の名と花押がある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/310",
+          "https://online.bunka.go.jp/heritages/detail/188846"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "織田信長が愛用し、徳川家康に贈ったと伝わる。その後、家康が、水戸徳川家を開いた息子の頼房に与えた。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/310",
+          "https://online.bunka.go.jp/heritages/detail/188846"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/188846",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/188846",
+        "title": "文化遺産オンライン「刀〈金象嵌銘光忠／光徳花押〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈金象嵌銘光忠／光徳花押〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/188846",
+        "title": "文化遺産オンライン「刀〈金象嵌銘光忠／光徳花押〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長72.5 反り2.4 元幅3.3 先幅2.5 鋒長3.8 （㎝） 1口 重文指定年月日:19400503 国宝指定年月日:19510609 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/310",
+        "title": "国指定文化財等データベース（文化庁）「刀〈金象嵌銘光忠／光徳花押〉」（刃文、姿、銘の位置、織田信長からの伝来）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-nagamitsu-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "熊野三所権現長光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-nagamitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 75.0,
+    "sori_cm": 2.9,
+    "holder_text": "個人蔵",
+    "provenance": "九鬼家（熊野）→徳川将軍家→朽木植元（享保2年〔1717〕）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "長光の名とともに「熊野三所権現」と刻む。作者が熊野の神を信仰していたことを知る手がかり。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/355",
+          "https://online.bunka.go.jp/heritages/detail/197400"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子に、少しだけ互の目が交じる。刃と地の境は引き締まって見え、刃の中の変化も多い。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/355",
+          "https://online.bunka.go.jp/heritages/detail/197400"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で反り、根元がどっしりと広い。茎も、作られたときの形をほぼ保っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/355",
+          "https://online.bunka.go.jp/heritages/detail/197400"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/197400",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197400",
+        "title": "文化遺産オンライン「太刀〈銘熊野三所権現長光〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘熊野三所権現長光／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197400",
+        "title": "文化遺産オンライン「太刀〈銘熊野三所権現長光〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長75.0 反り2.9 元幅3.0 先幅1.9 鋒長3.0 茎長21.2 （㎝） 1口 重文指定年月日:19310119 国宝指定年月日:19521122 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/355",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘熊野三所権現長光〉」（銘文、刃文、姿、九鬼家と徳川将軍家の伝来）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunitoshi-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "来国俊",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunitoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 72.1,
+    "sori_cm": 2.4,
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "細くまっすぐな線をもとに、中ほどで丁子が華やぐ。直刃を得意とした来国俊には数少ない、乱れた刃文。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/359",
+          "https://online.bunka.go.jp/heritages/detail/125554"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "小さな切先と、手元の反り。すらりとした優美な形。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/359",
+          "https://online.bunka.go.jp/heritages/detail/125554"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「来國俊」の三文字。字のくせから、正応・永仁のころ（1288〜1299年）の作と推測されている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/359",
+          "https://online.bunka.go.jp/heritages/detail/125554"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/125554",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125554",
+        "title": "文化遺産オンライン「太刀〈銘来国俊〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘来国俊／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125554",
+        "title": "文化遺産オンライン「太刀〈銘来国俊〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長72.1 反り2.4 元幅2.7 先幅1.8 鋒長2.7 茎長19.7 （㎝） 1口 重文指定年月日:19410703 国宝指定年月日:19521122 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/359",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘来国俊〉」（刃文、姿、作られた時期の推測）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hocho-masamune-naito",
+    "go": "包丁正宗",
+    "go_reading": "ほうちょうまさむね",
+    "aliases": [
+      "庖丁正宗"
+    ],
+    "name_note": "同じ「庖丁正宗」と呼ばれる国宝の短刀は、ほかに2口（永青文庫、徳川美術館）あります。",
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "極め"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 21.7,
+    "sori_cm": 0.3,
+    "holder_text": "個人蔵",
+    "provenance": "内藤家（日向国延岡）伝来",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "長さは20cmほどなのに、幅がとても広く、厚みは薄い。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/361"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "2本の溝（護摩箸）を、裏まで抜いて透かし彫りにする。まわりには、鍬形も刻まれている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/361"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "稲妻のように折れ曲がる光の筋が、いくつも走る。三口の「包丁正宗」のなかで、いちばん激しい。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/361",
+          "https://online.bunka.go.jp/heritages/detail/188896"
+        ]
+      }
+    ],
+    "reputation": {
+      "kind": "title",
+      "text": "『享保名物帳』に載る「包丁正宗」三口のうちの一口。",
+      "source_urls": [
+        "https://kunishitei.bunka.go.jp/heritage/detail/201/361",
+        "https://online.bunka.go.jp/heritages/detail/188896"
+      ]
+    },
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/188896",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/188896",
+        "title": "文化遺産オンライン「短刀〈無銘正宗（名物包丁正宗）〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈無銘正宗（名物包丁正宗）／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/188896",
+        "title": "文化遺産オンライン「短刀〈無銘正宗（名物包丁正宗）〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長21.7 反り0.3 元幅3.6 茎長9.4 （㎝） 1口 重文指定年月日:19370525 国宝指定年月日:19521122 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/361",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈無銘正宗（名物包丁正宗）〉」（姿、透かし彫り、刃文、『享保名物帳』の三口のうちの一口、延岡の内藤家の伝来）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
