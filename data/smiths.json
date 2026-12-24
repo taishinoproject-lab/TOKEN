@@ -2366,5 +2366,31 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "hosho-sadayoshi",
+    "name": "貞吉",
+    "reading": "さだよし",
+    "aliases": [
+      "保昌貞吉"
+    ],
+    "school": "保昌派",
+    "province": "大和国",
+    "era": "鎌倉時代",
+    "description": "大和国高市郡に住んだ保昌派の刀工。保昌派の祖とされる国光の子で、住んだ場所や年を刻んだ作がいくつか残る。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148548",
+        "title": "文化遺産オンライン「短刀〈銘高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日〉（名物桑山保昌）」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日〉（名物桑山保昌）"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/463",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘高市□住金吾藤貞吉…〉（名物桑山保昌）」（高市郡に住んだ保昌派、国光の子）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

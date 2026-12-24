@@ -12353,5 +12353,399 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "uraku-rai-kunimitsu",
+    "go": "有楽来国光",
+    "go_reading": "うらくらいくにみつ",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "来国光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 27.7,
+    "sori_cm": 0,
+    "holder_text": "東建コーポレーション株式会社",
+    "story": "織田信長の弟、織田有楽（長益）が愛用したことから、この名で呼ばれる。『享保名物帳』に載る名物の一つ。",
+    "provenance": "織田有楽→前田家",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "短刀としては大ぶりで、幅が広く厚みもある。がっしりとした力強い形。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/460",
+          "https://online.bunka.go.jp/heritages/detail/159385"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "大きな波に互の目が交じり、強い沸がつく。父の来国俊の作には見られない、激しい刃文。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/460",
+          "https://online.bunka.go.jp/heritages/detail/159385"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏に、背に寄せて剣を深く彫る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/460"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/159385",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/159385",
+        "title": "文化遺産オンライン「短刀〈銘来国光（名物有楽来国光）〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘来国光（名物有楽来国光）／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/159385",
+        "title": "文化遺産オンライン「短刀〈銘来国光（名物有楽来国光）〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長27.7 反りなし 元幅2.7 茎長10.6 （㎝） 1口 重文指定年月日:19311214 国宝指定年月日:19550202 登録年月日: 東建コーポレーション株式会社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/460",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘来国光（名物有楽来国光）〉」（号の由来、前田家の伝来、姿、刃文、彫物）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000075.000023091.html",
+        "title": "名古屋刀剣博物館 プレスリリース（特別展「戦国武将ゆかりの刀剣」で、2026年8月18日〜9月27日に「短刀 銘 来国光（名物 有楽来国光）」を展示。織田有楽斎ゆかり）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kuwayama-hosho",
+    "go": "桑山保昌",
+    "go_reading": "くわやまほうしょう",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hosho-sadayoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代・元亨4年（1324）",
+    "blade_length_cm": 25.7,
+    "sori_cm": 0,
+    "holder_text": "個人蔵",
+    "story": "桑山伊賀守元晴が持っていたことから、この名で呼ばれる。「保昌」は、作者の貞吉が属した大和の刀工の一派の名。『享保名物帳』に載る名物の一つ。",
+    "provenance": "桑山元晴→前田家",
+    "highlights": [
+      {
+        "part": "地鉄",
+        "text": "まっすぐな木目のような肌（柾目）が、すみずみまで整う。保昌派のいちばんの特徴。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/463",
+          "https://online.bunka.go.jp/heritages/detail/148548"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "先へ行くほど、刃の幅が広くなり、沸も強くなる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/463",
+          "https://online.bunka.go.jp/heritages/detail/148548"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表に剣、裏に菖蒲の葉のような形の溝を、深く力強く彫る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/463"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/148548",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148548",
+        "title": "文化遺産オンライン「短刀〈銘高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日〉（名物桑山保昌）」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日〉（名物桑山保昌）"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148548",
+        "title": "文化遺産オンライン「短刀〈銘高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日〉（名物桑山保昌）」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長25.7 反りなし 元幅2.5 茎10.5 （㎝） 1口 重文指定年月日:19310119 国宝指定年月日:19550202 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/463",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘高市□住金吾藤貞吉／□亨〈二二〉年〈甲／子〉十月十八日〉（名物桑山保昌）」（号の由来、前田家の伝来、地鉄、刃文、彫物、西暦1324年）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kashima-jingu-chokuto",
+    "go": "韴霊剣",
+    "go_reading": "ふつのみたまのつるぎ",
+    "aliases": [
+      "直刀 黒漆平文大刀拵"
+    ],
+    "blade_type": "その他",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "国宝",
+    "era": "平安時代",
+    "blade_length_cm": 223.3,
+    "sori_cm": 0.6,
+    "holder_text": "鹿島神宮（茨城県立歴史館保管）",
+    "story": "鹿島神宮の神剣として、本殿の奥深くに納められてきた直刀。神宮のある鹿嶋市は、日本神話で武甕槌神（たけみかづちのかみ）の剣とされる「韴霊剣」として紹介している。",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "刃だけで223cm。いま残る直刀のなかで、いちばん大きい。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/467",
+          "https://online.bunka.go.jp/heritages/detail/178092"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "黒い漆の面に、金属の薄い板で、草原を駆ける獅子を表した。いまは、はがれ落ちたところもある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/467",
+          "https://online.bunka.go.jp/heritages/detail/178092",
+          "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-56/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "反りはほとんどなく、背のほうまで平らな面が広がる。まっすぐで幅の広い、古い時代の刀の形。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/467",
+          "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-56/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "8代将軍の徳川吉宗が見たいと求めたが、大きな岩の下に封じられ、「開けてはならない」と書かれていたので、あきらめたという。鹿島の学者の随筆『櫻齋随筆』にある話。",
+        "source_urls": [
+          "https://www.city.kashima.ibaraki.jp/site/bunkazai/66587.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/178092",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/178092",
+        "title": "文化遺産オンライン「｛直刀／黒漆平文大刀拵｝」",
+        "retrieved_at": "2026-12-24",
+        "quote": "｛直刀／黒漆平文大刀拵｝"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/178092",
+        "title": "文化遺産オンライン「｛直刀／黒漆平文大刀拵｝」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 茨城県水戸市緑町2-1-15 重文指定年月日:19170405 国宝指定年月日:19550622 登録年月日: 鹿島神宮"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/467",
+        "title": "国指定文化財等データベース（文化庁）「｛直刀／黒漆平文大刀拵｝」（名称「直刀／黒漆平文大刀拵」、刃長と反り、いま残る直刀で最大であること、拵の獅子文）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-56/",
+        "title": "茨城県教育委員会「いばらきの文化財」直刀 黒漆平文大刀拵（長さ223.4cm、反り0.7cm、武甕槌大神の神剣として秘蔵されたこと、平文の獅子）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.kashima.ibaraki.jp/site/bunkazai/66587.html",
+        "title": "鹿嶋市「七、フツノミタマノ劔」（「韴霊剣（フツノミタマノツルギ）」は国宝「直刀黒漆平文大刀拵」であること、徳川吉宗の逸話）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://city.kashima.ibaraki.jp/site/karuta/16048.html",
+        "title": "鹿嶋市郷土かるた「ふつのみたまの 剣は 神刀」（韴霊剣が日本最大の直刀で国宝であること、神話の武甕槌神の刀として出てくること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kashimajingu.jp/yougo/%E9%9F%B4%E9%9C%8A%E5%89%A3/",
+        "title": "鹿島神宮 用語「韴霊剣」（読み「ふつのみたまのつるぎ」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kashimajingu.jp/about/%E5%AE%9D%E7%89%A9/",
+        "title": "鹿島神宮「宝物館（平成30年より休館中）」（国宝の直刀などを、茨城県立歴史館に寄託していること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-yoshifusa-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "吉房",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-yoshifusa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 71.2,
+    "sori_cm": 2.7,
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大きな丁子のところどころに、花びらを重ねたような丁子が交じる。福岡一文字派を代表する華やかさ。",
+        "source_urls": [
+          "https://www.city.okayama.jp/life/0000041591.html",
+          "https://www.pref.okayama.jp/uploaded/attachment/260323.pdf"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "茎は、作られたころの形をほとんど残している。刀身の傷みも少ない。",
+        "source_urls": [
+          "https://www.city.okayama.jp/life/0000041591.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/159395",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/159395",
+        "title": "文化遺産オンライン「太刀〈銘吉房〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘吉房／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/159395",
+        "title": "文化遺産オンライン「太刀〈銘吉房〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 岡山県岡山市丸の内2-7-15 重文指定年月日:19330123 国宝指定年月日:19550622 登録年月日: 財団法人林原美術館"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/470",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘吉房〉」（国宝、所有者「財団法人林原美術館」、1955年6月22日の国宝指定）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.okayama.jp/life/0000041591.html",
+        "title": "岡山市「太刀 銘吉房」（国宝、昭和30年6月22日指定、林原美術館。刃長71.2cm、反り2.7cm、刃文）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.okayama.jp/uploaded/attachment/260323.pdf",
+        "title": "岡山県「太刀 銘吉房」（刃長71.2cm、反り2.7cm、福岡一文字派の代表作）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-tomonari-koshigatana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "梨子地桐文螺鈿腰刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "なしじきりもんらでんこしがたな",
+        "source_url": "https://online.bunka.go.jp/heritages/detail/125684",
+        "source_text": "なしじきりもんらでんこしがたな〈なかみにともなりさくとめいがある〉",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "短刀",
+    "mei": "友成作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-tomonari",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "平安時代（外装は南北朝〜室町時代）",
+    "blade_length_cm": 20.3,
+    "holder_text": "厳島神社",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "金の粉をまいた地に、貝の螺鈿で桐の紋を散らす。鐔のない小さな拵が、完全な形で残る。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/592206.pdf"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表に、剣を巧みに彫る。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/592206.pdf"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「友成作」と刻む。平安時代の銘のある短刀は、ほかにほとんど例がない。刀身は傷みが進んでいる。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/592206.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "足利尊氏が使った腰刀と伝わる。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/592206.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/125684",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125684",
+        "title": "文化遺産オンライン「梨子地桐文螺鈿腰刀〈中身に友成作と銘がある〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "梨子地桐文螺鈿腰刀〈中身に友成作と銘がある／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125684",
+        "title": "文化遺産オンライン「梨子地桐文螺鈿腰刀〈中身に友成作と銘がある〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:18990801 国宝指定年月日:19560628 登録年月日: 厳島神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/489",
+        "title": "国指定文化財等データベース（文化庁）「梨子地桐文螺鈿腰刀〈中身に友成作と銘がある〉」（名称「梨子地桐文螺鈿腰刀〈中身に友成作と銘がある〉」、国宝、外装の時代「室町」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/592206.pdf",
+        "title": "広島県「国・県指定文化財」一覧PDF（「梨子地桐文螺鈿腰刀 中身に友成作と銘がある」刃長20.3cm、総長37.2cm、南北朝時代の合口拵、平安時代の銘のある短刀、足利尊氏所用の伝え）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
