@@ -2436,5 +2436,178 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "shimada-yoshisuke",
+    "name": "義助",
+    "reading": "よしすけ",
+    "aliases": [
+      "島田義助"
+    ],
+    "school": "島田鍛冶",
+    "province": "駿河国",
+    "era": "室町時代〜江戸時代",
+    "description": "駿河の島田宿（いまの静岡県島田市）で栄えた刀鍛冶・島田鍛冶の中心となった刀工。同じ名を代々名乗り、槍づくりの名人として知られた。「三大名槍」の一つに数えられた「御手杵」は、四代の作とされる。このサイトでは代を区別していない。",
+    "sources": [
+      {
+        "url": "https://www.city.shimada.shizuoka.jp/shimahaku/docs/collection-13.html",
+        "title": "島田市博物館 収蔵品「刀剣類」（義助の説明。読み、続いた代、槍の名人、四代の「お手杵」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.shimada.shizuoka.jp/shimahaku/docs/78thkikaku.html",
+        "title": "島田市博物館 第79回企画展のページ（島田鍛冶の説明、代表が義助・助宗・広助であること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041890/1004966/1020810.html",
+        "title": "静岡県「しずおか文化財ナビ 刀 銘 義助」（佐野美術館蔵の県指定の刀。「義助は島田刀匠の第一人者」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shimada-sukemune",
+    "name": "助宗",
+    "reading": "すけむね",
+    "aliases": [
+      "島田助宗"
+    ],
+    "school": "島田鍛冶",
+    "province": "駿河国",
+    "era": "室町時代〜江戸時代",
+    "description": "島田鍛冶を代表する刀工の一人。義助とともに、多くの名品を残した。室町時代の作も江戸時代の作もあるが、このサイトでは代を区別していない。",
+    "sources": [
+      {
+        "url": "https://www.city.shimada.shizuoka.jp/shimahaku/honkan/standing/",
+        "title": "島田市博物館 常設展のページ（島田鍛冶の説明。「義助、助宗などは多くの名品を残しています」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.shimada.shizuoka.jp/shimahaku/docs/collection-13.html",
+        "title": "島田市博物館 収蔵品「刀剣類」（江戸時代の「刀 銘「助宗」」など）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「助宗」太刀、室町時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shimada-hirosuke",
+    "name": "広助",
+    "reading": "ひろすけ",
+    "aliases": [
+      "島田広助"
+    ],
+    "school": "島田鍛冶",
+    "province": "駿河国",
+    "era": "安土桃山時代",
+    "description": "島田鍛冶を代表する刀工の一人。代は出典に書かれていない。",
+    "sources": [
+      {
+        "url": "https://www.city.shimada.shizuoka.jp/shimahaku/docs/78thkikaku.html",
+        "title": "島田市博物館 第79回企画展のページ（「義助・助宗・広助に代表される島田の刀鍛冶」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「広助」脇差・刀、安土桃山時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takatenjin-kaneaki",
+    "name": "兼明",
+    "reading": "かねあき",
+    "aliases": [
+      "高天神兼明"
+    ],
+    "province": "遠江国",
+    "era": "室町時代",
+    "description": "高天神城（いまの静岡県掛川市）に武器を納めた刀工。もとは美濃に住み、のちに城下へ移った。兼明の名は3代続き、初代と2代は今川家に、3代は武田家に仕えたという。このサイトでは代を区別していない。",
+    "sources": [
+      {
+        "url": "https://www.city.kakegawa.shizuoka.jp/fs/1/2/7/0/3/4/_/P22.pdf",
+        "title": "掛川市の広報紙（PDF）「高天神兼明〜堅城の名を持つ刀工〜」（出身、3代の活動、仕えた家、銘「高天神」「兼明」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「兼明 高天神」の刀・脇差・槍・大身槍、室町時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hankei",
+    "name": "繁慶",
+    "reading": "はんけい",
+    "aliases": [
+      "小野繁慶"
+    ],
+    "era": "江戸時代",
+    "description": "江戸時代の刀工。静岡県三島市の佐野美術館に、県の指定文化財になっている刀がある。",
+    "sources": [
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041890/1004966/1020904.html",
+        "title": "静岡県「しずおか文化財ナビ 刀 銘 繁慶」（県指定有形文化財、読み「はんけい」、江戸、佐野美術館蔵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/489331",
+        "title": "文化遺産オンライン「刀 無銘（小野繁慶）」（別の呼び方の「小野繁慶」）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 無銘（小野繁慶）"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「繁慶」刀、江戸時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "egawa-hidetatsu",
+    "name": "江川英龍",
+    "reading": "えがわひでたつ",
+    "aliases": [
+      "江川太郎左衛門",
+      "江川坦庵"
+    ],
+    "province": "伊豆国",
+    "era": "江戸時代末期（1801〜1855）",
+    "description": "伊豆・韮山の代官で、韮山反射炉を作った人物。号は坦庵。自ら刀も打った。藤枝市郷土博物館・文学館は、英龍の「慰め打ち」（本業ではない刀づくり）として、短刀と脇差を展示している。",
+    "sources": [
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/1/802/22210.html",
+        "title": "藤枝市郷土博物館・文学館 特別展「刀剣が語る駿河・遠江の戦国」（第4章「江川英龍による「慰め打ち」」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.egawatei.com/pdf/mini_chirashi202603.pdf",
+        "title": "重要文化財 江川邸 チラシPDF（「韮山反射炉を作った代官・江川英龍」、号・坦庵、1801〜1855）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.tosyokan.pref.shizuoka.jp/data/open/cnt/3/1649/1/3-2.pdf",
+        "title": "静岡県立中央図書館「江川坦庵」講座の資料PDF（「第36代 江川太郎左衛門英龍（坦庵）」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「県令江川氏作」短刀と「江川太郎」脇差の刀工「江川英龍」、江戸時代末期）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

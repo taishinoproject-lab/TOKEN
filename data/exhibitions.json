@@ -3249,6 +3249,7 @@
     "exhibits": [
       {
         "label": "刀 銘 駿州島田住義助作／永正二年乙丑十二月日",
+        "smith_id": "shimada-yoshisuke",
         "note": "刀工: 義助"
       },
       {
@@ -3257,18 +3258,22 @@
       },
       {
         "label": "脇差 銘 義助",
+        "smith_id": "shimada-yoshisuke",
         "note": "刀工: 義助"
       },
       {
         "label": "太刀 銘 助宗",
-        "note": "刀工: 助宗"
+        "smith_id": "shimada-sukemune",
+        "note": "刀工: 助宗。藤枝市郷土博物館・文学館所蔵"
       },
       {
         "label": "脇差 銘 広助",
+        "smith_id": "shimada-hirosuke",
         "note": "刀工: 広助"
       },
       {
         "label": "刀 銘 広助",
+        "smith_id": "shimada-hirosuke",
         "note": "刀工: 広助"
       },
       {
@@ -3281,14 +3286,17 @@
       },
       {
         "label": "刀 銘 兼明 高天神",
+        "smith_id": "takatenjin-kaneaki",
         "note": "刀工: 兼明"
       },
       {
         "label": "脇差 銘 兼明 高天神",
+        "smith_id": "takatenjin-kaneaki",
         "note": "刀工: 兼明"
       },
       {
         "label": "槍 銘 兼明 高天神",
+        "smith_id": "takatenjin-kaneaki",
         "note": "刀工: 兼明"
       },
       {
@@ -3301,15 +3309,16 @@
       },
       {
         "label": "大身槍 銘 兼明 高天神",
+        "smith_id": "takatenjin-kaneaki",
         "note": "刀工: 兼明"
       },
       {
         "label": "刀 銘 （葵紋）以南蛮鉄於武州江戸越前康継",
-        "note": "刀工: 越前康継（初代）"
+        "note": "刀工: 越前康継（初代）。個人所蔵"
       },
       {
         "label": "剣 銘 （葵紋）康継以南蛮鉄／於武州江戸作之",
-        "note": "刀工: 越前康継（2代）"
+        "note": "刀工: 越前康継（2代）。個人所蔵"
       },
       {
         "label": "太刀 銘 遠州浜松住磯部一貫斎光廣 行年八十四才作 平成十一年五月上吉日 ウツスナリ 乾為磐田市国府台古田氏",
@@ -3321,10 +3330,12 @@
       },
       {
         "label": "脇差 銘 島田住源義助／寛永三年八月日",
+        "smith_id": "shimada-yoshisuke",
         "note": "刀工: 義助"
       },
       {
         "label": "刀 銘 繁慶",
+        "smith_id": "hankei",
         "note": "刀工: 繁慶"
       },
       {
@@ -3337,10 +3348,12 @@
       },
       {
         "label": "短刀 銘 県令江川氏作／弘化□八月日",
+        "smith_id": "egawa-hidetatsu",
         "note": "刀工: 江川英龍"
       },
       {
         "label": "脇差 銘 江川太郎",
+        "smith_id": "egawa-hidetatsu",
         "note": "刀工: 江川英龍"
       },
       {
@@ -3370,9 +3383,14 @@
         "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
         "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDF。28口を目で読み取り）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukenngakatarutirasi.pdf",
+        "title": "藤枝市郷土博物館・文学館 特別展チラシPDF（太刀「助宗」は館の所蔵、越前康継の刀と剣は個人所蔵）",
+        "retrieved_at": "2026-12-24"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
