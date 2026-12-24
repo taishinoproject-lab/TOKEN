@@ -10500,6 +10500,20 @@
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "もとは、柄の長い「長巻」の刀身。脇指に作り替えた形が、鯰の尾を思わせる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/"
+        ]
+      },
+      {
+        "part": "焼き直し",
+        "text": "いま見える刃文は、大坂城の落城で火にあったあと、初代の越前康継が焼き直したもの。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/"
+        ]
       }
     ],
     "episodes": [
@@ -10514,7 +10528,7 @@
     "sources": [
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/",
-        "title": "徳川美術館 作品検索「脇指 銘 吉光 名物 鯰尾藤四郎」",
+        "title": "徳川美術館 作品検索「脇指 銘 吉光 名物 鯰尾藤四郎」（長巻からの作り替え、火災と焼き直し、直刃調の刃文）",
         "retrieved_at": "2026-12-22",
         "quote": "脇指 銘 吉光 名物 鯰尾藤四郎"
       },
@@ -10956,6 +10970,14 @@
         "source_urls": [
           "https://ryoma-kinenkan.jp/document/"
         ]
+      },
+      {
+        "part": "刃文",
+        "text": "火事のあとに研ぎ直され、もとの刃文は見えにくい。近年の科学的な調査で、吉行らしい刃文が確かめられた。",
+        "source_urls": [
+          "https://www.museum.or.jp/report/946",
+          "https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_029.html"
+        ]
       }
     ],
     "episodes": [
@@ -10990,7 +11012,7 @@
       },
       {
         "url": "https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_029.html",
-        "title": "文化庁広報誌 ぶんかる「京都国立博物館 特別展覧会「没後150年 坂本龍馬」」（「刀 銘吉行 坂本龍馬佩用」、昭和6年に坂本家から寄贈、近江屋での逸話）",
+        "title": "文化庁広報誌 ぶんかる「京都国立博物館 特別展覧会「没後150年 坂本龍馬」」（「刀 銘吉行 坂本龍馬佩用」、昭和6年に坂本家から寄贈、近江屋での逸話。科学的調査と坂本家の書類から本物と分かったこと）",
         "retrieved_at": "2026-12-22"
       },
       {
@@ -11006,6 +11028,11 @@
       {
         "url": "https://colbase.nich.go.jp/collection_items/kyohaku/M%E7%94%B2158?locale=ja",
         "title": "ColBase「刀 吉行作 坂本龍馬遺物」（京都国立博物館、M甲158。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.museum.or.jp/report/946",
+        "title": "インターネットミュージアム 特別展覧会「没後150年 坂本龍馬」レポート（2017年、江戸東京博物館）（火災のあとの研ぎ直し、スキャナーの調査で独特の刃文が確かめられたこと）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -11378,6 +11405,20 @@
           "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0",
           "https://online.bunka.go.jp/heritages/detail/584723"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "数ある吉光の短刀のなかでも、とくに小さい。わずかに刃のほうへ反り、茎は着物の袖のような形をしている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）が基本。根元のすぐ上に、小さな丸い山（互の目）がいくつか並ぶ。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0"
+        ]
       }
     ],
     "official_image_url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0",
@@ -11404,7 +11445,7 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0",
-        "title": "e国宝「短刀 銘吉光（名物秋田藤四郎）」（京都国立博物館、E甲459。号の由来と伝来）",
+        "title": "e国宝「短刀 銘吉光（名物秋田藤四郎）」（京都国立博物館、E甲459。号の由来と伝来。姿・刃文の特徴）",
         "retrieved_at": "2026-12-22"
       },
       {
@@ -12137,6 +12178,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/197520"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "切先は、中くらいより少し長い。もとの刀を大きく切り詰めていて、銘は残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197520"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目のような肌が、とても細かく詰まる。光る粒も厚くつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197520"
+        ]
       }
     ],
     "reputation": {
@@ -12149,7 +12204,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/197520",
-        "title": "文化遺産オンライン「刀〈無銘義弘（名物富田江）／〉」（号の読み、寸法、所有者、号の由来と伝来、稲葉江と並ぶ出来、「江戸第一」の称）",
+        "title": "文化遺産オンライン「刀〈無銘義弘（名物富田江）／〉」（号の読み、寸法、所有者、号の由来と伝来、稲葉江と並ぶ出来、「江戸第一」の称。姿・刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-22",
         "quote": "刀〈無銘義弘（名物富田江）／〉"
       },
@@ -12457,6 +12512,20 @@
         "source_urls": [
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/"
         ]
+      },
+      {
+        "part": "銘",
+        "text": "茎に朱で書かれた「末之青江」は、作者の鑑定。江戸時代に研いだときに、書き入れられたと考えられている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "朱塗りの鞘に、真鍮の金具。実戦用ではなく、祭りの行列で見せるために、江戸時代に作られたとみられる。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
       }
     ],
     "episodes": [
@@ -12464,6 +12533,12 @@
         "text": "姉川の合戦を描いた屏風には、ひときわ長い刀で戦う武将の姿がある。越前の朝倉家に仕えた真柄十郎左衛門（直隆）で、大太刀の使い手として名をはせた。",
         "source_urls": [
           "https://www.pref.fukui.lg.jp/doc/brandeigyou/sengokuhiwa007_d/fil/rekisihiwa007.pdf"
+        ]
+      },
+      {
+        "text": "江戸時代の熱田神宮では、5月と8月の祭りの行列に、真柄太刀が捧げ持たれた。その様子は、当時の祭りの絵にも描かれている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
         ]
       }
     ],
@@ -12490,6 +12565,11 @@
         "url": "https://www.pref.fukui.lg.jp/doc/brandeigyou/sengokuhiwa007_d/fil/rekisihiwa007.pdf",
         "title": "福井県「戦国歴史秘話」第7号（2017年。姉川合戦図屏風に描かれた真柄十郎左衛門（直隆）と大太刀）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html",
+        "title": "熱田神宮 剣の宝庫 草薙館 福井款彦「真柄の大太刀 太郎・次郎・そして三郎」（『熱田の杜』連載第4回）（茎の「末之青江」が朱銘で、享保3年の研磨のときのものと考えられること、拵の作りと用途、祭礼の行列）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -12530,6 +12610,28 @@
         "source_urls": [
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/"
         ]
+      },
+      {
+        "part": "銘",
+        "text": "刀身に、奉納の記録が刻まれている。元亀元年（1570）8月、織田信長の家中の「熊若夫婦」が熱田に納めたとある。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "朱塗りの鞘に、真鍮の金具。実戦用ではなく、祭りの行列で見せるために、江戸時代に作られたとみられる。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸時代の熱田神宮では、5月と8月の祭りの行列に、真柄太刀が捧げ持たれた。その様子は、当時の祭りの絵にも描かれている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
       }
     ],
     "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
@@ -12549,6 +12651,11 @@
         "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/08/m-exhbt/20171011AM/images/paneru-taroujirou.pdf",
         "title": "福井県文書館 展示パネル「太郎太刀 次郎太刀」（真柄直隆の子の隆基が用いたと伝わる大太刀の通称が次郎太刀。長いほうを太郎、短いほうを次郎と呼ぶ習慣による。号の読み「じろうだち」）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html",
+        "title": "熱田神宮 剣の宝庫 草薙館 福井款彦「真柄の大太刀 太郎・次郎・そして三郎」（『熱田の杜』連載第4回）（刀身の奉納の切付銘「元亀元年八月吉日」、拵の作りと用途、祭礼の行列）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -15619,6 +15726,30 @@
     "holder_venue_id": "fukuyama-museum-of-art",
     "holder_text": "ふくやま美術館",
     "provenance": "徳川綱吉→柳沢吉保→大和郡山柳沢家→小松安弘コレクション→ふくやま美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）が基本。同じ来派の先輩、国行や国俊の刀より、光る粒（沸）が強い。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目のような肌が、くっきりと見える。黒く光る線（地景）も目立つ。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "元禄13年（1700）9月6日、5代将軍の徳川綱吉が、側近の柳沢吉保の病気が治ったお祝いに贈った。鞘に、そのいきさつが書かれている。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/131744",
@@ -15640,6 +15771,11 @@
       {
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
         "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.70「重要文化財 刀 無銘 伝来国光」徳川綱吉・柳沢吉保所持、大和郡山柳沢家伝来、ふくやま美術館〔小松安弘コレクション〕）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（ふくやま美術館）（重要文化財「刀 無銘 伝来国光」70.0cmの刃文・地鉄の特徴と、鞘書にある元禄13年の拝領）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -16488,6 +16624,24 @@
     "holder_venue_id": "kasugataisha-museum",
     "holder_text": "春日大社",
     "story": "古備前の友成の銘がある、春日大社の太刀。刀身よりあとの時代、室町時代に作られた外装が付く。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "革で包んだ「革包太刀」という形。飾りよりも使いやすさを重んじた、戦いのための外装。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2024/12/%E5%9B%BD%E5%AE%9D%E6%AE%BF_%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE%E3%81%AB%E4%BC%9D%E3%82%8F%E3%82%8B%E4%BE%8D%E3%81%AE%E9%AD%82-%E5%BC%93%E9%A6%AC%E3%81%A8%E5%88%80%E5%89%A3A4%E4%B8%A1%E9%9D%A2.pdf",
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "源義経が春日大社に奉納した太刀だと、神社では伝えられている。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2024/12/%E5%9B%BD%E5%AE%9D%E6%AE%BF_%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE%E3%81%AB%E4%BC%9D%E3%82%8F%E3%82%8B%E4%BE%8D%E3%81%AE%E9%AD%82-%E5%BC%93%E9%A6%AC%E3%81%A8%E5%88%80%E5%89%A3A4%E4%B8%A1%E9%9D%A2.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6288",
@@ -16501,7 +16655,12 @@
       },
       {
         "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
-        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.22「赤銅造太刀 銘 友成 拵・身」）",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.22「赤銅造太刀 銘 友成 拵・身」。革包太刀を実用の太刀とする解説）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2024/12/%E5%9B%BD%E5%AE%9D%E6%AE%BF_%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE%E3%81%AB%E4%BC%9D%E3%82%8F%E3%82%8B%E4%BE%8D%E3%81%AE%E9%AD%82-%E5%BC%93%E9%A6%AC%E3%81%A8%E5%88%80%E5%89%A3A4%E4%B8%A1%E9%9D%A2.pdf",
+        "title": "春日大社国宝殿 冬季特別展「侍の魂 弓馬と刀剣」チラシ（2024年12月〜2025年3月）（赤銅造太刀〔革包太刀〕に源義経奉納の社伝があること）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -16579,6 +16738,22 @@
     "holder_venue_id": "kasugataisha-museum",
     "holder_text": "春日大社",
     "story": "太刀に添えて腰に差した「腰刀」。菊をかたどった金具で飾られ、外装も刀身と同じ南北朝時代のもの。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "金具に菊の模様をあしらった、腰刀の拵。刀身と同じ南北朝時代のものが残る。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "作者の名と一緒に、貞和3年（1347）3月の日付が刻まれている。",
+        "source_urls": [
+          "https://kasugataisha.or.jp/wp-content/uploads/2024/12/20241221_%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%9B%AE%E9%8C%B2%EF%BC%89%E6%97%A5%E6%9C%AC%E8%AA%9E.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6290",
@@ -16711,6 +16886,15 @@
     "holder_venue_id": "kasugataisha-museum",
     "holder_text": "春日大社",
     "story": "腰に吊るす部分に鎖を使った「兵庫鎖太刀」。外装には金色の金具で柏の模様が表され、「康次」と銘のある刀身が入る。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "金色の金具に、柏の模様を表す。中の刀身は鎌倉時代、外装は次の南北朝時代と、作られた時期が違う。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
@@ -19628,6 +19812,15 @@
     "era": "鎌倉時代",
     "holder_venue_id": "hie-jinja",
     "holder_text": "日枝神社",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "柄と、鞘の上のほうを糸で巻いた「糸巻太刀拵」が付く。この外装も、国の指定に含まれている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6020"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/131387",
     "sources": [
       {
@@ -19644,7 +19837,7 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6020",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘豊後国行平作〉」（重要文化財、所有者「日枝神社」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘豊後国行平作〉」（重要文化財、所有者「日枝神社」。附指定「糸巻太刀拵」）",
         "retrieved_at": "2026-12-24"
       },
       {
@@ -19673,6 +19866,15 @@
     "era": "鎌倉時代",
     "holder_venue_id": "hie-jinja",
     "holder_text": "日枝神社",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "柄と、鞘の上のほうを糸で巻いた「糸巻太刀拵」が付く。この外装も、国の指定に含まれている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6021"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/154078",
     "sources": [
       {
@@ -19689,7 +19891,7 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6021",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備州万寿住右衛門尉吉次作〉」（重要文化財、所有者「日枝神社」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備州万寿住右衛門尉吉次作〉」（重要文化財、所有者「日枝神社」。附指定「糸巻太刀拵」）",
         "retrieved_at": "2026-12-24"
       },
       {
@@ -19718,6 +19920,15 @@
     "era": "平安時代",
     "holder_venue_id": "hie-jinja",
     "holder_text": "日枝神社",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "柄と、鞘の上のほうを糸で巻いた「糸巻太刀拵」が付く。この外装も、国の指定に含まれている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6022"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/209309",
     "sources": [
       {
@@ -19734,7 +19945,7 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6022",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘高包〉」（重要文化財、所有者「日枝神社」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘高包〉」（重要文化財、所有者「日枝神社」。附指定「糸巻太刀拵」）",
         "retrieved_at": "2026-12-24"
       },
       {
