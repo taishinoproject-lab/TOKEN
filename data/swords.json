@@ -11595,5 +11595,108 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "minamoto-kiyomaro-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "search_terms": [
+      "源清麿"
+    ],
+    "name_note": "栃木県指定文化財。「環」（たまき）は、源清麿の若いころの作にある銘（足利市の解説による）。",
+    "blade_type": "脇指",
+    "mei": "環",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "minamoto-kiyomaro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代",
+    "blade_length_cm": 40.4,
+    "sori_cm": 0.9,
+    "holder_text": "足利市",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "源清麿が若いころの作。「環」の1字を、隷書という書体で彫っている。",
+        "source_urls": [
+          "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000930.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丸い山が乱れて並ぶ刃文。粒の粗い沸が一面につき、金筋という光る線もまじる。",
+        "source_urls": [
+          "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000930.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
+        "title": "米沢市上杉博物館 企画展「郷土刀の世界」主な出品作品（「〈特別出品〉脇指 銘 環（足利市、栃木県指定文化財）」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000930.html",
+        "title": "足利市「脇差銘 環（わきざしめい たまき）」（栃木県指定文化財。長さ40.4・反り0.9、江戸時代、姿・地鉄・刃文、源清麿の青年期の作）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "choun-tsunatoshi-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "米沢市指定文化財。",
+    "blade_type": "刀",
+    "mei": "於江府長運斎綱俊作之／嘉永元年十月日　同年廿三日太々土壇拂",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "choun-tsunatoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代・嘉永元年（1848）",
+    "blade_length_cm": 73.0,
+    "sori_cm": 2.6,
+    "holder_venue_id": "yonezawa-uesugi-museum",
+    "holder_text": "米沢市上杉博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「於江府」は江戸で作ったという意味。米沢藩の刀工が、江戸で打った刀だと分かる。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展チラシPDF（「刀 銘 於江府長運斎綱俊作之 嘉永元年十月日 同年廿三日太々土壇拂（米沢市上杉博物館、米沢市指定文化財）」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 展示資料No.13（米沢市指定文化財、「於江府長運斎綱俊作之」、1848年、刃長73・反り2.6）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.yonezawa.yamagata.jp/soshiki/18/2/5/194.html",
+        "title": "米沢市「文化財一覧」（市指定・工芸品「刀 銘 於江府長運斎綱俊作之」1口、所有者 米沢市、平成4年3月31日指定。同じ銘の市指定の脇差とは別）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

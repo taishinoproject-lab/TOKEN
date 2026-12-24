@@ -3784,6 +3784,9 @@
       },
       {
         "label": "栃木県指定文化財 脇指 銘 環",
+        "sword_id": "minamoto-kiyomaro-wakizashi-1",
+        "smith_id": "minamoto-kiyomaro",
+        "dates_unconfirmed": true,
         "note": "足利市蔵。特別出品"
       },
       {
@@ -3796,10 +3799,14 @@
       },
       {
         "label": "刀 銘 於江府長運斎綱俊 坂寄歓喜所持",
+        "smith_id": "choun-tsunatoshi",
         "note": "米沢市上杉博物館・赤羽刀"
       },
       {
         "label": "米沢市指定文化財 刀 銘 於江府長運斎綱俊作之 嘉永元年十月日 同年廿三日太々土壇拂",
+        "sword_id": "choun-tsunatoshi-katana-1",
+        "smith_id": "choun-tsunatoshi",
+        "dates_unconfirmed": true,
         "note": "米沢市上杉博物館"
       },
       {
@@ -3837,7 +3844,7 @@
         "retrieved_at": "2026-12-20"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },

@@ -2339,5 +2339,30 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "choun-tsunatoshi",
+    "name": "綱俊",
+    "reading": "つなとし",
+    "aliases": [
+      "長運斎綱俊",
+      "加藤綱俊"
+    ],
+    "province": "出羽国",
+    "era": "江戸時代後期",
+    "description": "米沢藩の刀工を出した加藤家の一人で、江戸で刀を作った。文政から慶応までの年号の入った作が、米沢市上杉博物館に伝わる（同館の年報による）。同じ名の刀工が何代いるかは確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24「米沢ゆかりの刀剣 ～よみがえる赤羽刀～」展示資料（「加藤家」の作として、文政5年から慶応元年までの綱俊の作を掲載。「出羽国米沢士綱俊／於東都麻布造之」の銘）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
+        "title": "米沢市上杉博物館 企画展「郷土刀の世界」（米沢藩工として活躍した加藤家）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
