@@ -4302,5 +4302,54 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ohara-sanemori",
+    "name": "真守",
+    "reading": "さねもり",
+    "aliases": [
+      "大原真守",
+      "伯耆大原真守"
+    ],
+    "province": "伯耆国",
+    "era": "平安時代",
+    "description": "「伯耆大原真守」と銘を切る伯耆国（鳥取県）の刀工。時代は平安時代（和歌山県立博物館）とも、鎌倉時代（文化庁）ともされる。「真守造」と切る刀工とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6305",
+        "title": "国指定文化財等データベース「太刀〈銘伯耆大原真守〉」（銘、作者、読み。時代は鎌倉）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（3番「太刀 銘 伯耆大原真守」。平安時代・12世紀）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echigo-kunitomo",
+    "name": "国儔",
+    "reading": "くにとも",
+    "aliases": [
+      "越後守国儔",
+      "藤原国儔"
+    ],
+    "era": "安土桃山〜江戸時代",
+    "description": "「越後守藤原国儔」と銘を切る刀工。紀州東照宮に、堀川国広と2人で名を刻んだ刀がある。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6309",
+        "title": "国指定文化財等データベース「刀〈銘信濃守藤原国広造／越後守藤原国儔〉」（作者、読み）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（23番。安土桃山時代〜江戸時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
