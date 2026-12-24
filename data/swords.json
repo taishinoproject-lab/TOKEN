@@ -10780,5 +10780,272 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "niji-kunitoshi-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "黒田甲斐守　所持之",
+    "mei_kind": "所持銘",
+    "attributions": [
+      {
+        "smith_id": "niji-kunitoshi",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "鎌倉時代中期〜末期",
+    "blade_length_cm": 67.3,
+    "sori_cm": 2.0,
+    "holder_venue_id": "fukuoka-city-museum",
+    "holder_text": "福岡市博物館",
+    "provenance": "黒田長政→福岡藩主黒田家→福岡市博物館",
+    "highlights": [
+      {
+        "part": "茎",
+        "text": "手で持つ部分に「黒田甲斐守　所持之」と入る。作者の銘ではなく、黒田長政の刀だったことを後の時代に記したもの。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=319",
+          "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "黒田長政が戦場にたびたび差して行き、手柄を立てた刀だと、黒田家の記録「黒田家重宝故実」にある。同じ記録は、和泉守兼定の刀も長政の愛刀に挙げている。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=319"
+        ]
+      },
+      {
+        "text": "江戸時代の後期には、長政をまつる神社に、この刀の写しが納められた。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/exhibition/2018/kuroda/images/kuroda/pdf/kuroda_leaflet.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=319",
+    "sources": [
+      {
+        "url": "https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf",
+        "title": "福岡市博物館 企画展「黒田家の名宝 4」第Ⅱ期 出品リスト",
+        "retrieved_at": "2026-12-24",
+        "quote": "〇刀 二字国俊"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf",
+        "title": "福岡市博物館 企画展「黒田家の名宝 4」第Ⅱ期 出品リスト（〇が重要美術品）",
+        "retrieved_at": "2026-12-24",
+        "quote": "⦿国宝 ◎重要文化財 〇重要美術品 □県指定文化財"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html",
+        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」",
+        "retrieved_at": "2026-12-24",
+        "quote": "１ 重美 刀 ニ字国俊（にじくにとし） 1口／長さ 67.3cm 反り2.0cm／黒田長政愛用／鎌倉時代"
+      },
+      {
+        "url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=319",
+        "title": "福岡市博物館 収蔵品データベース「刀 「二字国俊」」（備品番号1978P000230000。伝国俊、長さ67.3・反り2.0、「黒田甲斐守 所持之」の所持銘、「黒田家重宝故実」の記載、2026-10-20〜12-27の展示）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/exhibition/2018/kuroda/images/kuroda/pdf/kuroda_leaflet.pdf",
+        "title": "福岡市博物館 新春特別企画「黒田家の刀剣と甲冑展」解説PDF（2018年。伝国俊作・黒田長政所用、江戸時代後期に写しが神社へ奉納されたこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "daisen-kanemoto",
+    "go": "大仙兼元",
+    "go_reading": "だいせんかねもと",
+    "aliases": [
+      "大船兼元"
+    ],
+    "blade_type": "刀",
+    "mei": "兼元",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "magoroku-kanemoto",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "室町時代",
+    "blade_length_cm": 77.0,
+    "sori_cm": 1.3,
+    "holder_venue_id": "fukuoka-city-museum",
+    "holder_text": "福岡市博物館",
+    "provenance": "福岡藩主黒田家→福岡市博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さは77cm。兼元が作った刀のなかでは長い部類に入る。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/leaflet/081/index02.html",
+          "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://museum.city.fukuoka.jp/topics/pdf/kuroda_list04.pdf",
+        "title": "福岡市博物館 企画展「黒田家の名宝 4」第Ⅳ期 出品リスト",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 一 伝吉岡一文字 刀 大仙兼元"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index02.html",
+        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」2ページ目（「大船兼元」の表記、銘・法量・作者）",
+        "retrieved_at": "2026-12-24",
+        "quote": "１０ 刀 大船兼元 1口／長さ77.0cm 反り1.3cm／室町時代 中心（なかご）に「兼元」の銘あり。"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/060/index02.html",
+        "title": "福岡市博物館 アーカイブズ No.060「黒田資料名品展４」（「刀 大仙兼元（だいせんかねもと）（関の孫六）」、室町時代、「長さ76.4 反り1.8」とある。黒田資料）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html",
+        "title": "福岡市博物館 アーカイブズ No.165「刀と能面－黒田家伝来品を中心に－」（「大船兼元」の表記。兼元の作のなかでは寸法が長いこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tosaburo-yukimitsu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "不明",
+    "attributions": [
+      {
+        "smith_id": "tosaburo-yukimitsu",
+        "basis": "伝"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代",
+    "blade_length_cm": 71.0,
+    "sori_cm": 1.8,
+    "holder_venue_id": "fukuoka-city-museum",
+    "holder_text": "福岡市博物館",
+    "provenance": "徳川家光→黒田光之（慶安元年〔1648〕に拝領）→福岡藩主黒田家→福岡市博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "刃文は切先寄りの、ものを切るあたりで乱れる。刃の中に、金筋という光る線が入る。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=321"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌が、はっきりと浮き出て見える。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=321"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "慶安元年（1648）の暮れ、将軍の徳川家光が、のちに福岡藩の3代藩主となる黒田光之へ贈った刀。光之はこのとき、松平の姓と「光之」の名も与えられた。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=321"
+        ]
+      }
+    ],
+    "official_image_url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=321",
+    "sources": [
+      {
+        "url": "https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf",
+        "title": "福岡市博物館 企画展「黒田家の名宝 4」第Ⅱ期 出品リスト",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 和泉守兼定 刀 行光"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html",
+        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」",
+        "retrieved_at": "2026-12-24",
+        "quote": "２ 刀 行光 1口／長さ 71.0cm 反り1.8cm／鎌倉時代 慶安元年（1648）に福岡藩主黒田忠之の嫡子光之が将軍徳川家光から拝領。"
+      },
+      {
+        "url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=321",
+        "title": "福岡市博物館 収蔵品データベース「刀 「行光」」（備品番号1978P000250000。相模国鎌倉の行光、長さ71.0・反り1.8、地鉄と刃文、徳川家光からの拝領、2026-10-20〜12-27の展示）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/exhibition/2002/20020913_kurodake/index10.html",
+        "title": "福岡市博物館「黒田家 その歴史と名宝展」出品目録（2002年。No.66「刀 行光」、作者の欄は「伝行光」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanesada-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "search_terms": [
+      "和泉守兼定"
+    ],
+    "name_note": "福岡市博物館では「和泉守兼定」の名で展示されている。何代目の兼定かは、館の解説に書かれていない。",
+    "blade_type": "刀",
+    "mei": "黒田筑前守殿御所持／二ツ胴 切手 中川左平太（花押）",
+    "mei_kind": "金象嵌銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代",
+    "blade_length_cm": 68.0,
+    "sori_cm": 1.5,
+    "holder_venue_id": "fukuoka-city-museum",
+    "holder_text": "福岡市博物館",
+    "provenance": "黒田長政→福岡藩主黒田家→福岡市博物館",
+    "highlights": [
+      {
+        "part": "茎",
+        "text": "手で持つ部分に金の文字が入る。「黒田筑前守殿御所持」は、持ち主が黒田長政だったことを示す。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=325"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "長政は、試し斬りの名手として知られた旗本の中川左平太に、この刀を試させた。重ねた2つの胴を一刀で断ったという結果が、茎に金の文字で残されている。",
+        "source_urls": [
+          "https://jmapps.ne.jp/fukuokacity/det.html?data_id=325"
+        ]
+      }
+    ],
+    "official_image_url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=325",
+    "sources": [
+      {
+        "url": "https://museum.city.fukuoka.jp/topics/pdf/kuroda_list02.pdf",
+        "title": "福岡市博物館 企画展「黒田家の名宝 4」第Ⅱ期 出品リスト",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 和泉守兼定"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index02.html",
+        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」2ページ目",
+        "retrieved_at": "2026-12-24",
+        "quote": "１１ 刀 和泉守兼定 1口／長さ68.0cm 反り1.5cm／黒田長政愛用／室町時代"
+      },
+      {
+        "url": "https://jmapps.ne.jp/fukuokacity/det.html?data_id=325",
+        "title": "福岡市博物館 収蔵品データベース「刀 「和泉守兼定」」（備品番号1978P000290000。美濃国関の和泉守兼定、長さ68.0・反り1.5、金象嵌の所持銘と試し斬りの銘、2026-10-20〜12-27の展示）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
