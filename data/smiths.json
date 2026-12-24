@@ -4075,5 +4075,178 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kunikiyo",
+    "name": "国清",
+    "reading": "くにきよ",
+    "aliases": [
+      "粟田口国清"
+    ],
+    "school": "粟田口派",
+    "province": "山城国",
+    "era": "鎌倉時代",
+    "description": "京都の粟田口派の刀工。国友・久国・国安・国清・有国・国綱の6人兄弟の、四男とされる。銘のある作は、きわめて少ない（ふくやま美術館による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/164935",
+        "title": "文化遺産オンライン「太刀〈銘国清〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘国清／〉"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（太刀 銘国清。読み、六兄弟の四男とされること、作品が少ないこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（国清。鎌倉時代の刀剣書にある系図）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-morikage",
+    "name": "盛景",
+    "reading": "もりかげ",
+    "aliases": [
+      "長船盛景"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代",
+    "description": "備前長船の刀工。以前は大宮派の刀工とみられていたが、いまは、近景の流れをくむ長船派とする説が有力。延文2年（1357）から康応2年（1390）までの年号のある作が残り、初代と2代がいたとみられている（ふくやま美術館による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131857",
+        "title": "文化遺産オンライン「太刀〈銘備前国住長船盛景〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備前国住長船盛景／〉"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（太刀 銘備前国住長船盛景。読み、系統の説、年号のある作）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "enju-kunitoki",
+    "name": "国時",
+    "reading": "くにとき",
+    "aliases": [
+      "延寿国時"
+    ],
+    "school": "延寿派",
+    "province": "肥後国",
+    "era": "鎌倉時代末期",
+    "description": "肥後国の菊池で栄えた、延寿派の刀工。鎌倉時代の末に活躍したとされる（高知県立高知城歴史博物館による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/417942",
+        "title": "文化遺産オンライン「太刀 銘 国時」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 国時 たち めい くにとき"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-yasumitsu",
+    "name": "康光",
+    "reading": "やすみつ",
+    "aliases": [
+      "長船康光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代末〜室町時代初期",
+    "description": "備前長船の刀工。南北朝時代の末から室町時代の初めに活躍した（高知県立高知城歴史博物館による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/432543",
+        "title": "文化遺産オンライン「太刀 銘 康光」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 康光 たち めい やすみつ"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikuzen-sairen",
+    "name": "西蓮",
+    "reading": "さいれん",
+    "aliases": [
+      "談議所西蓮"
+    ],
+    "province": "筑前国",
+    "era": "鎌倉時代末期",
+    "description": "筑前国の談議所（裁判所と役場を兼ねた役所）に勤めた刀工で、名を国吉という（広島県の文化財の解説による）。粟田口派の国吉とは、別の刀工として登録している。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（刀 銘談議所西蓮。作者の説明）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6349",
+        "title": "国指定文化財等データベース「刀〈銘談議所西蓮〉」（読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nio-kiyotsuna",
+    "name": "清綱",
+    "reading": "きよつな",
+    "aliases": [
+      "二王清綱"
+    ],
+    "school": "二王派",
+    "province": "周防国",
+    "era": "鎌倉時代中期",
+    "description": "周防国（山口県）の二王派の刀工。鎌倉時代の中ごろから室町時代にかけて、同じ名の刀工が数代いる（広島県の文化財の解説による）。このデータでは、代の区別はしていない。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（太刀 銘清綱、太刀 銘文永二年三月清綱。作者の説明）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6352",
+        "title": "国指定文化財等データベース「太刀〈銘清綱〉」（読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-mihara-yukiyoshi",
+    "name": "行吉",
+    "reading": "ゆきよし",
+    "aliases": [
+      "三原行吉"
+    ],
+    "school": "三原派",
+    "province": "備後国",
+    "era": "南北朝時代",
+    "description": "備後国（広島県）の三原派の刀工。延文・貞治のころ（1356〜68）に作ったとされる大太刀が、厳島神社にある（広島県の文化財の解説による）。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（大太刀 銘備後国住人行吉作。作者の説明）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6556",
+        "title": "国指定文化財等データベース「大太刀〈銘備後国住人行吉作〉」（読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
