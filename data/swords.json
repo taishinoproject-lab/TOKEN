@@ -25153,15 +25153,8 @@
     "provenance": "徳川慶喜→田安家→淺田幸一→京都国立博物館（寄贈）",
     "highlights": [
       {
-        "part": "作者",
-        "text": "名工を次々に出した京都の粟田口派の、終わりごろの刀工の作。都から丹波の綾部へ移った人とされる。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/508617"
-        ]
-      },
-      {
         "part": "銘",
-        "text": "腰に下げたとき外を向く側の茎に、「国定」の2字を刻む。",
+        "text": "腰に下げたとき外を向く側の茎に、「国定」の2字。名工を次々に出した京都の粟田口派で、終わりごろに現れた刀工の名。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/508617"
         ]
@@ -25221,7 +25214,6 @@
     ],
     "designation": "重要美術品",
     "era": "南北朝時代",
-    "blade_length_cm": 66,
     "sori_cm": 1.8,
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
@@ -25248,7 +25240,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/585010",
-        "title": "文化遺産オンライン「太刀 銘藤島友重」（京都国立博物館、E甲317。銘・寸法・時代）",
+        "title": "文化遺産オンライン「太刀 銘藤島友重」（京都国立博物館、E甲317。銘・反り・時代。長さは「長66cm」とだけあり、刃長とは書かれていない）",
         "retrieved_at": "2026-12-24",
         "quote": "太刀 銘藤島友重 タチ メイフジシマトモシゲ 金工 南北朝時代 長66cm:反り1.8cm 1口 重要美術品"
       },
@@ -25286,8 +25278,8 @@
     "provenance": "根津藤太郎→京都国立博物館",
     "highlights": [
       {
-        "part": "作者",
-        "text": "堀川派を率いて「新刀鍛冶の祖」とも呼ばれる国広の刀。慶長年間（1596〜1615）の作風を、よく表すとされる。",
+        "part": "作風",
+        "text": "慶長年間（1596〜1615）の国広を代表する作風とされる。国広は堀川派を率い、「新刀鍛冶の祖」と呼ばれた刀工。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2586?locale=ja"
         ]
@@ -25337,19 +25329,20 @@
         "part": "彫刻",
         "text": "刀身に、縄のような形の、仏教にまつわる彫り物がある。左文字の一門では、とても珍しい。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/615870"
+          "https://online.bunka.go.jp/heritages/detail/615870",
+          "https://colbase.nich.go.jp/collection_items/kyuhaku/F101?locale=ja"
         ]
       },
       {
         "part": "切先",
-        "text": "切先の刃文は鋭く突き上げ、そこから深く折り返す。安吉の特徴とされる。",
+        "text": "切先の刃文は、先のほうへ突き上げてから、棟（背）の側へ深く折り返す。安吉によくある形とされる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/615870"
         ]
       },
       {
         "part": "姿",
-        "text": "父と伝わる左文字の短刀より、幅が広めで大きい。薄く作られ、わずかに反る。",
+        "text": "父とされる左文字の短刀より、少し幅が広く、大きめ。薄く作られ、わずかに反る。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/615870"
         ]
@@ -25409,15 +25402,8 @@
     "provenance": "五十嵐小平→東京国立博物館（寄贈）",
     "highlights": [
       {
-        "part": "作者",
-        "text": "奈良の刀工の一派、千手院の太刀。この一派の刀はあまり残っておらず、鎌倉時代の初めの作とみられるこの1口は貴重。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/438321"
-        ]
-      },
-      {
         "part": "銘",
-        "text": "刀工一人の名ではなく、一派の名の「千手院」と刻む。",
+        "text": "刀工一人の名ではなく、奈良の刀工の一派の名「千手院」を刻む。鎌倉時代の初めの作とみられ、この一派の刀はあまり残っていない。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/438321"
         ]
@@ -25476,7 +25462,7 @@
       },
       {
         "part": "地鉄",
-        "text": "細かくつまった、きめの整った肌。その上で、刃文が明るく冴える。",
+        "text": "細かくつまった、きめの整った肌。刃文は明るい。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/436858"
         ]
@@ -25651,7 +25637,7 @@
     "attributions": [
       {
         "smith_id": "go-yoshihiro",
-        "basis": "伝"
+        "basis": "極め"
       }
     ],
     "designation": "重要美術品",
@@ -25741,7 +25727,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "刃の白い部分に、太い筋が何本も重なって入る。砂のような細かい粒も散り、光を受けて強く光る。",
+        "text": "刃の中に、砂をまいたような光る粒と、何本もの太い筋が見える。ほかの刀工にはない、繁慶らしい刃とされる。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-17304?locale=ja"
         ]
@@ -25749,7 +25735,7 @@
     ],
     "episodes": [
       {
-        "text": "繁慶はもともと、徳川家康と秀忠に仕えた鉄砲鍛冶だった。のちに刀を作るようになった、変わった経歴の持ち主。",
+        "text": "刀工になる前は鉄砲鍛冶で、徳川家康・秀忠の2代の将軍に仕えていた。刀工としては珍しい経歴の持ち主。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-17304?locale=ja"
         ]
@@ -25849,8 +25835,8 @@
         ]
       },
       {
-        "part": "作者",
-        "text": "光守の作は、残っているものが少ない。畠田派の作風は、同じ備前の長船派や一文字派とも似ている。",
+        "part": "銘",
+        "text": "「光守造」と刻む。光守の作は、残っているものが少ない。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-19793?locale=ja"
         ]
@@ -25942,7 +25928,7 @@
     "highlights": [
       {
         "part": "地鉄",
-        "text": "刃のほかに、黒く見える地の部分にも焼きが入る。光を当てると、刀の全体がまだらに光る。",
+        "text": "刃だけでなく、地の部分にも焼きが入る。そのため、明かりの下では刀のあちこちが不ぞろいに光る。則重らしい特徴とされる。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-20201?locale=ja"
         ]
