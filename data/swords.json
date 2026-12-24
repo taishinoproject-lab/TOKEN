@@ -30876,70 +30876,6 @@
     "confidence": "confirmed"
   },
   {
-    "id": "echizen-yasutsugu-wakizashi-2",
-    "go": null,
-    "go_reading": null,
-    "aliases": [
-      "骨喰藤四郎写"
-    ],
-    "blade_type": "脇指",
-    "mei": "以南蛮鉄於武州江戸越前康継／骨喰吉光摸",
-    "mei_kind": "銘",
-    "attributions": [],
-    "designation": "未指定",
-    "era": "江戸時代・17世紀",
-    "holder_venue_id": "tnm",
-    "holder_text": "東京国立博物館",
-    "highlights": [
-      {
-        "part": "姿",
-        "text": "名刀「骨喰藤四郎」をまねて作った刀。もとの刀は薙刀を脇指に直したもので、その形をよく写している。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/527936"
-        ]
-      },
-      {
-        "part": "銘",
-        "text": "「骨喰吉光摸」と刻み、骨喰藤四郎の写しだとはっきり示す。江戸で作ったことも、銘から分かる。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/527936"
-        ]
-      }
-    ],
-    "episodes": [
-      {
-        "text": "もとの骨喰藤四郎は、九州の大友家から豊臣家へ渡り、のちに徳川秀忠のものになったが、火事にあってしまった。この写しが作られたのは、その火事の前。焼ける前の姿を知る手がかりになる。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/527936"
-        ]
-      }
-    ],
-    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-15802?locale=ja",
-    "image": {
-      "file": "echizen-yasutsugu-wakizashi-2.jpg",
-      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-15802?locale=ja",
-      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
-      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
-      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
-      "edited": "周囲の余白を切り抜いた",
-      "retrieved_at": "2026-12-24"
-    },
-    "sources": [
-      {
-        "url": "https://online.bunka.go.jp/heritages/detail/527936",
-        "title": "文化遺産オンライン「脇指（骨喰藤四郎写）」（銘、時代、作者の表記「越前康継」、骨喰藤四郎の写しであること、もとの刀の伝来と火災）",
-        "retrieved_at": "2026-12-24",
-        "quote": "脇指（骨喰藤四郎写） わきざし（ほねばみとうしろううつし） その他 / 江戸 越前康継 江戸時代・17世紀 1口 銘文：銘 以南蛮鉄於武州江戸越前康継／骨喰吉光摸"
-      },
-      {
-        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-15802?locale=ja",
-        "title": "ColBase「脇指 銘 以南蛮鉄於武州江戸越前康継／骨喰吉光摸」（東京国立博物館、F-15802。所蔵と番号。写真）",
-        "retrieved_at": "2026-12-24"
-      }
-    ],
-    "confidence": "confirmed"
-  },
-  {
     "id": "hizen-tadayoshi-katana-2",
     "go": null,
     "go_reading": null,
@@ -31032,7 +30968,7 @@
     "era": "室町時代・永正元年（1504）",
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
-    "provenance": "加藤清正（伝）→瑤林院→紀州徳川家→徳川茂承→東京国立博物館（寄贈）",
+    "provenance": "加藤清正（所用と伝わる）→瑤林院→紀州徳川家→徳川茂承→東京国立博物館（寄贈）",
     "highlights": [
       {
         "part": "姿",
@@ -31058,7 +30994,7 @@
     ],
     "episodes": [
       {
-        "text": "戦国武将の加藤清正が使ったと伝わる槍。清正の娘の瑤林院が、紀州徳川家の徳川頼宣に嫁ぐときに持っていった。",
+        "text": "戦国武将の加藤清正が使ったと伝わる槍。娘の瑤林院が、紀州徳川家へ嫁入りしたときに持っていった。夫は徳川頼宣。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/553506"
         ]
@@ -31417,7 +31353,7 @@
       },
       {
         "part": "輝き",
-        "text": "光の細かい粒（沸）が、全体に厚くつく。正宗に始まる「相州伝」の作風。",
+        "text": "光る細かい粒（沸）が、全体に厚くつく。正宗に始まる「相州伝」の作風。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/535091"
         ]
@@ -31648,7 +31584,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "手元で高く反り、根元がしっかり張る。茎を短く詰めておらず、助真の作で完全に残る、まれな1口。",
+        "text": "手元で高く反り、根元がしっかり張る。茎を短く詰めておらず、助真の作で、もとの形がほぼ完全に残る、まれな1口。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/5966"
         ]
