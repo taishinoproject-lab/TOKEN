@@ -22806,7 +22806,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "同じくらいの大きさの丸い山（互の目）が、くり返し並ぶ。光の線のような縁（匂口）は深く、さえている。",
+        "text": "丸い山（互の目）だけが並ぶ刃文。刃と地の境（匂口）は幅が深く、さえている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/265432",
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6116"
@@ -22829,7 +22829,7 @@
     ],
     "episodes": [
       {
-        "text": "寛永13年（1636）、2代土佐藩主の山内忠義が、亡くなった2代将軍・徳川秀忠の形見として、3代将軍の家光から受け取った。",
+        "text": "もとは2代将軍・徳川秀忠の持ち物。寛永13年（1636）、3代将軍・家光が、亡き秀忠の形見として、土佐藩2代藩主の山内忠義に贈った。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/265432"
         ]
@@ -22955,7 +22955,7 @@
     "sori_cm": 0.6,
     "holder_venue_id": "fukuyama-museum-of-art",
     "holder_text": "ふくやま美術館",
-    "story": "刀を鑑定する本阿弥家の光室が、茎に朱で「貞宗」と書き入れ、花押（サイン）を添えた。その朱の銘から付いた名。",
+    "story": "茎に朱で入れた「貞宗」の銘と花押（サイン）から付いた名。刀を鑑定する本阿弥家の光室が書いたものという。",
     "provenance": "本阿弥家→土井利勝→徳川秀忠→前田利常→加賀前田家",
     "highlights": [
       {
@@ -23355,9 +23355,10 @@
     "nbthk_rank": "特別重要刀剣",
     "era": "南北朝時代・14世紀",
     "blade_length_cm": 71.1,
+    "sori_cm": 1.6,
     "holder_venue_id": "fukuyama-museum-of-art",
     "holder_text": "ふくやま美術館",
-    "provenance": "徳川家定→阿部正弘→備後福山藩 阿部家→小松安弘コレクション→ふくやま美術館",
+    "provenance": "徳川家定→阿部正弘（拝領と伝える）→備後福山藩 阿部家→小松安弘コレクション→ふくやま美術館",
     "highlights": [
       {
         "part": "刃文",
@@ -23376,7 +23377,7 @@
     ],
     "episodes": [
       {
-        "text": "江戸幕府の老中をつとめた福山藩主・阿部正弘が、台場を完成させたほうびに、将軍・徳川家定から受けたと伝わる。",
+        "text": "台場を築き上げたほうびとして、福山藩主の阿部正弘が、将軍・徳川家定から受けたと伝わる。",
         "source_urls": [
           "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf"
         ]
@@ -23390,7 +23391,7 @@
       },
       {
         "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
-        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（長義の刀。未指定、阿部正弘が徳川家定から受けたという伝え）",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（刀 無銘 伝長義。特別重要刀剣、刃長71.1・反り1.6、阿部正弘が徳川家定から受けたという伝え）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -23511,7 +23512,7 @@
     ],
     "episodes": [
       {
-        "text": "2代土佐藩主の山内忠義が、掛川神社に納めた太刀。文化11年（1814）、12代藩主の豊資が、刀身を研ぎ直し、外装も修理した。",
+        "text": "土佐藩主の山内家とゆかりの深い一口。2代・忠義が神社に奉納し、12代・豊資の代の文化11年（1814）に、研ぎ直しと外装の修理が行われた。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/417942"
         ]
@@ -23571,7 +23572,7 @@
     ],
     "episodes": [
       {
-        "text": "10代土佐藩主の山内豊策が、掛川神社に納めた太刀。文化11年（1814）、12代藩主の豊資のもとで研ぎ直され、外装も新しくなった。",
+        "text": "神社に奉納したのは、10代土佐藩主の山内豊策。その後、12代・豊資が、文化11年（1814）に研ぎ直させ、外装も改めた。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/432543"
         ]
@@ -23957,12 +23958,19 @@
     "era": "南北朝時代・延文5年（1360）",
     "blade_length_cm": 28.6,
     "holder_text": "個人蔵",
-    "story": "加賀前田家の「御家名物」の一つ。",
     "provenance": "加賀前田家",
     "highlights": [
       {
         "part": "銘",
         "text": "作者の次直の名と、延文5年（1360）2月の年月が刻まれ、いつ作られたかが分かる。",
+        "source_urls": [
+          "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E5%B1%95%E7%A4%BA%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%8F%A0%E7%8E%89%E3%81%AE%E5%90%8D%E5%93%81%E5%B1%95%EF%BC%89.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "加賀前田家の「御家名物」とされた短刀。",
         "source_urls": [
           "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E5%B1%95%E7%A4%BA%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%8F%A0%E7%8E%89%E3%81%AE%E5%90%8D%E5%93%81%E5%B1%95%EF%BC%89.pdf"
         ]
@@ -23996,12 +24004,12 @@
     "designation": "重要美術品",
     "era": "南北朝時代",
     "holder_text": "株式会社ブレストシーブ",
-    "story": "直江兼続が、この刀で水の神を切ると、洪水がおさまったという言い伝えから付いた名。",
+    "story": "洪水のとき、直江兼続が水の神に切りつけて鎮めた、という言い伝えによる号。",
     "provenance": "上杉謙信→上杉景勝→直江兼続（と伝える）",
     "highlights": [
       {
         "part": "銘",
-        "text": "長船の兼光の名と、年月を刻む。年号は一字が読みにくいが、康永3年（1344）11月とされる。",
+        "text": "長船の兼光の名と、年月を刻む。年号は一字が読めないが、康永3年（1344）11月とされる。",
         "source_urls": [
           "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/101meitou/mokuroku.pdf",
           "https://www.denkoku-no-mori.yonezawa.yamagata.jp/101meitou.htm"
@@ -24149,7 +24157,7 @@
       }
     ],
     "designation": "重要文化財",
-    "era": "鎌倉時代前期",
+    "era": "鎌倉時代初期・13世紀",
     "blade_length_cm": 70.8,
     "sori_cm": 2.8,
     "holder_text": "厳島神社",
@@ -24171,7 +24179,7 @@
       },
       {
         "part": "外装",
-        "text": "室町時代の「半太刀」の拵が付く。いまも残る例が少なく、貴重。",
+        "text": "室町時代の「半太刀」の拵が付く。この時代の実物が、いまに残ることが貴重とされる。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
         ]
@@ -24333,7 +24341,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "丸い山が連なる、はなやかな丁子の刃文。",
+        "text": "丁子のつぼみのような丸い山が並ぶ、丁子の刃文。光忠は、力強くはなやかな作風で知られる。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
         ]
@@ -24538,7 +24546,7 @@
     "sources": [
       {
         "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
-        "title": "広島県 国・県指定文化財の一覧（太刀 銘清綱（附 野太刀拵）。寸法79.8・3、姿と刃文、桂元忠の寄進、拵）",
+        "title": "広島県 国・県指定文化財の一覧（太刀 銘清綱（附 野太刀拵）。寸法79.8・3、姿と刃文、桂元忠の寄進、拵。清綱の2口は、どちらも刃長79.8と書かれている）",
         "retrieved_at": "2026-12-24"
       },
       {
@@ -24594,7 +24602,7 @@
     "sources": [
       {
         "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
-        "title": "広島県 国・県指定文化財の一覧（太刀 銘文永二年三月清綱（附 革包太刀拵）。寸法79.8・3.7、刃文、年号のある清綱の作としての価値、拵）",
+        "title": "広島県 国・県指定文化財の一覧（太刀 銘文永二年三月清綱（附 革包太刀拵）。寸法79.8・3.7、刃文、年号のある清綱の作としての価値、拵。清綱の2口は、どちらも刃長79.8と書かれている）",
         "retrieved_at": "2026-12-24"
       },
       {
