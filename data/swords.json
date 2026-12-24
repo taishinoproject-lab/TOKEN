@@ -23186,5 +23186,412 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kanemitsu-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船兼光／延文三年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・延文3年（1358）",
+    "blade_length_cm": 88.8,
+    "sori_cm": 2.3,
+    "holder_venue_id": "fukuyama-museum-of-art",
+    "holder_text": "ふくやま美術館",
+    "provenance": "米沢上杉家→小松安弘コレクション→ふくやま美術館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さは88.8cm。大きな太刀がはやった南北朝時代らしい、幅の広い豪快な姿。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "静かな、まっすぐな刃文。この時期の兼光は、ゆったり波打つ刃文がほとんどで、直刃はめずらしい。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "刃",
+        "text": "刀身の中ほどに、刃こぼれが残る。実際の戦いで使われたことをうかがわせる。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "上杉家に伝わった太刀で、同家の刀剣の台帳にも載っている。上杉謙信・景勝は、どちらも長い太刀を好んだと伝わる。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/198643",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198643",
+        "title": "文化遺産オンライン「太刀〈銘備州長船兼光／延文三年二月日〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備州長船兼光／延文三年二月日〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198643",
+        "title": "文化遺産オンライン「太刀〈銘備州長船兼光／延文三年二月日〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長88.8 反り2.3 元幅3.6 先幅2.5 鋒長5.6 茎長26.0 （㎝） 1口 ふくやま美術館 広島県福山市西町2-4-3 重文指定年月日:19520719 国宝指定年月日: 登録年月日: 福山市"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（太刀 銘備州長船兼光／延文三年二月日。刃長、刃文が兼光の作では珍しいこと、上杉家の台帳）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（太刀 銘備州長船兼光／延文三年二月日。刃長88.8・反り2.8）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（太刀 銘備前國長船兼光 延文三年二月日。反り2.3、中ほどの刃こぼれ、上杉家の好み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-morikage-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国住長船盛景",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-morikage",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 74.2,
+    "sori_cm": 2.3,
+    "holder_venue_id": "fukuyama-museum-of-art",
+    "holder_text": "ふくやま美術館",
+    "provenance": "上野国館林 秋元家→小松安弘コレクション→ふくやま美術館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刀身の幅が広く、切先も大きい。大きく力強い刀が好まれた、延文年間（1356〜61）ごろの姿。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「景」の字の形と、鏨（たがね）の打ち方が、近景や義景の銘とよく似る。盛景がどの系統の刀工かを探る手がかり。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/131857",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131857",
+        "title": "文化遺産オンライン「太刀〈銘備前国住長船盛景〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備前国住長船盛景／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131857",
+        "title": "文化遺産オンライン「太刀〈銘備前国住長船盛景〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 ふくやま美術館 広島県福山市西町2-4-3 重文指定年月日:19531114 国宝指定年月日: 登録年月日: 福山市"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（太刀 銘備前国住長船盛景。読み、刃長、姿、銘の特徴、秋元家への伝来）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（太刀 銘備前国住長船盛景。刃長74.2・反り2.3）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chogi-katana-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "chogi",
+        "basis": "伝"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "南北朝時代・14世紀",
+    "blade_length_cm": 71.1,
+    "holder_venue_id": "fukuyama-museum-of-art",
+    "holder_text": "ふくやま美術館",
+    "provenance": "徳川家定→阿部正弘→備後福山藩 阿部家→小松安弘コレクション→ふくやま美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大きな丸い山に丁子がまじる、模様の大きな刃文。高い所と低い所の差が大きく、沸もよくつく。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "長義は、備前の刀工のなかで、相模の刀の影響をとくに強く受けた一人とされる。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸幕府の老中をつとめた福山藩主・阿部正弘が、台場を完成させたほうびに、将軍・徳川家定から受けたと伝わる。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（刀 無銘 伝長義。特別重要刀剣、読み、刃長、刃文の特徴、阿部家への伝来）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（長義の刀。未指定、阿部正弘が徳川家定から受けたという伝え）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "senobori-no-ken",
+    "go": "瀬登剣",
+    "go_reading": "せのぼり",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代・15世紀",
+    "blade_length_cm": 20.6,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "provenance": "熊野若王子神社→京都国立博物館（永美月氏寄贈）",
+    "episodes": [
+      {
+        "text": "京都の熊野若王子神社に伝わった短刀。桃山時代の院主・澄真が、修行のため大峯の山に入ったときに持っていき、不思議な力を現したと伝わる。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/33067.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://knmdb.kyohaku.go.jp/33067.html",
+    "sources": [
+      {
+        "url": "https://knmdb.kyohaku.go.jp/33067.html",
+        "title": "京都国立博物館 館蔵品データベース「短刀 無銘（号瀬登剣）」（E甲578。刃長20.6cm、読み、熊野若王子神社の伝来と、院主・澄真の言い伝え。指定区分の欄は空欄）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kannagiri-nagamitsu",
+    "go": "鉋切長光",
+    "go_reading": "かんなぎりながみつ",
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "長光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-nagamitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 59.1,
+    "sori_cm": 2.3,
+    "holder_text": "公益財団法人徳川ミュージアム",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さは59.1cm。ふつうの太刀よりも短い「小太刀」とよばれる一口。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/249285"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/249285",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/249285",
+        "title": "文化遺産オンライン「小太刀 銘 長光（名物 鉋切長光）」",
+        "retrieved_at": "2026-12-24",
+        "quote": "小太刀 銘 長光（名物 鉋切長光）"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/249285",
+        "title": "文化遺産オンライン「小太刀 銘 長光（名物 鉋切長光）」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀長59.1?、反2.3? 1 〒310-0912 茨城県水戸市 見川１丁目１２１５-１ 7号箱・刀 公益財団法人徳川ミュージアム 重要美術品"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "enju-kunitoki-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国時",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "enju-kunitoki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 78.8,
+    "holder_text": "掛川神社（高知県立高知城歴史博物館 所在）",
+    "provenance": "山内忠義→掛川神社（奉納）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/417942"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "金色の地に、葵の紋の蒔絵をほどこした糸巻太刀の拵が付いている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/417942"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "2代土佐藩主の山内忠義が、掛川神社に納めた太刀。文化11年（1814）、12代藩主の豊資が、刀身を研ぎ直し、外装も修理した。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/417942"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/417942",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/417942",
+        "title": "文化遺産オンライン「太刀 銘 国時」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 国時 たち めい くにとき"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/417942",
+        "title": "文化遺産オンライン「太刀 銘 国時」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長：78.8cm 1口 所在地：高知県立高知城歴史博物館 所有者：掛川神社 重要文化財/指定番号（登録番号）：01530(T6.4.5指定）"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-yasumitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "康光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-yasumitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代",
+    "blade_length_cm": 82.8,
+    "holder_text": "掛川神社（高知県立高知城歴史博物館 所在）",
+    "provenance": "山内豊策→掛川神社（奉納）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丸い山が連なり、不ぞろいに乱れる刃文（互の目乱れ）。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/432543"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃の長さは82.8cm。室町時代の備前の刀工・康光が作った、長い太刀。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/432543"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "10代土佐藩主の山内豊策が、掛川神社に納めた太刀。文化11年（1814）、12代藩主の豊資が研ぎ直し、外装を新しくした。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/432543"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/432543",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/432543",
+        "title": "文化遺産オンライン「太刀 銘 康光」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 康光 たち めい やすみつ"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/432543",
+        "title": "文化遺産オンライン「太刀 銘 康光」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長：82.8cm 1口 所在地：高知県立高知城歴史博物館 所有者：掛川神社 重要文化財/指定番号（登録番号）：01531(T10.4.30指定）"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
