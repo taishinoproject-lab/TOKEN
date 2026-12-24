@@ -13750,5 +13750,50 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "taima-naginata-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "薙刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "taima",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_venue_id": "hie-jinja",
+    "holder_text": "日枝神社",
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/131407",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131407",
+        "title": "文化遺産オンライン「薙刀〈無銘（伝当麻）〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "薙刀〈無銘（伝当麻）／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131407",
+        "title": "文化遺産オンライン「薙刀〈無銘（伝当麻）〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 日枝神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6040",
+        "title": "国指定文化財等データベース（文化庁）「薙刀〈無銘（伝当麻）〉」（重要文化財、所有者「日枝神社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
+        "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（12月・令和9年1月の刀剣特別展の出品「薙刀 無銘 伝当麻」重要文化財）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
