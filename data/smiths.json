@@ -6381,5 +6381,25 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bungo-shigekiyo",
+    "name": "鎮清",
+    "reading": "しげきよ",
+    "aliases": [
+      "藤原鎮清"
+    ],
+    "province": "豊後国",
+    "era": "安土桃山時代",
+    "description": "16世紀の後半に、豊後国（大分県）で刀を作った刀工。九州国立博物館に「藤原鎮清」と切った刀がある（同館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/553635",
+        "title": "文化遺産オンライン「刀 銘 藤原鎮清」（作者の表記「藤原鎮清」、読み、時代、豊後刀であること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 銘 藤原鎮清 かたな めい ふじわらのしげきよ その他 藤原鎮清 安土桃山時代 16世紀後半 鉄・鍛造 鎬造 庵棟 刃長74.9 反1.7 1口"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
