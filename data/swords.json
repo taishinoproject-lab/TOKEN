@@ -36076,7 +36076,7 @@
         ]
       },
       {
-        "text": "「友成」の名は、平安時代の終わりから鎌倉時代の初めにかけて、数人が受け継いだと考えられている。",
+        "text": "「友成」の名は、平安時代の中ごろから鎌倉時代の前半まで、数人が受け継いだと考えられている。",
         "source_urls": [
           "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/jubun_kougei_04.html"
         ]
@@ -36400,6 +36400,11 @@
         "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021546.html",
         "title": "静岡県「しずおか文化財ナビ 太刀〈銘南无薬師瑠璃光如来／備前国長船住景光〉」（銘、長さ77.3cm・反り2.8cm、元応年間の作、国指定、所有者、武田信玄の奉納の伝え、一般公開は「無」）",
         "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6203",
+        "title": "国指定文化財等データベース「太刀〈銘南无薬師瑠璃光如来／備前国長船住景光〉」（重要文化財、指定番号01318、時代、所有者 富士山本宮浅間大社）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -36420,6 +36425,7 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代・弘安3年（1280）",
+    "blade_length_cm": 76.4,
     "sori_cm": 3.4,
     "holder_text": "志都岐山神社（萩博物館 所在）",
     "story": "毛利家の重臣・桂家で「稲光」と呼ばれ、大切に伝えられた。",
@@ -36505,6 +36511,7 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代",
+    "blade_length_cm": 72.3,
     "sori_cm": 2.4,
     "holder_text": "忌宮神社（山口県下関市）",
     "provenance": "毛利元敏（長府藩主）…忌宮神社（寄進）",
@@ -36560,77 +36567,6 @@
     "confidence": "confirmed"
   },
   {
-    "id": "osafune-morimitsu-tachi-3",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "太刀",
-    "mei": "備州長船盛光／応永廿三年八月日",
-    "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "osafune-morimitsu",
-        "basis": "在銘"
-      }
-    ],
-    "designation": "重要文化財",
-    "era": "室町時代・応永23年（1416）",
-    "sori_cm": 2.0,
-    "holder_text": "忌宮神社（山口県下関市）",
-    "provenance": "毛利元徳（萩藩最後の藩主）…忌宮神社（寄進）",
-    "highlights": [
-      {
-        "part": "姿",
-        "text": "ほぼ真ん中で反るが、先のほうにも、やや反りがある。",
-        "source_urls": [
-          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl"
-        ]
-      },
-      {
-        "part": "彫刻",
-        "text": "刀身に溝（樋）を彫る。",
-        "source_urls": [
-          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70068&pid=bl"
-        ]
-      },
-      {
-        "part": "作者",
-        "text": "室町時代の長船で、指折りの名工とされた盛光。父の名も盛光で、これは2代目の作と説明されている。",
-        "source_urls": [
-          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl",
-          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70068&pid=bl"
-        ]
-      }
-    ],
-    "episodes": [
-      {
-        "text": "萩藩の最後の藩主となった毛利元徳が、神社に納めた。",
-        "source_urls": [
-          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl"
-        ]
-      }
-    ],
-    "official_image_url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl",
-    "sources": [
-      {
-        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl",
-        "title": "山口県の文化財「太刀 銘備州長船盛光」（長さ74.4cm・反り2.0cm、応永23年の作、作者の説明、毛利元徳の寄進）",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70068&pid=bl",
-        "title": "山口県の文化財「太刀 銘備州長船盛光」文化財要録（銘の全文、指定、所有者、寸法、樋があること）",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6363",
-        "title": "国指定文化財等データベース「太刀〈銘備州長船盛光／応永廿三年八月日〉」（指定番号01499、所有者 忌宮神社）",
-        "retrieved_at": "2026-12-25"
-      }
-    ],
-    "confidence": "confirmed"
-  },
-  {
     "id": "bitchu-yoshitsugu-tachi-1",
     "go": null,
     "go_reading": null,
@@ -36672,7 +36608,7 @@
         ]
       },
       {
-        "text": "義政はこの神社をあつく信仰し、太刀を納める4年前には、社殿も建て直している。",
+        "text": "義政はこの神社を信仰し、太刀を納める4年前には、社殿も建て直している。",
         "source_urls": [
           "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/rekishi_dayori/1006309.html"
         ]
@@ -36721,6 +36657,7 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代",
+    "blade_length_cm": 75.0,
     "holder_text": "二荒山神社",
     "provenance": "山口重村…二荒山神社（承応2年〔1653〕奉納）",
     "highlights": [
@@ -36786,6 +36723,7 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代",
+    "blade_length_cm": 72.7,
     "sori_cm": 2.5,
     "holder_text": "二荒山神社",
     "provenance": "新井十太夫重之…二荒山神社（寛永19年〔1642〕奉納）",
@@ -36807,7 +36745,7 @@
     ],
     "episodes": [
       {
-        "text": "新井十太夫は、大僧正・天海の身内で、家老のような役目を務めたという。",
+        "text": "納めた新井十太夫は、僧の天海の親族で、その家老役だったという。",
         "source_urls": [
           "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%9d%a5%e5%9b%bd%e5%85%89%e3%80%91/"
         ]
@@ -36902,9 +36840,10 @@
     ],
     "designation": "重要文化財",
     "era": "室町時代・文明19年（1487）",
+    "blade_length_cm": 53.6,
     "sori_cm": 1.6,
     "holder_text": "日光東照宮",
-    "provenance": "徳川家康…日光東照宮",
+    "provenance": "徳川家康の愛用と伝わる…日光東照宮",
     "highlights": [
       {
         "part": "彫刻",
@@ -36974,6 +36913,7 @@
     ],
     "designation": "重要文化財",
     "era": "室町時代・応永24年（1417）",
+    "blade_length_cm": 108.5,
     "sori_cm": 3.3,
     "holder_text": "二荒山神社",
     "provenance": "二荒山神社（刀身に天文3年〔1534〕の奉納の文字）",
