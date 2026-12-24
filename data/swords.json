@@ -27937,5 +27937,347 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "gojo-kanenaga-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "兼永",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "gojo-kanenaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代後期",
+    "blade_length_cm": 77.1,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "上品で美しい太刀姿。作られたころの形が、いまもそのまま残っている。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=20&dispmid=650"
+        ]
+      },
+      {
+        "part": "作風",
+        "text": "地鉄も刃文もおだやか。平安時代の京都で作られた刀らしい特徴とされる。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=20&dispmid=650"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/209419",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209419",
+        "title": "文化遺産オンライン「太刀〈銘兼永〉」（銘と読み）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘兼永／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209419",
+        "title": "文化遺産オンライン「太刀〈銘兼永〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 刀剣博物館 東京都墨田区横網1-12-9 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 公益財団法人日本美術刀剣保存協会"
+      },
+      {
+        "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=20&dispmid=650",
+        "title": "刀剣博物館 所蔵品「重要文化財 太刀 銘 兼永」（77.1cm、作者の説明、姿）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nio-kiyotsuna-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "清綱",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nio-kiyotsuna",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代末期",
+    "blade_length_cm": 27.6,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "清綱の一派（二王派）は、まっすぐな刃文が多い。これは高低があり、斜めにかたむく、珍しい出来。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=30&dispmid=650"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/209709",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209709",
+        "title": "文化遺産オンライン「短刀〈銘清綱〉」（銘と読み）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘清綱／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209709",
+        "title": "文化遺産オンライン「短刀〈銘清綱〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 刀剣博物館 東京都墨田区横網1-12-9 重文指定年月日:19520329 国宝指定年月日: 登録年月日: 公益財団法人日本美術刀剣保存協会"
+      },
+      {
+        "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=30&dispmid=650",
+        "title": "刀剣博物館 所蔵品「重要文化財 短刀 銘 清綱」（27.6cm、二王派の説明、刃文）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-ichimonji",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代前期",
+    "blade_length_cm": 77.1,
+    "sori_cm": 3.0,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丸い山が連なる「丁子」の刃文が、はなやかに乱れる。福岡一文字派らしい、見ごたえのある出来。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131844",
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=28&dispmid=650"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "細身で切先の小さい、優美な姿。鎌倉時代の前半の太刀の形をしている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131844",
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=28&dispmid=650"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "金粉をまいた梨子地に、桐の紋を蒔絵にした糸巻太刀拵が付く。江戸時代の初めのもの。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/131844"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/131844",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131844",
+        "title": "文化遺産オンライン「太刀〈無銘福岡一文字〉附糸巻太刀拵」（姿と刃文、福岡一文字の作であること、附の拵）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈無銘福岡一文字／〉附糸巻太刀拵"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131844",
+        "title": "文化遺産オンライン「太刀〈無銘福岡一文字〉附糸巻太刀拵」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長77.2 反3.0 （㎝） 1口 刀剣博物館 東京都墨田区横網1-12-9 重文指定年月日:19710622 国宝指定年月日: 登録年月日: 公益財団法人日本美術刀剣保存協会"
+      },
+      {
+        "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=28&dispmid=650",
+        "title": "刀剣博物館 所蔵品「重要文化財 太刀 無銘 福岡一文字」（77.1cm、鎌倉時代前期、刃文）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-tsuginao-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "備中国住次直作／延文三年十月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "aoe-tsuginao",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・延文3年（1358）",
+    "blade_length_cm": 33.7,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子の山が、そろって斜めにかたむく「逆丁子」の刃文。次直の腕前がよく分かる。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=513&dispmid=650"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "青江派の地鉄は、縮緬の布のような細かい模様で知られる。これは、さらに細かくつんでいる。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=513&dispmid=650"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "延文3年（1358）10月の作。東京国立博物館には、その翌月の年月を刻んだ次直の短刀がある。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=513&dispmid=650",
+          "https://online.bunka.go.jp/heritages/detail/203100"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.touken.or.jp/museum/about/collection.html?itemid=513&dispmid=650",
+    "sources": [
+      {
+        "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=513&dispmid=650",
+        "title": "刀剣博物館 所蔵品「重要文化財 脇指 銘 備中国住次直作／延文三年十月日」（33.7cm、作者の説明、地鉄と刃文）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203100",
+        "title": "文化遺産オンライン「短刀〈銘備中国住次直作／延文三年十一月日〉」（東京国立博物館にある次直の短刀の年月）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kuniyuki-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国行",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kuniyuki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代中期",
+    "blade_length_cm": 76.0,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "幅が広く、厚みもたっぷりある豪快な太刀。長さを縮めたあとでも、76cmある。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=514&dispmid=650"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "小さな丁子を中心に、複雑に乱れる。裏の中ほどに、先が二つに分かれた矢じりのような形の焼きがある。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=514&dispmid=650"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような模様が、細かく、よく鍛えられている。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=514&dispmid=650"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.touken.or.jp/museum/about/collection.html?itemid=514&dispmid=650",
+    "sources": [
+      {
+        "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=514&dispmid=650",
+        "title": "刀剣博物館 所蔵品「重要文化財 太刀 銘 国行（来）」（76.0cm、姿、地鉄、刃文）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-mitsutada-ken-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "剣",
+    "mei": "光忠",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-mitsutada",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代中期",
+    "blade_length_cm": 27.1,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "両側に刃のある、まっすぐな剣。やや大きく厚みがあり、先のほうが張って、どっしりしている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203700"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "長船派を開いた光忠の作。太刀や刀は残っているが、光忠の剣は、この1口しか知られていない。",
+        "source_urls": [
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=515&dispmid=650",
+          "https://online.bunka.go.jp/heritages/detail/203700"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/203700",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203700",
+        "title": "文化遺産オンライン「剣〈銘光忠〉」（重要文化財の指定、光忠の剣が珍しいこと、姿）",
+        "retrieved_at": "2026-12-24",
+        "quote": "剣〈銘光忠／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203700",
+        "title": "文化遺産オンライン「剣〈銘光忠〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:19740608 国宝指定年月日: 登録年月日:"
+      },
+      {
+        "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=515&dispmid=650",
+        "title": "刀剣博物館 所蔵品「重要文化財 剣 銘 光忠」（27.1cm、光忠の作で知られる唯一の剣であること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

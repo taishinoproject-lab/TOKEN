@@ -4375,5 +4375,30 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "gojo-kanenaga",
+    "name": "兼永",
+    "reading": "かねなが",
+    "aliases": [
+      "五条兼永"
+    ],
+    "province": "山城国",
+    "era": "平安時代後期",
+    "description": "京都の五条に住んだことから「五条兼永」と呼ばれる刀工。三条宗近の流れをくむといわれる（刀剣博物館による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/209419",
+        "title": "文化遺産オンライン「太刀〈銘兼永〉」（銘と読み）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘兼永／〉"
+      },
+      {
+        "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=20&dispmid=650",
+        "title": "刀剣博物館 所蔵品「太刀 銘 兼永」（作者の説明）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

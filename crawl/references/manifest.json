@@ -272,6 +272,15 @@
     },
     {
       "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/131844",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_131844-d781438d.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "e785be8e41026062481dc95d1df9f5e75992db588d61a0c3a2faf6403e7e561d"
+    },
+    {
+      "venue_id": "reference",
       "url": "https://online.bunka.go.jp/heritages/detail/131847",
       "type": "html",
       "file": "online.bunka.go.jp_heritages_detail_131847-bc72ea2b.txt",
@@ -1586,6 +1595,15 @@
     },
     {
       "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/203700",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_203700-230d1b55.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "3a1affabcecd4dc9256e0683c93d79dcf746f1f77f05aba653b67135934ef833"
+    },
+    {
+      "venue_id": "reference",
       "url": "https://online.bunka.go.jp/heritages/detail/203729",
       "type": "html",
       "file": "online.bunka.go.jp_heritages_detail_203729-6bbb540f.txt",
@@ -1637,6 +1655,24 @@
       "changed_at": "2026-12-24",
       "fetched_at": "2026-12-24",
       "sha256": "3815f16b22a892382626964d9488532f6e2b3d555e792e74df1cd82a579f36ec"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/209419",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_209419-140c25fb.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "fe24a2e0ccecf475c2c2fc7217c4d09ae59dbad14a80aed53d5b89c581bd816a"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/209709",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_209709-92ba6cc7.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "55943ee900c8cc1c8a1bab09c97f09d8901c5d3230a4857787d7168a51bc5e4b"
     },
     {
       "venue_id": "reference",
