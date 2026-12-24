@@ -5100,5 +5100,66 @@
     "verified_at": "2026-12-22",
     "added_at": "2026-12-22",
     "confidence": "confirmed"
+  },
+  {
+    "id": "2026-hie-jinja-token-tokubetsuten",
+    "title": "宝物殿 刀剣特別展（12月・令和9年1月）",
+    "venue_id": "hie-jinja",
+    "start_date": "2026-12-01",
+    "end_date": "2027-01-30",
+    "official_url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
+    "admission": "無料",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "国宝 太刀 銘 則宗",
+        "sword_id": "norimune-tachi-1",
+        "smith_id": "fukuoka-norimune"
+      },
+      {
+        "label": "重要文化財 太刀 銘 豊後国行平作",
+        "sword_id": "bungo-yukihira-tachi-4",
+        "smith_id": "bungo-yukihira"
+      },
+      {
+        "label": "重要文化財 太刀 銘 備州万寿住右衛門尉吉次作",
+        "sword_id": "manju-yoshitsugu-tachi-1",
+        "smith_id": "manju-yoshitsugu"
+      },
+      {
+        "label": "重要文化財 太刀 銘 高包",
+        "sword_id": "takakane-tachi-1",
+        "smith_id": "takakane"
+      },
+      {
+        "label": "重要文化財 太刀 銘 定利",
+        "sword_id": "sadatoshi-tachi-1"
+      },
+      {
+        "label": "重要文化財 薙刀 無銘 伝当麻",
+        "sword_id": "taima-naginata-1",
+        "smith_id": "taima"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hiejinja.net/news/%e5%ae%9d%e7%89%a9%e6%ae%bf%e7%89%b9%e5%88%a5%e5%b1%95%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/",
+        "title": "日枝神社 お知らせ 2026-12-01「宝物殿特別展について」（「刀剣特別展開催中（12月・令和9年1月）」と、出品の6口）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/gallery/treasure/",
+        "title": "日枝神社「宝物殿ギャラリー」（2026-12-11 更新。「現在の展示は1月30日（土）日迄」「1月31日（日）に展示替え」、開館時間）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hiejinja.net/about/",
+        "title": "日枝神社について（宝物殿の入館料は無料）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "verified_at": "2026-12-24",
+    "added_at": "2026-12-24",
+    "confidence": "confirmed"
   }
 ]
