@@ -32051,5 +32051,391 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "heianjo-nagayoshi-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "三条長吉作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "heianjo-nagayoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "室町時代・16世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "表には、剣に龍がからみついた姿を、浮き立つように彫る。裏には「八幡大菩薩」の文字がある。",
+        "source_urls": [
+          "https://colbase.nich.go.jp/collection_items/tnm/F-38?locale=ja"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "切先のふくらみが少なく、先がとがる。室町時代の終わりごろの短刀に見られる形。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/488711"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "手で持つ側の茎は、先のほうまで太いまま。しっかりした作り。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/488711"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "長吉は京都の刀工だが、三河国（愛知県）などへ移って刀を作ったこともある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/488711"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-38?locale=ja",
+    "image": {
+      "file": "heianjo-nagayoshi-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-38?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/488711",
+        "title": "文化遺産オンライン「短刀 銘 三条長吉作」（銘、時代、長吉の説明、室町時代の終わりごろの短刀の形）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘 三条長吉作 たんとう ながよし その他 / 室町 室町時代・16世紀 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-38?locale=ja",
+        "title": "ColBase「短刀 銘 三条長吉作」（東京国立博物館、F-38。所蔵と番号、表と裏の彫り物。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/E0042735",
+        "title": "東京国立博物館 画像検索「短刀」（F-38、作者の表記「平安城長吉」、銘「三条長吉作」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tegai-kanenaga-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "包永",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "tegai-kanenaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 71.5,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎のいちばん端に「包永」とある。もとの長い太刀を大きく詰めたため、銘がぎりぎりのところに残った。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/455153"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "反りは浅く、がっしりしている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/455153"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細くまっすぐな刃文に近いが、よく見ると細かく乱れている。地鉄には、縦に流れる木目がまじる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/455153"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-56?locale=ja",
+    "image": {
+      "file": "tegai-kanenaga-tachi-3.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-56?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/455153",
+        "title": "文化遺産オンライン「太刀」（銘、時代、包永の説明、姿・地鉄・刃文、銘の位置）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 鎌倉 手掻包永 鎌倉時代・13世紀 1口 銘文：銘 包永"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-56?locale=ja",
+        "title": "ColBase「太刀 銘 包永」（東京国立博物館、F-56。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/C0092063",
+        "title": "東京国立博物館 画像検索「太刀」（F-56、刃長71.5、銘 包永）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-sukemune-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "助宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-ichimonji-sukemune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 70.6,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "長さを詰めてあるが、細身で上品な太刀の形はよく分かる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/502156"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い、おだやかな刃文。ところどころに小さな乱れがまじる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/502156"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「助宗」の2字。この刀工の銘が残る作は少なく、貴重。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/502156"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "助宗は、一文字派を開いた則宗と並んで、後鳥羽上皇のために刀を打つ「御番鍛冶」に選ばれた刀工とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/502156"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-108?locale=ja",
+    "image": {
+      "file": "fukuoka-ichimonji-sukemune-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-108?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/502156",
+        "title": "文化遺産オンライン「太刀 銘 助宗」（銘、時代、助宗の説明、姿と刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 助宗 その他 / 鎌倉 福岡一文字助宗 鎌倉時代・13世紀 1口 銘文：銘 助宗"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-108?locale=ja",
+        "title": "ColBase「太刀 銘 助宗」（東京国立博物館、F-108。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/C0091059",
+        "title": "東京国立博物館 画像検索「太刀」（F-108、刃長70.6、銘 助宗）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-nobufusa-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "延房作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-ichimonji-nobufusa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 80.3,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "手元は幅が広く、先へいくほど細くなって、小さな切先で終わる。反りの中心は手元に近い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/514311"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れる刃文に、丁子の実のような形がまじる。のちの一文字派で、いっそう目立つようになる模様。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/514311",
+          "https://colbase.nich.go.jp/collection_items/tnm/F-109?locale=ja"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "光をあてると、白い影のような「映り」が、乱れた形で浮かぶ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/514311"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "延房は、後鳥羽上皇の御番鍛冶を務めた一人と伝わる。銘のある作は、わずかしか残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/514311"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-109?locale=ja",
+    "image": {
+      "file": "fukuoka-ichimonji-nobufusa-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-109?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/514311",
+        "title": "文化遺産オンライン「太刀」（銘、時代、延房の説明、姿・地鉄・刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 鎌倉 福岡一文字延房 鎌倉時代・13世紀 1口 銘文：銘 延房作"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-109?locale=ja",
+        "title": "ColBase「太刀 銘 延房作」（東京国立博物館、F-109。姿と刃文が、一派のなかでどう位置づけられるか。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/C0091062",
+        "title": "東京国立博物館 画像検索「太刀」（F-109、刃長80.3、銘 延房作）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-morikage-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "備州長船住盛景／貞治二二年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-morikage",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代・貞治4年（1365）",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "脇指としては大ぶり。南北朝時代の刀らしい特徴。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/512818"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆったりした波に、丸い山がまじる。同じ長船の本流にいた兼光の刃文に似ている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/512818"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "貞治4年（1365）8月の作。「四」の字を使わず、「二」を2つ並べて「二二年」と刻んでいる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/512818"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "盛景は、京都の大宮から備前へ移った一派の刀工と、昔からいわれてきた。いまは、近景や義景につながる、長船派の分かれとみられている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/512818"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-189?locale=ja",
+    "image": {
+      "file": "osafune-morikage-wakizashi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-189?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/512818",
+        "title": "文化遺産オンライン「脇指 銘 備州長船住盛景／貞治二二（四）年八月日」（銘、時代、盛景の系統の説明、姿と刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "脇指 銘 備州長船住盛景／貞治二二（四）年八月日 その他 / 南北朝 長船盛景 南北朝時代・貞治4年(1365) 1口 銘文：銘 備州長船住盛景／貞治二二年八月日"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-189?locale=ja",
+        "title": "ColBase「脇指 銘 備州長船住盛景／貞治二二年八月日」（東京国立博物館、F-189。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

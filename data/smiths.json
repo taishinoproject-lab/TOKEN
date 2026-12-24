@@ -4739,5 +4739,73 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "heianjo-nagayoshi",
+    "name": "長吉",
+    "reading": "ながよし",
+    "aliases": [
+      "三条長吉",
+      "平安城長吉"
+    ],
+    "province": "山城国",
+    "era": "室町時代",
+    "description": "室町時代の終わりごろの、京都の刀工。三河国（愛知県）などに移って刀を作った時期もある（東京国立博物館の解説による）。大和国の千手院長吉とは別の刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/488711",
+        "title": "文化遺産オンライン「短刀 銘 三条長吉作」（読み、時代、長吉の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘 三条長吉作 たんとう ながよし その他 / 室町 室町時代・16世紀 1口"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/E0042735",
+        "title": "東京国立博物館 画像検索「短刀」（F-38、作者の表記「平安城長吉」、銘「三条長吉作」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-sukemune",
+    "name": "助宗",
+    "reading": "すけむね",
+    "aliases": [
+      "福岡一文字助宗"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "鎌倉時代の初めごろ、備前国（岡山県）の福岡にいた刀工。一文字派の祖とされる則宗とともに、後鳥羽上皇の御番鍛冶に選ばれたという（東京国立博物館の解説による）。駿河国の島田助宗とは別の刀工。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/502156",
+        "title": "文化遺産オンライン「太刀 銘 助宗」（作者の表記「福岡一文字助宗」、時代、助宗の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 助宗 その他 / 鎌倉 福岡一文字助宗 鎌倉時代・13世紀 1口 銘文：銘 助宗"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-nobufusa",
+    "name": "延房",
+    "reading": "のぶふさ",
+    "aliases": [
+      "福岡一文字延房"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "福岡一文字派の、早い時期の刀工。後鳥羽上皇の御番鍛冶の一人と伝わる（東京国立博物館の解説による）。古備前の信房とは別に登録している。読みは、公開データの英語の説明にある表記による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/514311",
+        "title": "文化遺産オンライン「太刀」（作者の表記「福岡一文字延房」、時代、延房の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 鎌倉 福岡一文字延房 鎌倉時代・13世紀 1口 銘文：銘 延房作"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
