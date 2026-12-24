@@ -10814,7 +10814,7 @@
       },
       {
         "part": "地鉄",
-        "text": "明るく、ところどころに大きな模様が交じる。全体としては、おだやかな出来。",
+        "text": "明るい地に、大きな模様が交じる。全体としては、ややおだやかな出来。",
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%80%e5%ba%b5%e6%ad%a3%e5%ae%97/"
         ]
@@ -10943,7 +10943,7 @@
       },
       {
         "part": "姿",
-        "text": "手元で高く反り、切先へ向かって細くなる。品のよい太刀姿。",
+        "text": "品のよい太刀姿。反りは手元で強く、切先は細い。",
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%82%99%e5%89%8d%e5%9b%bd%e9%95%b7%e8%88%b9%e4%bd%8f%e5%ae%88%e5%ae%b6%e3%80%80%e5%90%8d%e7%89%a9-%e5%85%b5%e5%ba%ab%e5%ae%88%e5%ae%b6/"
         ]
@@ -10993,7 +10993,7 @@
     "sori_cm": 0,
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
-    "provenance": "戸川逵安（備中庭瀬藩主）→徳川家光（3代将軍）→徳川義直（尾張徳川家初代）→徳川将軍家→徳川頼宣（紀伊徳川家初代）→徳川光友（尾張徳川家2代）→徳川美術館",
+    "provenance": "戸川逵安（備中庭瀬藩主）→前田利長→前田利常→徳川秀忠（2代将軍）→徳川家光（3代将軍）→徳川義直（尾張徳川家初代）→徳川将軍家→徳川頼宣（紀伊徳川家初代）→徳川光友（尾張徳川家2代）→徳川美術館",
     "highlights": [
       {
         "part": "刃文",
@@ -11031,6 +11031,11 @@
         "title": "徳川美術館 作品検索「短刀 無銘 志津 名物 戸川志津」（作者・指定・時代・寸法）",
         "retrieved_at": "2026-12-24",
         "quote": "作者名 志津 文化財指定 作品分類 刀剣 国 日本 時代 南北朝 世紀 14世紀 数量 1振 材質・技法 サイズ 刃長27.0cm 反り無し 茎長9.7cm"
+      },
+      {
+        "url": "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
+        "title": "徳川美術館・蓬左文庫 特別展「時をかける名刀」展示リスト（No.99「短刀 無銘 志津 名物 戸川志津」。戸川逵安から徳川光友までの所持者。指定の欄に印がない）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -11090,7 +11095,8 @@
       "とくよう守家"
     ],
     "blade_type": "太刀",
-    "mei": "不明",
+    "mei": "守家",
+    "mei_kind": "銘",
     "attributions": [],
     "designation": "不明",
     "era": "鎌倉時代・14世紀",
@@ -11101,6 +11107,11 @@
       {
         "url": "https://collection.shozokan.nich.go.jp/?at=detail&id=2452",
         "title": "皇居三の丸尚蔵館 収蔵品「太刀 備前国守家 号「とくよう」」（SZK002452。作者、時代、拵は明治16年、伝来・献上地は山形）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/101meitou/mokuroku.pdf",
+        "title": "「上杉家の名刀と三十五腰」展 展示資料一覧（No.58「太刀 銘 守家」、号「とくよう」、宮内庁三の丸尚蔵館）",
         "retrieved_at": "2026-12-24"
       }
     ],
