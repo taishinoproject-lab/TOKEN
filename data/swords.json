@@ -11195,6 +11195,29 @@
     "sori_cm": 2.0,
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐで、幅の広い刃文。二重になって見えるところがある。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8065.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "黒い漆塗りの鞘。鐔などの金具には、3本の縦線の紋と、竹に雀の紋が、金色で並ぶ。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8065.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "短くされた茎の、いちばん下の目釘孔のそばに「雲生」の2文字が残る。",
+        "source_urls": [
+          "https://knmdb.kyohaku.go.jp/8065.html"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/589959",
     "sources": [
       {
@@ -11207,6 +11230,11 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6637",
         "title": "国指定文化財等データベース（文化庁）「太刀〈銘雲生／〉」（重要文化財、1960年6月9日指定、鎌倉、京都国立博物館）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/8065.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘雲生 付黒塗鞘刀拵」（刃文・茎・外装の特徴）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -11256,10 +11284,33 @@
     "blade_length_cm": 73.6,
     "sori_cm": 2.1,
     "holder_text": "陽明文庫",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「宇甘郷」は、備前国の土地の名。作者の雲生がどこにいたかを教えてくれる、貴重な銘。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6439"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文。白く見える刃のふちが、細く引きしまっている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6439"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "切先は小さく、幅はほどよい。姿が美しく、気品があるとされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6439"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6439",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国宇甘郷雲生／八幡大菩薩〉」（重要文化財、長さ73.6cm、反り2.1cm、「鎌倉時代後期の作」、所有者「財団法人陽明文庫」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国宇甘郷雲生／八幡大菩薩〉」（重要文化財、長さ73.6cm、反り2.1cm、「鎌倉時代後期の作」、所有者「財団法人陽明文庫」。姿・刃文・銘の特徴）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -11336,10 +11387,33 @@
     "blade_length_cm": 74.8,
     "sori_cm": 2.5,
     "holder_text": "松井文庫",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "幅の広い、まっすぐに近い刃文。ゆるく浅い波がある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6585"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "銘はない。雲生の作と伝わる刀のなかで最も技量が高く、状態もよいとされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6585"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長い刀を、大きく短くした姿。鎬が高く、厚みがある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6585"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6585",
-        "title": "国指定文化財等データベース（文化庁）「刀〈無銘伝雲生／〉」（重要文化財、長さ74.8cm、反り2.5cm、鎌倉、八代市立博物館未来の森ミュージアム、所有者「財団法人松井文庫」）",
+        "title": "国指定文化財等データベース（文化庁）「刀〈無銘伝雲生／〉」（重要文化財、長さ74.8cm、反り2.5cm、鎌倉、八代市立博物館未来の森ミュージアム、所有者「財団法人松井文庫」。刃文の特徴、雲生の作と伝わるもののなかでの位置づけ）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -11365,11 +11439,34 @@
     "sori_cm": 2.7,
     "holder_venue_id": "touken-museum",
     "holder_text": "刀剣博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "正和4年（1315）の年が入った銘。茎は短くされておらず、年まで分かるのは貴重とされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6526"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、小さな丁子と丸い山（互の目）が交じる。雲次の一派を代表する作風。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6526"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で高く反り、根元がしっかり張っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6526"
+        ]
+      }
+    ],
     "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6526",
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6526",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国住人雲次／正和二二年十月日〉」（重要文化財、長さ75.75cm、反り2.7cm、刀剣博物館、所有者「公益財団法人日本美術刀剣保存協会」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国住人雲次／正和二二年十月日〉」（重要文化財、長さ75.75cm、反り2.7cm、刀剣博物館、所有者「公益財団法人日本美術刀剣保存協会」。姿・刃文・銘の特徴）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -11395,11 +11492,34 @@
     "sori_cm": 1.5,
     "holder_venue_id": "kyoto-national-museum",
     "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "国や名前を長く刻んだ雲次の銘は、とても珍しい。建武2年（1335）の年も入り、一派の活動した時期を知る手がかりになる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/589909"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い線が、ところどころ小さく波打つ。備前の作だが、京都の刀を思わせる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/589909"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "細身で、まん中あたりを中心に反る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/589909"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/589909",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/589909",
-        "title": "文化遺産オンライン「太刀 銘備前国住雲次／建武乙亥二年十一月」",
+        "title": "文化遺産オンライン「太刀 銘備前国住雲次／建武乙亥二年十一月」（姿・刃文・銘の特徴）",
         "retrieved_at": "2026-12-22",
         "quote": "備前国住雲次 南北朝時代・14世紀 刃長71.5cm:反り1.5cm 1口 銘文：佩表「備前国住雲次」 裏に「建武乙亥二年十一月」 重要文化財"
       },
@@ -11430,10 +11550,26 @@
     "blade_length_cm": 71.8,
     "sori_cm": 2.1,
     "holder_text": "久能山東照宮",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い刃文。細かな乱れも見える。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6186"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "あとから短くされた太刀。そのため、茎には目釘孔が2つある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6186"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6186",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘雲次／〉」（重要文化財、長さ71.8cm、反り2.1cm、南北朝、所有者「久能山東照宮」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘雲次／〉」（重要文化財、長さ71.8cm、反り2.1cm、南北朝、所有者「久能山東照宮」。刃文・茎の特徴）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -11484,10 +11620,33 @@
     "blade_length_cm": 85.1,
     "sori_cm": 3.2,
     "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "刃だけで85.1cm。いま残る雲次の刀のなかで、指折りの大作とされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6113"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で高く反り、根元はどっしりとしている。茎は、作られたときのまま残る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6113"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い刃文に、細かな乱れが交じる。刃のなかに、木目の模様も見える。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6113"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6113",
-        "title": "国指定文化財等データベース（文化庁）「太刀〈銘雲次／〉」（重要文化財、長さ85.1cm、反り3.2cm、南北朝、所有者「個人」）",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘雲次／〉」（重要文化財、長さ85.1cm、反り3.2cm、南北朝、所有者「個人」。姿・刃文の特徴、同作中の大作であること）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -11539,11 +11698,20 @@
     "sori_cm": 2.0,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "最後の「応中木維長需造之」は、中木維長の求めに応じて作った、という意味。注文した人の名前が分かる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/564028"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/564028",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/564028",
-        "title": "文化遺産オンライン「刀」（水心子正秀、東京国立博物館）",
+        "title": "文化遺産オンライン「刀」（水心子正秀、東京国立博物館。銘文（注文した人の名））",
         "retrieved_at": "2026-12-22",
         "quote": "水心子正秀 江戸時代・文化5年(1808) 鍛鉄製 刃長73.3 反り2.0 1口 銘文：水心子正秀（花押） 文化五年二月日 応中木維長需造之"
       }
@@ -11569,11 +11737,35 @@
     "blade_length_cm": 70.2,
     "sori_cm": 1.9,
     "holder_text": "不明",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "手元と先で、幅がほとんど変わらない。同じ年に作られた名刀「中条清麿」と比べると、やや細身でやさしい姿。",
+        "source_urls": [
+          "https://museum.umic.jp/bunkazai/document2/070.php"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丸い山（互の目）が大きく乱れる。先のほうでは焼きの幅が広がり、二重の刃文のように見える。",
+        "source_urls": [
+          "https://museum.umic.jp/bunkazai/document2/070.php"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸に出た清麿は、相場よりずっと安い1口3両で、百口の刀を作ることになった。それでも手を抜かなかったため、お金が続かず、江戸を離れて長州の萩へ移る。のちに戻った江戸で名声を得て、「四谷正宗」とまで呼ばれた。",
+        "source_urls": [
+          "https://museum.umic.jp/bunkazai/document2/070.php"
+        ]
+      }
+    ],
     "official_image_url": "https://museum.umic.jp/bunkazai/document2/070.php",
     "sources": [
       {
         "url": "https://museum.umic.jp/bunkazai/document2/070.php",
-        "title": "上田市の文化財「刀(源清麿作)」（県宝、1966年3月17日指定、所在地「常磐城」、銘「源清麿 嘉永二年八月日」、長さ70.2cm、反り1.9cm。所有者の記載はない）",
+        "title": "上田市の文化財「刀(源清麿作)」（県宝、1966年3月17日指定、所在地「常磐城」、銘「源清麿 嘉永二年八月日」、長さ70.2cm、反り1.9cm。所有者の記載はない。姿・刃文の特徴、清麿の生涯）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -11599,11 +11791,20 @@
     "sori_cm": 1.8,
     "holder_venue_id": "atsuta-jingu",
     "holder_text": "熱田神宮",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「七十一翁」とあり、直胤が71歳のときの作と分かる。茎には「宮」の文字の刻印もある。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/"
+        ]
+      }
+    ],
     "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
     "sources": [
       {
         "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」（愛知県指定文化財）",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」（愛知県指定文化財。銘「七十一翁荘司美濃介藤原直胤」と「宮」の刻印）",
         "retrieved_at": "2026-12-22",
         "quote": "太刀 銘 七十一翁荘司美濃介藤原直胤/"
       }
@@ -11628,11 +11829,34 @@
     "era": "江戸時代・寛永6年（1629）",
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "表と裏に、龍（倶利迦羅）と旗鉾。彫ったのは忠広の師で、京都の名工・埋忠明寿。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/536770"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "忠広が埋忠明寿の弟子であることと、彫り物は72歳の明寿の手によることが、茎の銘に書かれている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/536770"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "沸のついた、丁子の刃文。地鉄は、木目がごく細かい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/536770"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/536770",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/536770",
-        "title": "文化遺産オンライン「刀」（肥前忠広、東京国立博物館）",
+        "title": "文化遺産オンライン「刀」（肥前忠広、東京国立博物館。刃文・彫刻・銘の特徴）",
         "retrieved_at": "2026-12-22",
         "quote": "肥前忠広 江戸時代・寛永6年(1629) 1口 銘文：銘 武蔵大掾藤原忠広／此忠広埋忠明寿弟子／寛永六年九月廿四日／切物明寿七十二才時 重要美術品"
       },
@@ -11699,10 +11923,19 @@
     "holder_venue_id": "tokugawa-art-museum",
     "holder_text": "徳川美術館",
     "provenance": "尾張徳川家",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "刀身に、お経（妙法蓮華経）の一節が彫られている。",
+        "source_urls": [
+          "https://www.gifu-kenpaku.jp/wp-content/uploads/2026/02/%E7%9B%AE%E9%8C%B2-%E3%80%8C%E5%B0%BE%E5%BC%B5%E5%BE%B3%E5%B7%9D%E5%AE%B6%E3%82%86%E3%81%8B%E3%82%8A%E3%81%AE%E7%BE%8E%E6%BF%83%E5%88%80%E3%80%8D.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.gifu-kenpaku.jp/wp-content/uploads/2026/02/%E7%9B%AE%E9%8C%B2-%E3%80%8C%E5%B0%BE%E5%BC%B5%E5%BE%B3%E5%B7%9D%E5%AE%B6%E3%82%86%E3%81%8B%E3%82%8A%E3%81%AE%E7%BE%8E%E6%BF%83%E5%88%80%E3%80%8D.pdf",
-        "title": "岐阜県博物館 特別展「尾張徳川家ゆかりの美濃刀」出品目録（作品No.15、什宝No.98「脇指 銘 兼元」、文政元帳「礼5-10」、刃長34.6cm、反り0.6cm、「孫六兼元の作」。指定の欄は空欄）",
+        "title": "岐阜県博物館 特別展「尾張徳川家ゆかりの美濃刀」出品目録（作品No.15、什宝No.98「脇指 銘 兼元」、文政元帳「礼5-10」、刃長34.6cm、反り0.6cm、「孫六兼元の作」。指定の欄は空欄。刀身の彫刻は妙法蓮華経の一節）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -11755,10 +11988,41 @@
     "sori_cm": 1.1,
     "holder_text": "瑞巌寺",
     "provenance": "仙台藩2代藩主・伊達忠宗が寄進",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "手元の側は、丸い山（互の目）が並ぶ。その先は「皆焼」になり、点を散らしたような華やかな景色に変わる。",
+        "source_urls": [
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/11wakizasi.html"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表には2本の溝と梵字、裏の手元には短い溝が彫られている。",
+        "source_urls": [
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/11wakizasi.html"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "江戸の刀工・大和守安定が、2人の弟子（安次・安倫）と力を合わせて作った。研ぎも、当時のままとみられる。",
+        "source_urls": [
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/11wakizasi.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "仙台藩の2代藩主・伊達忠宗が、松島の瑞巌寺に納めた。鞘も柄も金梨地（金の粉をまいた漆塗り）で、九曜の紋などの金具は、仙台藩の職人の仕事とみられている。",
+        "source_urls": [
+          "https://www.pref.miyagi.jp/soshiki/bunkazai/11wakizasi.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/11wakizasi.html",
-        "title": "宮城県「指定文化財〈県指定有形文化財〉脇差」（瑞巌寺蔵。長さ55.1cm、反り1.1cm。大和守安定と弟子の安次・安倫の合作。仙台藩2代藩主の伊達忠宗の寄進）",
+        "title": "宮城県「指定文化財〈県指定有形文化財〉脇差」（瑞巌寺蔵。長さ55.1cm、反り1.1cm。大和守安定と弟子の安次・安倫の合作。仙台藩2代藩主の伊達忠宗の寄進。刃文・彫刻・外装の特徴、寄進の経緯）",
         "retrieved_at": "2026-12-22"
       }
     ],
