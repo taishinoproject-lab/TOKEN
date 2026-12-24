@@ -500,7 +500,9 @@
         "label": "太刀 奥州宝寿"
       },
       {
-        "label": "脇指 金房政次"
+        "label": "脇指 金房政次",
+        "sword_id": "kanabo-masatsugu-wakizashi-1",
+        "smith_id": "kanabo-masatsugu"
       },
       {
         "label": "重美 短刀 小野繁慶",
@@ -626,6 +628,12 @@
         "title": "東京国立博物館 本館「刀剣」作品リスト",
         "retrieved_at": "2026-10-07",
         "quote": "刀 1口 大和守元平 江戸時代・寛政8年(1796)"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8466&lang=ja",
+        "title": "東京国立博物館 本館「刀剣」作品リスト（列品番号）",
+        "retrieved_at": "2026-10-07",
+        "quote": "脇指 1口 金房政次 安土桃山時代・天正18年(1590) 塚越丈氏寄贈 F-20159"
       }
     ],
     "verified_at": "2026-10-07",
@@ -686,7 +694,9 @@
         "smith_id": "osafune-mitsutada"
       },
       {
-        "label": "太刀 長船元重"
+        "label": "太刀 長船元重",
+        "sword_id": "osafune-motoshige-tachi-1",
+        "smith_id": "osafune-motoshige"
       },
       {
         "label": "刀 伝筑州左"
@@ -707,7 +717,9 @@
         "smith_id": "horikawa-kunihiro"
       },
       {
-        "label": "刀 運寿是一"
+        "label": "刀 運寿是一",
+        "sword_id": "unju-korekazu-katana-1",
+        "smith_id": "unju-korekazu"
       }
     ],
     "sources": [
@@ -5233,6 +5245,204 @@
     ],
     "verified_at": "2026-12-24",
     "added_at": "2026-12-24",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-tnm-honkan-15-0101",
+    "title": "東博コレクション展 武士の装い―平安～江戸",
+    "venue_id": "tnm",
+    "room": "本館15室・16室",
+    "start_date": "2027-01-01",
+    "end_date": "2027-03-14",
+    "official_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8431",
+    "list_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8431",
+    "admission": "一般 1,000円",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "重文 脇指 相州貞宗（号 石田貞宗）",
+        "sword_id": "ishida-sadamune",
+        "smith_id": "sadamune"
+      },
+      {
+        "label": "重文 薙刀 長船長光",
+        "sword_id": "osafune-nagamitsu-naginata-2",
+        "smith_id": "osafune-nagamitsu"
+      },
+      {
+        "label": "太刀 山城（あるいは福岡一文字）吉家"
+      },
+      {
+        "label": "大笹穂槍（蜻蛉切写） 固山宗次",
+        "note": "江戸時代に作られた、蜻蛉切の写し"
+      },
+      {
+        "label": "重文 葦手絵兵庫鎖太刀",
+        "note": "和歌山・丹生都比売神社蔵"
+      },
+      {
+        "label": "国宝 紺地立涌文金襴包半太刀",
+        "note": "文化庁蔵"
+      },
+      {
+        "label": "重文 黒漆小脇指（脇指 相州貞宗〈号 石田貞宗〉の拵）"
+      },
+      {
+        "label": "黒漆千段巻塗打刀（太刀 吉家の拵）"
+      },
+      {
+        "label": "山銅魚子地桐目結文腰刀"
+      },
+      {
+        "label": "金梨子地葵紋散糸巻太刀"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8431&lang=ja",
+        "title": "東京国立博物館「武士の装い―平安～江戸」展示作品リスト（会期、「2027年1月1日（金） ～ 2027年3月14日（日）」、本館15室・16室）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8431&lang=ja",
+        "title": "東京国立博物館「武士の装い―平安～江戸」展示作品リスト（石田貞宗は列品番号 F-20140-1、薙刀 長船長光は重文・F-160、太刀 吉家は F-1-1）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja",
+        "title": "東京国立博物館 交通・料金・開館時間",
+        "retrieved_at": "2026-11-16",
+        "quote": "東博コレクション展（平常展）観覧料 一般 1,000円"
+      }
+    ],
+    "verified_at": "2026-12-25",
+    "added_at": "2026-12-25",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2026-kyushu-national-museum-bunka-koryuten",
+    "title": "文化交流展（平常展） 刀 無銘 伝備前光忠の展示",
+    "venue_id": "kyushu-national-museum",
+    "room": "4階 文化交流展示室 基本展示室",
+    "start_date": "2026-11-25",
+    "end_date": "2027-02-14",
+    "official_url": "https://collection.kyuhaku.jp/gallery/6065.html",
+    "list_url": "https://collection.kyuhaku.jp/exhibition/202701.html",
+    "admission": "一般 700円",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "刀 無銘 伝備前光忠",
+        "sword_id": "osafune-mitsutada-katana-6",
+        "smith_id": "osafune-mitsutada",
+        "note": "展示期間は館の予定で、変わることがある。年末は休館"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://collection.kyuhaku.jp/gallery/6065.html",
+        "title": "九州国立博物館 収蔵品ギャラリー「刀 無銘 伝備前光忠」（展示期間〈予定〉、「2026年11月25日～2027年02月14日」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://collection.kyuhaku.jp/exhibition/202701.html",
+        "title": "九州国立博物館 文化交流展示室 作品（令和9年1月・2月。刀 無銘伝備前光忠、基本展示室、「～2/14」。都合により変更の場合もある、との注記）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kyuhaku.jp/visit/visit_top.html",
+        "title": "九州国立博物館 ご利用案内（文化交流展〈平常展〉の観覧料。休館日は月曜日と年末）",
+        "retrieved_at": "2026-12-25",
+        "quote": "文化交流展（平常展） 料金 一般 700円"
+      }
+    ],
+    "verified_at": "2026-12-25",
+    "added_at": "2026-12-25",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-kyushu-national-museum-bunka-koryuten-0216",
+    "title": "文化交流展（平常展） 太刀 銘 国行の展示",
+    "venue_id": "kyushu-national-museum",
+    "room": "4階 文化交流展示室 基本展示室",
+    "start_date": "2027-02-16",
+    "end_date": "2027-05-09",
+    "official_url": "https://collection.kyuhaku.jp/gallery/41840.html",
+    "list_url": "https://collection.kyuhaku.jp/exhibition/202702.html",
+    "admission": "一般 700円",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "太刀 銘 国行",
+        "sword_id": "rai-kuniyuki-tachi-5",
+        "smith_id": "rai-kuniyuki",
+        "note": "展示期間は館の予定で、変わることがある"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://collection.kyuhaku.jp/gallery/41840.html",
+        "title": "九州国立博物館 収蔵品ギャラリー「太刀 銘 国行」（展示期間〈予定〉、「2027年02月16日～2027年05月09日」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://collection.kyuhaku.jp/exhibition/202702.html",
+        "title": "九州国立博物館 文化交流展示室 作品（令和9年2月・3月。太刀 銘国行、基本展示室、「2/16～5/9」。都合により変更の場合もある、との注記）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kyuhaku.jp/visit/visit_top.html",
+        "title": "九州国立博物館 ご利用案内（文化交流展〈平常展〉の観覧料）",
+        "retrieved_at": "2026-12-25",
+        "quote": "文化交流展（平常展） 料金 一般 700円"
+      }
+    ],
+    "verified_at": "2026-12-25",
+    "added_at": "2026-12-25",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-kyushu-national-museum-tsuwamono-to-asia",
+    "title": "特集展示 兵とアジアの大交易時代",
+    "venue_id": "kyushu-national-museum",
+    "room": "4階 文化交流展示室 J室",
+    "start_date": "2027-02-09",
+    "end_date": "2027-04-04",
+    "official_url": "https://www.kyuhaku.jp/exhibition/exhibition_schedule.html",
+    "list_url": "https://collection.kyuhaku.jp/exhibition/202702.html",
+    "admission": "一般 700円",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "重要美術品 太刀 銘 国時",
+        "note": "個人蔵"
+      },
+      {
+        "label": "刀 銘 筑州住源信国吉包／以南蛮鉄之作",
+        "note": "東京国立博物館蔵"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kyuhaku.jp/exhibition/exhibition_schedule.html",
+        "title": "九州国立博物館 展示室年間スケジュール（特集展示の題名と会期、展示室）",
+        "retrieved_at": "2026-12-25",
+        "quote": "兵(つわもの)とアジアの大交易時代 令和9年2月9日(火)~4月4日(日) J室"
+      },
+      {
+        "url": "https://collection.kyuhaku.jp/exhibition/202702.html",
+        "title": "九州国立博物館 文化交流展示室 作品（令和9年2月・3月。J室の太刀 銘国時・刀 銘 筑州住源信国吉包、どちらも「2/9～4/4」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kyuhaku.jp/visit/visit_top.html",
+        "title": "九州国立博物館 ご利用案内（文化交流展〈平常展〉の観覧料）",
+        "retrieved_at": "2026-12-25",
+        "quote": "文化交流展（平常展） 料金 一般 700円"
+      }
+    ],
+    "verified_at": "2026-12-25",
+    "added_at": "2026-12-25",
     "confidence": "confirmed"
   }
 ]
