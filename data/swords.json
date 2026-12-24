@@ -11235,6 +11235,15 @@
     "holder_venue_id": "kasugataisha-museum",
     "holder_text": "春日大社",
     "story": "太刀に添えて腰に差した「腰刀」。刀身と外装の両方が伝わり、どちらも南北朝時代のもの。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "名前のとおり、柏と木菟（みみずく）が模様になっている。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6289",
@@ -11475,6 +11484,310 @@
       {
         "url": "https://www.osakamushis.jp/news/2026/tenjigae/261105.html",
         "title": "大阪歴史博物館 展示更新情報「杭全神社所蔵「剣 銘 國永」を初公開」（会期、国永の真作が数口しかないこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-tomonari-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "赤銅造太刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "しゃくどうつくりたち",
+        "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6288",
+        "source_text": "しゃくどうつくりたち〈ともなり〉",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "太刀",
+    "mei": "友成作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-tomonari",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代後期〜鎌倉時代前期（外装は室町時代）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "古備前の友成の銘がある、春日大社の太刀。刀身よりあとの時代、室町時代に作られた外装が付く。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6288",
+        "title": "国指定文化財等データベース（文化庁）「赤銅造太刀〈友成作〉」（重要文化財、平安、作者「友成」、所有者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kasugataisha.or.jp/wp-content/uploads/2024/12/20241221_%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%9B%AE%E9%8C%B2%EF%BC%89%E6%97%A5%E6%9C%AC%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2024年12月からの特別展の出品目録（No.31「重要文化財 赤銅造太刀 銘 友成」。刀身は平安後期〜鎌倉時代前期、拵は室町時代〔15世紀〕。所蔵者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.22「赤銅造太刀 銘 友成 拵・身」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-iesuke-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船住家助／永享八年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-iesuke",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・永享8年（1436）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者の住む土地と名前、作った年月が刻まれている。「永享八年二月」は、1436年のこと。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6291"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6291",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備州長船住家助／永享八年二月日〉」（重要文化財、室町、西暦1436、所有者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.34「重要文化財 太刀身 銘「家助」」、永享8年〔1436〕）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-motoshige-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "菊造腰刀",
+      "菊造短刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "きくづくりたんとう",
+        "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6290",
+        "source_text": "きくづくりたんとう",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "name_note": "春日大社は「菊造腰刀」、国の指定では「菊造短刀」と書かれています。",
+    "blade_type": "短刀",
+    "mei": "備州長船住元重／貞和三年三月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-motoshige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・貞和3年（1347）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "太刀に添えて腰に差した「腰刀」。菊をかたどった金具で飾られ、外装も刀身と同じ南北朝時代のもの。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6290",
+        "title": "国指定文化財等データベース（文化庁）「菊造短刀」（重要文化財、南北朝、所有者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kasugataisha.or.jp/wp-content/uploads/2024/12/20241221_%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%9B%AE%E9%8C%B2%EF%BC%89%E6%97%A5%E6%9C%AC%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2024年12月からの特別展の出品目録（No.37「重要文化財 菊造腰刀 銘 備州長船住元重 貞和三年三月日」。刀身は貞和3年、拵は南北朝時代〔14世紀〕。所蔵者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.28「菊造腰刀 拵・身」。英文に菊の模様の金具）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sankozuka-tomaki-ken",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "三鈷柄籐巻剣"
+    ],
+    "search_readings": [
+      {
+        "reading": "さんこえとうまきけん",
+        "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6588",
+        "source_text": "さんこえとうまきけん",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "剣",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "平安時代後期（外装は鎌倉時代）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "不動明王が手にする剣と同じ形の剣。霊験のある剣として、春日大社に納められたと考えられている。",
+    "highlights": [
+      {
+        "part": "柄",
+        "text": "柄が、密教の儀式で使う道具「三鈷杵」の形になっている。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/museum_exhibitions/15770/"
+        ]
+      },
+      {
+        "part": "刀身",
+        "text": "外装より古い、平安時代の刀身も残る。左右の両側に刃がある。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/museum_exhibitions/15770/",
+          "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6588",
+        "title": "国指定文化財等データベース（文化庁）「三鈷柄籐巻剣」（重要文化財、平安、所有者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/museum_exhibitions/15770/",
+        "title": "春日大社国宝殿 2025年12月からの特別公開のページ（主な展示品「重要文化財 三鈷柄籐巻剣」。柄の形と不動明王の剣、平安時代の諸刃の刀身）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.12「三鈷柄籐巻剣 拵・身」。刀身は平安時代後期、拵は鎌倉時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukeyuki-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "錦包太刀"
+    ],
+    "search_readings": [
+      {
+        "reading": "にしきつつみたち",
+        "source_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6586",
+        "source_text": "にしきつつみたち〈なかみめいすけゆき〉",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "blade_type": "太刀",
+    "mei": "助行",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "錦の布で飾った外装が付く、春日大社の太刀。刀身も外装も、鎌倉時代のもの。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6586",
+        "title": "国指定文化財等データベース（文化庁）「錦包太刀〈中身銘助行〉」（重要文化財、鎌倉、所有者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.13「錦包太刀 銘 助行 拵・身」。刀身・拵とも鎌倉時代。英文に錦の飾り）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasutsugu-hyogogusari-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "金銅柏文兵庫鎖太刀"
+    ],
+    "blade_type": "太刀",
+    "mei": "康次",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代（外装は南北朝時代）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "腰に吊るす部分に鎖を使った「兵庫鎖太刀」。外装には金色の金具で柏の模様が表され、「康次」と銘のある刀身が入る。",
+    "sources": [
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.21「重要文化財 金銅柏文兵庫鎖太刀 銘 康次 拵・身」。刀身は鎌倉時代、拵は南北朝時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-hoki-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "黒漆山金作太刀"
+    ],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "重要美術品",
+    "era": "平安時代（外装は南北朝時代）",
+    "holder_venue_id": "kasugataisha-museum",
+    "holder_text": "春日大社",
+    "story": "昭和14年（1939）、春日大社の宝庫の解体修理で見つかった刀剣の一つ。長いあいだ黒い錆に覆われていたが、平成29年（2017）に研がれ、日本刀が生まれてまもないころの伯耆国の作「古伯耆物」と分かった。",
+    "episodes": [
+      {
+        "text": "東京国立博物館にある「童子切安綱」と、同じ刀工の作ではないかという指摘もある。",
+        "source_urls": [
+          "https://www.kasugataisha.or.jp/museum_exhibitions/15770/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kasugataisha.or.jp/museum_exhibitions/15770/",
+        "title": "春日大社国宝殿 2025年12月からの特別公開のページ（主な展示品「重要美術品 太刀 無銘（古伯耆）」。発見、2017年の研磨、古伯耆物という調査結果、童子切安綱との関係の指摘）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kasugataisha.or.jp/wp-content/uploads/2024/12/20241221_%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%9B%AE%E9%8C%B2%EF%BC%89%E6%97%A5%E6%9C%AC%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2024年12月からの特別展の出品目録（No.32「重要美術品 黒漆山金作太刀（古伯耆）」。刀身は平安時代〔12世紀〕、拵は南北朝時代〔14世紀〕。所蔵者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2023/11/20231223%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E8%8B%B1%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2023年12月からの特別展の出品目録（No.24「重要美術品 黒漆山金作太刀 拵・身（古伯耆）」）",
         "retrieved_at": "2026-12-24"
       }
     ],

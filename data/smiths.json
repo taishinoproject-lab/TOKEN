@@ -2630,5 +2630,46 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-iesuke",
+    "name": "家助",
+    "reading": "いえすけ",
+    "aliases": [
+      "備州長船家助"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "備前の長船に住んだ刀工。春日大社に、永享8年（1436）の年を刻んだ太刀がある。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6291",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備州長船住家助／永享八年二月日〉」（重要文化財、室町、作者「備州長船住家助」、所有者「春日大社」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-motoshige",
+    "name": "元重",
+    "reading": "もとしげ",
+    "aliases": [
+      "長船元重",
+      "備州長船元重"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代",
+    "description": "備前の長船に住んだ刀工。春日大社に、貞和3年（1347）の年を刻んだ腰刀がある。",
+    "sources": [
+      {
+        "url": "https://kasugataisha.or.jp/wp-content/uploads/2024/12/20241221_%E5%87%BA%E5%93%81%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%9B%AE%E9%8C%B2%EF%BC%89%E6%97%A5%E6%9C%AC%E8%AA%9E.pdf",
+        "title": "春日大社国宝殿 2024年12月からの特別展の出品目録（No.37「菊造腰刀 銘 備州長船住元重 貞和三年三月日」、南北朝時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
