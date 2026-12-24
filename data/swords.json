@@ -25154,7 +25154,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "腰に下げたとき外を向く側の茎に、「国定」の2字。名工を次々に出した京都の粟田口派で、終わりごろに現れた刀工の名。",
+        "text": "腰に下げたとき外を向く側の茎に、「国定」の2字。名刀を多く生んだ京都の粟田口派で、終わりごろに現れた刀工の名。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/508617"
         ]
@@ -25523,7 +25523,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "南北朝時代の薙刀の典型。傷みが少なく、作られたころの形をほぼとどめている。",
+        "text": "南北朝時代の薙刀を代表する形。傷みが少なく、作られたころの姿をほぼとどめる。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-20202?locale=ja"
         ]
@@ -25968,7 +25968,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "作者の名は1字が読めず、神社では「則長」の作と伝える。裏の「二二」は4のことで、嘉元4年の作を示す。",
+        "text": "作者の名は1字が読めず、神社では「則長」の作と伝える。裏には「嘉元二二年」の年があり、文化庁は嘉元4年（1306）とみる。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6344"
@@ -26079,8 +26079,8 @@
     "provenance": "棚守房顕→厳島神社（奉納と伝わる）",
     "highlights": [
       {
-        "part": "作者",
-        "text": "備中の青江派の、助次と助豪が2人で作ったとされる。貞和2年（1346）の年が刻まれている。",
+        "part": "銘",
+        "text": "貞和2年（1346）の年が刻まれている。備中の青江派の、助次と助豪が2人で作ったとされる。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6347"
@@ -26145,7 +26145,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "刃の長さが1mを超える大きな太刀。反りは、長さのわりに浅い。このころの青江派は、大太刀を多く残した。",
+        "text": "刃の長さが1mを超える大きな太刀。反りは、長さのわりに浅い。このころの青江派には、こうした大太刀が比較的多く残る。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
         ]
@@ -26208,10 +26208,17 @@
       },
       {
         "part": "銘",
-        "text": "尾道の刀工・長行が、天文24年6月に作ったことと、吉備津宮へ納めたことを刻む。納めた人の名の「忠吉」も残る。",
+        "text": "尾道の刀工・長行の名と、天文24年6月の年月、吉備津宮へ納めたことを刻む。納めた人とみられる「忠吉」の名も残る。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6358"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）。反りは、柄に近い側で深い。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
         ]
       }
     ],
@@ -26258,10 +26265,17 @@
       },
       {
         "part": "銘",
-        "text": "尾道の刀工・長行が、天文24年6月に作り、吉備津宮へ納めたことを刻む。終わりの部分は読めない。",
+        "text": "尾道の刀工・長行の名と、天文24年6月の年月、吉備津宮へ納めたことを刻む。終わりの部分は読めない。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6357"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）。反りは、柄に近い側で深い。",
+        "source_urls": [
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
         ]
       }
     ],
@@ -26307,10 +26321,9 @@
         ]
       },
       {
-        "part": "時代",
-        "text": "文化庁は南北朝時代の作、広島県は戦国時代（16世紀）の作としていて、見方が分かれる。",
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）。反りは、柄に近い側で深い。",
         "source_urls": [
-          "https://kunishitei.bunka.go.jp/heritage/detail/201/6359",
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
         ]
       }
@@ -26358,7 +26371,7 @@
       },
       {
         "part": "刃文",
-        "text": "まっすぐな刃文（直刃）。腰のあたりで強く反る。",
+        "text": "まっすぐな刃文（直刃）。反りは、柄に近い側で深い。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
         ]
@@ -26399,8 +26412,8 @@
     "holder_text": "個人蔵",
     "highlights": [
       {
-        "part": "作者",
-        "text": "作った年は刻まれていない。作風から、国広の腕が円熟した慶長7〜8年ごろの作とみられている。",
+        "part": "作風",
+        "text": "作った年は刻まれていない。慶長7〜8年ごろ、国広の腕が熟した時期の作と、作風からみられている。",
         "source_urls": [
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
         ]
