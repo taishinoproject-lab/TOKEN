@@ -77,6 +77,14 @@ export function famousFirstPicks<T extends { swordId: string }>(items: readonly 
   return items.filter((i) => chosen.has(i));
 }
 
+/**
+ * 「いま会える刀」に出す分を選ぶ。期限のある刀を先に選び、常設展示の刀（D-041）は、それで足りないときだけ足す（D-062）。
+ */
+export function nowPicks<T extends { swordId: string; permanent?: true }>(items: readonly T[], famousIds: ReadonlySet<string>, limit: number): T[] {
+  const dated = famousFirstPicks(items.filter((i) => !i.permanent), famousIds, limit);
+  return [...dated, ...famousFirstPicks(items.filter((i) => i.permanent), famousIds, limit - dated.length)];
+}
+
 /** 写真の下に出す、いま会える期限か、次に会える日。どちらもなければ null */
 export type PhotoDisplay = ({ kind: "now" } & NowOnDisplayItem) | ({ kind: "coming" } & ComingItem) | null;
 

@@ -12,8 +12,8 @@ import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisp
 import Catalog from "./ui/Catalog";
 import DesignationMark from "./ui/DesignationMark";
 
-/** 「これから会える刀」の最大件数（D-054） */
-const COMING_LIMIT = 6;
+/** 「これから会える刀」の最大件数（D-062） */
+const COMING_LIMIT = 3;
 /** 「写真で見る刀」の件数（D-054） */
 export const PHOTO_LIMIT = 3;
 
@@ -23,6 +23,8 @@ export interface PhotoSword {
   subtitle: string;
   designation: Designation;
   holderText: string;
+  /** どんな刀かを伝える1行（号の由来か、見どころ） */
+  intro?: string;
   image: { src: string; srcSet: string; width: number; height: number };
 }
 
@@ -126,6 +128,7 @@ export function PhotoSwordsView({
                   {[photo.subtitle, photo.holderText].filter(Boolean).join("　")}
                 </span>
                 {when && <span className="when">{when}</span>}
+                {photo.intro && <span className="intro">{photo.intro}</span>}
               </a>
             </li>
           );

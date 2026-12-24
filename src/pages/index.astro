@@ -70,6 +70,11 @@ const photoSwords = sortByFame(
 );
 // 今日の日付で選び直しても足りるように、展示の予定がある刀のすべてと、予定のない刀の先頭の分だけを渡す
 const photoRest = photoSwords.filter((s) => s.id !== HERO_SWORD_ID && !exhibitedSwordIds.has(s.id)).slice(0, PHOTO_LIMIT);
+/** 写真に添える1行。号の由来の最初の文が短ければそれを、長いかなければ、見どころの1つめを使う（D-062） */
+const photoIntro = (s: (typeof swords)[number]) => {
+  const first = s.story?.split("。")[0];
+  return first && first.length <= 60 ? `${first}。` : s.highlights?.[0]?.text;
+};
 const photos: PhotoSword[] = await Promise.all(
   photoSwords
     .filter((s) => s.id !== HERO_SWORD_ID && (exhibitedSwordIds.has(s.id) || photoRest.includes(s)))
@@ -82,6 +87,7 @@ const photos: PhotoSword[] = await Promise.all(
         subtitle: name.subtitle,
         designation: s.designation,
         holderText: s.holder_text,
+        intro: photoIntro(s),
         image: { src: image.src, srcSet: image.srcSet.attribute, width: image.attributes.width, height: image.attributes.height },
       };
     }),

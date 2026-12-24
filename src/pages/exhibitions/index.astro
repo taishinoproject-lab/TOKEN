@@ -15,6 +15,12 @@ import { famousExhibits } from "../../lib/news";
 import { venueWithPrefecture } from "../../lib/ui-format";
 import famous from "../../../data/famous-swords.json";
 
+// 「すべて表示する」を押したあとで戻ってきたときは、はじめから開いて見せ、もとの位置に戻れるようにする（ExhibitionIndex.tsx）
+const keepOpened = `(() => {
+  const opened = history.state?.openExhibitionGroups;
+  if (Array.isArray(opened)) document.currentScript.parentElement.setAttribute("data-open", opened.join(" "));
+})()`;
+
 /** 終了した展覧会を何件まで出すか */
 const ENDED_LIMIT = 6;
 
@@ -52,7 +58,9 @@ const noticeGroups = venues.flatMap((v) =>
     <ExhibitionTabs current="list" />
     <section class="sec" data-first aria-labelledby="h-exhibitions">
       <VenueNotices client:load groups={noticeGroups} heading="館の閉室・休館のお知らせ" compact buildToday={todayJst()} />
+      <script is:inline set:html={keepOpened} />
       <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={todayJst()} endedLimit={ENDED_LIMIT} idPrefix="all-ex" headingLevel={2} brief />
+      <p class="more"><a href="/map">地方ごとに、地図から探す</a></p>
       <CoverageNote />
     </section>
   </div>
