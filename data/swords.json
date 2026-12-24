@@ -36962,5 +36962,100 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-mitsutada-katana-6",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-mitsutada",
+        "basis": "伝"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・14世紀",
+    "blade_length_cm": 71.5,
+    "sori_cm": 2.1,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "小田勉→九州国立博物館（寄贈）",
+    "official_image_url": "https://collection.kyuhaku.jp/gallery/6065.html",
+    "sources": [
+      {
+        "url": "https://collection.kyuhaku.jp/gallery/6065.html",
+        "title": "九州国立博物館 収蔵品ギャラリー「刀 無銘 伝備前光忠」（収蔵品番号F15。刃長71.5cm・反り2.1cm、時代、小田勉氏の寄贈、展示期間 2026年11月25日〜2027年2月14日）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://collection.kyuhaku.jp/exhibition/202701.html",
+        "title": "九州国立博物館 文化交流展示室 作品（令和9年1月・2月。作者「伝光忠」、所蔵。指定の欄は空欄）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kuniyuki-tachi-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国行",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kuniyuki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 87.6,
+    "sori_cm": 2.2,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃だけで約88cm。国行の太刀には、豪快なものと、ほっそりしたものがあり、これは後者。反りが深く、切先は小さい。",
+        "source_urls": [
+          "https://collection.kyuhaku.jp/gallery/41840.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "幅のある、まっすぐな刃文。丁子も交じり、砂を掃いたような筋や、光る線が入る。",
+        "source_urls": [
+          "https://collection.kyuhaku.jp/gallery/41840.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「国行」の2字を刻む。「来太郎」の名でも知られ、京都の来派を実質的に始めたとされる刀工。",
+        "source_urls": [
+          "https://collection.kyuhaku.jp/gallery/41840.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://collection.kyuhaku.jp/gallery/41840.html",
+    "sources": [
+      {
+        "url": "https://collection.kyuhaku.jp/gallery/41840.html",
+        "title": "九州国立博物館 収蔵品ギャラリー「太刀 銘 国行」（収蔵品番号F77。刃長87.6cm・反り2.2cm、時代、姿・刃文・銘、来派の国行の説明、北﨑徹郎氏の寄贈、展示期間 2027年2月16日〜5月9日）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://collection.kyuhaku.jp/exhibition/202701.html",
+        "title": "九州国立博物館 文化交流展示室 作品（令和9年1月・2月。作者・所蔵。指定の欄は空欄）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
