@@ -6151,5 +6151,63 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ko-hoki-sadatsuna",
+    "name": "貞綱",
+    "reading": "さだつな",
+    "aliases": [],
+    "school": "古伯耆",
+    "province": "伯耆国",
+    "era": "平安時代",
+    "description": "平安時代の終わりから鎌倉時代の初めごろ、伯耆国（鳥取県）で刀を作った「古伯耆」の刀工の一人。銘のある作は、九州国立博物館と京都国立博物館の太刀が知られるくらいで、ごく少ない（九州国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/598100",
+        "title": "文化遺産オンライン「太刀 銘 貞綱」（作者の表記「貞綱」、読み、古伯耆の刀工であること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 貞綱 たち めい さだつな その他 貞綱 制作地：伯耆国 平安時代 12世紀 鉄 鍛造 刃長70.0 反2.6 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bungo-sadahide",
+    "name": "定秀",
+    "reading": "さだひで",
+    "aliases": [
+      "豊後定秀"
+    ],
+    "province": "豊後国",
+    "era": "平安時代",
+    "description": "平安時代の終わりから鎌倉時代の初めに、豊後国（大分県）で活動した刀工。銘のある作が残る豊後の刀工では、いちばん古い。名工の行平は、この人の弟子とされる（九州国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/578682",
+        "title": "文化遺産オンライン「太刀 銘 豊後国定秀作」（作者の表記「定秀」、読み、時代、行平の師とされること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 豊後国定秀作 たち めい ぶんごこくさだひでさく その他 定秀 制作地：豊後国 平安時代 12世紀 鉄 鍛造 刃長74.6 反2.7 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-muneyori",
+    "name": "宗依",
+    "reading": "むねより",
+    "aliases": [],
+    "school": "古備前派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "鎌倉時代の初めごろまでの備前国の刀工（古備前）の一人とみられる。銘のある作はきわめて少なく、九州国立博物館の解説は、同館の太刀のほかに東京国立博物館の1口だけを挙げている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/526577",
+        "title": "文化遺産オンライン「太刀 銘 宗依」（作者の表記「宗依」、読み、古備前の刀工とみられること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 宗依 たち めい むねより その他 宗依 制作地：備前国 鎌倉時代 13世紀 鉄 鍛造 刃長73.8 反2.6 1口"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

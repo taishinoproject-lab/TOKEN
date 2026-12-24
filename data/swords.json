@@ -43642,5 +43642,384 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ko-hoki-sadatsuna-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "貞綱",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-hoki-sadatsuna",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "平安時代・12世紀",
+    "blade_length_cm": 70.0,
+    "sori_cm": 2.6,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「貞綱」の2字は、茎の端のすぐ近く。あとから茎を短くしたため、この位置になった。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/598100"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、小さな丁子がまじる。刃の中には、光る筋（金筋）がたくさん走る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/598100"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "背に沿った太い溝が、表にも裏にも通る。溝は茎まで続く。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/598100",
+          "https://colbase.nich.go.jp/collection_items/kyuhaku/F69?locale=ja"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "室町時代の終わりごろに書かれた刀剣の本『往昔抄』に、この太刀の茎の図が載っている。そのころには、もう知られていた。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/598100"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F69?locale=ja",
+    "image": {
+      "file": "ko-hoki-sadatsuna-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F69?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/598100",
+        "title": "文化遺産オンライン「太刀 銘 貞綱」（銘、時代、寸法、姿・溝・刃文、『往昔抄』に載ること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 貞綱 たち めい さだつな その他 貞綱 制作地：伯耆国 平安時代 12世紀 鉄 鍛造 刃長70.0 反2.6 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F69?locale=ja",
+        "title": "ColBase「太刀 銘 貞綱」（九州国立博物館、F69。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-tomonari-tachi-10",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "友成",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-tomonari",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "平安時代・12世紀",
+    "blade_length_cm": 72.2,
+    "sori_cm": 3.0,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "ほっそりとして、手元で深く反る。切先は小さい。800年以上前に作られたときの形が、よく残る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/550641"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れた刃文。刃の中に、砂を掃いたような筋と、光る筋が見える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/550641"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "名前だけの2字の銘。友成の太刀には、長い銘を切ったものと、2字か3字のものがある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/550641"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F70?locale=ja",
+    "image": {
+      "file": "ko-bizen-tomonari-tachi-10.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F70?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/550641",
+        "title": "文化遺産オンライン「太刀 銘 友成」（銘、時代、寸法、姿・刃文・茎、友成の銘の種類）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 友成 たち めい ともなり その他 友成 制作地：備前国 平安時代 12世紀 鉄 鍛造 刃長72.2 反3.0 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F70?locale=ja",
+        "title": "ColBase「太刀 銘 友成」（九州国立博物館、F70。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masatsune-tachi-10",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "正恒",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-masatsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "平安時代・12世紀",
+    "blade_length_cm": 74.8,
+    "sori_cm": 2.7,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "手元に、剣に巻きつく龍（倶利伽羅龍）。長年の研ぎでかなり薄れ、ところどころが残る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/549178",
+          "https://colbase.nich.go.jp/collection_items/kyuhaku/F71?locale=ja"
+        ]
+      },
+      {
+        "part": "裏側",
+        "text": "裏にも、何かを彫ったあとがある。すり減っていて、図柄は分からない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/549178"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ほぼまっすぐで、細かく乱れる。きらきらした粒（沸）が厚くつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/549178"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "正恒は、友成とともに古備前を代表する刀工。作風や銘の書き方が少しずつ違うので、同じ名の刀工が何人かいたとみられている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/549178"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F71?locale=ja",
+    "image": {
+      "file": "masatsune-tachi-10.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F71?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/549178",
+        "title": "文化遺産オンライン「太刀 銘 正恒」（銘、時代、寸法、姿・彫刻・刃文、正恒の説明）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 正恒 たち めい まさつね その他 正恒 制作地：備前国 平安時代 12世紀 鉄 鍛造 刃長74.8 反2.7 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F71?locale=ja",
+        "title": "ColBase「太刀 銘 正恒」（九州国立博物館、F71。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bungo-sadahide-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "豊後国定秀作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bungo-sadahide",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "平安時代・12世紀",
+    "blade_length_cm": 74.6,
+    "sori_cm": 2.7,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "傷あと",
+        "text": "切先に近いあたりに、矢か刀を受けたとみられる傷がある。戦いで身を守ったしるしの「誉れ疵」。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/578682"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "手元に、仏を表す文字（梵字）が1つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/578682"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細くまっすぐ。切先が近づくと幅が広がり、細かく乱れる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/578682"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "昔の刀剣の本は、定秀を「彦山三千坊の学頭」と書く。福岡と大分の境にある、信仰の山・英彦山とゆかりがあると伝わる刀工。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/578682"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F72?locale=ja",
+    "image": {
+      "file": "bungo-sadahide-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F72?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/578682",
+        "title": "文化遺産オンライン「太刀 銘 豊後国定秀作」（銘、時代、寸法、彫刻・刃文・刀身の傷、英彦山とのゆかり）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 豊後国定秀作 たち めい ぶんごこくさだひでさく その他 定秀 制作地：豊後国 平安時代 12世紀 鉄 鍛造 刃長74.6 反2.7 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F72?locale=ja",
+        "title": "ColBase「太刀 銘 豊後国定秀作」（九州国立博物館、F72。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-muneyori-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "宗依",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-muneyori",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 73.8,
+    "sori_cm": 2.6,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "幅の広い、堂々とした太刀。手元から高く反る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526577"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い刃文に、小さな乱れがまじる。光る筋や、砂を掃いたような筋も入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526577"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "毛抜きの形の飾りをもつ「毛抜形太刀」の外装が付く。鞘の紋は、水草の沢瀉。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526577"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "作者の宗依は、名前の残る作がほとんどない。館の調べでは、ほかに東京国立博物館の太刀1口が知られるだけ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526577"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F73?locale=ja",
+    "image": {
+      "file": "ko-bizen-muneyori-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F73?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/526577",
+        "title": "文化遺産オンライン「太刀 銘 宗依」（銘、時代、寸法、姿・刃文・外装、宗依の作の少なさ）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 宗依 たち めい むねより その他 宗依 制作地：備前国 鎌倉時代 13世紀 鉄 鍛造 刃長73.8 反2.6 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F73?locale=ja",
+        "title": "ColBase「太刀 銘 宗依」（九州国立博物館、F73。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
