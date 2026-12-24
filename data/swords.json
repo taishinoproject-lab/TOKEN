@@ -39271,5 +39271,325 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sanada-sukemune-tanto-1",
+    "go": "蛇呪い",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "不明",
+    "blade_length_cm": 27.4,
+    "sori_cm": 0,
+    "holder_venue_id": "sanada-treasure-museum",
+    "holder_text": "真田宝物館",
+    "story": "真田信之の妻・大蓮院（小松殿）を、蛇の出てくる悪い夢から守ったという言い伝えから、「蛇呪い」と呼ばれる。",
+    "provenance": "真田家…真田宝物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "反りのない短刀。刃の長さは27.4cm。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00006759"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "名は刻まれていない。「助宗」の作と伝わる。どの国の助宗かは、資料に書かれていない。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00006759"
+        ]
+      },
+      {
+        "part": "付属品",
+        "text": "短刀を入れる刀袋も、一緒に残っている。",
+        "source_urls": [
+          "https://www.sanadahoumotsukan.com/up_images/eve/eve_bc9a519c.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "松代藩の初代藩主・真田信之の正室だった大蓮院は、毎晩のように、蛇の夢に苦しんだ。この短刀をまくらもとに置いて寝ると、蛇は現れなくなったと伝わる。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00006759"
+        ]
+      }
+    ],
+    "official_image_url": "https://adeac.jp/nagano-city/catalog/sc00006759",
+    "sources": [
+      {
+        "url": "https://adeac.jp/nagano-city/catalog/sc00006759",
+        "title": "長野市デジタルミュージアム「短刀 無銘 伝助宗（蛇呪い）」（刃長27.4cm・反りなし、大蓮院の蛇の夢の言い伝え、所蔵、資料番号 刀014）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.sanadahoumotsukan.com/up_images/eve/eve_bc9a519c.pdf",
+        "title": "真田宝物館「真田家の歴史」展示目録（令和7年度。「短刀 無銘 伝助宗（蛇呪い）」と刀袋）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mihara-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "三原の刀",
+      "三原の大刀"
+    ],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "mihara",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代末期〜南北朝時代",
+    "sori_cm": 2.1,
+    "holder_venue_id": "sanada-treasure-museum",
+    "holder_text": "長野市（真田宝物館）",
+    "provenance": "豊臣秀吉…真田昌幸（拝領と伝わる）…真田家…長野市（真田宝物館）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "もとはもっと長かったものを、茎（手に持つ部分）の側から大きく切り詰めてある。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html",
+          "https://adeac.jp/nagano-city/texthtml/d100150/ct00000011/ht000090"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かい光の粒がついた、まっすぐな刃文。ところどころで、刃の中に斜めの短い筋が入る。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "家紋を散らした小柄（小刀の柄）と、竜の笄（髪を整える道具）は、桃山時代の作らしい。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "真田昌幸は、信之と幸村の父。朝鮮への出陣をたたえた豊臣秀吉から、この刀をもらったと、真田家では伝えてきた。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html",
+          "https://adeac.jp/nagano-city/texthtml/d100150/ct00000011/ht000090"
+        ]
+      }
+    ],
+    "official_image_url": "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html",
+    "sources": [
+      {
+        "url": "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html",
+        "title": "長野市文化財データベース「刀 無銘（三原の刀）」（県宝、読み、反り2.1cm、秀吉からの拝領の所伝、姿・刃文、時代、拵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://adeac.jp/nagano-city/texthtml/d100150/ct00000011/ht000090",
+        "title": "長野市誌「長野市の文化財（国・県指定）」（刀 無銘〔三原の大刀〕、県宝、所有者 長野市、備後の三原派）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-yoshimitsu-tanto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "吉光の短刀"
+    ],
+    "blade_type": "短刀",
+    "mei": "吉光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "awataguchi-yoshimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代中期",
+    "blade_length_cm": 24.8,
+    "sori_cm": 0,
+    "holder_venue_id": "sanada-treasure-museum",
+    "holder_text": "長野市（真田宝物館）",
+    "provenance": "徳川家康…真田信政（松代藩2代藩主。拝領と伝わる）…真田家…長野市（真田宝物館）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「吉光」の2字を大きく切る。「吉」の字の一部は、柄をとめる穴（目釘孔）にかかっている。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1136.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かい光の粒でできた、まっすぐな刃文。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1136.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "黒漆塗りの、鐔のない拵。小柄に牛と人、目貫（柄の飾り金具）に2匹の馬をあしらう。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00006036"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "徳川家康から、のちに松代藩の2代藩主となる真田信政がもらったと伝わる。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00006036"
+        ]
+      },
+      {
+        "text": "真田家でいちばん大切な宝とされ、いざというときに運び出す長持の奥に納めてあった。藩が明治まで続いたのはこの短刀のおかげ、とまでいわれた。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1136.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://adeac.jp/nagano-city/catalog/sc00006036",
+    "sources": [
+      {
+        "url": "https://adeac.jp/nagano-city/catalog/sc00006036",
+        "title": "長野市デジタルミュージアム「短刀 銘 吉光（吉光の短刀）」（県宝、刃長24.8cm・反りなし、徳川家康から真田信政への拝領の伝え、拵、資料番号 刀008）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "http://bunkazai-nagano.jp/modules/dbsearch/page1136.html",
+        "title": "長野市文化財データベース「短刀 銘吉光」（県宝、粟田口派の吉光の作、造り・刃文・銘、真田家での扱い）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://adeac.jp/nagano-city/texthtml/d100150/ct00000011/ht000090",
+        "title": "長野市誌「長野市の文化財（国・県指定）」（県宝、所有者 長野市、徳川家康からの拝領）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sanada-nobuyuki-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "不明",
+    "blade_length_cm": 67.7,
+    "sori_cm": 0.9,
+    "holder_venue_id": "sanada-treasure-museum",
+    "holder_text": "真田宝物館",
+    "provenance": "真田昌幸（所用と伝わっていた）…真田信之（所用と伝わる）…真田家…真田宝物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "長い柄をつけて使う「長巻」を、刀に作り直したもの。長巻だったなごりで、切先がとても大きい。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00006041"
+        ]
+      },
+      {
+        "part": "持ち主",
+        "text": "真田信之が使ったと伝わる。反りは0.9cmと浅い。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00006041"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "松代藩の初代藩主・真田信之の刀とされる。古くは、父の昌幸が使ったものと言い伝えられていた。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00006041"
+        ]
+      }
+    ],
+    "official_image_url": "https://adeac.jp/nagano-city/catalog/sc00006041",
+    "sources": [
+      {
+        "url": "https://adeac.jp/nagano-city/catalog/sc00006041",
+        "title": "長野市デジタルミュージアム「刀 無銘（伝真田信之所用）」（刃長67.7cm・反り0.9cm、長巻直し、真田昌幸の所用とされていたこと、資料番号 刀003）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sanada-nobukuni-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "niji-kunitoshi",
+        "basis": "伝"
+      },
+      {
+        "smith_id": "nobukuni",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "blade_length_cm": 72.9,
+    "sori_cm": 1.7,
+    "holder_venue_id": "sanada-treasure-museum",
+    "holder_text": "真田宝物館",
+    "provenance": "真田信之…真田信政（譲られたと伝わる）…真田家…真田宝物館",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "名は刻まれていない。「信国」の作とされてきたが、いまは、より格上の、来派の「国俊」（二字国俊）の作とみるのがよいとされる。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00025167"
+        ]
+      },
+      {
+        "part": "地鉄と刃文",
+        "text": "京都で栄えた来派の特徴が、よく出ている。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00025167"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "近ごろは真田信繁（幸村）の刀といわれていたが、もとは、兄の信之が息子の信政に譲った刀だという。",
+        "source_urls": [
+          "https://adeac.jp/nagano-city/catalog/sc00025167"
+        ]
+      }
+    ],
+    "official_image_url": "https://adeac.jp/nagano-city/catalog/sc00025167",
+    "sources": [
+      {
+        "url": "https://adeac.jp/nagano-city/catalog/sc00025167",
+        "title": "長野市デジタルミュージアム「刀 無銘（信国）」（刃長72.9cm・反り1.7cm、真田信之から信政へ譲られたとの伝え、真田信繁の所用とされたこと、二字国俊とする見方、資料番号 刀004）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

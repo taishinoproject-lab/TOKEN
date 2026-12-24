@@ -5724,5 +5724,30 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "mihara",
+    "kind": "school",
+    "name": "三原派",
+    "reading": "みはらは",
+    "aliases": [
+      "三原"
+    ],
+    "school": "三原派",
+    "province": "備後国",
+    "description": "個人ではなく、備後国（広島県）の三原派を表す登録。個人が特定できない作の帰属先として使う。",
+    "sources": [
+      {
+        "url": "https://adeac.jp/nagano-city/texthtml/d100150/ct00000011/ht000090",
+        "title": "長野市誌「長野市の文化財（国・県指定）」（刀 無銘〔三原の大刀〕が備後の三原派の作であること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "http://bunkazai-nagano.jp/modules/dbsearch/page1137.html",
+        "title": "長野市文化財データベース「刀 無銘（三原の刀）」（読み「みはら」、三原と極められていること）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
