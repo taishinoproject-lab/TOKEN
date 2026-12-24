@@ -4075,5 +4075,78 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kunisada",
+    "name": "国定",
+    "reading": "くにさだ",
+    "aliases": [
+      "粟田口国定"
+    ],
+    "school": "粟田口派",
+    "province": "丹波国",
+    "era": "鎌倉時代",
+    "description": "京都の粟田口派の終わりごろの刀工。京都を離れ、丹波国の綾部に移ったとされる。国吉の子で、国延の弟子と伝わる（京都国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/508617",
+        "title": "文化遺産オンライン「太刀 銘国定」（所蔵館の登録。国定の経歴と、粟田口派との関係）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘国定 タチ メイクニサダ 金工 / 鎌倉 鎌倉時代 1口 銘文：表に「国定」と銘を切る 重要美術品"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館 特別展「京のかたな」出品一覧（No.56 重美 太刀 銘国定。淺田幸一氏の寄贈。時代は「南北朝時代 14世紀」と記載）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fujishima-tomoshige",
+    "name": "友重",
+    "reading": "ともしげ",
+    "aliases": [
+      "藤島友重",
+      "藤嶋友重"
+    ],
+    "era": "南北朝時代",
+    "description": "銘に「藤島友重」と切る刀工。京都国立博物館に、南北朝時代の太刀がある。別に登録している「藤島派」との関係は、出典では確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/585010",
+        "title": "文化遺産オンライン「太刀 銘藤島友重」（所蔵館の登録。銘と、読みの「フジシマトモシゲ」）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘藤島友重 タチ メイフジシマトモシゲ 金工 南北朝時代 長66cm:反り1.8cm 1口 重要美術品"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館 特別展「京のかたな」出品一覧（No.83 重美 太刀 銘藤嶋友重。淺田幸一氏の寄贈。時代は「南北朝時代 14世紀」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "senjuin",
+    "kind": "school",
+    "name": "千手院派",
+    "reading": "せんじゅいんは",
+    "aliases": [
+      "千手院",
+      "大和千手院"
+    ],
+    "province": "大和国",
+    "era": "平安時代〜鎌倉時代",
+    "description": "奈良で活動したとされる刀工の一派。行信や重弘などの名が伝わるが、残っている作は少ない（東京国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/438321",
+        "title": "文化遺産オンライン「太刀」（所蔵館の登録。千手院の活動した場所・時代と、読みの「せんじゅいん」）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 鎌倉 大和千手院 鎌倉時代・13世紀 1口 銘文：銘 千手院 重要美術品"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
