@@ -12001,5 +12001,357 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-chikakage-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国長船住近景／嘉暦二二年□月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-chikakage",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代・嘉暦4年（1329）",
+    "blade_length_cm": 80.6,
+    "sori_cm": 3.0,
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃だけで80cmを超える大作。傷みが少なく、近景の作の代表とされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/418",
+          "https://online.bunka.go.jp/heritages/detail/192643"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「嘉暦二二年」は、二を2つ重ねて四を表し、嘉暦4年（1329）のこと。近景の作にある年号としては古い。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/418",
+          "https://online.bunka.go.jp/heritages/detail/192643"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "丁子の形をした白っぽい影（映り）が、刃文の上のほうに、華やかに浮かび上がる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/418"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/192643",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192643",
+        "title": "文化遺産オンライン「太刀〈銘備前国長船住近景／嘉暦二二年□月日〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備前国長船住近景／嘉暦二二年□月日〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192643",
+        "title": "文化遺産オンライン「太刀〈銘備前国長船住近景／嘉暦二二年□月日〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長80.6 反り3.0 元幅3.1 先幅2.1 鋒長3.3 茎長19.2 （㎝） 1口 重文指定年月日:19350430 国宝指定年月日:19531114 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/418",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国長船住近景／嘉暦二二年□月日〉」（地鉄の映り、刃文、銘、近景の代表作とされること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masatsune-tachi-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "正恒",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-masatsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "平安時代",
+    "blade_length_cm": 77.0,
+    "sori_cm": 2.4,
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "細かな乱れに丁子が交じり、刃先へ向かう線がしきりに入る。切先では、光る筋が大きくあらわれる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/424"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で反り、根元がどっしりと広い。切先は短めに詰まって見える。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/424"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "正恒を名のる刀工は、何人もいた。この太刀は、遅くとも平安時代の終わりごろまでの作とみられる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/424",
+          "https://online.bunka.go.jp/heritages/detail/203739"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/203739",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203739",
+        "title": "文化遺産オンライン「太刀〈銘正恒〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘正恒／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/203739",
+        "title": "文化遺産オンライン「太刀〈銘正恒〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長77.0 反り2.4 元幅3.0 先幅2.1 鋒長3.0 茎長21.2 （㎝） 1口 重文指定年月日:19311214 国宝指定年月日:19531114 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/424",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘正恒〉」（刃文、姿、作られた時期、同名の刀工がいること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunitoshi-tanto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "来国俊",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunitoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 24.5,
+    "holder_venue_id": "kurokawa-institute",
+    "holder_text": "公益財団法人黒川古文化研究所",
+    "provenance": "徳川綱吉→柳沢吉里（元禄4年〔1691〕に拝領とみられる）→柳沢家（大和郡山藩）→黒川古文化研究所",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "茎が、着物の袖のようにゆるくしなる「振袖形」。すっきりとした品のある形。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/425",
+          "https://www.kurokawa-institute.or.jp/pages/55/"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表に2本の細い溝（護摩箸）、裏の根元に短い溝を彫る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/425"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "葵の紋を散らした、金の粉の拵が付く。紋の大きさや葉のかき方を、一つずつ変えてある。",
+        "source_urls": [
+          "https://www.kurokawa-institute.or.jp/pages/55/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "元禄4年（1691）、5代将軍の徳川綱吉が柳沢吉保の屋敷を訪れ、吉保の長男に来国俊の刀を与えたと、吉保の日記にある。長さや鑑定書の記録から、この短刀のこととみられている。",
+        "source_urls": [
+          "https://www.kurokawa-institute.or.jp/pages/55/"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/197470",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197470",
+        "title": "文化遺産オンライン「短刀〈銘来国俊〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘来国俊／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197470",
+        "title": "文化遺産オンライン「短刀〈銘来国俊〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長 24.5 内反 元幅2.1 茎長9.3弱 （㎝） 1口 兵庫県西宮市苦楽園三番町14-50 重文指定年月日:19350430 国宝指定年月日:19531114 登録年月日: 公益財団法人黒川古文化研究所"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/425",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘来国俊〉」（刃長、刃文、彫物、茎の形、来国俊の短刀のなかで特に優れること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kurokawa-institute.or.jp/pages/55/",
+        "title": "黒川古文化研究所「短刀 銘 来國俊」（国宝、刃長24.5cm、振袖形の茎、柳沢家の伝来、葵紋の拵、元禄4年の拝領）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fushimi-sadamune",
+    "go": "伏見貞宗",
+    "go_reading": "ふしみさだむね",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "貞宗／本阿（花押）",
+    "mei_kind": "朱銘",
+    "attributions": [
+      {
+        "smith_id": "sadamune",
+        "basis": "極め"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 30.2,
+    "sori_cm": 0.2,
+    "holder_venue_id": "kurokawa-institute",
+    "holder_text": "公益財団法人黒川古文化研究所",
+    "story": "「伏見」の名が付いた理由は、はっきり分かっていない。黒川古文化研究所に伝わる記録には、もとは伏見城にあったと書かれている。『享保名物帳』に載る名物の一つ。",
+    "provenance": "加藤家（近江国水口）伝来→黒川古文化研究所",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "爪の付いた剣や梵字を彫る。梵字は、不動明王と毘沙門天を表す。",
+        "source_urls": [
+          "https://www.kurokawa-institute.or.jp/pages/52/",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/445"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるい波に小さな互の目が交じる。刃と地の境の明るさは、貞宗の父とされる正宗にも通じる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/445",
+          "https://online.bunka.go.jp/heritages/detail/197490"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "刻んだ銘ではなく、朱で書いた「貞宗」の文字と、鑑定した本阿弥光温の花押が、うっすら残る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/445",
+          "https://online.bunka.go.jp/heritages/detail/197490",
+          "https://www.kurokawa-institute.or.jp/pages/52/"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/197490",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197490",
+        "title": "文化遺産オンライン「短刀〈朱銘貞宗（名物伏見貞宗）／本阿（花押）〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈朱銘貞宗（名物伏見貞宗）／本阿（花押）〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/197490",
+        "title": "文化遺産オンライン「短刀〈朱銘貞宗（名物伏見貞宗）／本阿（花押）〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長30.2 反り0.2 元幅2.6 茎長9.4 （㎝） 1口 兵庫県西宮市苦楽園三番町14-50 重文指定年月日:19380704 国宝指定年月日:19540320 登録年月日: 公益財団法人黒川古文化研究所"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/445",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈朱銘貞宗（名物伏見貞宗）／本阿（花押）〉」（号の由来が不明なこと、水口の加藤家の伝来、刃文、彫物、本阿弥光温の朱銘）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kurokawa-institute.or.jp/pages/52/",
+        "title": "黒川古文化研究所「短刀 無銘（名物 伏見貞宗）」（国宝、刃長30.2cm、梵字の意味、朱銘、伏見城にあったという蔵帳写の記録）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunitsugu-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "来国次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunitsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 32.7,
+    "sori_cm": 0.1,
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "来国次の短刀のなかで、いちばん大ぶり。幅も広く、わずかに反る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/458",
+          "https://online.bunka.go.jp/heritages/detail/192683"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆったりした波に互の目が交じり、沸が華やか。京都の刀工ながら、相模の作風の影響が強い。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/458",
+          "https://online.bunka.go.jp/heritages/detail/192683"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "太い溝と細い溝が、表にも裏にも並んで通る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/458"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/192683",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192683",
+        "title": "文化遺産オンライン「短刀〈銘来国次〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘来国次／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192683",
+        "title": "文化遺産オンライン「短刀〈銘来国次〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長32.7 反り0.1 元幅3.3 茎長9.7 （㎝） 1口 重文指定年月日:19370525 国宝指定年月日:19550202 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/458",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘来国次〉」（姿、刃文、彫物、来国次の短刀のなかで最も大きいこと）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

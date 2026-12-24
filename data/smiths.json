@@ -2340,5 +2340,31 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-chikakage",
+    "name": "近景",
+    "reading": "ちかかげ",
+    "aliases": [
+      "長船近景"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前長船の刀工。長光の門人とみられている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192643",
+        "title": "文化遺産オンライン「太刀〈銘備前国長船住近景／嘉暦二二年□月日〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備前国長船住近景／嘉暦二二年□月日〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/418",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国長船住近景／嘉暦二二年□月日〉」（長光の門と思われること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
