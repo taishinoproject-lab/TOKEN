@@ -27907,7 +27907,7 @@
     ],
     "episodes": [
       {
-        "text": "刀の形や銘を写し取った昔の本『光山押形』にも載る、古くから知られた名品。",
+        "text": "刀の形や銘を写し取った本『光山押形』などにも載る名品。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/589860"
         ]
@@ -28348,7 +28348,7 @@
     "confidence": "confirmed"
   },
   {
-    "id": "bizen-ichimonji-naginata-1",
+    "id": "ichimonji-naginata-1",
     "go": null,
     "go_reading": null,
     "aliases": [],
