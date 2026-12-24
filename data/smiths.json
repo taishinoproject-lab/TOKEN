@@ -5405,5 +5405,25 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-katsumitsu",
+    "name": "勝光",
+    "reading": "かつみつ",
+    "aliases": [
+      "長船勝光"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "室町時代",
+    "description": "室町時代の終わりごろの、備前国（岡山県）の長船派の刀工。宗光と兄弟で、播磨・美作・備前の3国を治めた赤松政則に重く用いられた（栃木県による）。同じ名の刀工が何人いたかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%89%8d%e5%9b%bd%e4%bd%8f%e9%95%b7%e8%88%b9%e5%8b%9d%e5%85%89%e5%ae%97%e5%85%89%e5%82%99%e4%b8%ad%e3%80%80%e6%96%bc%e8%8d%89%e5%a3%81/",
+        "title": "とちぎの文化財「脇指 銘 備前国住長船勝光宗光備中於草壁作」（読み、勝光と宗光の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

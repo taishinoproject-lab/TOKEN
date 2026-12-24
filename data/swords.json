@@ -36769,5 +36769,258 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunimitsu-tachi-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "来国光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "sori_cm": 2.5,
+    "holder_text": "二荒山神社",
+    "provenance": "新井十太夫重之…二荒山神社（寛永19年〔1642〕奉納）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "引きしまった、まっすぐな刃文。刃の中に、短い筋が少し入る。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%9d%a5%e5%9b%bd%e5%85%89%e3%80%91/"
+        ]
+      },
+      {
+        "part": "刀身",
+        "text": "表に「寛永十九」の年と、納めた「新井十太夫重之」の名。裏に、納める先の日光の神の名を刻む。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%9d%a5%e5%9b%bd%e5%85%89%e3%80%91/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "新井十太夫は、大僧正・天海の身内で、家老のような役目を務めたという。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%9d%a5%e5%9b%bd%e5%85%89%e3%80%91/"
+        ]
+      }
+    ],
+    "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%9d%a5%e5%9b%bd%e5%85%89%e3%80%91/",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%9d%a5%e5%9b%bd%e5%85%89%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 来国光」（長さ72.7cm・反り2.5cm、刃文・茎、奉納の文字、新井十太夫の説明、所有者）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6003",
+        "title": "国指定文化財等データベース「太刀〈銘来国光／〉」（指定番号01052、時代、所有者 二荒山神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "taromaru",
+    "go": "太郎丸",
+    "go_reading": "たろうまる",
+    "aliases": [],
+    "blade_type": "大太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "鎌倉時代以前（推定）",
+    "holder_text": "二荒山神社",
+    "story": "二荒山神社に古くから伝わり、「太郎丸」の号で呼ばれている。",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "人が使うには長すぎる大太刀。神社の宝刀の中では、祢々切丸の次に長い。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e5%a4%aa%e9%83%8e%e4%b8%b8%ef%bc%89%e3%80%91/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "焼き入れをしていないので、刃文がない。はじめから、神に納めるために作ったとみられている。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e5%a4%aa%e9%83%8e%e4%b8%b8%ef%bc%89%e3%80%91/"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "柄に巻いた白い糸は、新しく補ったもの。もとから鞘などはなく、刀身だけで納められたらしい。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e5%a4%aa%e9%83%8e%e4%b8%b8%ef%bc%89%e3%80%91/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "昭和49年（1974）に研がれるまで、鞘のないまま、さびにおおわれていたと伝わる。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e5%a4%aa%e9%83%8e%e4%b8%b8%ef%bc%89%e3%80%91/"
+        ]
+      }
+    ],
+    "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e5%a4%aa%e9%83%8e%e4%b8%b8%ef%bc%89%e3%80%91/",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e5%a4%aa%e9%83%8e%e4%b8%b8%ef%bc%89%e3%80%91/",
+        "title": "とちぎの文化財「大太刀 無銘（号太郎丸）」（栃木県指定文化財。号と読み、大きさ、時代の見方、焼きを入れていないこと、来歴、所有者、展示の場所）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-katsumitsu-munemitsu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "備前国住長船勝光宗光備中於草壁作／文明十九年二月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-katsumitsu",
+        "basis": "在銘"
+      },
+      {
+        "smith_id": "osafune-munemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・文明19年（1487）",
+    "sori_cm": 1.6,
+    "holder_text": "日光東照宮",
+    "provenance": "徳川家康…日光東照宮",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "表は、2本の溝の下に、持ち手が三つ又になった剣（三鈷柄剣）を彫る。裏は溝だけ。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%89%8d%e5%9b%bd%e4%bd%8f%e9%95%b7%e8%88%b9%e5%8b%9d%e5%85%89%e5%ae%97%e5%85%89%e5%82%99%e4%b8%ad%e3%80%80%e6%96%bc%e8%8d%89%e5%a3%81/",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5995"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丸い山が並ぶ刃文に、短い筋などの変化がまじる。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%89%8d%e5%9b%bd%e4%bd%8f%e9%95%b7%e8%88%b9%e5%8b%9d%e5%85%89%e5%ae%97%e5%85%89%e5%82%99%e4%b8%ad%e3%80%80%e6%96%bc%e8%8d%89%e5%a3%81/"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「備中於草壁作」とある。備前の刀工2人が、となりの備中国の草壁で作ったという意味。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%89%8d%e5%9b%bd%e4%bd%8f%e9%95%b7%e8%88%b9%e5%8b%9d%e5%85%89%e5%ae%97%e5%85%89%e5%82%99%e4%b8%ad%e3%80%80%e6%96%bc%e8%8d%89%e5%a3%81/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "勝光と宗光は、赤松政則に重んじられた兄弟。草壁に陣を張っていたときに、2人で作った。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%89%8d%e5%9b%bd%e4%bd%8f%e9%95%b7%e8%88%b9%e5%8b%9d%e5%85%89%e5%ae%97%e5%85%89%e5%82%99%e4%b8%ad%e3%80%80%e6%96%bc%e8%8d%89%e5%a3%81/"
+        ]
+      },
+      {
+        "text": "徳川家康が大切にした品として、東照宮に長く伝えられてきた。鐔のない、変わった形の拵が付く。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%89%8d%e5%9b%bd%e4%bd%8f%e9%95%b7%e8%88%b9%e5%8b%9d%e5%85%89%e5%ae%97%e5%85%89%e5%82%99%e4%b8%ad%e3%80%80%e6%96%bc%e8%8d%89%e5%a3%81/"
+        ]
+      }
+    ],
+    "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%89%8d%e5%9b%bd%e4%bd%8f%e9%95%b7%e8%88%b9%e5%8b%9d%e5%85%89%e5%ae%97%e5%85%89%e5%82%99%e4%b8%ad%e3%80%80%e6%96%bc%e8%8d%89%e5%a3%81/",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e8%84%87%e6%8c%87%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%89%8d%e5%9b%bd%e4%bd%8f%e9%95%b7%e8%88%b9%e5%8b%9d%e5%85%89%e5%ae%97%e5%85%89%e5%82%99%e4%b8%ad%e3%80%80%e6%96%bc%e8%8d%89%e5%a3%81/",
+        "title": "とちぎの文化財「脇指 銘 備前国住長船勝光宗光備中於草壁作」（長さ53.6cm・反り1.6cm、地鉄・刃文・彫刻、兄弟の合作、徳川家康の遺愛の品、拵、宝物館での展示、所有者）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5995",
+        "title": "国指定文化財等データベース「脇指〈銘備前国住長船勝光宗光備中於草壁作／文明十九年二月吉日〉」（指定番号01042、長53.6・反1.6、彫刻、「伝徳川家康所用」、所有者 東照宮）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-yasumitsu-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船康光／応永廿二二年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-yasumitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・応永24年（1417）",
+    "sori_cm": 3.3,
+    "holder_text": "二荒山神社",
+    "provenance": "二荒山神社（刀身に天文3年〔1534〕の奉納の文字）",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "長さ108.5cmの大作。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%b7%9e%e9%95%b7%e8%88%b9%e5%ba%b7%e5%85%89%e5%bf%9c%e6%b0%b8%e5%bb%bf%e4%ba%8c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5%e3%80%91/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丸い山と、丁子の実のような形がまじり合う。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%b7%9e%e9%95%b7%e8%88%b9%e5%ba%b7%e5%85%89%e5%bf%9c%e6%b0%b8%e5%bb%bf%e4%ba%8c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5%e3%80%91/"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "太い溝と細い溝を並べて、表と裏に通す。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%b7%9e%e9%95%b7%e8%88%b9%e5%ba%b7%e5%85%89%e5%bf%9c%e6%b0%b8%e5%bb%bf%e4%ba%8c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5%e3%80%91/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "刀身に「奉納」と「天文三年」（1534）の文字がある。作られてから100年あまりのちに、神社へ納められたとみられる。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%b7%9e%e9%95%b7%e8%88%b9%e5%ba%b7%e5%85%89%e5%bf%9c%e6%b0%b8%e5%bb%bf%e4%ba%8c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5%e3%80%91/"
+        ]
+      }
+    ],
+    "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%b7%9e%e9%95%b7%e8%88%b9%e5%ba%b7%e5%85%89%e5%bf%9c%e6%b0%b8%e5%bb%bf%e4%ba%8c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5%e3%80%91/",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%82%99%e5%b7%9e%e9%95%b7%e8%88%b9%e5%ba%b7%e5%85%89%e5%bf%9c%e6%b0%b8%e5%bb%bf%e4%ba%8c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 備州長船康光応永廿二二年二月日」（長さ108.5cm・反り3.3cm、刃文・彫刻、奉納の文字、所有者）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6001",
+        "title": "国指定文化財等データベース「太刀〈銘備州長船康光／応永廿二二年二月日〉」（指定番号01050、時代、所有者 二荒山神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
