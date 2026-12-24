@@ -40070,6 +40070,7 @@
     "go": "小烏丸",
     "go_reading": null,
     "aliases": [],
+    "name_note": "「小烏丸」は寺に伝わる呼び名で、国の指定の名称は「太刀 無銘」。皇室の「小烏丸」（御物）とは、別の太刀。",
     "blade_type": "太刀",
     "mei": "無銘",
     "mei_kind": "無銘",
@@ -40077,7 +40078,7 @@
     "designation": "重要文化財",
     "era": "鎌倉時代",
     "holder_text": "国分寺（飛騨国分寺。岐阜県高山市）",
-    "story": "平家に代々伝わった宝の太刀「小烏丸」だと、寺で伝えられてきた。皇室にある小烏丸（御物）とは、別の太刀。",
+    "story": "寺の年表に、平家に伝わった宝「小烏丸」の太刀として載っている。皇室にある小烏丸（御物）とは、別の太刀。",
     "provenance": "平家（重宝と伝わる）…金森可重…飛騨国分寺（慶長7年〔1602〕寄進）",
     "highlights": [
       {
@@ -40129,6 +40130,7 @@
     "go": "禡祭剣",
     "go_reading": null,
     "aliases": [],
+    "name_note": "国の指定の名称は「剣 無銘」。上杉謙信の「禡祭剣」と呼ばれてきた。",
     "blade_type": "剣",
     "mei": "無銘",
     "mei_kind": "無銘",
@@ -40164,7 +40166,7 @@
     ],
     "episodes": [
       {
-        "text": "星を刻んだ「七星剣」は、日本に少ししか残っていない。この剣はその1つに数えられる。",
+        "text": "7つの星を表した「七星剣」は、日本に少ししか残っていない。この剣はその1つに数えられる。",
         "source_urls": [
           "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1054"
         ]
@@ -40227,7 +40229,7 @@
       },
       {
         "part": "作者",
-        "text": "刀身に銘はない。京都の来派をおこした、国行の作とされる。",
+        "text": "刀身に銘はない。博物館は、京都の来派の、実質的な始まりとされる国行の作とする。",
         "source_urls": [
           "https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-05.html"
         ]
@@ -40235,7 +40237,7 @@
     ],
     "episodes": [
       {
-        "text": "天正17年（1589）6月、伊達政宗は、珍しい鶴と、その鶴をとらえた鷹を、豊臣秀吉に贈った。お返しにもらったのが、この太刀。政宗の愛刀の1つになった。",
+        "text": "天正17年（1589）6月、伊達政宗は、鶴と、その鶴をとらえた鷹を、豊臣秀吉に贈った。お返しにもらったのが、この太刀。政宗の愛刀の1つになった。",
         "source_urls": [
           "https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-05.html"
         ]
@@ -40275,7 +40277,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "背の側の厚みを、途中から落とした「冠落造り」。左文字の作で、この形はほかに知られていないという。",
+        "text": "背の側の厚みを、途中から落とした「冠落造り」。左文字の作では、この1口だけとされる。",
         "source_urls": [
           "https://www.nihontou.or.jp/collection_3.html"
         ]
@@ -40290,7 +40292,7 @@
     ],
     "episodes": [
       {
-        "text": "上杉景勝が愛用した短刀。上杉家の名刀「上杉三十五腰」の1つに数えられる。",
+        "text": "上杉景勝の愛刀とされる短刀。上杉家に伝わり、「上杉三十五腰」の1つに数えられる。",
         "source_urls": [
           "https://www.nihontou.or.jp/collection_3.html"
         ]
@@ -40328,7 +40330,7 @@
     "designation": "不明",
     "era": "鎌倉時代",
     "holder_text": "徳川ミュージアム",
-    "provenance": "細川藤孝…徳川家康…徳川ミュージアム",
+    "provenance": "細川藤孝…徳川家康…水戸徳川家…徳川ミュージアム",
     "highlights": [
       {
         "part": "刀身",
@@ -40376,7 +40378,7 @@
       },
       {
         "url": "https://www.tokugawa.gr.jp/study/research/token/",
-        "title": "徳川ミュージアム「刀剣プロジェクト」（被災した「太刀 児手柏」の調査と、月山貞利による写しの制作、2018年の完成）",
+        "title": "徳川ミュージアム「刀剣プロジェクト」（被災した「太刀 児手柏」〔水戸徳川家伝来〕の調査と、月山貞利による写しの制作、2018年の完成）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -40387,6 +40389,7 @@
     "go": "陰陽丸",
     "go_reading": null,
     "aliases": [],
+    "name_note": "台東区の有形民俗文化財。",
     "blade_type": "大太刀",
     "mei": "不明",
     "attributions": [],
@@ -40412,7 +40415,7 @@
     ],
     "episodes": [
       {
-        "text": "安政5年（1858）、コレラが流行した。神社のある町では、病を追いはらうために、この大太刀が町の中をめぐった。",
+        "text": "安政5年（1858）、コレラが流行した。病を追いはらう行事として、この大太刀が神社の町内をめぐった。",
         "source_urls": [
           "https://www.city.taito.lg.jp/gakushu/shogaigakushu/shakaikyoiku/bunkazai/yuukeiminzokubunkaza/innyoumaru.html"
         ]
@@ -40441,6 +40444,7 @@
     "aliases": [
       "赤松小三郎佩刀"
     ],
+    "name_note": "上田市指定文化財。「佩刀」は、腰に着ける刀のこと。",
     "blade_type": "刀",
     "mei": "殺活応機／赤松小三郎所佩",
     "mei_kind": "銘",
@@ -40452,7 +40456,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "切先は、剣のように両側に刃がある。日本刀では、とても珍しい形。",
+        "text": "切先は、剣のように両側に刃がある。日本刀としては、かなり変わった形。",
         "source_urls": [
           "https://museum.umic.jp/bunkazai/document2/088.php"
         ]
