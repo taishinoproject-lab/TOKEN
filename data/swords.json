@@ -382,6 +382,23 @@
     "holder_text": "皇室（御物・宮内庁侍従職管理）",
     "story": "「鶴丸」の由来ははっきりしない。拵（外装）に鶴丸の文様が使われていたからではないか、と推測されている。ほとんど公開されない皇室の御物で、2009年に東京国立博物館の展覧会に出品されたことがある。",
     "provenance": "北条家→織田信長→三枝勘兵衛→伊達家→明治天皇（明治34年に献上）→宮内庁",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "国永は、京都の五条に住んだとされる平安時代の刀工。いま残る刀は4口だけで、そのなかでも評価が高い。",
+        "source_urls": [
+          "https://www.shirahata-jinja.jp/blog/%E8%B1%86%E7%9F%A5%E8%AD%98/%E7%A5%9E%E7%A4%BE%E6%96%B0%E5%A0%B1%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E3%80%90%E5%88%80%E5%89%A3%E3%81%AF%E8%AA%9E%E3%82%8B%E3%80%80%E3%81%9D%E3%81%AE%E5%8F%82%E6%8B%BE%E5%A3%B1%EF%BD%9E%E8%97%A4/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "織田信長の家臣の三枝勘兵衛が手放したあと、しばらく京都の藤森神社にあったと伝わる。毎年5月5日の藤森祭では、神前に供えられていたという。",
+        "source_urls": [
+          "https://www.shirahata-jinja.jp/blog/%E8%B1%86%E7%9F%A5%E8%AD%98/%E7%A5%9E%E7%A4%BE%E6%96%B0%E5%A0%B1%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E3%80%90%E5%88%80%E5%89%A3%E3%81%AF%E8%AA%9E%E3%82%8B%E3%80%80%E3%81%9D%E3%81%AE%E5%8F%82%E6%8B%BE%E5%A3%B1%EF%BD%9E%E8%97%A4/"
+        ]
+      }
+    ],
     "access_note": {
       "text": "皇室の御物です。2009年に、東京国立博物館の特別展「皇室の名宝」に出品されました。",
       "source_urls": [
@@ -406,7 +423,7 @@
       },
       {
         "url": "https://www.shirahata-jinja.jp/blog/%E8%B1%86%E7%9F%A5%E8%AD%98/%E7%A5%9E%E7%A4%BE%E6%96%B0%E5%A0%B1%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E3%80%90%E5%88%80%E5%89%A3%E3%81%AF%E8%AA%9E%E3%82%8B%E3%80%80%E3%81%9D%E3%81%AE%E5%8F%82%E6%8B%BE%E5%A3%B1%EF%BD%9E%E8%97%A4/",
-        "title": "白旗神社（神奈川県藤沢市）による『神社新報』2023年1月30日号コラムの紹介（号の由来は不明で拵の鶴丸文によるとの推測、北条家・織田信長・三枝勘兵衛・伊達家の伝来、明治34年に明治天皇へ献上との記載）",
+        "title": "白旗神社（神奈川県藤沢市）による『神社新報』2023年1月30日号コラムの紹介（号の由来は不明で拵の鶴丸文によるとの推測、北条家・織田信長・三枝勘兵衛・伊達家の伝来、明治34年に明治天皇へ献上との記載。作者の国永と、藤森神社にあったという言い伝え）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -1022,7 +1039,20 @@
     "holder_text": "個人蔵",
     "story": "刀身に二筋の樋があることに由来。豊臣秀吉が所蔵した太閤御物であり、大坂貞宗とも呼ばれる。",
     "provenance": "豊臣秀吉→結城秀康→松平忠直→松平光長→松平宣富(津山藩)→個人蔵",
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/184082",
+        "title": "文化遺産オンライン「刀〈無銘貞宗（名物二筋樋貞宗）〉」（重要文化財、貞宗の作、鎌倉時代。所有者の記載はない）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀〈無銘貞宗（名物二筋樋貞宗）／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/184082",
+        "title": "文化遺産オンライン「刀〈無銘貞宗（名物二筋樋貞宗）〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 重文指定年月日:19531114 国宝指定年月日: 登録年月日:"
+      }
+    ],
     "confidence": "unverified"
   },
   {
@@ -2282,10 +2312,27 @@
     "sori_cm": 1.4,
     "holder_text": "永青文庫",
     "story": "細川忠興の愛刀。家臣36人をこの刀で手討ちにしたことから、三十六歌仙にちなんで名づけられたと伝えられる（確かな史料はない）。黒い鮫革を研ぎ出した拵（外装）は「歌仙拵」と呼ばれ、肥後拵の手本になった。",
+    "highlights": [
+      {
+        "part": "作者",
+        "text": "作者は、二代目の兼定。室町時代の後期に、美濃国の関（いまの岐阜県関市）で活躍した名工で、「之定」とも呼ばれる。",
+        "source_urls": [
+          "https://www.eiseibunko.com/end_exhibition/2016.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "「歌仙拵」は、江戸時代の前期に作られた外装。黒い漆を塗った鮫革を、研ぎ出して仕上げている。刀身と別の時期に展示されたこともある。",
+        "source_urls": [
+          "https://www.eiseibunko.com/end_exhibition/2016.html",
+          "https://www.pref.kumamoto.jp/site/museum/129243.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.eiseibunko.com/end_exhibition/2016.html",
-        "title": "永青文庫 過去の展覧会（2016年度）夏季展「歌仙兼定登場」（「刀 銘 濃州関住兼定作（歌仙兼定） 室町時代（16世紀）」、二代兼定（之定）作・細川忠興の愛刀との記載）",
+        "title": "永青文庫 過去の展覧会（2016年度）夏季展「歌仙兼定登場」（「刀 銘 濃州関住兼定作（歌仙兼定） 室町時代（16世紀）」、二代兼定（之定）作・細川忠興の愛刀との記載。作者の二代兼定（之定）と、歌仙拵が肥後拵の手本になったこと）",
         "retrieved_at": "2026-11-16"
       },
       {
@@ -2307,6 +2354,11 @@
         "url": "https://www.museum.or.jp/modules/topics/index.php?action=view&id=849",
         "title": "インターネットミュージアム「歌仙兼定登場」レポート（永青文庫。家臣36人を手打ちにした伝承から三十六歌仙にちなむ号、裏づける資料はないとの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.pref.kumamoto.jp/site/museum/129243.html",
+        "title": "熊本県立美術館「細川コレクション 雅―細川家の歴史と美―」（2022年）（歌仙拵は江戸時代前期（17世紀）。刀身と歌仙拵の展示期間が別々だったこと）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -2597,9 +2649,9 @@
     "aliases": [],
     "blade_type": "薙刀",
     "mei": "平鎮教",
+    "mei_kind": "銘",
     "attributions": [],
     "designation": "未指定",
-    "mei_kind": "銘",
     "era": "室町時代",
     "blade_length_cm": 69.0,
     "holder_venue_id": "fukuoka-city-museum",
@@ -4564,6 +4616,23 @@
     "holder_text": "佐野美術館",
     "story": "由来は、はっきり分かっていない。「火車」は人の亡骸を奪うという猫のような妖怪で、それを斬った刀ではないかという推測がある。上杉謙信の愛用品と伝えられ、謙信好みの拵（外装）も残っている。",
     "provenance": "上杉謙信（と伝える）→上杉家→佐野美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "相模（いまの神奈川県）の刀工・広光の名と、康安2年（1362）10月の日付が刻まれている。",
+        "source_urls": [
+          "https://sanobi.or.jp/exhibition/japaneseswords_2026/"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "黒い漆塗りの外装が、刀身と一緒に伝わる。外装は刀身よりも新しい、室町時代のもの。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo30.pdf",
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/101meitou.htm"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://sanobi.or.jp/exhibition/japaneseswords_2026/",
@@ -4585,6 +4654,16 @@
         "url": "https://intojapanwaraku.com/craft/112586/",
         "title": "和樂web（火車切広光の号の由来は確かな話が残らず、妖怪「火車」を斬ったとの推測があること、佐野美術館の図録によると上杉謙信の愛用品とされることの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo30.pdf",
+        "title": "米沢市上杉博物館 年報 VOL.30（平成29年度）（特別展「上杉家の名刀と三十五腰」の出品一覧。刀身は南北朝時代、拵は室町時代）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/101meitou.htm",
+        "title": "米沢市上杉博物館 特別展「上杉家の名刀と三十五腰」（2017年）（「附 黒漆打刀拵（号 火車切）」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -8538,6 +8617,7 @@
     ],
     "designation": "不明",
     "era": "鎌倉時代（14世紀）",
+    "blade_length_cm": 68.5,
     "holder_venue_id": "shozokan",
     "holder_text": "皇居三の丸尚蔵館",
     "provenance": "木下勝俊→徳川家康→池田輝政→池田光政→徳川家綱→徳川将軍家→明治天皇（明治20年に徳川家達が献上）→皇居三の丸尚蔵館",
@@ -8549,7 +8629,7 @@
       },
       {
         "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/267744.pdf",
-        "title": "ふくやま美術館「正宗十哲―名刀匠正宗とその弟子たち―」出品目録（伝来の欄に「木下勝俊→徳川家康→池田輝政・光政→徳川家綱→明治天皇」）",
+        "title": "ふくやま美術館「正宗十哲―名刀匠正宗とその弟子たち―」出品目録（伝来の欄に「木下勝俊→徳川家康→池田輝政・光政→徳川家綱→明治天皇」。刃長68.5cm）",
         "retrieved_at": "2026-12-22"
       },
       {
@@ -8566,12 +8646,23 @@
     "go_reading": "からかしわ",
     "aliases": [],
     "blade_type": "太刀",
-    "mei": "不明",
+    "mei": "長谷部国信",
+    "mei_kind": "銘",
     "attributions": [],
     "designation": "重要美術品",
+    "era": "南北朝時代",
     "holder_text": "個人蔵",
     "story": "刀身の全体に広がる刃文が、「唐柏」とも呼ばれる唐胡麻の葉や実の模様に似ていることから付いた名とされる。上杉謙信・景勝の愛刀で、上杉家の名刀を選んだ「上杉三十五腰」の一つ。",
     "provenance": "上杉謙信→上杉景勝→上杉家→個人",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "種類は太刀だが、刃を上にして腰に差す「打刀」用の外装が付く。黒い漆塗り。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/101meitou.htm"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
@@ -8587,6 +8678,16 @@
         "url": "https://intojapanwaraku.com/rock/craft-rock/101219/",
         "title": "和樂web（皆焼の刃文が唐胡麻の葉や実に似ることによる号、上杉謙信・景勝の愛刀、上杉三十五腰の一つとの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo30.pdf",
+        "title": "米沢市上杉博物館 年報 VOL.30（平成29年度）（特別展「上杉家の名刀と三十五腰」の出品一覧。「重美 太刀 銘 長谷部国信（からかしわ） 南北朝時代 個人」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/101meitou.htm",
+        "title": "米沢市上杉博物館 特別展「上杉家の名刀と三十五腰」（2017年）（「重要美術品 太刀 銘 長谷部国信（号 唐柏）附 黒漆打刀拵（個人蔵）」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -9972,11 +10073,20 @@
     "holder_text": "個人蔵",
     "story": "銘に「山伏之時」とあり、国広が山伏だった天正12年（1584）に造ったことを伝える。",
     "provenance": "飯田祐安（銘に「太刀主」とある）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "日向（いまの宮崎県）の古屋で、山伏だったころに作ったこと、天正12年（1584）2月の日付、刀の主・飯田祐安の名までが刻まれている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6545"
+        ]
+      }
+    ],
     "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6545",
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6545",
-        "title": "国指定文化財等データベース「太刀〈銘日州古屋之住国広山伏之時造之／天正十二年二月彼岸／太刀主日向国住飯田新七良藤原祐安〉」（重要文化財、桃山時代、1584年、所有者は個人。号の記載はない）",
+        "title": "国指定文化財等データベース「太刀〈銘日州古屋之住国広山伏之時造之／天正十二年二月彼岸／太刀主日向国住飯田新七良藤原祐安〉」（重要文化財、桃山時代、1584年、所有者は個人。号の記載はない。銘の全文）",
         "retrieved_at": "2026-12-22"
       },
       {
