@@ -444,6 +444,14 @@
     "holder_text": "皇室（御物・宮内庁侍従職管理）",
     "story": "「鶴丸」の由来ははっきりしない。拵（外装）に鶴丸の文様が使われていたからではないか、と推測されている。ほとんど公開されない皇室の御物で、2009年に東京国立博物館の展覧会に出品されたことがある。",
     "provenance": "北条家→織田信長→三枝勘兵衛→伊達家→明治天皇（明治34年に献上）→宮内庁",
+    "episodes": [
+      {
+        "text": "本物はほとんど公開されないが、姿をまねて作った「写し」なら見られるところがある。京都の藤森神社に奉納され、宝物殿に展示されている。",
+        "source_urls": [
+          "https://fujinomorijinjya.or.jp/guide/"
+        ]
+      }
+    ],
     "access_note": {
       "text": "皇室の御物です。2009年に、東京国立博物館の特別展「皇室の名宝」に出品されました。",
       "source_urls": [
@@ -470,6 +478,11 @@
         "url": "https://www.shirahata-jinja.jp/blog/%E8%B1%86%E7%9F%A5%E8%AD%98/%E7%A5%9E%E7%A4%BE%E6%96%B0%E5%A0%B1%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E3%80%90%E5%88%80%E5%89%A3%E3%81%AF%E8%AA%9E%E3%82%8B%E3%80%80%E3%81%9D%E3%81%AE%E5%8F%82%E6%8B%BE%E5%A3%B1%EF%BD%9E%E8%97%A4/",
         "title": "白旗神社（神奈川県藤沢市）による『神社新報』2023年1月30日号コラムの紹介（号の由来は不明で拵の鶴丸文によるとの推測、北条家・織田信長・三枝勘兵衛・伊達家の伝来、明治34年に明治天皇へ献上との記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://fujinomorijinjya.or.jp/guide/",
+        "title": "藤森神社「境内案内」（近年奉納された太刀「鶴丸」の写し刀を、宝物殿に展示しているとの記載）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -4561,6 +4574,12 @@
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/touken2025/"
         ]
+      },
+      {
+        "text": "延宝9年（1681）、尾張徳川家の跡継ぎだった綱誠が、自分で差すためという名目で、152両あまりを払って買った。ところが、差すのに必要な外装は一度も作られなかったらしい。持ち主だった家を助けるための買い物だったのでは、とみる研究がある。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/47_1-%E8%AB%96%E6%96%87%EF%BC%8F%E5%8E%9F%E5%8F%B2%E5%BD%A6.pdf"
+        ]
       }
     ],
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e9%8a%98-%e6%9c%ac%e4%bd%9c%e9%95%b7%e7%be%a9%e5%a4%a9%e6%ad%a3%e5%8d%81%e5%85%ab%e5%b9%b4%e5%ba%9a%e5%88%81%e4%ba%94%e6%9c%88%e4%b8%89%e6%97%a5%e3%83%8b%e4%b9%9d%e5%b7%9e%e6%97%a5/",
@@ -4603,6 +4622,11 @@
         "url": "https://www.tokugawa-art-museum.jp/touken2025/",
         "title": "徳川美術館「時をかける名刀」特設ページ（本作長義の姿と銘文、山姥切国広の手本と考えられること）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/47_1-%E8%AB%96%E6%96%87%EF%BC%8F%E5%8E%9F%E5%8F%B2%E5%BD%A6.pdf",
+        "title": "徳川美術館『金鯱叢書』第47輯 原史彦の論文（PDF。延宝9年に綱誠の「御指料之御用」として152両1分で購入した記録、外装を作った記録がないこと、購入の事情の推測）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -5260,6 +5284,7 @@
     "holder_venue_id": "sano-art-museum",
     "holder_text": "佐野美術館",
     "story": "松井佐渡守が所持していたことから、この名で呼ばれる。",
+    "provenance": "松井康之→松井興長→徳川将軍家→紀州徳川家→佐野美術館",
     "highlights": [
       {
         "part": "刃文",
@@ -5273,6 +5298,14 @@
         "text": "茎に朱の文字が入る。裏に「義弘」、表に鑑定した本阿弥家の名がある。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/165425"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "名のもとになった松井家とのつながりは、今も続く。2026年の展覧会で、佐野美術館は、熊本の地震で大きな被害を受けた「松井文庫」のための募金箱を置いた。来館者から集まった約27万円が、文庫に届けられた。",
+        "source_urls": [
+          "https://sanobi.or.jp/information/matsui-bunko/"
         ]
       }
     ],
@@ -5295,6 +5328,16 @@
         "title": "文化遺産オンライン「刀〈朱銘義弘（名物松井郷）／本阿（花押）〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "長69.4 反1.8 （㎝） 1口 静岡県三島市中田町1-43 重文指定年月日:19540320 国宝指定年月日: 登録年月日: 公益財団法人佐野美術館"
+      },
+      {
+        "url": "https://sanobi.or.jp/information/matsui-bunko/",
+        "title": "佐野美術館「松井文庫募金ご報告とお礼」（2026年11月10日。松井江にゆかりのある松井文庫への募金）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/267744.pdf",
+        "title": "ふくやま美術館「正宗十哲―名刀匠正宗とその弟子たち―」出品目録（No.30 名物松井江。伝来の欄に「松井康之・興長→徳川将軍家→紀州徳川家」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -8648,6 +8691,7 @@
     "holder_venue_id": "mitsui-memorial-museum",
     "holder_text": "三井記念美術館",
     "story": "水野日向守が所持していたことから、この名で呼ばれる。",
+    "provenance": "石田三成→福原直高→水野勝成→紀州徳川家→三井記念美術館",
     "highlights": [
       {
         "part": "刃文",
@@ -8664,6 +8708,15 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "もとは石田三成の刀で、三成が妹の夫の福原直高に与えた。関ヶ原の戦いのとき、敵の東軍にいた水野勝成が、これを奪い取った。",
+        "source_urls": [
+          "https://www.mitsui-museum.jp/collection/collection.html",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/356"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/149941",
     "sources": [
       {
@@ -8677,6 +8730,16 @@
         "title": "文化遺産オンライン「短刀〈無銘正宗（名物日向正宗）〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "身長24.7 反りなし 元幅2.2 茎長9.4 （㎝） 1口 三井記念美術館 東京都中央区日本橋室町2-1-1三井本館7階 重文指定年月日:19410703 国宝指定年月日:19521122 登録年月日: 公益財団法人三井文庫"
+      },
+      {
+        "url": "https://www.mitsui-museum.jp/collection/collection.html",
+        "title": "三井記念美術館「主な収蔵品」（名物日向正宗。石田三成から福原直高、関ヶ原のときに水野勝成、のちに紀州徳川家へ渡ったこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/356",
+        "title": "国指定文化財等データベース「短刀〈無銘正宗（名物日向正宗）〉」（国宝。石田三成・福原直高・水野勝成・紀州徳川家の伝来）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -8785,6 +8848,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "上杉景勝が自分の手で書いた刀の目録（国宝「上杉家文書」のなかの一つ）に、「山てうもう」と書かれている。「さんちょうもう」とも呼ばれるのは、このため。号のもとには、野山が燃えるような刃文だから、という説もある。",
+        "source_urls": [
+          "https://www.city.setouchi.lg.jp/soshiki/89/1303.html"
+        ]
+      }
+    ],
     "access_note": {
       "text": "常設展示はなく、備前長船刀剣博物館で年に1回ほど公開されます。",
       "source_urls": [
@@ -8819,6 +8890,11 @@
         "url": "https://www.okayama-kanko.jp/okatabi/detail_1723.html",
         "title": "岡山県観光連盟「山鳥毛は何故見る人々を魅了するのか？」（刃文が山鳥の羽毛に似る号の由来、上杉家から昭和初期に個人の収集家に渡ったこと、寄付を募って2020年に瀬戸内市が購入したことの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/soshiki/89/1303.html",
+        "title": "瀬戸内市「山鳥毛里帰りプロジェクト」の質問と答え（上杉景勝の腰物目録の「山てうもう」の表記、「さんちょうもう」の呼び方、号の由来の2つの説）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -8929,6 +9005,12 @@
         "source_urls": [
           "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ",
           "https://online.bunka.go.jp/heritages/detail/154821"
+        ]
+      },
+      {
+        "text": "同じ「秩父大菩薩」の文字を彫った太刀が、もう1口ある。景光と景政が作ったもので、いまは皇室の御物。2口とも、秩父神社に納められた刀だったと考えられている。",
+        "source_urls": [
+          "https://saitama-rekimin.spec.ed.jp/%E5%8F%8E%E8%94%B5%E8%B3%87%E6%96%99/%E3%83%99%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/%E7%9F%AD%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%99%AF%E5%85%89"
         ]
       }
     ],
@@ -10746,6 +10828,20 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "試し切りで人の膝まで斬り下げたので「膝丸」と呼ばれたという。『平家物語』には、のちに土蜘蛛を退治して「蜘蛛切」に名が変わったとある。兄弟の刀とされる「髭切」とともに、源氏が代々受け継いだと伝わる。",
+        "source_urls": [
+          "https://ja.kyoto.travel/event/single.php?event_id=15855"
+        ]
+      },
+      {
+        "text": "2018年の展覧会の前の調査で、しまっていた箱が、別の刀のものだと分かった。大覚寺は2020年に広く寄付を募り、箱や白木の鞘を新しく作った。寄付した人たちの名は箱と巻物に記され、刀と一緒に納められている。",
+        "source_urls": [
+          "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
+        ]
+      }
+    ],
     "official_image_url": "https://www.daikakuji.or.jp/usumidori-hizamaru-official/",
     "sources": [
       {
@@ -10767,6 +10863,11 @@
         "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
         "title": "京都国立博物館 特別展「京のかたな」（2018年）出品一覧（「165 重文 太刀 銘□忠（名物膝丸・薄緑） 鎌倉時代 13世紀 京都・大覚寺」）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://ja.kyoto.travel/event/single.php?event_id=15855",
+        "title": "京都市観光協会「京の冬の旅」（2027年）の案内（膝丸・蜘蛛切の名の言い伝え、源氏が代々受け継いだという伝え、髭切と兄弟の刀とされること）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -11494,6 +11595,15 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "名のもとになった「秋田城介」は、豊臣秀吉にも仕えた武将・秋田実季。江戸時代に名刀を集めて書きとめた『享保名物帳』には載っていないが、のちの持ち主の小笠原家で、家の名物として大切にされた。",
+        "source_urls": [
+          "https://www.kyohaku.go.jp/jp/torarin/blog/2017/06/20170623.html",
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0"
+        ]
+      }
+    ],
     "official_image_url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0",
     "image": {
       "file": "akita-toshiro.jpg",
@@ -11525,6 +11635,11 @@
         "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2459?locale=ja",
         "title": "ColBase「短刀 銘吉光（名物秋田藤四郎）」（京都国立博物館、E甲459、重要文化財。写真）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2017/06/20170623.html",
+        "title": "京都国立博物館 虎ブログ（2017年6月23日。秋田藤四郎の号のもとが、豊臣秀吉にも仕えた秋田実季であるとの解説）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
