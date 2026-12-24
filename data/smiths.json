@@ -5258,5 +5258,52 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "hisakuni-koan",
+    "name": "久国",
+    "reading": "ひさくに",
+    "aliases": [],
+    "era": "鎌倉時代",
+    "description": "弘安3年（1280）の剣を作った刀工。日向国か大隅国（宮崎県・鹿児島県）に住んだとされ、粟田口久国の子とみる説がある（栃木県による）。作風は、古い時代の波平の刀に近いという。粟田口派の久国とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%89%A3%E3%80%80%E9%8A%98%E3%80%80%E4%B9%85%E5%9B%BD%E3%80%80%E5%BC%98%E5%AE%89%E4%B8%89%E5%B9%B4%E4%B8%89%E6%9C%88%E6%97%A5%E3%80%80%E9%99%84%E3%80%80%E9%87%91%E9%8A%85%E5%AE%9D%E5%89%A3/",
+        "title": "とちぎの文化財「剣 銘 久国 弘安三年三月日 附 金銅宝剣拵」（読み、久国の説明）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5994",
+        "title": "国指定文化財等データベース「剣〈銘久国弘安三年三月日／〉」（作者、時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-nagamoto",
+    "name": "長元",
+    "reading": "ながもと",
+    "aliases": [
+      "長船長元"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国（岡山県）の長船派の刀工。長光の弟子で、残っている作品は少ない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/154488",
+        "title": "文化遺産オンライン「太刀〈銘長元〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘長元／〉"
+      },
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041890/1004966/1020898.html",
+        "title": "静岡県「しずおか文化財ナビ 太刀＜銘長元＞」（長光の弟子であること、作品が少ないこと）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
