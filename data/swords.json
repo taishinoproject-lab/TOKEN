@@ -211,24 +211,18 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "細身の太刀。兄弟の刀とされる大覚寺の「薄緑（膝丸）」と、見分けにくいほどよく似ている。",
+        "text": "切先は小さく、反りは手元のほうに付く。大覚寺の「薄緑（膝丸）」とも共通する、古い時代らしい太刀姿。",
         "source_urls": [
-          "https://plus.kyoto.travel/entry/touken"
-        ]
-      },
-      {
-        "part": "茎",
-        "text": "茎のいちばん下が、段になっている。よく似た膝丸と見分けるときの手がかり。",
-        "source_urls": [
-          "https://plus.kyoto.travel/entry/touken"
+          "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
         ]
       },
       {
         "part": "銘",
-        "text": "作者の名は、国の指定では「安綱」。京都国立博物館の2015年の展示では「国綱」と紹介された。",
+        "text": "作者の名は、国の指定では「安綱」。京都国立博物館の展示（2015年・2026年）では「国綱」と紹介された。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6245",
-          "https://www.kyohaku.go.jp/old/jp/theme/floor1_1/f1_1_koremade/token_2015.html"
+          "https://www.kyohaku.go.jp/old/jp/theme/floor1_1/f1_1_koremade/token_2015.html",
+          "https://www.kyohaku.go.jp/jp/torarin/blog/2026/05/260527.html"
         ]
       }
     ],
@@ -259,11 +253,6 @@
         "retrieved_at": "2026-12-23"
       },
       {
-        "url": "https://plus.kyoto.travel/entry/touken",
-        "title": "京都市観光協会「京都観光Naviぷらす」鬼切丸（髭切）と薄緑（膝丸）の公開の紹介（細身の姿、膝丸とよく似ていること、茎の下の端の違い）",
-        "retrieved_at": "2026-12-24"
-      },
-      {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6245",
         "title": "国指定文化財等データベース（文化庁）「太刀〈銘安綱（鬼切）〉」（重要文化財、作者「安綱」、所有者「北野天満宮」）",
         "retrieved_at": "2026-12-24"
@@ -271,6 +260,16 @@
       {
         "url": "https://www.kyohaku.go.jp/old/jp/theme/floor1_1/f1_1_koremade/token_2015.html",
         "title": "京都国立博物館 特集陳列「刀剣を楽しむ─名物刀を中心に─」（2015年）（「髭切」を「太刀 銘国綱」北野天満宮蔵と記載）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.daikakuji.or.jp/usumidori-hizamaru-official/",
+        "title": "大覚寺「薄緑(膝丸)公式HP」（北野天満宮の髭切と膝丸に共通する、小さな切先と、腰元で反る姿）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2026/05/260527.html",
+        "title": "京都国立博物館「虎ブログ」（2026年の特別展「北野天神」で「重要文化財 太刀 国綱ト銘ガアル（鬼切丸・髭切）」と紹介）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -3379,9 +3378,10 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "反りのない、奈良時代のまっすぐな刀。刀身に厚みがあり、よい状態で残っている。",
+        "text": "奈良時代の、ほぼまっすぐな刀。ごくわずかに刃のほうへ反る。刀身に厚みがあり、よい状態で残っている。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/577170"
+          "https://online.bunka.go.jp/heritages/detail/577170",
+          "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
         ]
       },
       {
@@ -3438,7 +3438,7 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja",
-        "title": "e国宝「直刀 無銘（号水龍剣）」（東京国立博物館、F-262）（刀身の刃長62.3cm、刃文、茎の穴、明治5年に明治天皇の元に取り寄せられたこと）",
+        "title": "e国宝「直刀 無銘（号水龍剣）」（東京国立博物館、F-262）（刀身の刃長62.3cm、わずかな内反り、刃文、茎の穴、明治5年に明治天皇の元に取り寄せられたこと）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -4769,7 +4769,7 @@
         ]
       },
       {
-        "text": "3代将軍・家光の長女の千代姫と、徳川光友の婚礼を祝う贈り物だった。",
+        "text": "贈られたのは、婚礼の祝いとして。光友は、家光の長女・千代姫を妻に迎えた。",
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e9%83%b7%e7%be%a9%e5%bc%98%e3%80%80%e5%90%8d%e7%89%a9-%e4%ba%94%e6%9c%88%e9%9b%a8%e9%83%b7/"
         ]
@@ -4941,7 +4941,7 @@
       },
       {
         "part": "姿",
-        "text": "長さは21.8cm。短いわりに幅が広く、刀身は薄い。反りはない。",
+        "text": "長さは21.8cm。幅が広く、刀身は薄い。反りはない。",
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e5%90%89%e5%85%89%e3%80%80%e5%90%8d%e7%89%a9-%e5%ba%96%e4%b8%81%e8%97%a4%e5%9b%9b%e9%83%8e/"
         ]
@@ -5460,7 +5460,8 @@
         "part": "姿",
         "text": "笹の葉のような形の「大笹穂槍」。穂先の刃だけで、43.6cmある。",
         "source_urls": [
-          "https://www.sanobi.or.jp/wp/wp-content/uploads/2017/01/katana2016_mokuroku_k.pdf"
+          "https://sanobi.or.jp/exhibition/japaneseswords_2026/",
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html"
         ]
       },
       {
@@ -5504,6 +5505,11 @@
         "url": "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html",
         "title": "桑名市観光サイト「刀剣をめぐる桑名旅」（「天下三名槍」の一つであること。作者の藤原正真が村正の一派であること）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html",
+        "title": "静岡県「しずおか文化財ナビ」槍 名物蜻蛉切（県指定の工芸品。長さ一尺四寸四分〔約43.6cm〕、藤原正真作、本多忠勝所持）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
