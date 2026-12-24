@@ -6209,5 +6209,52 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "chu-aoe-tsunetsugu",
+    "name": "恒次",
+    "reading": "つねつぐ",
+    "aliases": [
+      "青江恒次"
+    ],
+    "school": "青江派",
+    "province": "備中国",
+    "era": "鎌倉時代",
+    "description": "備中国（岡山県）の青江派の刀工。九州国立博物館は、「中青江」から「末青江」にかけての時期の人としている。同じ名の刀工が何人もいるとされるので、数珠丸の作者の恒次とは分けて登録した。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/593283",
+        "title": "文化遺産オンライン「太刀 銘 恒次」（作者の表記「恒次」、読み、青江派の刀工であること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 恒次 たち めい つねつぐ その他 恒次 制作地：備中国 鎌倉時代 13世紀 鉄 鍛造 刃長75.6 反3.0 1口"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shikkake",
+    "name": "尻懸派",
+    "reading": "しっかけは",
+    "aliases": [
+      "尻懸"
+    ],
+    "school": "尻懸派",
+    "province": "大和国",
+    "era": "鎌倉時代",
+    "description": "個人ではなく、大和国（奈良県）の尻懸派を表す登録。いまの天理市の尻懸を本拠にしたと伝わり、則長が事実上の祖とされる（九州国立博物館の解説による）。個人が特定できない作の帰属先として使う。読みは、東京国立博物館の公開データの「しっかけ」による。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/526254",
+        "title": "文化遺産オンライン「太刀 無銘」（作者の表記「尻懸派」、則長を祖とすること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 無銘 たち むめい その他 尻懸派 制作地：大和国 鎌倉時代 13世紀 鉄 鍛造 刃長72.2 反1.8 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-59?locale=ja",
+        "title": "ColBase「太刀 銘 大和則長作」（東京国立博物館、F-59。「しっかけ」の読み）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

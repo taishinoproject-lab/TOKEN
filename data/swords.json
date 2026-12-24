@@ -44021,5 +44021,375 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "senjuin-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "senjuin",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 94.7,
+    "sori_cm": 3.1,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "刃だけで94.7cmもある、長い太刀。手元の反りも高い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/604409"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文のふちに、もう1本、2本と線が重なって見えるところ（二重刃・三重刃）がある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/604409"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "さびて朽ちたところが多いが、長さはほぼ作られたときのまま。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/604409"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "大和国（奈良県）の刀工の中で、いちばん早くから刀を作っていた一派が千手院。平安時代の終わりごろに始まったとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/604409"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F74?locale=ja",
+    "image": {
+      "file": "senjuin-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F74?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/604409",
+        "title": "文化遺産オンライン「太刀 無銘」（作者の表記「千手院派」、時代、寸法、姿・刃文・茎、千手院派の説明）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 無銘 たち むめい その他 千手院派 制作地：大和国 鎌倉時代 13世紀 鉄 鍛造 刃長94.7 反3.1 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F74?locale=ja",
+        "title": "ColBase「無銘 太刀」（九州国立博物館、F74。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chu-aoe-tsunetsugu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "恒次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "chu-aoe-tsunetsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 75.6,
+    "sori_cm": 3.0,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「恒次」の2字は、茎の真ん中でなく、背のほうに寄る。青江派らしい銘の切り方。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/593283"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "滑り止めのやすり目が、大きく斜めに傾く。これも青江派の見分けどころ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/593283"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "落ち着いた、まっすぐな刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/593283"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "青江派は、質のよい砂鉄がとれる備中国（岡山県）で栄えた。「次」の字を名前に受けつぐ刀工が多い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/593283"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F75?locale=ja",
+    "image": {
+      "file": "chu-aoe-tsunetsugu-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F75?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/593283",
+        "title": "文化遺産オンライン「太刀 銘 恒次」（銘、時代、寸法、姿・刃文・茎と銘の位置、青江派の説明）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 恒次 たち めい つねつぐ その他 恒次 制作地：備中国 鎌倉時代 13世紀 鉄 鍛造 刃長75.6 反3.0 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F75?locale=ja",
+        "title": "ColBase「太刀 銘 恒次」（九州国立博物館、F75。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-yoshitsugu-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "吉次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "aoe-yoshitsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 80.8,
+    "sori_cm": 2.9,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さは80cmをこえるのに、幅は細い。高く反った、すらりとした太刀。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526517"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "長めの茎が、作られたときのまま残る。先へ向かって細くなり、刃の側がふくらむ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526517"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、ゆるい波がまじる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526517"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F76?locale=ja",
+    "image": {
+      "file": "aoe-yoshitsugu-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F76?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/526517",
+        "title": "文化遺産オンライン「太刀 銘 吉次」（銘、時代、寸法、姿・刃文・茎、中青江の代表的な刀工であること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 銘 吉次 たち めい よしつぐ その他 吉次 制作地：備中国 鎌倉時代 13世紀 鉄 鍛造 刃長80.8 反2.9 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F76?locale=ja",
+        "title": "ColBase「太刀 銘 吉次」（九州国立博物館、F76。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shikkake-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "shikkake",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 72.2,
+    "sori_cm": 1.8,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、頭のそろった丸い山（互の目）が並ぶ。尻懸派の目印とされる形。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526254"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "金の粉で書いた文字が、ごくわずかに残る。1981年の鞘の書き付けには、文字がまだ残っていたとある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526254"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長い太刀を大きく切り詰めたもの。反りはやや浅い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526254"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "明治から昭和にかけて名の知られた刀の研師・本阿弥光遜が、尻懸派の則長の作と鑑定した。館は、尻懸派の作とみるのは妥当だとしている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/526254"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F78?locale=ja",
+    "image": {
+      "file": "shikkake-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F78?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/526254",
+        "title": "文化遺産オンライン「太刀 無銘」（作者の表記「尻懸派」、時代、寸法、刃文、本阿弥光遜の鑑定と金粉の銘、館の見方）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀 無銘 たち むめい その他 尻懸派 制作地：大和国 鎌倉時代 13世紀 鉄 鍛造 刃長72.2 反1.8 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F78?locale=ja",
+        "title": "ColBase「無銘 太刀」（九州国立博物館、F78。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hatakeda-sanemori-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "hatakeda-sanemori",
+        "basis": "伝"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 65.2,
+    "sori_cm": 1.4,
+    "holder_venue_id": "kyushu-national-museum",
+    "holder_text": "九州国立博物館",
+    "provenance": "北﨑徹郎→九州国立博物館（寄贈）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丸い頭の丁子がにぎやかに並ぶ。中ほどには、おたまじゃくしのような形（蛙子丁子）もある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/578782"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "ほっそりして、切先は小さい。大きく切り詰められ、銘は残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/578782"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "畠田派の名工・真守の作とも伝わる。ただ、畠田派と隣の長船派は作風がよく似ていて、銘のない刀の作者を決めるのはとても難しい。館も「長船派もしくは畠田派」としている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/578782"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F79?locale=ja",
+    "image": {
+      "file": "hatakeda-sanemori-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F79?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-25"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/578782",
+        "title": "文化遺産オンライン「刀 無銘」（作者の表記「長船派もしくは畠田派」、時代、寸法、刃文、畠田真守の作とも伝わること）",
+        "retrieved_at": "2026-12-25",
+        "quote": "刀 無銘 かたな むめい その他 長船派もしくは畠田派 制作地：備前国 鎌倉時代 13世紀 鉄 鍛造 刃長65.2 反1.4 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F79?locale=ja",
+        "title": "ColBase「無銘 刀」（九州国立博物館、F79。所蔵と番号、時代、寸法、北﨑徹郎の寄贈。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
