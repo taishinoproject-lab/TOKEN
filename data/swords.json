@@ -582,6 +582,20 @@
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/touken2025/"
         ]
+      },
+      {
+        "part": "刃文",
+        "text": "大きく乱れる。ゆるい波に、角ばった形と丸い山（互の目）が交じる。刃から離れた、島のような焼き（飛焼）もある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/184252"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "長い溝（棒樋）が、表と裏の両方に通る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/184252"
+        ]
       }
     ],
     "access_note": {
@@ -598,7 +612,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/184252",
-        "title": "文化遺産オンライン「刀〈銘九州日向住国広作…平顕長（山姥切）〉」（長義の刀の写しと伝えること、「山姥切」のいわれは不明であること）",
+        "title": "文化遺産オンライン「刀〈銘九州日向住国広作…平顕長（山姥切）〉」（長義の刀の写しと伝えること、「山姥切」のいわれは不明であること。刃文と彫物の特徴）",
         "retrieved_at": "2026-12-22",
         "quote": "刀〈銘九州日向住国広作／天正十八年庚（刀）弐月吉日平顕長（山姥切）〉"
       },
@@ -812,6 +826,8 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 27.6,
+    "sori_cm": 0,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "刀身の長さや身幅に比べて、重ね（厚さ）が極端に厚いことに由来する。",
@@ -820,6 +836,20 @@
       {
         "part": "刃文",
         "text": "まっすぐな刃文（直刃）が、明るく冴える。飾りの少ない線の美しさを見たい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/542979"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長さ27.6cmの小さな短刀なのに、刀身はきわだって厚い。反りはない。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100183&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）が、細かく整っている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/542979"
         ]
@@ -846,7 +876,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/542979",
-        "title": "文化遺産オンライン（東京国立博物館の登録）「短刀（名物 厚藤四郎）」",
+        "title": "文化遺産オンライン（東京国立博物館の登録）「短刀（名物 厚藤四郎）」（刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "短刀（名物 厚藤四郎）"
       },
@@ -858,7 +888,7 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100183&content_part_id=0&content_pict_id=0",
-        "title": "e国宝「短刀 銘吉光（名物厚藤四郎）」（東京国立博物館。伝来）",
+        "title": "e国宝「短刀 銘吉光（名物厚藤四郎）」（東京国立博物館。伝来。寸法「長27.6 無反」、刀身の厚さ）",
         "retrieved_at": "2026-12-23"
       }
     ],
@@ -3201,10 +3231,25 @@
     "sori_cm": 2.1,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
+    "provenance": "因幡池田家→東京国立博物館",
     "highlights": [
       {
         "part": "刃文",
         "text": "華やかな丁子が続き、先のほうでは丸い山（互の目）が交じる。父の光忠の作風を継ぐとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178082"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "茎を切り詰めて短くしてあるが、それでも反りは高め。茎の先のほうに、「長光」の2文字が残る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178082"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "きめの細かい地に、乱れた白い影（映り）が立つ。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/178082"
         ]
@@ -3241,9 +3286,14 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/178082",
-        "title": "文化遺産オンライン「太刀〈銘長光〉」（指定・寸法・所蔵など）",
+        "title": "文化遺産オンライン「太刀〈銘長光〉」（指定・寸法・所蔵など。姿・地鉄・刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "身長68.8 反り2.1 元幅2.9 先幅2.2 鋒長3.4 茎長20.9 （㎝） 1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19400503 国宝指定年月日:19550202 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100191&content_part_id=0&content_pict_id=0&langId=ja",
+        "title": "e国宝「太刀 銘長光」（東京国立博物館、F-19989）（因幡の池田家に伝来したこと）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3321,6 +3371,7 @@
     "attributions": [],
     "designation": "重要文化財",
     "era": "奈良時代・8世紀",
+    "blade_length_cm": 62.3,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "もとは正倉院に伝わった奈良時代の直刀で、一説に聖武天皇の持ち物ともいう。明治時代に、金工の加納夏雄が水と龍の模様の金具で拵（外装）を作ったことから「水龍剣」と呼ばれる。",
@@ -3331,6 +3382,28 @@
         "text": "反りのない、奈良時代のまっすぐな刀。刀身に厚みがあり、よい状態で残っている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/577170"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細くまっすぐな刃文（直刃）。根元の近くだけは、刃文が消えている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "茎の先に、大きな穴が一つあいている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "明治5年（1872）、正倉院にあったこの刀を、明治天皇が手元に取り寄せた。水と龍の拵ができたのは、その翌年。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
         ]
       }
     ],
@@ -3362,6 +3435,11 @@
         "title": "文化遺産オンライン「直刀 無銘（水龍剣）」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "刀身：奈良時代・8世紀、金具：明治6年（1873） 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-262?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja",
+        "title": "e国宝「直刀 無銘（号水龍剣）」（東京国立博物館、F-262）（刀身の刃長62.3cm、刃文、茎の穴、明治5年に明治天皇の元に取り寄せられたこと）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -4835,7 +4913,7 @@
       },
       {
         "url": "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e5%90%89%e5%85%89%e3%80%80%e5%90%8d%e7%89%a9-%e5%ba%96%e4%b8%81%e8%97%a4%e5%9b%9b%e9%83%8e/",
-        "title": "徳川美術館 作品検索「短刀 銘 吉光 名物 庖丁藤四郎」（作者・指定・時代・寸法）",
+        "title": "徳川美術館 作品検索「短刀 銘 吉光 名物 庖丁藤四郎」（作者・指定・時代・寸法。姿と刃文の特徴、伝来）",
         "retrieved_at": "2026-12-20",
         "quote": "作者名 吉光 文化財指定 作品分類 刀剣 国 日本 時代 鎌倉 世紀 13世紀 数量 1振 材質・技法 サイズ 刃長21.8cm 反り無し 茎長8.5cm"
       },
@@ -4857,6 +4935,13 @@
       {
         "part": "刃文",
         "text": "まっすぐに近い線のなかに、細かな乱れが交じる。単調にならないところを見たい。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e5%90%89%e5%85%89%e3%80%80%e5%90%8d%e7%89%a9-%e5%ba%96%e4%b8%81%e8%97%a4%e5%9b%9b%e9%83%8e/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長さは21.8cm。短いわりに幅が広く、刀身は薄い。反りはない。",
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e5%90%89%e5%85%89%e3%80%80%e5%90%8d%e7%89%a9-%e5%ba%96%e4%b8%81%e8%97%a4%e5%9b%9b%e9%83%8e/"
         ]
@@ -5453,7 +5538,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/192583",
-        "title": "文化遺産オンライン「短刀〈無銘正宗（名物庖丁正宗）〉（永青文庫）」（指定・寸法・所蔵など）",
+        "title": "文化遺産オンライン「短刀〈無銘正宗（名物庖丁正宗）〉（永青文庫）」（指定・寸法・所蔵など。姿・地鉄・刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "長21.8 反僅か 元幅4.8 （㎝） 1口 公益財団法人永青文庫 東京都文京区目白台1-1-1 重文指定年月日:19370525 国宝指定年月日:19521122 登録年月日: 公益財団法人永青文庫"
       },
@@ -5480,6 +5565,20 @@
       {
         "part": "刃文",
         "text": "ゆるやかな波に、耳のような形の山が交じる。小さな沸がよくつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192583"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長さは約22cm、幅は5cm近い。刀身はとても薄く、反りはほんのわずか。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192583"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）に、光る粒が厚くつく。黒く光る線（地景）も入る。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192583"
         ]
@@ -5740,6 +5839,14 @@
         ]
       }
     ],
+    "episodes": [
+      {
+        "text": "昭和11年（1936）に平井千葉が研いだ。平成30年（2018）には、その孫で人間国宝の本阿弥光洲が、一部を研ぎ直している。",
+        "source_urls": [
+          "https://www.ishikiri.or.jp/treasure/"
+        ]
+      }
+    ],
     "access_note": {
       "text": "石切劔箭神社の宝物館は、毎年4月15・16日と10月21・22日に一般公開されます。",
       "source_urls": [
@@ -5750,7 +5857,7 @@
     "sources": [
       {
         "url": "https://www.ishikiri.or.jp/treasure/",
-        "title": "石切劔箭神社 宝物館のページ（「重要美術品 太刀 石切丸 銘 有成 三條有成 作／平安時代」、昭和14年に重要美術品に認定との記載）",
+        "title": "石切劔箭神社 宝物館のページ（「重要美術品 太刀 石切丸 銘 有成 三條有成 作／平安時代」、昭和14年に重要美術品に認定との記載。昭和11年と平成30年の研ぎ）",
         "retrieved_at": "2026-12-20"
       },
       {
@@ -6752,6 +6859,8 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 70.6,
+    "sori_cm": 2.7,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "provenance": "豊臣秀吉→竹腰正信（以後、竹腰家に伝来）",
@@ -6761,6 +6870,21 @@
         "text": "刃の幅が、狭いところと広いところで大きく変わる。大小の丁子が次々に現れて、にぎやか。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/587810"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、全体に強く反る。堂々とした姿の太刀。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/539055",
+          "https://emuseum.nich.go.jp/detail?content_base_id=100180&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "刃文の上に、白い影のような模様（映り）が立つ。花やかな丁子とそろうところが、備前（岡山県）の刀らしい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/539055"
         ]
       }
     ],
@@ -6783,9 +6907,14 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/539055",
-        "title": "文化遺産オンライン「太刀 銘 吉房」",
+        "title": "文化遺産オンライン「太刀 銘 吉房」（幅の広い姿、映り）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-144?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100180&content_part_id=0&content_pict_id=0&langId=ja",
+        "title": "e国宝「太刀 銘吉房」（東京国立博物館、F-144）（刃長70.6cm、反り2.7cm、強く反った姿、竹腰家の伝来）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -8688,6 +8817,7 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・元亨3年（1323）",
+    "blade_length_cm": 28.3,
     "holder_venue_id": "saitama-rekimin",
     "holder_text": "埼玉県立歴史と民俗の博物館",
     "highlights": [
@@ -8697,6 +8827,20 @@
         "source_urls": [
           "https://artsandculture.google.com/asset/tanto-sword-signed-kagemitsu-known-kenshin-kagemitsu/6gH-BHaqe_RRqQ",
           "https://www.city.saitama.lg.jp/en/sc/sightseeing-cp-omiya-2.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "山の片側だけが斜めに落ちる「片落ち互の目」が並ぶ。作者の景光ならではの、花やかな刃文。",
+        "source_urls": [
+          "https://saitama-rekimin.spec.ed.jp/%E5%8F%8E%E8%94%B5%E8%B3%87%E6%96%99/%E3%83%99%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/%E7%9F%AD%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%99%AF%E5%85%89"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "付属の拵は、上杉謙信が持っていたころのもの。",
+        "source_urls": [
+          "https://saitama-rekimin.spec.ed.jp/%E5%8F%8E%E8%94%B5%E8%B3%87%E6%96%99/%E3%83%99%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/%E7%9F%AD%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%99%AF%E5%85%89"
         ]
       }
     ],
@@ -8743,6 +8887,11 @@
         "title": "文化遺産オンライン「太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政…〉」（同じ注文主の別の太刀。大河原時基の名の表記）",
         "retrieved_at": "2026-12-22",
         "quote": "太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日／〉"
+      },
+      {
+        "url": "https://saitama-rekimin.spec.ed.jp/%E5%8F%8E%E8%94%B5%E8%B3%87%E6%96%99/%E3%83%99%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/%E7%9F%AD%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%99%AF%E5%85%89",
+        "title": "埼玉県立歴史と民俗の博物館 ベストコレクション「短刀 銘 景光」（国宝、長28.3cm、刃文、付属の拵の時代）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
