@@ -10994,9 +10994,6 @@
     "go": null,
     "go_reading": null,
     "aliases": [],
-    "search_terms": [
-      "和泉守兼定"
-    ],
     "name_note": "福岡市博物館では「和泉守兼定」の名で展示されている。何代目の兼定かは、館の解説に書かれていない。",
     "blade_type": "刀",
     "mei": "黒田筑前守殿御所持／二ツ胴 切手 中川左平太（花押）",
@@ -11601,9 +11598,6 @@
     "go": null,
     "go_reading": null,
     "aliases": [],
-    "search_terms": [
-      "源清麿"
-    ],
     "name_note": "栃木県指定文化財。「環」（たまき）は、源清麿の若いころの作にある銘（足利市の解説による）。",
     "blade_type": "脇指",
     "mei": "環",
@@ -11746,6 +11740,436 @@
       {
         "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121001",
         "title": "石川県立歴史博物館 催し物案内（同じ刀の解説。刃長68.7・反り2.0、年代の分かる基準作、赤羽刀で以前の伝来は不明）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "jitsua-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "元弘三年六月一日実阿作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "jitsua",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・元弘3年（1333）",
+    "blade_length_cm": 83.7,
+    "sori_cm": 3.7,
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さが83.7cm、反りが3.7cmある。長く、大きく反った太刀。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "作った日付と作者名が、続けて彫られている。元弘3年は1333年。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 元弘三年六月一日実阿作（重要文化財） ・・・ 鎌倉時代（1333） 刀長83.7cm・反り3.7cm（筑前）"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「西海道と南海道」主な展示品」",
+        "retrieved_at": "2026-12-24",
+        "quote": "重要文化財 太刀 銘 元弘三年六月一日実阿作 （筑前）"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "saneyuki-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "真行",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "saneyuki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代〜鎌倉時代",
+    "blade_length_cm": 72.7,
+    "sori_cm": 2.1,
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 真行（重要文化財） ・・・ 平安～鎌倉時代 刀長72.7cm・反り2.1cm（伯耆）"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kunitomo-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国友",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "awataguchi-kunitomo",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 75.8,
+    "sori_cm": 2.2,
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 国友（重要文化財） ・・・ 鎌倉時代 刀長75.8cm・反り2.2cm（山城）"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館 特別展「京のかたな」出品一覧（No.30「重文 太刀 銘国友 1口 鎌倉時代 13世紀 愛知・熱田神宮」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "muneyoshi-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "熱田神宮には、宗吉作の重要文化財の太刀が2口ある。これは真継が奉納したほう。",
+    "blade_type": "太刀",
+    "mei": "宗吉作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "muneyoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 81.2,
+    "sori_cm": 3.2,
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "provenance": "真継→熱田神宮（応永26年〔1419〕に奉納）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子の実が並んだような、華やかに乱れる刃文が見どころ。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "刀身に、応永26年（1419）に熱田へ奉納したことが彫られている。同神宮に残る奉納の銘では、いちばん古い。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "奉納された応永26年6月17日は、熱田神宮の社殿を修復し、神を新しい社殿へ移す遷宮の日だった。それを祝う奉納と考えられている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 宗吉作（重要文化財） ・・・ 鎌倉時代 刀長81.2cm・反り3.2cm（備前）"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html",
+        "title": "熱田神宮「剣の宝庫 草薙館」の開館に向けて 第三回（宗吉作の太刀。「奉納 熱田大神宮 真継 応永二十六年六月十七日」の切付銘、遷宮との関わり、丁子乱れの刃文、同神宮にある2口の宗吉）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kanemitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船兼光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 70.0,
+    "sori_cm": 1.5,
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 備州長船兼光（重要文化財） ・・・ 鎌倉時代 刀長70cm・反り1.5cm（備前）"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "azamaru",
+    "go": "あざ丸",
+    "go_reading": null,
+    "aliases": [
+      "痣丸"
+    ],
+    "name_note": "愛知県指定文化財。「熱田国信」「蜘蛛切丸」とともに「熱田三剣」と呼ばれる。",
+    "blade_type": "脇指",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "〜鎌倉時代",
+    "blade_length_cm": 54.7,
+    "sori_cm": 1.5,
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "story": "持ち主の平景清の顔にあった痣が、刀身に映り込んだことから、この名が付いたと伝わる。",
+    "provenance": "平景清→熱田神宮（奉納と伝わる）→千秋季光→陰山掃部助→丹羽長秀→熱田神宮",
+    "episodes": [
+      {
+        "text": "戦国時代、熱田神宮の大宮司・千秋季光が、織田信秀に従った戦でこの刀を使い、討ち死にした。その後に持った陰山掃部助と丹羽長秀はどちらも目の災いに悩まされ、持ち主にたたる刀として熱田に返されたと伝わる。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "脇指 無銘 〈あざ丸〉（愛知県指定文化財） ・・・ ～鎌倉時代 刀長54.7cm・反り1.5cm（備前）"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html",
+        "title": "熱田神宮「剣の宝庫 草薙館」の開館に向けて 第三回（痣丸の由来と伝来。悪七兵衛景清の所持という伝え、千秋季光の戦死、陰山掃部助・丹羽長秀の目の災い、「熱田三剣」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kumokirimaru",
+    "go": "蜘蛛切丸",
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "愛知県指定文化財。源氏に代々伝わったという、同じ名の刀とは別のもの。",
+    "blade_type": "脇指",
+    "mei": "吉光／亀王丸",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "awataguchi-yoshimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代",
+    "blade_length_cm": 32.6,
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "story": "室町時代の刀剣書に、持ち主をねらう毒蜘蛛に、吉光の短刀がひとりでに抜けて斬りかかり、主人を助けた話がある。この刀の名も、それに似た言い伝えによるとみられる。",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さは32.6cm。吉光の銘がある短刀としては大振りで、反りはない。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "脇指 銘 吉光 亀王丸〈号蜘蛛切丸〉 （愛知県指定文化財） ・・・ 鎌倉時代 刀長32.6cm・反りなし（山城）"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html",
+        "title": "熱田神宮「剣の宝庫 草薙館」の開館に向けて 第三回（蜘蛛切丸の説明。源家重代の宝刀とは別物であること、吉光の短刀が主人を毒蜘蛛から守った話、「熱田三剣」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "atsuta-kuninobu",
+    "go": "熱田国信",
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「あざ丸」「蜘蛛切丸」とともに「熱田三剣」と呼ばれる。",
+    "blade_type": "脇指",
+    "mei": "長谷部国信",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hasebe-kuninobu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代",
+    "blade_length_cm": 40.8,
+    "sori_cm": 0.8,
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "story": "作者の国信が熱田神宮を訪れて打ち、奉納した刀と伝わる。",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "幅がとても広く、長めで、少し反りが付く。南北朝時代の姿を、よく残している。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸時代から広く知られ、「あざ丸」「蜘蛛切丸」と同じ箱に入れて大切に守られてきた。熱田神宮の宝刀といえば、まずこの3口が挙げられたという。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "脇指 銘 長谷部国信〈熱田国信〉（重要文化財） ・・・ 南北朝時代 刀長40.8cm・反り0.8cm（山城）"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html",
+        "title": "熱田神宮「剣の宝庫 草薙館」の開館に向けて 第三回（熱田国信の説明。国信が熱田で打って奉納したという伝え、南北朝時代の姿、「熱田三剣」、江戸時代の保管）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "atsuta-yasutsugu",
+    "go": "熱田康継",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "（葵紋）奉納尾州熱田大明神／両御所様被召出於武州江戸御剣作御紋康之字被下罷上刻籠越前康継",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "echizen-yasutsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "江戸時代初期",
+    "blade_length_cm": 35.2,
+    "sori_cm": 0.6,
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "story": "作者の康継が自分で熱田神宮に奉納したことから、「熱田康継」と呼ばれる。",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "幅の広い刀身いっぱいに、表は竹と筍、裏は梅の木を大きく彫っている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "柄に固定するための目釘の穴がない。使うためではなく、初めから神に捧げる刀として作られたと考えられている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "銘文には、徳川家康と秀忠に江戸へ招かれて刀を打ち、葵の紋と「康」の字を授かったという、康継にとっていちばんの誇りが刻まれている。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "脇指 銘 （葵紋） 奉納尾州熱田大明神〈熱田康継〉（重要文化財） ・・・ 江戸時代 刀長35.2cm・反り0.6cm（武蔵）"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html",
+        "title": "熱田神宮「剣の宝庫 草薙館」の開館に向けて 第三回（熱田康継の説明。竹に筍と梅樹の彫物、銘文の内容、目釘孔がないこと、作者自身の奉納）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/houmotukan/index02.html",
+        "title": "熱田神宮 宝物館「熱田神宮を代表する宝物」（重要文化財「脇指 銘（葵紋）奉納尾州熱田大明神/両御所様被召出 於武州江戸御剣作 御紋康之字被下 罷上刻籠越前康継」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/145.pdf",
+        "title": "福井市立郷土歴史博物館 展示解説シートNo.145「名刀工 越前康継」（熱田神宮に奉納した重要文化財の銘文と、その意味）",
         "retrieved_at": "2026-12-24"
       }
     ],

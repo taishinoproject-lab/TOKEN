@@ -2392,5 +2392,114 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "hasebe-kuninobu",
+    "name": "国信",
+    "reading": "くにのぶ",
+    "aliases": [
+      "長谷部国信"
+    ],
+    "school": "長谷部派",
+    "province": "山城国",
+    "era": "南北朝時代",
+    "description": "長谷部派を代表する国重の弟と伝わる刀工。大和の出身で、鎌倉で腕を磨いたのち、京都に住んだという。熱田神宮を訪れて刀を打ち、奉納したとも伝わる（熱田神宮による）。",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html",
+        "title": "熱田神宮「剣の宝庫 草薙館」の開館に向けて 第三回（長谷部国信の説明。南北朝時代の山城の刀工、国重の弟という伝え、大和の出身、熱田での作刀の伝え）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "脇指 銘 長谷部国信〈熱田国信〉（重要文化財） ・・・ 南北朝時代 刀長40.8cm・反り0.8cm（山城）"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "muneyoshi",
+    "name": "宗吉",
+    "reading": "むねよし",
+    "aliases": [],
+    "school": "古一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代初期〜中期",
+    "description": "備前国の古い一文字派の刀工。同じ名の刀工が複数いたとみられ、熱田神宮にある重要文化財の太刀2口も、作られた時期に差がある（熱田神宮による）。このデータの宗吉がどの代かは確かめていない。",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html",
+        "title": "熱田神宮「剣の宝庫 草薙館」の開館に向けて 第三回（宗吉の説明。備前古一文字派、同名の刀工が複数いる可能性、重要文化財の太刀2口）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 宗吉作（重要文化財） ・・・ 鎌倉時代 刀長81.2cm・反り3.2cm（備前）"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "saneyuki",
+    "name": "真行",
+    "reading": "さねゆき",
+    "aliases": [],
+    "province": "伯耆国",
+    "era": "平安時代〜鎌倉時代",
+    "description": "「真行」の銘のある太刀が熱田神宮に伝わる。同神宮は伯耆国の刀工としている。",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 真行（重要文化財） ・・・ 平安～鎌倉時代 刀長72.7cm・反り2.1cm（伯耆）"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kunitomo",
+    "name": "国友",
+    "reading": "くにとも",
+    "aliases": [],
+    "province": "山城国",
+    "era": "鎌倉時代",
+    "description": "山城国の刀工。「国友」の2字の銘がある太刀が、熱田神宮に伝わる。",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 国友（重要文化財） ・・・ 鎌倉時代 刀長75.8cm・反り2.2cm（山城）"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館 特別展「京のかたな」出品一覧（No.30「重文 太刀 銘国友 1口 鎌倉時代 13世紀 愛知・熱田神宮」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "jitsua",
+    "name": "実阿",
+    "reading": "じつあ",
+    "aliases": [],
+    "province": "筑前国",
+    "era": "鎌倉時代",
+    "description": "筑前国の刀工。元弘3年（1333）の年号を入れた太刀が、熱田神宮に伝わる。",
+    "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館「熱田の名刀」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 元弘三年六月一日実阿作（重要文化財） ・・・ 鎌倉時代（1333） 刀長83.7cm・反り3.7cm（筑前）"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
