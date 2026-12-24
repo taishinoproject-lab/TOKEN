@@ -3178,5 +3178,79 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-toshitsune",
+    "name": "利恒",
+    "reading": "としつね",
+    "aliases": [
+      "古備前利恒"
+    ],
+    "school": "古備前派",
+    "province": "備前国",
+    "era": "平安時代後期",
+    "description": "古備前派の刀工。作風から、正恒の系統とされる。現存する作は少ない（京都国立博物館、文化庁による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/533658",
+        "title": "文化遺産オンライン「太刀 銘利恒」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘利恒 タチ メイトシツネ"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/4377.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘利恒」（古備前の代表的な刀工で正恒の系統とされること、読み「としつね」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasukiyo",
+    "name": "安清",
+    "reading": "やすきよ",
+    "aliases": [],
+    "era": "鎌倉時代",
+    "description": "作風から古備前の刀工とされるが、刀工の名簿に名前が見えず、伯耆の刀工とする説もある。このため、国と流派は入れていない（京都国立博物館による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/545565",
+        "title": "文化遺産オンライン「太刀 銘安清」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘安清 タチ メイヤスキヨ"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/4400.html",
+        "title": "京都国立博物館 館蔵品データベース「太刀 銘安清」（読み「ヤスキヨ」、古備前の作風と、伯耆の刀工とする説）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sagami-akihiro",
+    "name": "秋広",
+    "reading": "あきひろ",
+    "aliases": [
+      "相州住秋広"
+    ],
+    "school": "相州伝",
+    "province": "相模国",
+    "era": "南北朝時代",
+    "description": "国光、正宗、貞宗と続いた相州鍛冶の流れをくむ刀工。広光と並び、南北朝時代の相州鍛冶を代表する。延文2年（1357）から明徳3年（1392）までの、年の入った作が残る（京都国立博物館による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/581296",
+        "title": "文化遺産オンライン「短刀 銘相州住秋広／永和二 附 金梨地桐紋蒔絵鞘短刀拵」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘相州住秋広／永和二 附 金梨地桐紋蒔絵鞘短刀拵"
+      },
+      {
+        "url": "https://knmdb.kyohaku.go.jp/29667.html",
+        "title": "京都国立博物館 館蔵品データベース「短刀 銘相州住秋広／永和二」（読み「アキヒロ」、相州鍛冶の流れ、年紀のある作の範囲）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
