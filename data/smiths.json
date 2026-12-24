@@ -2392,5 +2392,52 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sukekane",
+    "name": "助包",
+    "reading": "すけかね",
+    "aliases": [],
+    "era": "鎌倉時代",
+    "description": "国宝の太刀に「助包」と銘を切る刀工。愛媛県の東雲神社にも「助包」銘の重要文化財の太刀（古備前とされる）があるが、同じ刀工かどうかは確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192733",
+        "title": "文化遺産オンライン「太刀〈銘助包〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘助包／〉"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/172.html",
+        "title": "愛媛県「えひめの文化財」太刀（銘 助包）（東雲神社蔵の重要文化財。鎌倉時代、古備前）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bungo-tomoyuki",
+    "name": "友行",
+    "reading": "ともゆき",
+    "aliases": [
+      "豊後友行"
+    ],
+    "province": "豊後国",
+    "era": "南北朝時代",
+    "description": "豊後国の刀工。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192743",
+        "title": "文化遺産オンライン「大太刀〈無銘伝豊後友行〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "大太刀〈無銘伝豊後友行／〉"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/169.html",
+        "title": "愛媛県「えひめの文化財」大太刀 無銘 伝豊後友行（南北朝時代の豊後国の刀工）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
