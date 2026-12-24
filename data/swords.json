@@ -10815,6 +10815,7 @@
     "go": null,
     "go_reading": null,
     "aliases": [],
+    "name_note": "福岡市博物館では「二字国俊」の名で展示されている。",
     "blade_type": "刀",
     "mei": "黒田甲斐守　所持之",
     "mei_kind": "所持銘",
@@ -11321,7 +11322,7 @@
       },
       {
         "part": "刃文",
-        "text": "大小の丸い山が並ぶ。峰のところどころにも、刃と同じ焼きが入っている。",
+        "text": "大小の丸い山が並ぶ。刃だけでなく、峰にも焼きの入ったところがある。",
         "source_urls": [
           "https://jmapps.ne.jp/cityfukui/det.html?data_id=15850"
         ]
@@ -11479,10 +11480,10 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "茎に朱で「元和二」（1616年）と「正宗」、本阿弥光徳の名と花押（サイン）が書かれている。",
+        "text": "朱の文字で、「元和二」（1616年）、「正宗」、「光徳」の名と花押（サイン）が書かれている。",
         "source_urls": [
           "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/02/?date=10",
-          "https://www.kyohaku.go.jp/old/jp/theme/floor1_1/f1_1_koremade/token_2015.html"
+          "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf"
         ]
       }
     ],
@@ -11493,8 +11494,8 @@
         "retrieved_at": "2026-12-24"
       },
       {
-        "url": "https://www.kyohaku.go.jp/old/jp/theme/floor1_1/f1_1_koremade/token_2015.html",
-        "title": "京都国立博物館 特集陳列「刀剣を楽しむ─名物刀を中心に─」作品リスト（2015年。No.122「短刀 朱銘元和二 正宗／光徳（花押）（名物朱判正宗）」、鎌倉時代 14世紀）",
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館 特別展「京のかたな」出品一覧（2018年。No.122「短刀 朱銘元和二 正宗／光徳（花押）（名物朱判正宗） 1口 鎌倉時代 14世紀」。所蔵者の欄は空欄）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -11745,7 +11746,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "裏に大永2年（1522）の年号がある。作られた年が分かるので、同じころの家次の作風や銘を知る基準になる。",
+        "text": "裏に大永2年（1522）の年号がある。いつの作かがはっきりしているため、ほかの家次の刀を調べるときの手がかりになる。",
         "source_urls": [
           "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121001"
         ]
@@ -11753,7 +11754,7 @@
     ],
     "episodes": [
       {
-        "text": "第二次世界大戦のあとに連合国軍（GHQ）が接収した刀、いわゆる「赤羽刀」の1口。それより前に誰が持っていたかは分かっていない。",
+        "text": "「赤羽刀」と呼ばれる刀の1口。戦後の日本で、連合国軍（GHQ）に接収された。その前の持ち主は分かっていない。",
         "source_urls": [
           "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121001"
         ]
@@ -11926,7 +11927,7 @@
       },
       {
         "part": "銘",
-        "text": "刀身に、応永26年（1419）に熱田へ奉納したことが彫られている。同神宮に残る奉納の銘では、いちばん古い。",
+        "text": "刀身に、応永26年（1419）に熱田へ奉納したことが彫られている。同神宮の刀に残る奉納の銘で、いちばん古いとされる。",
         "source_urls": [
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
         ]
@@ -11934,7 +11935,7 @@
     ],
     "episodes": [
       {
-        "text": "奉納された応永26年6月17日は、熱田神宮の社殿を修復し、神を新しい社殿へ移す遷宮の日だった。それを祝う奉納と考えられている。",
+        "text": "奉納された応永26年6月17日は、熱田神宮の社殿を修復し、神を社殿へ移す遷宮の日だった。それに合わせた奉納と考えられている。",
         "source_urls": [
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
         ]
@@ -11950,7 +11951,7 @@
       },
       {
         "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html",
-        "title": "熱田神宮「剣の宝庫 草薙館」の開館に向けて 第三回（宗吉作の太刀。「奉納 熱田大神宮 真継 応永二十六年六月十七日」の切付銘、遷宮との関わり、丁子乱れの刃文、同神宮にある2口の宗吉）",
+        "title": "熱田神宮「剣の宝庫 草薙館」の開館に向けて 第三回（宗吉作の太刀。「奉納 熱田大神宮 真継 応永二十六年六月十七日」の切付銘、遷宮との関わり、丁子乱れの刃文、同神宮にある2口の宗吉。写真の刃文と切付銘の位置が、「熱田の名刀」の刀長81.2cmの宗吉作の写真と一致）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -12000,12 +12001,12 @@
     "mei_kind": "無銘",
     "attributions": [],
     "designation": "未指定",
-    "era": "〜鎌倉時代",
+    "era": "鎌倉時代以前",
     "blade_length_cm": 54.7,
     "sori_cm": 1.5,
     "holder_venue_id": "atsuta-jingu",
     "holder_text": "熱田神宮",
-    "story": "持ち主の平景清の顔にあった痣が、刀身に映り込んだことから、この名が付いたと伝わる。",
+    "story": "持ち主だった平景清には顔に痣があり、それが刀に映って見えたことが、名の由来と伝わる。",
     "provenance": "平景清→熱田神宮（奉納と伝わる）→千秋季光→陰山掃部助→丹羽長秀→熱田神宮",
     "episodes": [
       {
@@ -12111,7 +12112,7 @@
     ],
     "episodes": [
       {
-        "text": "江戸時代から広く知られ、「あざ丸」「蜘蛛切丸」と同じ箱に入れて大切に守られてきた。熱田神宮の宝刀といえば、まずこの3口が挙げられたという。",
+        "text": "江戸時代にはすでに名高く、「あざ丸」「蜘蛛切丸」とまとめて1つの箱に納められ、特別に扱われていた。この3口が、熱田神宮の宝刀の筆頭とされていたようだ。",
         "source_urls": [
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
         ]
@@ -12153,7 +12154,7 @@
     "sori_cm": 0.6,
     "holder_venue_id": "atsuta-jingu",
     "holder_text": "熱田神宮",
-    "story": "作者の康継が自分で熱田神宮に奉納したことから、「熱田康継」と呼ばれる。",
+    "story": "作者の康継が、自分で熱田神宮に奉納した脇指。作者の名の前に「熱田」を付けて、「熱田康継」と呼ばれる。",
     "highlights": [
       {
         "part": "彫刻",
@@ -12200,6 +12201,11 @@
         "url": "https://history-museum.city.fukui.lg.jp/tenji/kaisetsusheets/145.pdf",
         "title": "福井市立郷土歴史博物館 展示解説シートNo.145「名刀工 越前康継」（熱田神宮に奉納した重要文化財の銘文と、その意味）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6226",
+        "title": "国指定文化財等データベース（文化庁）「脇差〈銘指表ニ奉納尾州熱田大明神、指裏ニ両御所様被召出於武州江戸御劔作御紋康之字被下罷上刻籠越前康継〉」（重要文化財、江戸時代、作者は越前康継、熱田神宮）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -12226,7 +12232,7 @@
     "holder_venue_id": "tsuruga-city-museum",
     "holder_text": "敦賀市立博物館",
     "access_note": {
-      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品された。",
+      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品されました。",
       "source_urls": [
         "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf"
       ]
@@ -12266,7 +12272,7 @@
     "holder_venue_id": "tsuruga-city-museum",
     "holder_text": "敦賀市立博物館",
     "access_note": {
-      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品された。",
+      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品されました。",
       "source_urls": [
         "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf"
       ]
@@ -12311,7 +12317,7 @@
       }
     ],
     "access_note": {
-      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品された。",
+      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品されました。",
       "source_urls": [
         "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf"
       ]
@@ -12341,7 +12347,7 @@
     "holder_venue_id": "tsuruga-city-museum",
     "holder_text": "敦賀市立博物館",
     "access_note": {
-      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品された。",
+      "text": "2026年2〜3月の「敦博刀剣資料公開展」に出品されました。",
       "source_urls": [
         "https://tsuruga-municipal-museum.jp/wordpress/wp-content/uploads/2025/11/R07%E5%88%80%E5%89%A3%E5%B1%95%E7%A4%BA%E3%83%AA%E3%82%B9%E3%83%88_%E5%85%AC%E9%96%8B%E7%94%A8.pdf"
       ]
