@@ -492,6 +492,7 @@
       },
       {
         "label": "重美 短刀 伝相州正宗",
+        "sword_id": "masamune-tanto-2",
         "smith_id": "masamune",
         "note": "「伝」（帰属は伝承）"
       },
@@ -503,6 +504,7 @@
       },
       {
         "label": "重美 短刀 小野繁慶",
+        "sword_id": "hankei-tanto-1",
         "smith_id": "hankei"
       },
       {

@@ -4248,5 +4248,276 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kunisada",
+    "name": "国定",
+    "reading": "くにさだ",
+    "aliases": [
+      "粟田口国定"
+    ],
+    "school": "粟田口派",
+    "province": "丹波国",
+    "era": "鎌倉時代",
+    "description": "京都の粟田口派の終わりごろの刀工。京都を離れ、丹波国の綾部に移ったとされる。父は国吉、師は国延と伝わる（京都国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/508617",
+        "title": "文化遺産オンライン「太刀 銘国定」（所蔵館の登録。国定の経歴と、粟田口派との関係）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘国定 タチ メイクニサダ 金工 / 鎌倉 鎌倉時代 1口 銘文：表に「国定」と銘を切る 重要美術品"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館 特別展「京のかたな」出品一覧（No.56 重美 太刀 銘国定。淺田幸一氏の寄贈。時代は「南北朝時代 14世紀」と記載）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fujishima-tomoshige",
+    "name": "友重",
+    "reading": "ともしげ",
+    "aliases": [
+      "藤島友重",
+      "藤嶋友重"
+    ],
+    "era": "南北朝時代",
+    "description": "銘に「藤島友重」と切る刀工。京都国立博物館に、南北朝時代の太刀がある。別に登録している「藤島派」との関係は、出典では確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/585010",
+        "title": "文化遺産オンライン「太刀 銘藤島友重」（所蔵館の登録。銘と、読みの「フジシマトモシゲ」）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘藤島友重 タチ メイフジシマトモシゲ 金工 南北朝時代 長66cm:反り1.8cm 1口 重要美術品"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
+        "title": "京都国立博物館 特別展「京のかたな」出品一覧（No.83 重美 太刀 銘藤嶋友重。淺田幸一氏の寄贈。時代は「南北朝時代 14世紀」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "senjuin",
+    "kind": "school",
+    "name": "千手院派",
+    "reading": "せんじゅいんは",
+    "aliases": [
+      "千手院",
+      "大和千手院"
+    ],
+    "province": "大和国",
+    "era": "平安時代〜鎌倉時代",
+    "description": "奈良で活動したとされる刀工の一派。行信や重弘などの名が伝わるが、残っている作は少ない（東京国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/438321",
+        "title": "文化遺産オンライン「太刀」（所蔵館の登録。千手院の活動した場所・時代と、読みの「せんじゅいん」）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 鎌倉 大和千手院 鎌倉時代・13世紀 1口 銘文：銘 千手院 重要美術品"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hatakeda-mitsumori",
+    "name": "光守",
+    "reading": "みつもり",
+    "aliases": [
+      "畠田光守"
+    ],
+    "school": "畠田派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "鎌倉時代の備前国の一派、畠田派の刀工。残っている作は少ない（東京国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19793?locale=ja",
+        "title": "ColBase「脇指 銘 光守造」（東京国立博物館、F-19793。畠田派の光守の解説）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hizen-tadayoshi",
+    "name": "忠吉",
+    "reading": "ただよし",
+    "aliases": [
+      "肥前忠吉",
+      "肥前国忠吉"
+    ],
+    "province": "肥前国",
+    "era": "桃山時代〜江戸時代初期",
+    "description": "佐賀藩主の鍋島家に仕えた刀工。京都の埋忠明寿に学び、肥前刀の基礎を築いた。元和10年（1624）に「忠広」と名を改めたとされる（東京国立博物館の解説による）。このサイトでは、「忠広」と銘のある刀は、忠広の項に分けている。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/485260",
+        "title": "文化遺産オンライン「刀」（所蔵館の登録。鍋島家に仕えたこと、元和10年に忠広と改めたこと）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 かたな その他 / 江戸 肥前忠吉 江戸時代・17世紀 1口 銘文：銘 南無観世音菩薩／肥前国忠吉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/506443",
+        "title": "文化遺産オンライン「刀」（所蔵館の登録。埋忠明寿に学んだこと、佐賀藩に仕えたこと）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刀 かたな その他 / 安土・桃山 肥前忠吉 安土桃山時代・慶長5年(1600) 1口 銘文：銘 肥前国忠吉／慶長五年八月吉日"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "goami-nagayuki",
+    "name": "長行",
+    "reading": "ながゆき",
+    "aliases": [
+      "五阿弥長行"
+    ],
+    "province": "備後国",
+    "era": "室町時代（戦国時代）",
+    "description": "尾道に住んだ刀工。天文24年（1555）に、備後の吉備津宮へ納める毛抜形太刀を作った（広島県・文化庁による）。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（毛抜形太刀。尾道の刀工、五阿弥長行の作）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6358",
+        "title": "国指定文化財等データベース「毛抜形太刀〈銘備州尾道五阿弥長行天文廿四年六月吉日…〉」（作者と、読みの「ながゆき」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mihara-masamitsu",
+    "name": "正光",
+    "reading": "まさみつ",
+    "aliases": [
+      "三原正光"
+    ],
+    "school": "三原派",
+    "province": "備後国",
+    "description": "備後国の三原鍛冶の一人とされる刀工。吉備津神社（広島県福山市）に、毛抜形太刀が2口伝わる。時代は、文化庁が南北朝時代、広島県が戦国時代としていて、分かれている。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（毛抜形太刀 銘正光。三原鍛冶の一人とすること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6360",
+        "title": "国指定文化財等データベース「毛抜形太刀〈銘正光／拵付〉」（作者と、読みの「まさみつ」、南北朝時代とすること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sakon-kageyori",
+    "name": "景依",
+    "reading": "かげより",
+    "aliases": [
+      "左近将監景依"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "「左近将監景依」と銘を切る備前の刀工。備前には「景依」を名のる刀工が何人かいて、関係には諸説がある（e国宝による）。二字で「景依」と切る刀工とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100477",
+        "title": "e国宝「太刀 銘景依」の解説（備前の景依が数人いて、「左近将監景依」と切る者もいること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6300",
+        "title": "国指定文化財等データベース「太刀〈銘左近将監景依…〉」（作者、時代、読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-sanenaga",
+    "name": "真長",
+    "reading": "さねなが",
+    "aliases": [
+      "長船真長"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "鎌倉時代末期",
+    "description": "備前の長船派の刀工。長船長光の門人と伝わる。まっすぐな刃文を得意とした。",
+    "sources": [
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19835?locale=ja",
+        "title": "ColBase「太刀 銘真長」（鎌倉時代末期の長船派の刀工で、直刃を得意としたこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6527",
+        "title": "国指定文化財等データベースの真長の太刀の解説（長船長光の門と伝えること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6304",
+        "title": "国指定文化財等データベース「太刀〈銘真長〉」（読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ohara-sanemori",
+    "name": "真守",
+    "reading": "さねもり",
+    "aliases": [
+      "大原真守",
+      "伯耆大原真守"
+    ],
+    "province": "伯耆国",
+    "era": "平安時代",
+    "description": "「伯耆大原真守」と銘を切る伯耆国（鳥取県）の刀工。時代は平安時代（和歌山県立博物館）とも、鎌倉時代（文化庁）ともされる。「真守造」と切る刀工とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6305",
+        "title": "国指定文化財等データベース「太刀〈銘伯耆大原真守〉」（銘、作者、読み。時代は鎌倉）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（3番「太刀 銘 伯耆大原真守」。平安時代・12世紀）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echigo-kunitomo",
+    "name": "国儔",
+    "reading": "くにとも",
+    "aliases": [
+      "越後守国儔",
+      "藤原国儔"
+    ],
+    "era": "安土桃山〜江戸時代",
+    "description": "「越後守藤原国儔」と銘を切る刀工。紀州東照宮に、堀川国広と2人で名を刻んだ刀がある。",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6309",
+        "title": "国指定文化財等データベース「刀〈銘信濃守藤原国広造／越後守藤原国儔〉」（作者、読み）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（23番。安土桃山時代〜江戸時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
