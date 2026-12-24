@@ -449,6 +449,7 @@
     "attributions": [],
     "designation": "重要文化財",
     "era": "南北朝時代・延文6年（1361）",
+    "blade_length_cm": 103,
     "holder_venue_id": "sanada-treasure-museum",
     "holder_text": "長野市（真田宝物館）",
     "provenance": "真田信綱の所用と伝わる→長野市（真田宝物館）",
@@ -484,6 +485,11 @@
       {
         "url": "https://www.city.ueda.nagano.jp/uploaded/attachment/12749.pdf",
         "title": "上田市 パンフレット「戦国の世に散った知られざる将」（真田信綱・昌輝、PDF）（三尺三寸（約1m）の青江の太刀を使ったこと、長篠の戦いでの討死、家臣が首と愛刀を持ち帰ったこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "http://bunkazai-nagano.jp/modules/dbsearch/page0989.html",
+        "title": "長野市文化財データベース「大太刀（青江）銘備中国住人□□ 延文六年二月日」（重要文化財、真田宝物館。長さ103cm）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -8683,6 +8689,7 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・元亨3年（1323）",
+    "blade_length_cm": 28.3,
     "holder_venue_id": "saitama-rekimin",
     "holder_text": "埼玉県立歴史と民俗の博物館",
     "highlights": [
@@ -8738,6 +8745,11 @@
         "title": "文化遺産オンライン「太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政…〉」（同じ注文主の別の太刀。大河原時基の名の表記）",
         "retrieved_at": "2026-12-22",
         "quote": "太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日／〉"
+      },
+      {
+        "url": "https://www.city.saitama.lg.jp/004/005/006/001/017/004/001/p000145.html",
+        "title": "さいたま市「短刀 銘 備州長船住景光／元亨三年三月日 附小サ刀拵」（国宝。長さ28.3cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -12042,6 +12054,7 @@
     "designation": "重要文化財",
     "era": "鎌倉時代中期",
     "blade_length_cm": 71.8,
+    "sori_cm": 2.0,
     "holder_venue_id": "yonezawa-uesugi-museum",
     "holder_text": "米沢市上杉博物館",
     "story": "上杉景勝が、上杉謙信の多数の蔵刀から優品三十五腰を選んだうちの一口。景勝が好んで身に着けたと伝えられる。",
@@ -12087,6 +12100,11 @@
       {
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo31.pdf",
         "title": "米沢市上杉博物館 年報 VOL.31（平成30年度）（明治天皇が気に入った太刀であること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報 VOL.24（平成23年度）（「重文 太刀 銘一（号姫鶴一文字）」、館の所蔵、長71.5cm・反り2.0cm）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -13063,12 +13081,19 @@
     ],
     "designation": "重要文化財",
     "era": "南北朝時代",
+    "blade_length_cm": 85.6,
+    "sori_cm": 2.4,
     "holder_text": "鶴嶺神社",
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6409",
         "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国住雲次／〉」（重要文化財、南北朝、鹿児島県、所有者「鶴嶺神社」）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/002kuni1.pdf",
+        "title": "鹿児島市の文化財（冊子PDF）国指定の文化財 13ページ「太刀 銘 備前国住雲次」（鶴嶺神社、長さ85.6cm・反り2.4cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
