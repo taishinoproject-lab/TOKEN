@@ -1907,14 +1907,17 @@
       },
       {
         "label": "刀 銘 以南蛮鉄於駿州越前康継",
+        "sword_id": "sunshu-yasutsugu-katana-1",
         "note": "目録の期間の欄（Ａ〜Ｃ）に記号がなく、会期を通して展示"
       },
       {
         "label": "脇指 無銘 伝 一文字",
+        "sword_id": "ichimonji-wakizashi-1",
         "note": "目録の期間の欄（Ａ〜Ｃ）に記号がなく、会期を通して展示"
       },
       {
         "label": "小脇指 銘 正宗",
+        "sword_id": "masamune-wakizashi-2",
         "smith_id": "masamune",
         "note": "目録の期間の欄（Ａ〜Ｃ）に記号がなく、会期を通して展示"
       }
@@ -2031,6 +2034,7 @@
       },
       {
         "label": "剣 銘 二十五代二十六代兼房 天鉄刀Ⅲ空宙博",
+        "sword_id": "tentetsuto-3",
         "note": "岐阜かかみがはら航空宇宙博物館蔵"
       },
       {
@@ -2104,11 +2108,13 @@
       },
       {
         "label": "太刀 銘 安綱",
+        "sword_id": "yasutsuna-tachi-3",
         "smith_id": "yasutsuna",
         "note": "大道寺家伝来。佐野美術館蔵"
       },
       {
         "label": "刀 銘 備前國住長船与三左衛門尉祐定 天文亖年二月吉日",
+        "sword_id": "yozozaemon-sukesada-katana-1",
         "note": "佐野美術館蔵"
       },
       {
@@ -2146,6 +2152,7 @@
       },
       {
         "label": "小脇指 銘 則重",
+        "sword_id": "norishige-wakizashi-1",
         "smith_id": "norishige",
         "note": "徳川美術館蔵"
       },
@@ -2161,38 +2168,48 @@
       },
       {
         "label": "太刀 銘 濃州関住人奈良太郎藤原兼永 耐錆鋼以作之（葵紋）献上 名古屋市ヨリ皇太子殿下髙砂御太刀寫 昭和九年二月吉日 彫刻同作",
+        "sword_id": "nara-taro-kanenaga-tachi-1",
         "note": "徳川美術館蔵"
       },
       {
         "label": "刀 銘 奉納熱田神宮大前 皇紀弐千六百七拾四年八月朔日 倣 一 周防國杉田善昭作之 平成二十四年三月日筑州住光代銘",
+        "sword_id": "sugita-yoshiaki-katana-1",
         "note": "熱田神宮蔵"
       },
       {
         "label": "短刀 銘 二十五代二十六代兼房 天鉄刀Ⅱ空宙博",
+        "sword_id": "tentetsuto-2",
         "note": "岐阜かかみがはら航空宇宙博物館蔵"
       },
       {
         "label": "小脇指 銘 安吉",
+        "sword_id": "yasuyoshi-wakizashi-1",
         "note": "徳川綱吉・綱誠所持。徳川美術館蔵"
       },
       {
         "label": "脇指 銘 安吉",
+        "sword_id": "yasuyoshi-wakizashi-2",
         "note": "佐野美術館蔵"
       },
       {
         "label": "三角身鎗 銘 相州住助廣 金象嵌銘 延宝七己未年 孝孫忠宴敬志 慶長十九甲寅歳仲冬終六摂刕大坂之役 顕祖 憲忠公所持之鑓也",
+        "sword_id": "sukehiro-yari-1",
         "note": "梅津憲忠所持。徳川美術館蔵"
       },
       {
         "label": "大太刀 銘 信國",
+        "sword_id": "nobukuni-otachi-1",
+        "smith_id": "nobukuni",
         "note": "徳川光友所持と伝える。徳川美術館蔵"
       },
       {
         "label": "刀 銘 和泉守藤原兼定 石破渋谷木工頭明秀 伊勢山田是作永正十亖年□ 金象嵌銘 二胴切落",
+        "sword_id": "kanesada-ise-katana-1",
         "note": "佐野美術館蔵"
       },
       {
         "label": "脇指 銘 虎徹興里作 寛文五年三月吉日",
+        "sword_id": "nagasone-kotetsu-wakizashi-1",
         "smith_id": "nagasone-kotetsu",
         "note": "徳川綱誠所持。徳川美術館蔵"
       },
@@ -2213,6 +2230,7 @@
       },
       {
         "label": "小脇指 銘 来國次",
+        "sword_id": "rai-kunitsugu-wakizashi-1",
         "smith_id": "rai-kunitsugu",
         "period_ids": [
           "Ａ期間"
@@ -2242,6 +2260,7 @@
       },
       {
         "label": "刀 無銘 兼光 附 折紙 元和七年六月三日 本阿弥光室",
+        "sword_id": "osafune-kanemitsu-katana-1",
         "smith_id": "osafune-kanemitsu",
         "note": "徳川美術館蔵"
       }

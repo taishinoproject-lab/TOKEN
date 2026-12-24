@@ -40887,5 +40887,540 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "norishige-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "則重",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "norishige",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13〜14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "転陵院好君（尾張徳川家9代・宗睦の正室）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.26「小脇指 銘 則重」、転陵院好君の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/%E5%90%8D%E5%88%80%E6%AD%A3%E5%AE%97%E3%81%A8%E7%9B%B8%E6%A8%A1%E4%BC%9D_%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%88.pdf",
+        "title": "徳川美術館 特別展「名刀正宗と相模伝」展示作品リスト（2022年。No.57「小脇指 銘 則重」、転陵院好君所持「鎌倉・14世紀」。所蔵の記載のない作品は同館の所蔵、との凡例）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasuyoshi-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「安吉」を名のる刀工は複数いる。どの安吉かは、出品リストに書かれていない。",
+    "blade_type": "脇指",
+    "mei": "安𠮷",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川綱吉（5代将軍）、徳川綱誠（尾張徳川家3代）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.45「小脇指 銘 安吉」、徳川綱吉・綱誠の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukehiro-yari-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "作者の助広は「相州住」と銘を切る室町時代の刀工。江戸時代の大坂の刀工、津田助広とは別人。",
+    "blade_type": "槍",
+    "mei": "相州住助廣／（金象嵌銘）延宝七己未年 孝孫忠宴敬志 慶長十九甲寅歳仲冬終六摂刕大坂之役 顕祖 憲忠公所持之鑓也",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代・15〜16世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "梅津憲忠→小川潤三氏→徳川美術館（寄贈）",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "金の象嵌で、慶長19年（1614）の大坂の陣のとき、先祖の憲忠が持っていた槍だと記す。刻ませたのは子孫の忠宴で、延宝7年（1679）のこと。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.48「三角身鎗 銘 相州住助廣 金象嵌銘 延宝七己未年 孝孫忠宴敬志 慶長十九甲寅歳仲冬終六摂刕大坂之役 顕祖 憲忠公所持之鑓也」、梅津憲忠の所持、小川潤三氏の寄贈、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-otachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "大太刀",
+    "mei": "信國",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "室町時代・14〜15世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川光友（尾張徳川家2代）の所持と伝わる",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.54「大太刀 銘 信國」、徳川光友所持と伝える、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nagasone-kotetsu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "虎徹興里作／寛文五年三月𠮷日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nagasone-kotetsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代・寛文5年（1665）",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川綱誠（尾張徳川家3代）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.57「脇指 銘 虎徹興里作 寛文五年三月吉日」、徳川綱誠の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kunitsugu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "来國次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kunitsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川家綱（4代将軍）、徳川綱誠（尾張徳川家3代）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.67「小脇指 銘 来國次」、徳川家綱・綱誠の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kanemitsu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川宗勝（尾張徳川家8代）の所持",
+    "highlights": [
+      {
+        "part": "鑑定書",
+        "text": "元和7年（1621）6月3日付の、本阿弥光室の折紙（鑑定書）が付いている。刀に銘はなく、兼光の作とされる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.93「刀 無銘 兼光 附 折紙 元和七年六月三日 本阿弥光室」、徳川宗勝の所持、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nara-taro-kanenaga-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "濃州関住人奈良太郎藤原兼永／耐錆鋼以作之（葵紋）献上 名古屋市ヨリ皇太子殿下髙砂御太刀寫 昭和九年二月𠮷日 彫刻同作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "昭和時代・昭和9年（1934）",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "銘に「耐錆鋼」とある。さびにくい鋼で作った太刀。名古屋市が皇太子へ献上した「高砂御太刀」の写しだと記す。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.35「太刀 銘 濃州関住人奈良太郎藤原兼永 耐錆鋼以作之（葵紋）献上 名古屋市ヨリ皇太子殿下髙砂御太刀寫 昭和九年二月吉日 彫刻同作」、昭和9年、徳川美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasutsuna-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "安綱",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yasutsuna",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "平安時代・12世紀",
+    "holder_venue_id": "sano-art-museum",
+    "holder_text": "佐野美術館",
+    "provenance": "大道寺家伝来",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.4「太刀 銘 安綱」、大道寺家伝来、佐野美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yozozaemon-sukesada-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「祐定」を名のる刀工は何人もいて、「与三左衛門尉」という通称で区別される。",
+    "blade_type": "刀",
+    "mei": "備前國住長船与三左衛門尉祐定／天文亖年二月𠮷日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代・天文4年（1535）",
+    "holder_venue_id": "sano-art-museum",
+    "holder_text": "佐野美術館",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.10「刀 銘 備前國住長船与三左衛門尉祐定 天文亖年二月吉日」、天文4年、佐野美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasuyoshi-wakizashi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「安吉」を名のる刀工は複数いる。どの安吉かは、出品リストに書かれていない。",
+    "blade_type": "脇指",
+    "mei": "安𠮷",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "holder_venue_id": "sano-art-museum",
+    "holder_text": "佐野美術館",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.46「脇指 銘 安吉」、南北朝時代、佐野美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kanesada-ise-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「兼定」を名のる刀工は何人もいる。どの代かは、出品リストに書かれていない。",
+    "blade_type": "刀",
+    "mei": "和泉守藤原兼定／石破渋谷木工頭明秀／伊勢山田是作永正十亖年□／（金象嵌銘）二胴切落",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "室町時代・永正14年（1517）",
+    "holder_venue_id": "sano-art-museum",
+    "holder_text": "佐野美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "金の象嵌で「二胴切落」と入る。試し斬りの結果を記したもの。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「伊勢山田」で永正14年（1517）に作った、と刻む。作った場所と年が分かる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.56「刀 銘 和泉守藤原兼定 石破渋谷木工頭明秀 伊勢山田是作永正十亖年□ 金象嵌銘 二胴切落」、永正14年、佐野美術館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sugita-yoshiaki-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "奉納熱田神宮大前 皇紀弐千六百七拾四年八月朔日／倣 一 周防國杉田善昭作之 平成二十四年三月日筑州住光代銘",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "平成時代・平成24年（2012）",
+    "holder_venue_id": "atsuta-jingu",
+    "holder_text": "熱田神宮",
+    "provenance": "熱田神宮に奉納",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.37「刀 銘 奉納熱田神宮大前 皇紀弐千六百七拾四年八月朔日 倣 一 周防國杉田善昭作之 平成二十四年三月日筑州住光代銘」、平成24年、熱田神宮。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sunshu-yasutsugu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "「康継」の名は、何代も受け継がれた。どの代かは、作品リストに書かれていない。",
+    "blade_type": "刀",
+    "mei": "以南蛮鉄於駿州越前康継",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "江戸時代・17世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日。No.15「刀 銘 以南蛮鉄於駿州越前康継」、江戸・17世紀。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25",
+        "quote": "15 刀 銘 以南蛮鉄於駿州越前康継 江戸 17"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masamune-wakizashi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "徳川美術館には、「正宗」と銘のある小脇指が、少なくとももう1口ある（南北朝〜室町時代の作）。",
+    "blade_type": "脇指",
+    "mei": "正宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川頼宣（紀伊徳川家初代）、徳川義直（尾張徳川家初代）の所持",
+    "highlights": [
+      {
+        "part": "鑑定書",
+        "text": "元禄12年（1699）7月3日付の、本阿弥光忠の折紙（鑑定書）が付いている。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日。No.17「小脇指 銘 正宗」、徳川頼宣・義直の所持。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25",
+        "quote": "17 小脇指 銘 正宗 徳川頼宣(紀伊家初代)･徳川義直(尾張家初代)所持 鎌倉 14"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/02/%E5%90%8D%E5%88%80%E6%AD%A3%E5%AE%97%E3%81%A8%E7%9B%B8%E6%A8%A1%E4%BC%9D_%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%88.pdf",
+        "title": "徳川美術館 特別展「名刀正宗と相模伝」展示作品リスト（2022年。No.17「小脇指 銘 正宗」、徳川頼宣・徳川義直所持。別のNo.25「小脇指 銘 正宗」は南北朝〜室町時代」。所蔵の記載のない作品は同館の所蔵、との凡例）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ichimonji-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "一文字派の作と伝わる。福岡一文字か吉岡一文字かなど、くわしい系統は作品リストに書かれていない。",
+    "blade_type": "脇指",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "南北朝時代・14世紀",
+    "holder_venue_id": "tokugawa-art-museum",
+    "holder_text": "徳川美術館",
+    "provenance": "徳川宗春（尾張徳川家7代）の所持",
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2025/09/list_of_works_on_display.pdf",
+        "title": "徳川美術館 名品コレクション展示 展示作品リスト（2027年1月5日〜3月28日。No.16「脇指 無銘 伝 一文字」、徳川宗春の所持。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25",
+        "quote": "16 脇指 無銘 伝 一文字 徳川宗春(尾張家7代)所持 南北朝 14"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tentetsuto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "天鉄刀Ⅱ"
+    ],
+    "blade_type": "短刀",
+    "mei": "二十五代二十六代兼房／天鉄刀Ⅱ空宙博",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "令和2年（2020）",
+    "holder_text": "岐阜かかみがはら航空宇宙博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "25代と26代の兼房が、2人で名を刻んだ合作。「空宙博」の字も入っている。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.43-①「短刀 銘 二十五代二十六代兼房 天鉄刀Ⅱ空宙博」、令和2年〔2020〕、現代、岐阜かかみがはら航空宇宙博物館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tentetsuto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "天鉄刀Ⅲ"
+    ],
+    "blade_type": "剣",
+    "mei": "二十五代二十六代兼房／天鉄刀Ⅲ空宙博",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "令和2年（2020）",
+    "holder_text": "岐阜かかみがはら航空宇宙博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "25代と26代の兼房が、2人で名を刻んだ合作。「空宙博」の字も入っている。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
+        "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.43-②「剣 銘 二十五代二十六代兼房 天鉄刀Ⅲ空宙博」、令和2年〔2020〕、現代、岐阜かかみがはら航空宇宙博物館。指定の印なし。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
