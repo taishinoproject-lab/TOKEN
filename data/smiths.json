@@ -4566,5 +4566,26 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-sukehisa",
+    "name": "助久",
+    "reading": "すけひさ",
+    "aliases": [
+      "福岡一文字助久"
+    ],
+    "school": "福岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国の福岡を拠点とした、福岡一文字派の刀工。一派のなかではやや新しい時期に、とくにはなやかな刃文を焼いた一人とされる（京都国立博物館の解説による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/582550",
+        "title": "文化遺産オンライン「太刀 銘助久」（作者の説明、読み、時代）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘助久 タチ メイ スケヒサ 金工 / 鎌倉 助久 鎌倉時代・13世紀 刃長71cm:反り2.5cm 1口 銘文：佩表に「助久」二字刻銘"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

@@ -31166,5 +31166,354 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "horikawa-kunihiro-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "日州住藤原国広／天正十七年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "horikawa-kunihiro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "室町時代・天正17年（1589）",
+    "blade_length_cm": 37.2,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "手元に近いところに、毘沙門天が立つ姿を彫る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/576955",
+          "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2575?locale=ja"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「日州住」は、日向国（宮崎県）に住むという意味。天正17年（1589）8月の作と刻む。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/576955"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "国広は、京都の「堀川派」の刀工として知られる。これは、その京都に出る前に作った短刀。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/576955"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2575?locale=ja",
+    "image": {
+      "file": "horikawa-kunihiro-tanto-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2575?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/576955",
+        "title": "文化遺産オンライン「短刀 銘日州住藤原国広／天正十七年八月日」（銘、時代、寸法、京都に出る前の作であること、毘沙門天の彫り物）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 銘日州住藤原国広／天正十七年八月日 タントウ メイニッシュウジュウフジワラノクニヒロ テンショウジュウシチネンハチガツジツ 金工 / 室町 室町時代・16世紀 刃長37.2 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2575?locale=ja",
+        "title": "ColBase「短刀 銘 日州住藤原国広／天正十七年八月日」（京都国立博物館、E甲575。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tosaburo-yukimitsu-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "tosaburo-yukimitsu",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・14世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文。よく見ると、光る線（金筋）や、刃から離れて飛んだ焼きの模様（飛焼）がある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/411048"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "作者の名はない。行光は銘のある作がごく少なく、多くはこの短刀のように、後の時代に行光の作と鑑定された。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/411048"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "行光は、鎌倉で活動した刀工。名工・正宗の、実の父とも、育ての父とも伝わる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/411048"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-235?locale=ja",
+    "image": {
+      "file": "tosaburo-yukimitsu-tanto-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-235?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/411048",
+        "title": "文化遺産オンライン「短刀」（無銘、行光の作と鑑定されたこと、時代、刃文、行光の説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 たんとう その他 / 鎌倉 伝相州行光 鎌倉時代・14世紀 1口 銘文：無銘 行光"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-235?locale=ja",
+        "title": "ColBase「無銘 短刀」（東京国立博物館、F-235。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-sukehisa-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "助久",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-ichimonji-sukehisa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 71,
+    "sori_cm": 2.5,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "provenance": "大正天皇→高松宮宣仁親王（下賜）→京都国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子の実のような形が並び、ところどころで花びらのように重なる。とてもはなやかな刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/582550"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "地鉄に、白い影のような「映り」が、乱れた形で浮かぶ。備前の刀によくある見どころ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/582550"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "切先は小さく、手元で強く反る。刃文は新しい時期の作風だが、姿は一時代前の太刀に似る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/582550"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "大正天皇が、高松宮宣仁親王に贈った太刀。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/582550"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2184?locale=ja",
+    "image": {
+      "file": "fukuoka-ichimonji-sukehisa-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2184?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "地の黒の濃さを整えた、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/582550",
+        "title": "文化遺産オンライン「太刀 銘助久」（銘、時代、寸法、姿・地鉄・刃文、助久の説明、大正天皇からの下賜）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘助久 タチ メイ スケヒサ 金工 / 鎌倉 助久 鎌倉時代・13世紀 刃長71cm:反り2.5cm 1口 銘文：佩表に「助久」二字刻銘"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2184?locale=ja",
+        "title": "ColBase「太刀 銘 助久」（京都国立博物館、E甲184。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masamune-tanto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "masamune",
+        "basis": "伝"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 26.2,
+    "sori_cm": 0.3,
+    "holder_venue_id": "kyoto-national-museum",
+    "holder_text": "京都国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "先のほうで強めに反る。正宗の銘がある短刀は、内側へわずかに反るものがふつうで、この形はめずらしい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/535091"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆったりした波に、丸い山がまじる。模様の一つ一つが大きい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/535091"
+        ]
+      },
+      {
+        "part": "輝き",
+        "text": "光の細かい粒（沸）が、全体に厚くつく。正宗に始まる「相州伝」の作風。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/535091"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B220?locale=ja",
+    "image": {
+      "file": "masamune-tanto-3.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B220?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/535091",
+        "title": "文化遺産オンライン「短刀 無銘 伝正宗」（無銘、正宗の作と伝わること、時代、寸法、姿・地鉄・刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀 無銘 伝正宗 タントウ ムメイ デンマサムネ 金工 / 鎌倉 伝正宗 鎌倉時代・13世紀 刃長26.2cm:反り0.3cm 1口"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B220?locale=ja",
+        "title": "ColBase「無銘 短刀」（京都国立博物館、E甲20。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shikkake-norinaga-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "大和則長作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "shikkake-norinaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・13〜14世紀",
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "provenance": "談山神社→明治天皇（明治18年・1885年に献上）→東京国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "小さな丸い山（互の目）が、続けて並ぶ。則長らしさがはっきり出ている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/498065"
+        ]
+      },
+      {
+        "part": "見比べ",
+        "text": "作風は、同じ大和国（奈良県）の包永に近い。小さな山が並ぶかどうかが、見分けるときの目安になる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/498065"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "奈良の談山神社にあった太刀。明治18年（1885）に、明治天皇へ献上された。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/498065"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-59?locale=ja",
+    "image": {
+      "file": "shikkake-norinaga-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-59?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/498065",
+        "title": "文化遺産オンライン「太刀」（銘、時代、則長の説明、刃文、伝来）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 鎌倉 尻懸則長 鎌倉時代・13～14世紀 1口 銘文：銘 大和則長作"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-59?locale=ja",
+        "title": "ColBase「太刀 銘 大和則長作」（東京国立博物館、F-59。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
