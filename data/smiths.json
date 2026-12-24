@@ -2260,5 +2260,32 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "yoshioka-sukemitsu",
+    "name": "助光",
+    "reading": "すけみつ",
+    "aliases": [
+      "吉岡一文字助光",
+      "紀助光"
+    ],
+    "school": "吉岡一文字派",
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "備前国吉岡に住んだ刀工。銘に「左近将監紀助光」と名のる。元応・元亨（1320年ごろ）の年の入った作がある。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148478",
+        "title": "文化遺産オンライン「太刀〈銘備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日〉"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/393",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国吉岡住左近将監紀助光…元亨二年三月日〉」（「吉岡一文字助光の作」）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

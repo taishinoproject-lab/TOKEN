@@ -11313,5 +11313,347 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ko-bizen-tomonari-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "友成作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-tomonari",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "平安時代",
+    "blade_length_cm": 79.4,
+    "sori_cm": 3.0,
+    "holder_text": "厳島神社",
+    "provenance": "平家ゆかりの太刀として厳島神社に伝来",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "ほぼまっすぐな線に、細かな乱れが交じる。表の根元では、刃の部分がひときわ大きくふくらむ。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/376"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で高く反り、根元が力強く広がる。表と裏に、太い溝（棒樋）が通る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/376"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「友成作」の三文字を大ぶりに刻む。友成を名のる刀工は、平安時代から鎌倉時代にかけて何人かいたとされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/376",
+          "https://online.bunka.go.jp/heritages/detail/149961",
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/592206.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸時代の案内書『厳島図会』は、平宗盛の太刀と記す。神社には、平教経が身につけていて、奉納したという話が伝わる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/376"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/149961",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/149961",
+        "title": "文化遺産オンライン「太刀〈銘友成作〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘友成作／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/149961",
+        "title": "文化遺産オンライン「太刀〈銘友成作〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長79.4 反り3.0 元幅3.0 先幅1.9 鋒長2.9 茎長19.7 （㎝） 1口 重文指定年月日:19140417 国宝指定年月日:19521122 登録年月日: 厳島神社"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/376",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘友成作〉」（刃文、姿、銘、平宗盛・平教経の伝え、同名の刀工が数人いること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/592206.pdf",
+        "title": "広島県「国・県指定文化財」一覧PDF（「太刀（銘友成作）」刃長79.3cm・反り3cm、廿日市市宮島町、友成が数人いること、平宗盛所用の伝え）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-yoshifusa-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "吉房",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-yoshifusa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 81.2,
+    "sori_cm": 3.3,
+    "holder_text": "個人蔵",
+    "provenance": "徳川家綱→島津綱貴（寛文7年〔1667〕拝領）→島津家",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "八重咲きの花びらを重ねたような丁子が、にぎやかに乱れる。表側のほうが、さらに盛ん。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/386"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃だけで81cmを超える長い太刀。切り詰められず、作られたころの堂々とした姿を残している。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/386",
+          "https://online.bunka.go.jp/heritages/detail/149971"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "寛文7年（1667）、4代将軍の徳川家綱が、薩摩の島津綱貴に与えた。その後、島津家に伝わった。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/386",
+          "https://online.bunka.go.jp/heritages/detail/149971"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/149971",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/149971",
+        "title": "文化遺産オンライン「太刀〈銘吉房〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘吉房／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/149971",
+        "title": "文化遺産オンライン「太刀〈銘吉房〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長81.2 反り3.3 元幅3.0強 先幅2.0 鋒長3.0 茎長21.2 （㎝） 1口 重文指定年月日:19310119 国宝指定年月日:19530331 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/386",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘吉房〉」（刃文、姿、島津綱貴の拝領）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shintogo-kunimitsu-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "国光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "shintogo-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "holder_text": "不明",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "幅の広い、まっすぐな刃文。刃の中に光る筋が走り、変化に富む。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/390",
+          "https://online.bunka.go.jp/heritages/detail/159315"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目のような細かい肌がよく詰み、そこに黒く光る線（地景）が何本も入る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/390"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/159315",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/159315",
+        "title": "文化遺産オンライン「短刀〈銘国光〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘国光／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/159315",
+        "title": "文化遺産オンライン「短刀〈銘国光〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長八寸二分，内反，元幅七寸，茎長三寸二分五厘 1口 重文指定年月日:19380704 国宝指定年月日:19530331 登録年月日:"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/390",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘国光〉」（刃長「八寸二分」、刃文、地鉄、新藤五国光の作とあること。所有者の欄は空欄）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shintogo-kunimitsu-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "国光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "shintogo-kunimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代",
+    "blade_length_cm": 23.2,
+    "holder_text": "個人蔵",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、粒の細かい沸がよくつく。砂を掃いたような跡や光る筋が、たくさんあらわれる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/433",
+          "https://online.bunka.go.jp/heritages/detail/148518"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表に剣、裏に梵字を彫る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/433"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "やや小ぶりで、ふつうとは逆に、刃の側へわずかに反る。品のよい形。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/433",
+          "https://online.bunka.go.jp/heritages/detail/148518"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/148518",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148518",
+        "title": "文化遺産オンライン「短刀〈銘国光〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘国光／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148518",
+        "title": "文化遺産オンライン「短刀〈銘国光〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長23.2 内反り 元幅2.2 茎長8.8 （㎝） 1口 重文指定年月日:19310119 国宝指定年月日:19540320 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/433",
+        "title": "国指定文化財等データベース（文化庁）「短刀〈銘国光〉」（刃文、彫刻、姿、新藤五国光の作とあること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yoshioka-sukemitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yoshioka-sukemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "国宝",
+    "era": "鎌倉時代・元亨2年（1322）",
+    "holder_text": "個人蔵",
+    "provenance": "徳川家光→阿部豊後守",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "作者の名のほか、八幡と妙見の2つの神仏の名を刻む。年号は元亨2年（1322）。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/393",
+          "https://online.bunka.go.jp/heritages/detail/148478"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "丁子に、互の目や、おたまじゃくしのような形（蛙子）が交じる。吉岡一文字のなかでは華やかな作。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/393",
+          "https://online.bunka.go.jp/heritages/detail/148478"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "高く反り、根元が力強く広がる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/393"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "寛永年間、阿部豊後守が、馬に乗って隅田川を泳ぎ渡った。その手柄をほめて、3代将軍の徳川家光が与えた太刀として知られる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/393"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/148478",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148478",
+        "title": "文化遺産オンライン「太刀〈銘備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/148478",
+        "title": "文化遺産オンライン「太刀〈銘備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長二尺七寸二分 反一寸二分八厘 元幅一寸一分 先幅七分 鋒長一寸一分 茎長七寸六分強 1口 重文指定年月日:19400503 国宝指定年月日:19530331 登録年月日: 個人"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/393",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘備前国吉岡住左近将監紀助光／一〈南无八幡大菩薩／南无妙見大菩薩〉元亨二年三月日〉」（刃長「二尺七寸二分」、刃文、姿、隅田川の逸話）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
