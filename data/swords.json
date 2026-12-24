@@ -3682,13 +3682,6 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/481061"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "光忠は、備前の長船派の事実上の祖とされる刀工。鎌倉時代の中ごろに活躍した。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/481061"
-        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19968?locale=ja",
@@ -3710,7 +3703,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/481061",
-        "title": "文化遺産オンライン「太刀（長船光忠）」（指定・寸法・所蔵など。刃文・地鉄の特徴、作者）",
+        "title": "文化遺産オンライン「太刀（長船光忠）」（指定・寸法・所蔵など。刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 銘文：銘 光忠 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19968?locale=ja"
       }
@@ -4817,7 +4810,7 @@
     "sori_cm": 2.6,
     "holder_venue_id": "sano-art-museum",
     "holder_text": "佐野美術館",
-    "story": "鞘に書かれた文字から、「疱瘡正宗」と呼ばれる。",
+    "story": "天保11年（1840）、徳川家定の疱瘡が治ったお祝いに、将軍の徳川家慶が贈った刀。鞘にそう書かれていることから、「疱瘡正宗」と呼ばれる。",
     "provenance": "徳川将軍家→佐野美術館",
     "highlights": [
       {
@@ -4864,7 +4857,7 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/201/6641",
-        "title": "国指定文化財等データベース。解説に、鞘書から「疱瘡正宗」と称すとの記載（姿・刃文・彫刻の特徴、徳川将軍家の伝来と「疱瘡正宗」の名）",
+        "title": "国指定文化財等データベース。解説に、鞘書から「疱瘡正宗」と称すとの記載（姿・刃文・彫刻の特徴、徳川将軍家の伝来、鞘に書かれた天保11年の家慶から家定への贈与）",
         "retrieved_at": "2026-12-22"
       }
     ],
@@ -5024,7 +5017,7 @@
     "provenance": "織田信長→森蘭丸→小笠原家（と伝える）",
     "episodes": [
       {
-        "text": "小笠原家には、先祖の貞慶が長篠の戦いの手柄で信長からもらった、という別の話が伝わる。ただし、貞慶はこの戦いに加わっていない。よく似た名の刀「不動貞宗」と、話が混ざったためと考えられている。",
+        "text": "小笠原家の先祖の貞慶が、長篠の戦いの手柄で信長からもらったとする話もある。ただし、貞慶がこの戦いに加わった事実はないとされ、よく似た名の刀「不動貞宗」と話が混ざったという説がある。",
         "source_urls": [
           "https://crd.ndl.go.jp/reference/entry/index.php?id=1000288650&page=ref_view"
         ]
