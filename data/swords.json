@@ -17729,5 +17729,487 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "rai-mitsukane-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "光包",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-mitsukane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・14世紀",
+    "blade_length_cm": 24.5,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "provenance": "越前松平家→東京国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな直刃。師と伝わる来国俊の作に近い。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100492",
+          "https://colbase.nich.go.jp/collection_items/tnm/F-19993?locale=ja"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "来国俊や来国光の短刀と比べ、刀身が厚い。切先で折り返す刃文も長く、光包らしさがそろう代表作とされる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100492"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "光包は、比叡山延暦寺の根本中堂で刀を打っていたと伝わる。このため「中堂来光包」とも呼ばれる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100492",
+          "https://colbase.nich.go.jp/collection_items/tnm/F-19993?locale=ja"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19993?locale=ja",
+    "image": {
+      "file": "rai-mitsukane-tanto-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19993?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131827",
+        "title": "文化遺産オンライン「短刀〈銘光包〉」（国指定文化財等データベース。名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘光包／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131827",
+        "title": "文化遺産オンライン「短刀〈銘光包〉」（国指定文化財等データベース。指定・所蔵）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19530331 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100492",
+        "title": "e国宝「短刀 銘光包」（東京国立博物館、F-19993。「長24.5 内反り」。来国俊に近い作風、代表作とされること、伝来。「内反り」と記載）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19993?locale=ja",
+        "title": "ColBase「短刀」（東京国立博物館、列品番号 F-19993、重要文化財。刃文、「中堂来光包」の呼び名、伝来。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kanemitsu-otachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "大太刀",
+    "mei": "備前国長船兼光／延文二二年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・延文4年（1359）",
+    "blade_length_cm": 93.0,
+    "sori_cm": 3.2,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "provenance": "上杉家→東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さ93.0cm。幅が広く、切先も大きく伸びる。南北朝時代の大太刀の形を、よく伝える。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100493",
+          "https://online.bunka.go.jp/heritages/detail/553890"
+        ]
+      },
+      {
+        "part": "刃",
+        "text": "刃には、大きく欠けたところがある。実際の戦いで使われたことを物語る跡とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/553890"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆったりと波打つ「のたれ」。兼光の作風は、父とされる景光ゆずりの模様から、こうした形へ移っていった。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100493",
+          "https://online.bunka.go.jp/heritages/detail/553890"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19995?locale=ja",
+    "image": {
+      "file": "osafune-kanemitsu-otachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19995?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/553890",
+        "title": "文化遺産オンライン「太刀（長船兼光）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・延文4年(1359) 1口 銘文：銘 備前国長船兼光／延文二二（四）年二月日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19995?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/195176",
+        "title": "文化遺産オンライン「大太刀〈銘備前国長船兼光／延文二二年二月日〉」（国指定文化財等データベース。名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "大太刀〈銘備前国長船兼光／延文二二年二月日〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/195176",
+        "title": "文化遺産オンライン「大太刀〈銘備前国長船兼光／延文二二年二月日〉」（国指定文化財等データベース。名称「大太刀」・年紀・指定・所蔵）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19660611 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100493",
+        "title": "e国宝「大太刀 銘 備前国長船兼光 延文二二年二月 日」（東京国立博物館、F-19995。「長93.0 反り3.2」。兼光の作風の移り変わり、大太刀の典型とされること、伝来。名称は「大太刀」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19995?locale=ja",
+        "title": "ColBase「太刀」（東京国立博物館、列品番号 F-19995、重要文化財。姿、刃こぼれ。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-kunimune-tachi-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-kunimune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 53.4,
+    "sori_cm": 1.2,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子を中心に、蛙子丁子や互の目が交じる。短い刀身に、にぎやかな模様が続く。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100494"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃の長さ53.4cmの「小太刀」。長さは後の時代の脇指に近いが、太刀のように腰に吊るしたとみられる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/473165",
+          "https://emuseum.nich.go.jp/detail?content_base_id=100494"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "小太刀が何に使われたのかは、はっきりしない。身分の高い人が乗る輿や車の中に置いた、寝室の枕元に備えた、といった説がある。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100494",
+          "https://online.bunka.go.jp/heritages/detail/473165"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20010?locale=ja",
+    "image": {
+      "file": "bizen-kunimune-tachi-5.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20010?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/473165",
+        "title": "文化遺産オンライン「小太刀（備前国宗）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・13世紀 1口 銘文：銘 国宗 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20010?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100494",
+        "title": "e国宝「小太刀 銘国宗」（東京国立博物館、F-20010。「刃長53.4 反り1.2」。小太刀の使い道の説、刃文。名称は「小太刀」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-20010?locale=ja",
+        "title": "ColBase「小太刀」（東京国立博物館、列品番号 F-20010、重要文化財。小太刀の使い道。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "horikawa-kuniyasu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "国安",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "horikawa-kuniyasu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "安土桃山〜江戸時代・16〜17世紀",
+    "blade_length_cm": 75.7,
+    "sori_cm": 1.5,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "幅が広く、反りは浅く、切先が長い。江戸時代のはじめに多い、豪快な形。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100495",
+          "https://online.bunka.go.jp/heritages/detail/553906"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるい波に互の目が交じり、光を強くはね返す。師の国広に迫る腕前がうかがえる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100495",
+          "https://online.bunka.go.jp/heritages/detail/553906"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目の肌に、黒く光る線のような模様（地景）がよく入る。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100495"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20096?locale=ja",
+    "image": {
+      "file": "horikawa-kuniyasu-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20096?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/553906",
+        "title": "文化遺産オンライン「刀（堀川国安）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "安土桃山～江戸時代・16～17世紀 1口 銘文：銘 国安 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20096?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100495",
+        "title": "e国宝「刀 銘国安」（東京国立博物館、F-20096。「刃長75.7 反り1.5」。国安の出身と師、姿・刃文）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-20096?locale=ja",
+        "title": "ColBase「刀」（東京国立博物館、列品番号 F-20096、重要文化財。国安の作が少ないこと、姿・刃文。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-moritsugu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備中国住守次作 延文二年十二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "aoe-moritsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・延文2年（1357）",
+    "blade_length_cm": 86.0,
+    "sori_cm": 3.2,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "刃の長さ86.0cm。幅が広く切先も長い、南北朝時代の堂々とした太刀。短くされず、もとの形のまま残る。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100500",
+          "https://online.bunka.go.jp/heritages/detail/413111"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "直刃。白と黒のさかい目が、細くきりっと引き締まる。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100500",
+          "https://online.bunka.go.jp/heritages/detail/413111"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい木目の肌に、棒のように通った「映り」が見える。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100500"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20108?locale=ja",
+    "image": {
+      "file": "aoe-moritsugu-tachi-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20108?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/413111",
+        "title": "文化遺産オンライン「太刀（青江守次）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・延文2年(1357) 1口 銘文：銘 備中国住守次作 延文二年十二月日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20108?locale=ja"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165555",
+        "title": "文化遺産オンライン「太刀〈銘備中国住守次作、延文二年十二月日〉」（国指定文化財等データベース。名称）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘備中国住守次作、延文二年十二月日／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165555",
+        "title": "文化遺産オンライン「太刀〈銘備中国住守次作、延文二年十二月日〉」（国指定文化財等データベース。名称・年紀・指定・所蔵）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19620621 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100500",
+        "title": "e国宝「太刀 銘備中国住守次作、延文二年十二月日」（東京国立博物館、F-20108。「刃長86.0 反り3.2」。姿・地鉄・刃文、同名の刀工）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-20108?locale=ja",
+        "title": "ColBase「太刀」（東京国立博物館、列品番号 F-20108、重要文化財。姿・刃文、守次の時代。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-aoe-masatsune-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "正恒",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-aoe-masatsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 70.7,
+    "sori_cm": 2.1,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "高さのあまり変わらない小乱れ。刃の中には、沸の粒や細かな模様がさかんに入る。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100515",
+          "https://online.bunka.go.jp/heritages/detail/452086"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目の肌に、黒い斑のような「澄肌」が現れる。青江派ならではの特徴。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100515"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "同じ名の「正恒」は、隣の備前国にもいて名高い。これは備中国の青江の刀工で、別の人。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100515"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20166?locale=ja",
+    "image": {
+      "file": "ko-aoe-masatsune-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20166?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/452086",
+        "title": "文化遺産オンライン「太刀（古青江正恒）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "鎌倉時代・13世紀 刃長70.7 反り2.1 1口 銘文：銘 正恒 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20166?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100515",
+        "title": "e国宝「太刀（古青江正恒）」（東京国立博物館、F-20166。「刃長70.7反り2.1」。古備前の正恒とは別の刀工であること、姿・地鉄・刃文）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-20166?locale=ja",
+        "title": "ColBase「太刀」（東京国立博物館、列品番号 F-20166、重要文化財。刃長・反り、刃文。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

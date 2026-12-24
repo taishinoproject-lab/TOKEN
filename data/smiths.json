@@ -3280,5 +3280,84 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "horikawa-kuniyasu",
+    "name": "国安",
+    "reading": "くにやす",
+    "aliases": [
+      "堀川国安"
+    ],
+    "school": "堀川派",
+    "province": "山城国",
+    "era": "安土桃山時代〜江戸時代初期",
+    "description": "日向国の飫肥の生まれで、堀川国広の弟子と伝わる刀工。京都の一条堀川に住んだ。残っている作は多くない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/553906",
+        "title": "文化遺産オンライン「刀（堀川国安）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "安土桃山～江戸時代・16～17世紀 1口 銘文：銘 国安 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20096?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100495",
+        "title": "e国宝「刀 銘国安」（作者の読み「ほりかわくにやす」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "aoe-moritsugu",
+    "name": "守次",
+    "reading": "もりつぐ",
+    "aliases": [
+      "青江守次"
+    ],
+    "school": "青江派",
+    "province": "備中国",
+    "era": "南北朝時代",
+    "description": "南北朝時代の青江派を代表する刀工の一人。鎌倉時代の青江派にも同じ名の刀工がいるが、別に扱う。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/413111",
+        "title": "文化遺産オンライン「太刀（青江守次）」（東京国立博物館の登録。指定・時代・銘・列品番号など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "南北朝時代・延文2年(1357) 1口 銘文：銘 備中国住守次作 延文二年十二月日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20108?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100500",
+        "title": "e国宝「太刀 銘備中国住守次作、延文二年十二月日」（作者の読み「あおえもりつぐ」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-mitsukane",
+    "name": "光包",
+    "reading": "みつかね",
+    "aliases": [
+      "来光包",
+      "中堂来光包"
+    ],
+    "school": "来派",
+    "province": "近江国",
+    "era": "鎌倉時代",
+    "description": "来国俊の弟子と伝わる刀工。近江国に住み、比叡山延暦寺の根本中堂で刀を打ったと伝わることから、「中堂来光包」とも呼ばれる。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/131827",
+        "title": "文化遺産オンライン「短刀〈銘光包〉」（国指定文化財等データベース。名称・指定・所蔵）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19530331 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100492",
+        "title": "e国宝「短刀 銘光包」（作者の読み「らいみつかね」、国・流派）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
