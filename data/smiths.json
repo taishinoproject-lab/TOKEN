@@ -4540,5 +4540,31 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sanjo-chikamura",
+    "name": "近村",
+    "reading": "ちかむら",
+    "aliases": [
+      "三条近村"
+    ],
+    "school": "三条派",
+    "province": "山城国",
+    "era": "平安時代",
+    "description": "京都の三条派の刀工。宗近は、同じ派の先輩にあたる（東京国立博物館の解説による）。徳川美術館の太刀に銘のある「近村」と同じ人かどうかは、確認できていない。読みは出典になく、一般的な読みを入れた。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/388327",
+        "title": "文化遺産オンライン「太刀」（作者の表記「三条近村」、時代、三条派の刀工という説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 平安 三条近村 平安時代・12世紀 1口 銘文：銘 宗近村上"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-13?locale=ja",
+        "title": "ColBase「太刀 銘 宗近村上」（近村は京都の三条派の刀工で、宗近は同派の先達という説明）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
