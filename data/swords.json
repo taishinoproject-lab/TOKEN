@@ -6923,14 +6923,14 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "全体のまん中あたりを中心に、なめらかに反る。長さは作られたときのままで、とても貴重。",
+        "text": "反りの中心が、刀のほぼまん中にある。短くされず、できたときの長さで残る、数少ない太刀。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/548393"
         ]
       },
       {
         "part": "刃文",
-        "text": "まっすぐで、落ち着いた刃文。父とされる来国俊の作風を受け継いでいる。",
+        "text": "まっすぐに近い、静かな刃文。父とされる来国俊の作り方を受けついでいる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/548393"
         ]
@@ -6956,7 +6956,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/548393",
-        "title": "文化遺産オンライン「太刀」（姿・地鉄・刃文の特徴、来国光の初期の代表作とされること）",
+        "title": "文化遺産オンライン「太刀」（姿・地鉄・刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・嘉暦2年(1327) 1口 銘文：銘 来国光 嘉暦二年二月日 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-21?locale=ja"
       }
@@ -7075,7 +7075,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "丁子が重なって高く盛り上がり、山は斜めに傾く。先のほうには、島のように離れて焼きの入ったところもある。",
+        "text": "丁子がいくつも重なって高く盛り上がり、刃先へのびる筋は斜めに傾く。先のほうには、離れ島のような焼き（飛焼）もある。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/582833"
         ]
@@ -7089,7 +7089,7 @@
       },
       {
         "part": "金具",
-        "text": "刀身に添えられた金色の鎺（手元の金具）には、三つ葉葵の透かし彫り。徳川将軍家の刀だったと考えられている。",
+        "text": "刀身に添えられた金色の鎺（手元の金具）には、三つ葉葵の透かし彫り。徳川将軍家に伝わった刀かもしれない、と考えられている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/582833"
         ]
@@ -7503,7 +7503,7 @@
       },
       {
         "part": "姿",
-        "text": "もとは90cm近い、長大な太刀だった。12cmほど短くされたいまも反りが高く、幅が広くて堂々としている。",
+        "text": "もとは90cm近くあったとされ、12cmほど短くされて今の長さになった。それでも幅の広さと反りの高さに、大きな太刀の迫力が残る。",
         "source_urls": [
           "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
         ]
@@ -7518,7 +7518,7 @@
     ],
     "episodes": [
       {
-        "text": "宝永4年（1707）、のちの6代将軍・徳川家宣に男の子（家千代）が生まれた。その祝いに、5代将軍の綱吉が贈った太刀。",
+        "text": "宝永4年（1707）、のちの6代将軍・徳川家宣に、子の家千代が生まれた。その祝いに、5代将軍の綱吉が贈った太刀。",
         "source_urls": [
           "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
         ]
@@ -7622,21 +7622,14 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "頭が丸く、ふっくらした大きな丁子が目を引く。初代の国宗の作とされる国宝の太刀のなかでも、とくに華やか。",
+        "text": "丸みのある大きな丁子に、小さな丁子が交じる。国宝になっている初代国宗の太刀のうちでも、華やかさが際立つとされる。",
         "source_urls": [
           "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
         ]
       },
       {
         "part": "姿",
-        "text": "6cmほど短くされているが、幅が広く、切先もやや長め。今も堂々としている。",
-        "source_urls": [
-          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
-        ]
-      },
-      {
-        "part": "地鉄",
-        "text": "木の板目のような模様が、やや大きく見える。",
+        "text": "幅が広く、切先も少し長めの、力強い姿。もとは今より6cmほど長かった。",
         "source_urls": [
           "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
         ]
@@ -7696,7 +7689,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "手元で高く反り、根元がどっしり張る。残っている正恒の太刀のなかで、最も美しい姿とされる。",
+        "text": "手元の反りが高く、根元がどっしりと張る。所蔵するふくやま美術館は、いま残る正恒のうち、姿の美しさでは一番とみている。",
         "source_urls": [
           "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
         ]
@@ -7718,7 +7711,7 @@
     ],
     "reputation": {
       "kind": "praise",
-      "text": "残っている正恒の太刀のなかで、最も優れた1口と評される。",
+      "text": "正恒の太刀のなかでも、とくに優れた1口と評される。",
       "source_urls": [
         "https://online.bunka.go.jp/heritages/detail/159255",
         "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
@@ -7777,17 +7770,10 @@
       },
       {
         "part": "姿",
-        "text": "手元で高く反り、厚みがある。少し短くされているが、品のよさを保つ。",
+        "text": "手元で高く反り、刀身にふっくらと厚みがある。少し短くされているが、品のよさを保つ。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/52445",
           "https://online.bunka.go.jp/heritages/detail/178062"
-        ]
-      },
-      {
-        "part": "作者",
-        "text": "「備前三郎」の名でも知られる刀工。のちに鎌倉へ移り、相模の刀作りの基を開いたと伝わる。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/52445"
         ]
       }
     ],
@@ -7930,14 +7916,14 @@
       },
       {
         "part": "刃文",
-        "text": "細かな乱れに、丁子が交じる。沸は小さく、上品にまとまる。",
+        "text": "細かな乱れに、丁子が交じる。刃のふちの沸も、細かくつく。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192613"
         ]
       },
       {
         "part": "姿",
-        "text": "手元が高く反り、根元はどっしり、切先は短くつまる。作者の国行は、京都の来派を開いた人と伝わる。",
+        "text": "根元がどっしりと張り、切先は短くつまる。来派らしい作りのなかに、ひときわ高い品のよさがあるとされる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192613",
           "https://www.touken.or.jp/museum/about/collection.html?itemid=18&dispmid=650"
@@ -8011,18 +7997,11 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159305"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "延吉は、大和の吉野の龍門にいたと伝わる刀工。残る作のなかで、この太刀が最も優れるとされる。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/159305"
-        ]
       }
     ],
     "episodes": [
       {
-        "text": "後水尾天皇の刀だったと伝わる。外装と金襴の袋も、そのころに作られたものと認められている。",
+        "text": "後水尾天皇の持ち物だったという言い伝えがある。一緒に残る外装と金襴の袋も、天皇と同じ時代の品とみられている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159305"
         ]
@@ -8068,7 +8047,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "浅い波に細かな乱れが交じり、先のほうでは二重に見える。星のように強く輝く沸が、いちばんの見どころ。",
+        "text": "浅い波に細かな乱れが交じり、先のほうでは二重に見える。刃のふちで強く光る沸が目を引く。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159285"
         ]
@@ -8079,20 +8058,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159285"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "包永は、大和（奈良）の手掻派を開いた刀工。現存する作のなかでも、とくに優れた1口とされる。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/159285"
-        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/159285",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/159285",
-        "title": "文化遺産オンライン「太刀〈銘包永〉」（刃文・茎の特徴、同作中での位置づけ）",
+        "title": "文化遺産オンライン「太刀〈銘包永〉」（刃文・茎の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀〈銘包永／〉"
       },
@@ -8128,7 +8100,7 @@
     "highlights": [
       {
         "part": "珍しさ",
-        "text": "鎌倉時代の薙刀は、ほとんど残っていない。銘があり、茎も作られたときのままで、出来もよいものは、とくに珍しい。",
+        "text": "鎌倉時代の薙刀は、残る数がとても少ない。この薙刀は銘があり、茎も切りつめられていないので、いっそう貴重。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/197550"
         ]
@@ -8270,13 +8242,6 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125807"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "則重は越中（いまの富山県）の刀工。正宗の弟子とも、同じ師に学んだともいわれる。短刀を得意とした。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/125807"
-        ]
       }
     ],
     "episodes": [
@@ -8291,7 +8256,7 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/125807",
-        "title": "文化遺産オンライン「短刀〈銘則重〉」（刃文・地鉄・姿の特徴、作者）",
+        "title": "文化遺産オンライン「短刀〈銘則重〉」（刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "短刀〈銘則重／〉"
       },
