@@ -4166,6 +4166,15 @@
       "changed_at": "2026-12-25",
       "fetched_at": "2026-12-25",
       "sha256": "ed2565e223e05bca6d5b33399a4c1416d432eb9dcb64c3b05c7a31278ca64857"
+    },
+    {
+      "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/71142",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_71142-20ebfce7.txt",
+      "changed_at": "2026-12-25",
+      "fetched_at": "2026-12-25",
+      "sha256": "190f51086ca3a4226cf07c43f563c31e97ea4514600cb9f89b132dc21a82718d"
     }
   ]
 }
