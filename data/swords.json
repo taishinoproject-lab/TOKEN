@@ -1446,13 +1446,59 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代",
+    "blade_length_cm": 70.9,
+    "sori_cm": 3.0,
     "holder_text": "個人蔵",
+    "provenance": "織田信長→奥平信昌",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大ぶりの丁子が、華やかに乱れる。細かな沸がつくのは、福岡一文字派のこの時代の作としては珍しい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192593",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/368"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、手元で大きく反って、根元がどっしりと広がる。表と裏に太い溝（棒樋）が通る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/368"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "長篠の戦いで、城を守り抜いた手柄をたたえて、織田信長が奥平信昌に与えた太刀と伝わる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/368"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/192593",
     "sources": [
       {
         "url": "https://sanobi.or.jp/exhibition/japaneseswords_2026/",
         "title": "佐野美術館「さのび と とくび 名刀のいろは」（crawl/snapshots に保存済み）",
         "retrieved_at": "2026-12-22",
         "quote": "国宝 太刀 銘 一 鎌倉時代 個人蔵"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192593",
+        "title": "文化遺産オンライン「太刀〈銘一〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘一／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/192593",
+        "title": "文化遺産オンライン「太刀〈銘一〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長70.9 反り3.0 元幅3.3 先幅2.2 鋒長3.8 茎長21.5 （㎝） 1口 佐野美術館 静岡県三島市中田町1-43 重文指定年月日:19360918 国宝指定年月日:19521122 登録年月日: 株式会社マキリ"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/368",
+        "title": "国指定文化財等データベース（文化庁）「太刀〈銘一〉」（刃文、姿、織田信長から奥平信昌への伝来、佐野美術館で保管）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "unverified"

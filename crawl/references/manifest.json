@@ -875,6 +875,15 @@
     },
     {
       "venue_id": "reference",
+      "url": "https://online.bunka.go.jp/heritages/detail/192593",
+      "type": "html",
+      "file": "online.bunka.go.jp_heritages_detail_192593-aeb6bc0f.txt",
+      "changed_at": "2026-12-24",
+      "fetched_at": "2026-12-24",
+      "sha256": "7937e6a99317a9868e4bee02b036d482991f9dd39bb4101ae04f021db05796fc"
+    },
+    {
+      "venue_id": "reference",
       "url": "https://online.bunka.go.jp/heritages/detail/192603",
       "type": "html",
       "file": "online.bunka.go.jp_heritages_detail_192603-a2b7f41a.txt",
