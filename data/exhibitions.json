@@ -903,6 +903,7 @@
       },
       {
         "label": "小太刀 銘 吉房",
+        "smith_id": "fukuoka-yoshifusa",
         "note": "備前長船刀剣博物館蔵"
       },
       {
@@ -915,10 +916,12 @@
       },
       {
         "label": "刀 折返銘 景光",
+        "smith_id": "osafune-kagemitsu",
         "note": "個人蔵"
       },
       {
         "label": "短刀 銘 備州長船住長義／応安五年十二月日",
+        "smith_id": "chogi",
         "note": "個人蔵（備前長船刀剣博物館寄託）"
       },
       {
@@ -927,6 +930,7 @@
       },
       {
         "label": "太刀 銘 国宗",
+        "smith_id": "bizen-kunimune",
         "note": "個人蔵（備前長船刀剣博物館寄託）"
       },
       {
@@ -956,10 +960,12 @@
       },
       {
         "label": "太刀 銘 正恒",
+        "smith_id": "ko-bizen-masatsune",
         "note": "岡山県立博物館蔵"
       },
       {
         "label": "太刀 無銘（包平）",
+        "smith_id": "kanehira",
         "note": "林原美術館蔵"
       },
       {
@@ -972,6 +978,7 @@
       },
       {
         "label": "太刀 銘 正恒",
+        "smith_id": "ko-bizen-masatsune",
         "note": "個人蔵（林原美術館寄託）"
       },
       {
@@ -980,10 +987,12 @@
       },
       {
         "label": "太刀 銘 正恒",
+        "smith_id": "ko-bizen-masatsune",
         "note": "個人蔵"
       },
       {
         "label": "太刀 朱銘 友成",
+        "smith_id": "ko-bizen-tomonari",
         "note": "名古屋刀剣博物館蔵"
       },
       {
@@ -996,10 +1005,12 @@
       },
       {
         "label": "脇指 無銘（助真）",
+        "smith_id": "sukezane",
         "note": "個人蔵"
       },
       {
         "label": "脇指 無銘（長光）",
+        "smith_id": "osafune-nagamitsu",
         "note": "個人蔵"
       },
       {
@@ -1016,6 +1027,7 @@
       },
       {
         "label": "刀 折返銘 正恒 （附）金梨子地五七桐紋散金蒔絵鞘糸巻太刀拵",
+        "smith_id": "ko-bizen-masatsune",
         "note": "個人蔵"
       },
       {
@@ -1249,7 +1261,7 @@
         "quote": "32 太刀 銘 信房作 62.3 1.8 平安時代末期（12世紀） 当館蔵"
       }
     ],
-    "verified_at": "2026-12-14",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
@@ -1278,7 +1290,7 @@
         "quote": "料金 一般：500円（400円）、高大生：300円（250円）、中学生以下：無料 ※（ ）内は20名以上の団体料金 ※65歳以上の方：400円（必須：年齢の分かる証明書提示） ※高大生は学生証提示必須 ※障がい者手帳提示の方と付添者1名：無料 開催場所 備前長船刀剣博物館 2階展示室 「刀剣の見方」"
       }
     ],
-    "verified_at": "2026-11-16",
+    "verified_at": "2026-12-24",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
