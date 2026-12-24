@@ -4541,17 +4541,25 @@
     "holder_text": "佐野美術館",
     "highlights": [
       {
-        "part": "作者",
-        "text": "「新藤五国光」と呼ばれる刀工の作。太刀は少なく、短刀を得意とした。この短刀は、なかでも出来がよいとされる。",
+        "part": "姿",
+        "text": "背の側を薄くそいだ「冠落造」。国光の短刀では、めずらしい形。背（棟）には、切り込みが2か所ある。",
         "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/195096",
           "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041890/1004966/1020901.html"
         ]
       },
       {
-        "part": "姿",
-        "text": "刃の長さは約25cm。先へ向かって、わずかに内側へ反る。",
+        "part": "刃文",
+        "text": "細く、まっすぐな刃文（直刃）。明るく冴え、光る筋がたくさん入る。",
         "source_urls": [
-          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041890/1004966/1020901.html"
+          "https://online.bunka.go.jp/heritages/detail/195096"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表に梵字と剣、裏に溝が彫られている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/195096"
         ]
       }
     ],
@@ -4565,7 +4573,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/195096",
-        "title": "文化遺産オンライン「短刀〈銘国光〉（佐野美術館）」",
+        "title": "文化遺産オンライン「短刀〈銘国光〉（佐野美術館）」（姿・刃文・彫刻の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "短刀〈銘国光／〉"
       },
@@ -4929,17 +4937,50 @@
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "黒田孝高（如水）が、淡路の安宅氏をこの刀で討ったという話が号の由来。",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "鞘は、上のほうが青漆、下のほうは細かな粒を打ち出した金の板。国宝「圧切長谷部」の外装は、これを手本に作られた。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/156251",
+          "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "幅の広い、まっすぐな刃文。手元の側には、小さな丸い山（互の目）が交じる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/156251"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "作者の銘のほかに、「あたき切 脇毛落」という金の文字が茎に入っている。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "外装の金具には、京都の名工・埋忠明寿の名が残る。明寿が名を改めた年と、如水が亡くなった年から、慶長3〜9年（1598〜1604）に作られたと考えられている。",
+        "source_urls": [
+          "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html",
+          "https://online.bunka.go.jp/heritages/detail/156251"
+        ]
+      }
+    ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/156251",
     "sources": [
       {
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html",
-        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」",
+        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」（圧切長谷部の外装が、安宅切の外装を模したものであること）",
         "retrieved_at": "2026-12-18",
         "quote": "８ 重文 刀 名物「安宅切（あたぎぎり）」 金霰鮫打刀拵（きんあられさめうちがたなこしらえ）付 1口／長さ61.2cm 反り2.4cm／室町時代（大永4年・1524）"
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/156251",
-        "title": "文化遺産オンライン「金霰鮫打刀拵〈中身備州長船祐定〉」",
+        "title": "文化遺産オンライン「金霰鮫打刀拵〈中身備州長船祐定〉」（外装と刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "金霰鮫打刀拵〈中身備州長船祐定／〉"
       },
@@ -4954,6 +4995,11 @@
         "title": "福岡市博物館 企画展「黒田家の名宝 4」第Ⅰ期 出品リスト",
         "retrieved_at": "2026-11-16",
         "quote": "◎刀 名物 安宅切"
+      },
+      {
+        "url": "https://museum.city.fukuoka.jp/archives/leaflet/165/index02.html",
+        "title": "福岡市博物館 アーカイブズ No.165「刀と能面－黒田家伝来品を中心に－」（金象嵌銘「あたき切脇毛落」、外装の作られた時期と埋忠明寿）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
