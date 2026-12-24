@@ -5358,5 +5358,52 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "mitsufusa",
+    "name": "光房",
+    "reading": "みつふさ",
+    "aliases": [],
+    "era": "鎌倉時代",
+    "description": "弘安3年（1280）の太刀を作った刀工。相模国鎌倉（神奈川県）の行光の弟子と言い伝えられている（山口県による）。くわしい経歴は、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155921",
+        "title": "文化遺産オンライン「太刀〈銘光房／弘安三年十月日〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘光房／弘安三年十月日〉"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70066&pid=bl",
+        "title": "山口県の文化財「太刀 銘光房 弘安三年十月日」（光房の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bitchu-yoshitsugu",
+    "name": "吉次",
+    "reading": "よしつぐ",
+    "aliases": [
+      "備中国住人吉次"
+    ],
+    "province": "備中国",
+    "era": "鎌倉時代",
+    "description": "備中国（岡山県）の刀工。鷲宮神社（埼玉県）に、刃の長さが1mをこえる太刀がある（久喜市による）。青江派の「吉次」や、「備州万寿住」と切る吉次と同じ刀工かどうかは、確かめていない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/164905",
+        "title": "文化遺産オンライン「太刀〈銘備中国住人吉次〉」（銘、読み、時代）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘備中国住人吉次／〉"
+      },
+      {
+        "url": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/rekishi_dayori/1006309.html",
+        "title": "久喜市「第5回 鷲宮神社の太刀」（銘、大きさ、奉納の文字）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

@@ -36403,5 +36403,371 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "mitsufusa-tachi-1",
+    "go": "稲光",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "光房／弘安三年十月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "mitsufusa",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・弘安3年（1280）",
+    "sori_cm": 3.4,
+    "holder_text": "志都岐山神社（萩博物館 所在）",
+    "story": "毛利家の重臣・桂家で「稲光」と呼ばれ、大切に伝えられた。",
+    "provenance": "桂家（毛利家の重臣）…桂元澄…宮崎八幡宮（安芸国吉田。志都岐山神社の前身）に奉納…志都岐山神社",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、細かい光の粒（沸）がよくつく。手元の5cmほどは、刃を焼いていない。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70066&pid=bl"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "反りが高く、弓のように全体がしなう。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70066&pid=bl",
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70066&pid=bl"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "鞘は茶色の革で包み、柄は錦の上に茶色の革を巻く。鐔には、猪の目（ハート）形の透かしが4つ。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70066&pid=bl",
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70066&pid=bl"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "毛利隆元の時代に、家臣の桂元澄が、毛利家の本拠だった安芸国吉田（広島県）の宮崎八幡宮へ納めた。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70066&pid=bl"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/155921",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155921",
+        "title": "文化遺産オンライン「太刀〈銘光房／弘安三年十月日〉」（銘、時代、指定、所在地、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘光房／弘安三年十月日〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155921",
+        "title": "文化遺産オンライン「太刀〈銘光房／弘安三年十月日〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "1口 萩博物館 山口県萩市大字堀内355 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 志都岐山神社"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70066&pid=bl",
+        "title": "山口県の文化財「太刀 銘光房 弘安三年十月日 附 革包太刀拵」（長さ76.4cm・反り3.4cm、光房の説明、拵、「稲光」の呼び名、桂家の伝来と桂元澄の奉納）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70066&pid=bl",
+        "title": "山口県の文化財「太刀 銘光房 弘安三年十月日 附 革包太刀拵」文化財要録（指定、所有者、寸法、地鉄・刃文・茎、拵のつくり）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6365",
+        "title": "国指定文化財等データベース「太刀〈銘光房／弘安三年十月日〉」（指定番号01501、所有者 志都岐山神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-norimune-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-norimune",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "sori_cm": 2.4,
+    "holder_text": "忌宮神社（山口県下関市）",
+    "provenance": "毛利元敏（長府藩主）…忌宮神社（寄進）",
+    "highlights": [
+      {
+        "part": "切先",
+        "text": "短くてずんぐりした切先。猪の首にたとえられる形。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70067&pid=bl"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "名は刻まれていない。福岡一文字派を開いた則宗の作と伝わり、本阿弥光忠の折紙（鑑定書）が付く。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70067&pid=bl"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "則宗は、後鳥羽上皇が国々から集め、月ごとの交代で刀を打たせた「御番鍛冶」の一人。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70067&pid=bl"
+        ]
+      },
+      {
+        "text": "長府藩主の毛利元敏が、忌宮神社へ納めた。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70067&pid=bl",
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70067&pid=bl"
+        ]
+      }
+    ],
+    "official_image_url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70067&pid=bl",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70067&pid=bl",
+        "title": "山口県の文化財「刀 無銘（伝則宗）」（長さ72.3cm・反り2.4cm、毛利元敏の寄進、則宗の作との伝え、本阿弥光忠の折紙、切先の形）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70067&pid=bl",
+        "title": "山口県の文化財「刀 無銘（伝則宗）」文化財要録（指定、所有者、寸法。「鎌倉中期の一文字に見える」との記載）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6362",
+        "title": "国指定文化財等データベース「刀〈無銘伝則宗／〉」（指定番号01498、時代、所有者 忌宮神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-morimitsu-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船盛光／応永廿三年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-morimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・応永23年（1416）",
+    "sori_cm": 2.0,
+    "holder_text": "忌宮神社（山口県下関市）",
+    "provenance": "毛利元徳（萩藩最後の藩主）…忌宮神社（寄進）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "ほぼ真ん中で反るが、先のほうにも、やや反りがある。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "刀身に溝（樋）を彫る。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70068&pid=bl"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "室町時代の長船で、指折りの名工とされた盛光。父の名も盛光で、これは2代目の作と説明されている。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl",
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70068&pid=bl"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "萩藩の最後の藩主となった毛利元徳が、神社に納めた。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl"
+        ]
+      }
+    ],
+    "official_image_url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl",
+        "title": "山口県の文化財「太刀 銘備州長船盛光」（長さ74.4cm・反り2.0cm、応永23年の作、作者の説明、毛利元徳の寄進）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70068&pid=bl",
+        "title": "山口県の文化財「太刀 銘備州長船盛光」文化財要録（銘の全文、指定、所有者、寸法、樋があること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6363",
+        "title": "国指定文化財等データベース「太刀〈銘備州長船盛光／応永廿三年八月日〉」（指定番号01499、所有者 忌宮神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bitchu-yoshitsugu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備中国住人吉次",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "bitchu-yoshitsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_text": "鷲宮神社（埼玉県久喜市。東京国立博物館に寄託）",
+    "provenance": "小山義政…鷲宮神社（永和2年〔1376〕奉納）",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "刃だけで1mをこえる、大きな太刀。",
+        "source_urls": [
+          "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/rekishi_dayori/1006309.html"
+        ]
+      },
+      {
+        "part": "刀身",
+        "text": "表に、納める先の神社の名「武州太田庄鷲山大明神」。裏に、「永和二年」の日付と「義政」の名を刻む。",
+        "source_urls": [
+          "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/rekishi_dayori/1006309.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "納めたのは、下野国（栃木県）の豪族・小山義政。鷲宮神社のある太田荘は、祖父が足利尊氏からほうびにもらった土地だった。",
+        "source_urls": [
+          "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/rekishi_dayori/1006309.html"
+        ]
+      },
+      {
+        "text": "義政はこの神社をあつく信仰し、太刀を納める4年前には、社殿も建て直している。",
+        "source_urls": [
+          "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/rekishi_dayori/1006309.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/164905",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/164905",
+        "title": "文化遺産オンライン「太刀〈銘備中国住人吉次〉」（銘、時代、指定、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "太刀〈銘備中国住人吉次／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/164905",
+        "title": "文化遺産オンライン「太刀〈銘備中国住人吉次〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "1口 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 鷲宮神社"
+      },
+      {
+        "url": "https://www.city.kuki.lg.jp/miryoku/rekishi_bunkazai/rekishi_dayori/1006309.html",
+        "title": "久喜市「第5回 鷲宮神社の太刀」（刃の長さが1メートル以上、刀身の文字、小山義政の奉納、寄託先）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6008",
+        "title": "国指定文化財等データベース「太刀〈銘備中国住人吉次／〉」（指定番号01058、所有者 鷲宮神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-yoshihira-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "吉平",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-yoshihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "holder_text": "二荒山神社",
+    "provenance": "山口重村…二荒山神社（承応2年〔1653〕奉納）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子の実のような形が連なる、はなやかな刃文。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%b9%b3%e3%80%91/",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6000"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "光をあてると、刃とは別に、白い影のような「映り」が見える。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%b9%b3%e3%80%91/"
+        ]
+      },
+      {
+        "part": "刀身",
+        "text": "「奉献雄剣一振吉平」と、神に納めたことを記す文字を、あとから刻んでいる。承応2年（1653）の7月。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%b9%b3%e3%80%91/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "納めた山口重村は、日光の領地を治める役人の家の3代目。この家は、天海僧正の側近から出た。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%b9%b3%e3%80%91/"
+        ]
+      }
+    ],
+    "official_image_url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%b9%b3%e3%80%91/",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%b9%b3%e3%80%91/",
+        "title": "とちぎの文化財「太刀 銘 吉平」（長さ75.0cm・反り3.5cm、地鉄・刃文・茎、奉納の文字、山口氏の説明、所有者）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6000",
+        "title": "国指定文化財等データベース「太刀〈銘吉平／〉」（指定番号01049、長75.0・反り2.5、刃文、所有者 二荒山神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
