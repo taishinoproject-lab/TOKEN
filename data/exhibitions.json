@@ -3623,6 +3623,7 @@
       },
       {
         "label": "太刀 銘 助宗",
+        "sword_id": "shimada-sukemune-tachi-1",
         "smith_id": "shimada-sukemune",
         "note": "刀工: 助宗。藤枝市郷土博物館・文学館所蔵"
       },
@@ -3687,6 +3688,8 @@
       },
       {
         "label": "太刀 銘 成高",
+        "sword_id": "naritaka-tachi-2",
+        "smith_id": "ko-bizen-naritaka",
         "note": "刀工: 成高"
       },
       {
@@ -3701,10 +3704,13 @@
       },
       {
         "label": "刀 銘 小駒宗太平胤長造／弘化丙午冬為小川為綏",
+        "sword_id": "ogoma-sota-tachi-1",
+        "smith_id": "ogoma-sota",
         "note": "刀工: 胤長"
       },
       {
         "label": "刀 銘 於豆州韮山平胤長作／安政二年八月日",
+        "smith_id": "ogoma-sota",
         "note": "刀工: 胤長"
       },
       {
@@ -4160,12 +4166,16 @@
     "exhibits": [
       {
         "label": "刀 銘 水心子正秀 出硎閃々光芒如花 二腰両腕一割若瓜",
+        "sword_id": "suishinshi-masahide-katana-2",
         "smith_id": "suishinshi-masahide",
+        "dates_unconfirmed": true,
         "note": "日本美術刀剣保存協会・刀剣博物館蔵"
       },
       {
         "label": "刀 銘 荘司筑前大掾大慶藤直胤（花押） 文政四年五月日",
+        "sword_id": "taikei-naotane-katana-1",
         "smith_id": "taikei-naotane",
+        "dates_unconfirmed": true,
         "note": "日本美術刀剣保存協会・刀剣博物館蔵"
       },
       {
@@ -4177,15 +4187,23 @@
       },
       {
         "label": "脇指 銘 於江府長寿斎綱俊 応渡邉公需造之 長運斎是俊 安政五歳二月吉日",
+        "sword_id": "tsunatoshi-koretoshi-wakizashi-1",
+        "smith_id": "choun-tsunatoshi",
+        "dates_unconfirmed": true,
         "note": "重要文化財渡邉家保存会"
       },
       {
         "label": "脇指 銘 米沢住赤間綱信 文政五年二月日",
+        "sword_id": "akama-tsunanobu-wakizashi-1",
+        "smith_id": "akama-tsunanobu",
+        "dates_unconfirmed": true,
         "note": "当館"
       },
       {
         "label": "刀 銘 於江府長運斎綱俊 坂寄歓喜所持",
+        "sword_id": "choun-tsunatoshi-katana-2",
         "smith_id": "choun-tsunatoshi",
+        "dates_unconfirmed": true,
         "note": "米沢市上杉博物館・赤羽刀"
       },
       {
@@ -4197,6 +4215,9 @@
       },
       {
         "label": "刀 銘 石堂運寿斎是一作 嘉永二年八月日",
+        "sword_id": "unju-korekazu-katana-2",
+        "smith_id": "unju-korekazu",
+        "dates_unconfirmed": true,
         "note": "長井市"
       },
       {
@@ -4248,11 +4269,13 @@
     "exhibits": [
       {
         "label": "太刀 銘 奉上三河国宝飯国府住鋤柄勘左エ門尉源国佐作／嘉永五年壬子六月吉日",
+        "sword_id": "sukigara-kunisuke-tachi-1",
         "smith_id": "sukigara-kunisuke",
         "note": "大社神社所蔵"
       },
       {
         "label": "刀 銘 三州住鋤柄国佐／文久二壬戌八月吉日",
+        "sword_id": "sukigara-kunisuke-katana-1",
         "smith_id": "sukigara-kunisuke",
         "note": "岡崎市美術博物館所蔵"
       },

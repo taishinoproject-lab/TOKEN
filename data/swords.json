@@ -41585,5 +41585,438 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "naritaka-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "静岡県の指定文化財。平成26年（2014）指定。",
+    "blade_type": "太刀",
+    "mei": "成高",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-naritaka",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代初期",
+    "blade_length_cm": 78.2,
+    "sori_cm": 3.2,
+    "holder_text": "静岡県磐田市（所有者の記載なし）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "腰（手元に近いところ）で大きく反る。鎌倉時代の初めごろの備前（岡山県）の太刀らしい姿。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041884/1004985/1021404.html"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "持ち手に入る茎は、作られたときの形のまま。目釘の穴は1つで、「成高」の銘がある。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041884/1004985/1021404.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041884/1004985/1021404.html",
+    "sources": [
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041884/1004985/1021404.html",
+        "title": "静岡県「しずおか文化財ナビ 太刀 銘 成高」（県指定、磐田市、刃長78.2・反り3.2・茎長20.8、姿と茎、鎌倉時代初期の備前の作とする説明。普段は公開していない）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「成高」太刀、刃長78.2・反り3.2、鎌倉時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ogoma-sota-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "静岡県の指定文化財。昭和39年（1964）指定。",
+    "blade_type": "太刀",
+    "mei": "小駒宗太平胤長造／弘化丙午冬爲小川爲綏",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ogoma-sota",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "era": "江戸時代・弘化3年（1846）",
+    "blade_length_cm": 80.6,
+    "sori_cm": 1.8,
+    "holder_text": "静岡県藤枝市（所有者の記載なし）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子の実のような形が、いくつも重なって続く華やかな刃文。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "弘化3年（1846）の冬に、小川為綏という人のために作ったと刻む。",
+        "source_urls": [
+          "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html",
+    "sources": [
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html",
+        "title": "静岡県「しずおか文化財ナビ 太刀 銘（小駒宗太平胤長造 弘化丙午冬爲小川爲綏）」（県指定、藤枝市、長さ80.6・反り1.8、刃文、作者。普段は公開していない）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「小駒宗太平胤長造／弘化丙午冬為小川為綏」、分類は「刀」、刃長80.7・反り1.8）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shimada-sukemune-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "助宗",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "shimada-sukemune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代",
+    "blade_length_cm": 72.2,
+    "sori_cm": 2.8,
+    "holder_venue_id": "fujieda-museum",
+    "holder_text": "藤枝市郷土博物館・文学館",
+    "sources": [
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「助宗」太刀、刃長72.2・反り2.8、室町時代、第一章「戦国大名今川氏と島田鍛冶」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukenngakatarutirasi.pdf",
+        "title": "藤枝市郷土博物館・文学館 特別展チラシPDF（太刀「助宗」は館の所蔵）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "suishinshi-masahide-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "水心子正秀　出硎閃々光芒如花／二腰両腕一割若瓜",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "suishinshi-masahide",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代後期",
+    "blade_length_cm": 69.4,
+    "sori_cm": 1.4,
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展チラシPDF（主な出品作品「刀 銘 水心子正秀 出硎閃々光芒如花 二腰両腕一割若瓜」、日本美術刀剣保存協会・刀剣博物館）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.42の同じ刀。刃長69.4・反り1.4、日本美術刀剣保存協会）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E6%97%A5%E6%9C%AC%E5%88%80%E3%81%AE%E8%A6%8B%E6%96%B9-%E5%A7%BF-%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "刀剣博物館「日本刀の見方 パートⅠ 姿」目録（2019年。No.27の同じ刀、武蔵、江戸時代後期、二尺二寸九分）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "taikei-naotane-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "荘司筑前大掾大慶藤直胤（花押）／文政四年五月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "taikei-naotane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・文政4年（1821）",
+    "holder_venue_id": "touken-museum",
+    "holder_text": "刀剣博物館",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展チラシPDF（主な出品作品「刀 銘 荘司筑前大掾大慶藤直胤（花押） 文政四年五月日」、日本美術刀剣保存協会・刀剣博物館。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tsunatoshi-koretoshi-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "於江府長寿斎綱俊 応渡邉公需造之／長運斎是俊 安政五歳二月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "choun-tsunatoshi",
+        "basis": "在銘"
+      },
+      {
+        "smith_id": "choun-koretoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・安政5年（1858）",
+    "holder_text": "重要文化財渡邉家保存会",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "綱俊と是俊、2人の名を刻む。渡邉公の求めに応じて、江戸で作ったと記されている。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
+        "title": "米沢市上杉博物館 企画展ページ（主な出品作品「脇指 銘 於江府長寿斎綱俊 応渡邉公需造之 長運斎是俊 安政五歳二月吉日」、重要文化財渡邉家保存会。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo31.pdf",
+        "title": "米沢市上杉博物館 年報VOL.31（別の刀の説明。綱俊と是俊は親子）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "akama-tsunanobu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "米沢住赤間綱信／文政五年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "akama-tsunanobu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・文政5年（1822）",
+    "blade_length_cm": 52.6,
+    "sori_cm": 1.7,
+    "holder_venue_id": "yonezawa-uesugi-museum",
+    "holder_text": "米沢市上杉博物館",
+    "episodes": [
+      {
+        "text": "戦後に連合国軍が集めた「赤羽刀」の1口。持ち主の分からない刀は国のものになり、各地の公立の博物館へ譲られた。この館は、郷土の刀を中心に37口を受け取った。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/148%20kyodoto.html",
+        "title": "米沢市上杉博物館 企画展ページ（主な出品作品「脇指 銘 米沢住赤間綱信 文政五年二月日」、同館蔵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.32の同じ脇指。赤羽刀の印、刃長52.6・反り1.7。赤羽刀の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "choun-tsunatoshi-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "於江府長運斎綱俊／坂寄歓喜所持",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "choun-tsunatoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代後期",
+    "blade_length_cm": 69.8,
+    "sori_cm": 2.1,
+    "holder_venue_id": "yonezawa-uesugi-museum",
+    "holder_text": "米沢市上杉博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "江戸で作ったことと、坂寄歓喜という持ち主の名を刻む。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "戦後に連合国軍が集めた「赤羽刀」の1口。持ち主の分からない刀は国のものになり、各地の公立の博物館へ譲られた。この館は、郷土の刀を中心に37口を受け取った。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展チラシPDF（主な出品作品「刀 銘 於江府長運斎綱俊 坂寄歓喜所持」、同館蔵、赤羽刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.17の同じ刀。赤羽刀の印、刃長69.8・反り2.1。赤羽刀の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "unju-korekazu-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "石堂運寿斎是一作／嘉永二年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "unju-korekazu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・嘉永2年（1849）",
+    "holder_text": "長井市（山形県）",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/image/148%20kyodoto/kyodotoflyer.pdf",
+        "title": "米沢市上杉博物館 企画展チラシPDF（主な出品作品「刀 銘 石堂運寿斎是一作 嘉永二年八月日」、長井市。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukigara-kunisuke-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "奉上三河国宝飯国府住鋤柄勘左エ門尉源国佐作／嘉永五年壬子六月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sukigara-kunisuke",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・嘉永5年（1852）",
+    "holder_text": "大社神社（愛知県豊川市）",
+    "provenance": "大社神社に奉納",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「奉上」で始まる、神社へ納めたときの銘。国府（豊川市国府町）に住む国佐が、地元の大社神社に奉納した。",
+        "source_urls": [
+          "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+          "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+        "title": "豊川市桜ヶ丘ミュージアム 企画展「鋼の鍛錬術師」チラシPDF（銘の全文、大社神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/1/2/6/31418.html",
+        "title": "豊川市 企画展「鋼の鍛錬術師」のページ（写真の説明「大社神社の奉納太刀」、国府村の鋤柄家の説明）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukigara-kunisuke-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "三州住鋤柄国佐／文久二壬戌八月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sukigara-kunisuke",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・文久2年（1862）",
+    "holder_text": "岡崎市美術博物館",
+    "sources": [
+      {
+        "url": "https://www.city.toyokawa.lg.jp/material/files/group/25/hagatantirashi.pdf",
+        "title": "豊川市桜ヶ丘ミュージアム 企画展「鋼の鍛錬術師」チラシPDF（銘の全文、岡崎市美術博物館所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

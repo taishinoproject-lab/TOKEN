@@ -6018,5 +6018,76 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ogoma-sota",
+    "name": "胤長",
+    "reading": "あつなが",
+    "aliases": [
+      "小駒胤長",
+      "小駒宗太胤長",
+      "平胤長"
+    ],
+    "era": "江戸時代末期",
+    "description": "伊豆の韮山（静岡県伊豆の国市）で代官を務めた、江川英龍（坦庵）に抱えられた刀工。大慶直胤の弟子（静岡県による）。名の読みは、静岡県のページの表記による。",
+    "teacher_ids": [
+      "taikei-naotane"
+    ],
+    "sources": [
+      {
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004981/1021268.html",
+        "title": "静岡県「しずおか文化財ナビ 太刀 銘（小駒宗太平胤長造 弘化丙午冬爲小川爲綏）」（読み、江川担庵のお抱え刀匠、直胤の弟子）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/125/toukennitirrrf.pdf",
+        "title": "藤枝市郷土博物館・文学館 展示刀剣一覧（画像だけのPDFを目で読み取り。「於豆州韮山平胤長作／安政二年八月日」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "choun-koretoshi",
+    "name": "是俊",
+    "reading": "これとし",
+    "aliases": [
+      "長運斎是俊"
+    ],
+    "province": "出羽国",
+    "era": "江戸時代末期",
+    "description": "米沢藩の刀工・加藤綱俊の子。父の綱俊と一緒に作った刀が残る（米沢市上杉博物館による）。",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo31.pdf",
+        "title": "米沢市上杉博物館 年報VOL.31（綱俊と是俊の親子で作った刀の説明）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.22「長運斎是俊／文久三亥八月日」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "akama-tsunanobu",
+    "name": "綱信",
+    "reading": "つなのぶ",
+    "aliases": [
+      "赤間綱信"
+    ],
+    "province": "出羽国",
+    "era": "江戸時代後期",
+    "description": "「米沢住赤間綱信」などと銘を切った、米沢（山形県）の刀工。文化14年（1817）から弘化4年（1847）までの年号の作が、米沢市上杉博物館にある（同館の年報による）。",
+    "sources": [
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
+        "title": "米沢市上杉博物館 年報VOL.24 2012年の企画展「米沢ゆかりの刀剣」の展示資料（No.31〜33、赤間家の刀工として綱信の作3口）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
