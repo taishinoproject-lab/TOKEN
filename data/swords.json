@@ -27220,7 +27220,7 @@
       },
       {
         "part": "刃文",
-        "text": "小さな丁子が続く刃文。",
+        "text": "小さな丁子の刃文。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6300"
         ]
@@ -27282,7 +27282,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "飾り気のない、がっしりとしたつくり。地鉄が少し黒っぽく見えるのも、安綱らしい特徴。",
+        "text": "飾り気がなく、頑丈そうなつくり。地鉄が少し黒っぽく見えるのも、安綱らしい特徴。",
         "source_urls": [
           "https://hakubutu.wakayama.jp/information/%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E7%B4%80%E4%BC%8A%E8%97%A9%E4%B8%BB%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E6%96%87%E9%9B%85%EF%BC%88%EF%BC%91%EF%BC%89%E3%80%80%E5%AE%B6%E5%BA%B7%E3%81%AE%E9%81%BA/"
         ]
@@ -27305,7 +27305,7 @@
     ],
     "episodes": [
       {
-        "text": "徳川家康が使ったとされる太刀。紀伊徳川家の初代・頼宣が受け継ぎ、家康の五十回忌にあたる寛文5年（1665）に、紀州東照宮へ納めた。",
+        "text": "徳川家康が使ったとされる太刀。受け継いだのは、子で紀伊徳川家の初代・頼宣。寛文5年（1665）の和歌祭のときに、紀州東照宮へ納めた。この年は、家康の五十回忌だった。",
         "source_urls": [
           "https://hakubutu.wakayama.jp/information/%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E7%B4%80%E4%BC%8A%E8%97%A9%E4%B8%BB%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E6%96%87%E9%9B%85%EF%BC%88%EF%BC%91%EF%BC%89%E3%80%80%E5%AE%B6%E5%BA%B7%E3%81%AE%E9%81%BA/",
           "https://hakubutu.wakayama.jp/exhibit/toushougu-houtou2024/"
@@ -27350,12 +27350,7 @@
     "blade_type": "太刀",
     "mei": "光忠",
     "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "osafune-mitsutada",
-        "basis": "在銘"
-      }
-    ],
+    "attributions": [],
     "designation": "重要文化財",
     "era": "鎌倉時代・13世紀",
     "holder_text": "紀州東照宮",
@@ -27416,7 +27411,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "「備前国」より下の字が読めない。長船派の真長の作と伝わる。",
+        "text": "「備前国」より下の字が読めない。備前の刀工・真長の作と伝わる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6303",
           "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf"
@@ -27467,12 +27462,7 @@
     "blade_type": "太刀",
     "mei": "真長",
     "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "osafune-sanenaga",
-        "basis": "在銘"
-      }
-    ],
+    "attributions": [],
     "designation": "重要文化財",
     "era": "鎌倉時代・14世紀",
     "holder_text": "紀州東照宮",
@@ -27644,12 +27634,7 @@
     "blade_type": "太刀",
     "mei": "守家",
     "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "bizen-moriie",
-        "basis": "在銘"
-      }
-    ],
+    "attributions": [],
     "designation": "重要文化財",
     "era": "鎌倉時代・13世紀",
     "holder_text": "紀州東照宮",
@@ -27824,12 +27809,7 @@
     "blade_type": "太刀",
     "mei": "信国",
     "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "nobukuni",
-        "basis": "在銘"
-      }
-    ],
+    "attributions": [],
     "designation": "重要文化財",
     "era": "室町時代・14〜15世紀",
     "holder_text": "紀州東照宮",
@@ -27981,12 +27961,7 @@
     "blade_type": "太刀",
     "mei": "光忠",
     "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "osafune-mitsutada",
-        "basis": "在銘"
-      }
-    ],
+    "attributions": [],
     "designation": "重要文化財",
     "era": "鎌倉時代中期",
     "blade_length_cm": 68.8,
@@ -28192,7 +28167,7 @@
       },
       {
         "part": "銘",
-        "text": "目釘穴の下に「備前国長船住長義」と、細い線で大きく刻む。長義の銘がある太刀は、わずかしか残っていない。",
+        "text": "「備前国長船住長義」の長い銘を、細い線の大きな字で切る。長義の銘がある太刀は、わずかしか残っていない。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/5983",
           "https://online.bunka.go.jp/heritages/detail/203000"
@@ -28263,7 +28238,7 @@
       },
       {
         "part": "作風",
-        "text": "安吉の短刀で、こうした具体的な形の彫刻があるのは、ほかに九州国立博物館の1口だけという。",
+        "text": "安吉の作で、こうした具体的な形の彫刻があるのは、ほかに九州国立博物館の短刀だけという。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/615870"
         ]
@@ -28385,7 +28360,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "浅い波のような刃文に、砂を掃いたような筋（砂流し）が見える。",
+        "text": "低く丸い山が並んで乱れる刃文。砂を掃いたような筋（砂流し）も見える。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/131417"
         ]
@@ -28453,7 +28428,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "長さ78.4cm、反り3.8cm。大きく反った、力強い姿がいちばんの見どころ。",
+        "text": "長さ78.4cm、反り3.8cm。大きく反った、力強い姿が見どころ。",
         "source_urls": [
           "https://www.touken.or.jp/museum/about/collection.html?itemid=24&dispmid=650",
           "https://online.bunka.go.jp/heritages/detail/194566"
@@ -28684,9 +28659,10 @@
       },
       {
         "part": "銘",
-        "text": "則宗は、後鳥羽上皇の刀を作った番鍛冶と伝わる名工。銘のある作は少ない。",
+        "text": "「則宗」の2字を細い線で刻む。則宗は後鳥羽上皇の番鍛冶（御用の刀工）と伝わる名工で、いまに残る作は少ない。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/131234"
+          "https://online.bunka.go.jp/heritages/detail/131234",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6067"
         ]
       },
       {
@@ -28742,7 +28718,7 @@
     "era": "鎌倉時代・14世紀",
     "blade_length_cm": 24.2,
     "holder_text": "大倉集古館",
-    "provenance": "溝口家（越後新発田藩主）→大倉家→大倉集古館",
+    "provenance": "溝口家（越後新発田藩主）→大倉家（輿入れの道具と伝わる）→大倉集古館",
     "highlights": [
       {
         "part": "地鉄",
