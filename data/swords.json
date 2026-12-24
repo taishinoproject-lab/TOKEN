@@ -28917,5 +28917,278 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ryokai-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "了戒",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 72.7,
+    "sori_cm": 2.4,
+    "holder_text": "世良田東照宮（群馬県太田市）",
+    "provenance": "後水尾天皇→東照宮（寄進）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、刃先へ向かう短い筋が、細かく入る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6005"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "銀の金具に、菊の花と唐草を細い線で彫った太刀拵。鞘にも、八重の菊を蒔絵であらわす。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6005"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "徳川家康をまつる東照宮に、後水尾天皇が納めた太刀。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6005"
+        ]
+      }
+    ],
+    "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6005",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6005",
+        "title": "国指定文化財等データベース「太刀〈銘了戒〉」（重要文化財、長72.7・反2.4、所有者は東照宮・群馬県。後水尾天皇の寄進、刃文、附の銀造沃懸地太刀拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.gunma.jp/uploaded/attachment/700436.pdf",
+        "title": "群馬県 文化財の一覧（「太刀 銘了戒（附 銀造沃懸地太刀拵）」。所在は高崎市の群馬県立歴史博物館）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.ota.gunma.jp/uploaded/attachment/10794.pdf",
+        "title": "太田市教育委員会 文化財だより No.20（令和4年。世良田東照宮の宝物として、附の銀造沃懸地太刀拵を展示）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "samonji-kunihiro-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "国弘作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "samonji-kunihiro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代",
+    "blade_length_cm": 29.2,
+    "sori_cm": 0.5,
+    "holder_text": "東雲神社（愛媛県松山市。愛媛県美術館で保管）",
+    "provenance": "松山藩主・松平家→東雲神社（奉納と伝わる）",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "2本の細い溝を並べた「護摩箸」と、仏をあらわす梵字を彫る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/183972",
+          "https://www.pref.ehime.jp/ehimenotakara/171.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐに近い刃文。裏には、線が二重に見えるところがある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/183972",
+          "https://www.pref.ehime.jp/ehimenotakara/171.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "薄くて平らなつくり。先へ向かう刃の丸みが少なく、するどく見える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/183972"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/183972",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183972",
+        "title": "文化遺産オンライン「短刀〈銘国弘作〉」（国弘の作であること、姿・刃文・彫刻、松山藩主の奉納）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘国弘作／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183972",
+        "title": "文化遺産オンライン「短刀〈銘国弘作〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長29.2 反り0.5 （㎝） 1口 愛媛県松山市堀之内 重文指定年月日:19180408 国宝指定年月日: 登録年月日: 東雲神社"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/171.html",
+        "title": "愛媛県「えひめの文化財」短刀（銘 国弘作）（所在地は愛媛県美術館、寸法、姿・刃文・彫刻、松山藩主松平家の奉納）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/kuni/sinonome_tantou.html",
+        "title": "松山市 国指定文化財「短刀 銘 国弘作」（長さ29.3cm、松平〔久松〕家の奉納）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sukekane-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "助包",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 72.8,
+    "sori_cm": 2.5,
+    "holder_text": "東雲神社（愛媛県松山市。愛媛県美術館で保管）",
+    "provenance": "豊臣秀吉→山本義純→山本家→東雲神社（明治14年〔1881〕に奉納）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "反りが高く、根元がしっかり張った、力のある太刀姿。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/198573",
+          "https://www.pref.ehime.jp/ehimenotakara/172.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れた「小乱れ」の刃文。光る粒（沸）がつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/198573",
+          "https://www.pref.ehime.jp/ehimenotakara/172.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「助包」の2字。長さを縮めた茎には、目釘を通す穴が4つある。",
+        "source_urls": [
+          "https://www.pref.ehime.jp/ehimenotakara/172.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "松山藩士の父だった山本義純が、豊臣秀吉から授かったと伝わる太刀。明治14年（1881）に、子孫の山本義弘が東雲神社へ納めた。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/198573",
+          "https://www.pref.ehime.jp/ehimenotakara/172.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/198573",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198573",
+        "title": "文化遺産オンライン「太刀〈銘助包〉」（姿と刃文、豊臣秀吉からの拝領の言い伝え、奉納の年。一文字派とする説明）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘助包／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/198573",
+        "title": "文化遺産オンライン「太刀〈銘助包〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長72.8 反り2.5 （㎝） 1口 愛媛県松山市堀之内 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 東雲神社"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/172.html",
+        "title": "愛媛県「えひめの文化財」太刀（銘 助包）（所在地は愛媛県美術館、寸法、刃文、茎、伝来。古備前とする説明）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.matsuyama.ehime.jp/kanko/kankoguide/rekishibunka/bunkazai/kuni/sinonome_tachi.html",
+        "title": "松山市 国指定文化財「太刀 銘 助包」（長さ72.7cm、古備前とする説明、山本家の伝来）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kuniyuki-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国行",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kuniyuki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 77.7,
+    "sori_cm": 2.6,
+    "holder_text": "伊佐爾波神社（愛媛県松山市。愛媛県美術館で保管）",
+    "provenance": "松平定長（松山藩主）→伊佐爾波神社（寛文5年〔1665〕に奉納と伝わる）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "深く反った、はなやかな姿。厚みがあって、品のよさも感じさせる。",
+        "source_urls": [
+          "https://www.pref.ehime.jp/ehimenotakara/173.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、丸い山が連なる丁子がまじる。",
+        "source_urls": [
+          "https://www.pref.ehime.jp/ehimenotakara/173.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "京都の来派の国行が、「国行」の2字を刻む。茎は、もとの形のまま残っている。",
+        "source_urls": [
+          "https://www.pref.ehime.jp/ehimenotakara/173.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "松山藩主の松平定長が、戦の運と一族の繁栄を願って、寛文5年（1665）に奉納したと伝わる。",
+        "source_urls": [
+          "https://www.pref.ehime.jp/ehimenotakara/173.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.pref.ehime.jp/ehimenotakara/173.html",
+    "sources": [
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/173.html",
+        "title": "愛媛県「えひめの文化財」太刀（銘 国行）（刃長77.7・反り2.6、来国行の作、所在地は愛媛県美術館、刃文、松平定長の奉納）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6378",
+        "title": "国指定文化財等データベース「太刀〈銘国行〉」（重要文化財、愛媛県美術館で保管、所有者は伊佐爾波神社）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
