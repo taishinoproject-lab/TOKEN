@@ -3104,13 +3104,6 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/490767"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "正弘は、堀川国広の優れた弟子。師と同じ日向国（宮崎県）の出身と伝わり、その作風をよく受け継いだ。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/490767"
-        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20097?locale=ja",
@@ -3132,7 +3125,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/490767",
-        "title": "文化遺産オンライン「刀（大隅掾正弘）」（指定・寸法・所蔵など。刃文・地鉄の特徴、作者）",
+        "title": "文化遺産オンライン「刀（大隅掾正弘）」（指定・寸法・所蔵など。刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "江戸時代・慶長11年(1606) 刃長70.6 反り1.8 1口 銘文：銘 大隅掾藤原正弘 慶長十一年三月吉日 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20097?locale=ja"
       }
@@ -3227,13 +3220,6 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/560192"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "貞次は、備中の古い刀工たち「古青江」の一人。後鳥羽上皇の御番鍛冶にも選ばれた名工で、この太刀は代表作の一つ。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/560192"
-        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19986?locale=ja",
@@ -3255,7 +3241,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/560192",
-        "title": "文化遺産オンライン「太刀（古青江貞次）」（指定・寸法・所蔵など。刃文・地鉄の特徴、作者）",
+        "title": "文化遺産オンライン「太刀（古青江貞次）」（指定・寸法・所蔵など。刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 銘文：銘 貞次 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19986?locale=ja"
       }
@@ -3284,7 +3270,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "根元に近いところで強く反る。豪快な形の太刀。",
+        "text": "根元に近いところで、ぐっと強く反る。力強い印象の太刀。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/570506"
         ]
@@ -3357,14 +3343,14 @@
       },
       {
         "part": "刃文",
-        "text": "よく冴えた、まっすぐな刃文（直刃）。地鉄はきめが細かい。",
+        "text": "よく冴えた、まっすぐな刃文（直刃）。景光の初期の作で、父・長光の晩年の刀に通じる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/429681"
         ]
       },
       {
-        "part": "作者",
-        "text": "景光の初期の作。父の長光が晩年に見せた作風を受け継いでいる。",
+        "part": "地鉄",
+        "text": "木目のような模様が細かくつまり、美しい。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/429681"
         ]
@@ -3389,7 +3375,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/429681",
-        "title": "文化遺産オンライン「太刀（長船景光）」（指定・寸法・所蔵など。刃文・彫刻の特徴、景光の初期の作であること）",
+        "title": "文化遺産オンライン「太刀（長船景光）」（指定・寸法・所蔵など。刃文・彫刻・地鉄の特徴、景光の初期の作であること）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・延慶2年(1309) 鍛鉄製 73.0×2.1 1口 銘文：銘 備州長船住景光／延慶二年七月日 重要美術品 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20200?locale=ja"
       }
@@ -3422,13 +3408,6 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/508559"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "国光は、鎌倉で刀を作った刀工たちの始祖とされる人。正宗の師でもある。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/508559"
-        ]
       }
     ],
     "episodes": [
@@ -3458,7 +3437,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/508559",
-        "title": "文化遺産オンライン「短刀（相州国光）」（指定・寸法・所蔵など。刃文・地鉄の特徴、作者、伊達家への伝来）",
+        "title": "文化遺産オンライン「短刀（相州国光）」（指定・寸法・所蔵など。刃文・地鉄の特徴、伊達家への伝来）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 銘文：銘 国光 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20113?locale=ja"
       }
@@ -3584,7 +3563,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/502776",
-        "title": "文化遺産オンライン「太刀（伯耆安綱）」（指定・寸法・所蔵など。姿・刃文・銘の特徴、作者）",
+        "title": "文化遺産オンライン「太刀（伯耆安綱）」（指定・寸法・所蔵など。姿・刃文・銘の特徴、童子切安綱の作者であること）",
         "retrieved_at": "2026-12-20",
         "quote": "平安時代・10～12世紀 1口 銘文：銘 安綱 重要美術品 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19994?locale=ja"
       }
@@ -3628,7 +3607,7 @@
       },
       {
         "part": "姿",
-        "text": "細身で、手元から反る優美な姿。行平の作のなかでも、地も刃もよく冴えた優品とされる。",
+        "text": "ほっそりとして、手元のほうで反る。切先は小さい。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/156241"
         ]
@@ -3665,7 +3644,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/156241",
-        "title": "文化遺産オンライン「太刀〈銘豊後国行平作〉」（刃文・彫刻・姿の特徴、行平の作のなかでの位置づけ）",
+        "title": "文化遺産オンライン「太刀〈銘豊後国行平作〉」（刃文・彫刻・姿の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀〈銘豊後国行平作／〉"
       },
