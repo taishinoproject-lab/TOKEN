@@ -779,8 +779,6 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・13世紀",
-    "blade_length_cm": 27.6,
-    "sori_cm": 0,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "刀身の長さや身幅に比べて、重ね（厚さ）が極端に厚いことに由来する。",
@@ -827,8 +825,8 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100183&content_part_id=0&content_pict_id=0",
-        "title": "e国宝「短刀 銘吉光（名物厚藤四郎）」（東京国立博物館。伝来）（刃長27.6cm・無反り）",
-        "retrieved_at": "2026-12-24"
+        "title": "e国宝「短刀 銘吉光（名物厚藤四郎）」（東京国立博物館。伝来）",
+        "retrieved_at": "2026-12-23"
       }
     ],
     "confidence": "confirmed"
@@ -8749,6 +8747,11 @@
       {
         "url": "https://www.city.saitama.lg.jp/004/005/006/001/017/004/001/p000145.html",
         "title": "さいたま市「短刀 銘 備州長船住景光／元亨三年三月日 附小サ刀拵」（国宝。長さ28.3cm）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://saitama-rekimin.spec.ed.jp/%E5%8F%8E%E8%94%B5%E8%B3%87%E6%96%99/%E3%83%99%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/%E7%9F%AD%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%99%AF%E5%85%89",
+        "title": "埼玉県立歴史と民俗の博物館 ベストコレクション「短刀 銘 景光」（国宝、元亨3年、「秩父大菩薩」の彫刻。長さ28.3cm）",
         "retrieved_at": "2026-12-24"
       }
     ],
