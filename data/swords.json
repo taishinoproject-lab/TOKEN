@@ -11807,16 +11807,8 @@
   {
     "id": "maeda-toshiro",
     "go": "前田藤四郎",
-    "go_reading": null,
+    "go_reading": "まえだとうしろう",
     "aliases": [],
-    "search_readings": [
-      {
-        "reading": "まえだとうしろう",
-        "source_url": "https://www.toukenranbu.jp/character/039/",
-        "source_text": "前田藤四郎 まえだとうしろう",
-        "retrieved_at": "2026-12-23"
-      }
-    ],
     "blade_type": "短刀",
     "mei": "吉光",
     "mei_kind": "銘",
@@ -11872,6 +11864,11 @@
         "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
         "title": "京都国立博物館 特別展「京のかたな」（2018年）出品一覧（「50 重文 短刀 銘吉光（名物前田藤四郎） 1口 鎌倉時代 13世紀 前田育徳会」）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.tnm.jp/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=%2Fexhibition%2FSpecial%2F20260414_maeda%2Fuid000449_5370656369616C2B45786869626974696F6E2B5468652B4D616564612B4C65676163792B6F662B612B50726F737065726F75732B53616D757261692B46616D696C795F4C6973742B6F662B576F726B732E706466",
+        "title": "東京国立博物館 前田育徳会創立100周年の特別展（2026年）の英語の作品リスト（No.96 重要文化財の短刀、吉光、前田育徳会。号の読み「Maeda Tōshirō」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -27041,7 +27038,7 @@
   {
     "id": "musashi-masamune",
     "go": "武蔵正宗",
-    "go_reading": null,
+    "go_reading": "むさしまさむね",
     "aliases": [],
     "blade_type": "刀",
     "mei": "無銘",
@@ -27098,6 +27095,11 @@
         "url": "https://www.touken.or.jp/Portals/0/pdf/museum/%E9%87%8D%E7%BE%8E%E5%B1%95%E8%8B%B1%E8%AA%9E%E7%BF%BB%E8%A8%B3%E6%96%87%E3%80%90HP%E7%94%A8%E3%80%91.pdf",
         "title": "刀剣博物館 重要美術品展 解説の英訳（No.9 MASAMUNE。享保名物帳に載ること、刃文、徳川家達から山岡鉄舟、岩倉具視へ渡ったいきさつ）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/Heisei-no-meitomeiko_EN3.pdf",
+        "title": "刀剣博物館「平成の名刀・名工」の目録の英語版（参考出品の刀、伝正宗、長さ74.1cm。号の読み「Musashi Masamune」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -27105,7 +27107,7 @@
   {
     "id": "hachisuka-masamune",
     "go": "蜂須賀正宗",
-    "go_reading": null,
+    "go_reading": "はちすかまさむね",
     "aliases": [],
     "blade_type": "短刀",
     "mei": "正宗",
@@ -27162,6 +27164,11 @@
         "url": "https://www.touken.or.jp/Portals/0/pdf/museum/%E9%87%8D%E7%BE%8E%E5%B1%95%E8%8B%B1%E8%AA%9E%E7%BF%BB%E8%A8%B3%E6%96%87%E3%80%90HP%E7%94%A8%E3%80%91.pdf",
         "title": "刀剣博物館 重要美術品展 解説の英訳（No.10 MASAMUNE。寛永15年の拝領、地鉄と刃文）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/JIGANE_EN.pdf",
+        "title": "刀剣博物館「日本刀の見方」（地鉄。2019年）の英語の目録（No.8 短刀 朱銘 正宗。号の読み「Hachisuka Masamune」、大垣藩の戸田家の伝来。長さは24.7と書かれている）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -27169,7 +27176,7 @@
   {
     "id": "asashimo",
     "go": "朝霜",
-    "go_reading": null,
+    "go_reading": "あさしも",
     "aliases": [],
     "blade_type": "刀",
     "mei": "備中国住次直／毛利元康所持／依此刀利埋忠磨上之",
@@ -27211,7 +27218,7 @@
       },
       {
         "url": "https://www.touken.or.jp/Portals/0/pdf/museum/%E9%87%8D%E7%BE%8E%E5%B1%95%E8%8B%B1%E8%AA%9E%E7%BF%BB%E8%A8%B3%E6%96%87%E3%80%90HP%E7%94%A8%E3%80%91.pdf",
-        "title": "刀剣博物館 重要美術品展 解説の英訳（No.35 TSUGUNAO。まっすぐな刃文、毛利元康のこと、号と加藤千蔭の歌）",
+        "title": "刀剣博物館 重要美術品展 解説の英訳（No.35 TSUGUNAO。まっすぐな刃文、毛利元康のこと、号と加藤千蔭の歌。号の読み「Asashimo」）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -27282,7 +27289,7 @@
   {
     "id": "fushimi-masamune",
     "go": "伏見正宗",
-    "go_reading": null,
+    "go_reading": "ふしみまさむね",
     "aliases": [],
     "blade_type": "短刀",
     "mei": "無銘",
@@ -27315,7 +27322,7 @@
       },
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6485",
-        "title": "国指定文化財等データベース「短刀〈無銘正宗（名物伏見正宗）〉」（重要文化財、個人所有、附として腰刀拵があること）",
+        "title": "国指定文化財等データベース「短刀〈無銘正宗（名物伏見正宗）〉」（読み「めいぶつふしみまさむね」。重要文化財、個人所有、附として腰刀拵があること）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -27324,7 +27331,7 @@
   {
     "id": "ogaki-masamune",
     "go": "大垣正宗",
-    "go_reading": null,
+    "go_reading": "おおかきまさむね",
     "aliases": [
       "大柿正宗"
     ],
@@ -27360,6 +27367,11 @@
       {
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo30.pdf",
         "title": "米沢市上杉博物館 年報（「刀 無銘 正宗（名物 大柿正宗）」黒漆打刀拵、個人）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
+        "title": "富山県「日本刀の世界」展の目録（No.28 刀 無銘 正宗「名物 大かき正宗」の読み「おおかきまさむね」、付属の黒漆石目塗打刀拵）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -27413,7 +27425,7 @@
   {
     "id": "oaoe",
     "go": "大青江",
-    "go_reading": null,
+    "go_reading": "おおあおえ",
     "aliases": [],
     "blade_type": "短刀",
     "mei": "備中国住次直作／延文五年二月日",
@@ -27451,6 +27463,11 @@
         "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E5%B1%95%E7%A4%BA%E7%9B%AE%E9%8C%B2%EF%BC%88%E7%8F%A0%E7%8E%89%E3%81%AE%E5%90%8D%E5%93%81%E5%B1%95%EF%BC%89.pdf",
         "title": "刀剣博物館「日本刀 珠玉の名品展」目録（2021年。No.83 短刀 銘 備中国住次直作（御家名物大青江）延文五年二月日。刃長28.6、加賀国金沢藩前田家、個人蔵）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E3%80%90Listorworks%E3%80%91Masterpieces%20of%20Special%20Important%20Swords%20and%20Fittings.pdf",
+        "title": "刀剣博物館「日本刀 珠玉の名品展」目録の英語版（No.83 短刀、次直、28.6cm。号の読み「Ōaoe」）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -27458,7 +27475,7 @@
   {
     "id": "suijingiri-kanemitsu",
     "go": "水神切兼光",
-    "go_reading": null,
+    "go_reading": "すいじんぎりかねみつ",
     "aliases": [
       "水神切"
     ],
@@ -27500,6 +27517,11 @@
       {
         "url": "https://nihontou.or.jp/collection_2.html",
         "title": "日本刀剣博物技術研究財団「刀剣 ご紹介／重要美術品」（水神切兼光。号の由来の言い伝え、上杉謙信・景勝・直江兼続の伝来）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.nihontou.or.jp/yakushiji2016_7.html",
+        "title": "日本刀剣博物技術研究財団「大倶利伽羅広光などの展示について」（号の読み「水神切兼光(すいじんぎりかねみつ)」）",
         "retrieved_at": "2026-12-24"
       }
     ],
