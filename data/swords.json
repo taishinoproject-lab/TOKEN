@@ -32239,7 +32239,7 @@
       },
       {
         "part": "銘",
-        "text": "「助宗」の2字。この刀工の銘が残る作は少なく、貴重。",
+        "text": "「助宗」の2字。この刀工の銘が残る作は、数が少ない。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/502156"
         ]
@@ -32487,7 +32487,7 @@
         ]
       },
       {
-        "text": "作者の安吉は、筑前国（福岡県）の名工・左文字の子と伝わる。",
+        "text": "作者とされる安吉は、左文字の息子だと伝わる。左文字は、筑前国（福岡県）で名をはせた刀工。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/463251"
         ]
@@ -32542,14 +32542,15 @@
     "highlights": [
       {
         "part": "彫刻",
-        "text": "手元に近いところに「大織冠神宝」の5文字を彫る。神社に納める刀だと、ひと目で分かる。",
+        "text": "手元に近いところに「大織冠神宝」の5文字を彫る。神社に納めた刀であることを示す文字。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/516959"
+          "https://online.bunka.go.jp/heritages/detail/516959",
+          "https://colbase.nich.go.jp/collection_items/tnm/F-260?locale=ja"
         ]
       },
       {
         "part": "姿",
-        "text": "すらりとした太刀。作られたころの姿が、ほぼそのまま残っている。",
+        "text": "すらりとした太刀。地鉄も刃も、作られたころに近い状態で残る。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/516959"
         ]
@@ -32621,7 +32622,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "嘉永6年（1853）8月の作。「石堂」は、江戸で代々続いた刀工の家の名。",
+        "text": "嘉永6年（1853）8月の作。「石堂」は、是一が江戸で継いだ刀工の家の名。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/412541"
         ]
@@ -32634,8 +32635,8 @@
         ]
       },
       {
-        "part": "見比べ",
-        "text": "是一は、はなやかな丁子の刃文も、まっすぐな刃文も焼いた。この刀がどちらに近いか、見比べられる。",
+        "part": "作風",
+        "text": "是一は、はなやかな丁子の刃文も、まっすぐな刃文も焼いた、作風の幅が広い刀工。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/412541"
         ]
@@ -32696,7 +32697,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "葵の紋が刻まれている。江戸の浜御殿で刀を打ってみせ、使うことを許された紋。",
+        "text": "葵の紋が刻まれている。江戸の浜御殿で刀を鍛え、使うことを許された紋。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/439077"
         ]
@@ -32709,7 +32710,7 @@
         ]
       },
       {
-        "part": "刃文",
+        "part": "作風",
         "text": "正清の持ち味は、丸い山が連なる刃文と、そこにつく強い光の粒（沸）。地鉄は細かく整っている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/439077"
@@ -32777,7 +32778,7 @@
     "highlights": [
       {
         "part": "地鉄",
-        "text": "白い影のような「映り」が、地鉄にはっきり現れている。",
+        "text": "地鉄に、白い影のような「映り」が現れている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/464787"
         ]
@@ -33223,7 +33224,7 @@
     "attributions": [
       {
         "smith_id": "muramasa",
-        "basis": "在銘"
+        "basis": "極め"
       }
     ],
     "designation": "未指定",
@@ -33413,7 +33414,7 @@
     ],
     "episodes": [
       {
-        "text": "奈良の刀はまっすぐな刃文がふつう。政次はこの脇指で、南北朝時代の相模国（神奈川県）の刀工、広光の作風を手本にしたらしい。",
+        "text": "金房派の刀は、まっすぐな刃文がふつう。政次はこの脇指で、南北朝時代の相模国（神奈川県）の刀工、広光の作風を手本にしたとみられる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/472173"
         ]
@@ -33470,7 +33471,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "丁子の実を並べたような刃文に、おたまじゃくしに似た形（蛙子丁子）がまじる。光忠の見どころ。",
+        "text": "丁子の実を並べたような刃文に、おたまじゃくしに似た形（蛙子丁子）がまじる。光忠らしい刃文。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-113?locale=ja"
         ]
@@ -33552,7 +33553,7 @@
     "highlights": [
       {
         "part": "彫刻",
-        "text": "表に、玉を追うような龍を彫る。彫ったのは同じ一門の宗長で、茎に「同国刳物宗長」と名を残す。",
+        "text": "表に、玉と、それに向かう龍を彫る。彫ったのは同じ一門の宗長で、茎に「同国刳物宗長」と名を残す。",
         "source_urls": [
           "https://colbase.nich.go.jp/collection_items/tnm/F-20193?locale=ja",
           "https://online.bunka.go.jp/heritages/detail/506699"
