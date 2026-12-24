@@ -5540,15 +5540,6 @@
     "holder_venue_id": "ishikiri-tsurugiya-jinja",
     "holder_text": "石切劔箭神社",
     "story": "稲荷明神の助けで鍛えられたという名剣「小狐丸」の伝承をもつ、石切劔箭神社の太刀。",
-    "highlights": [
-      {
-        "part": "作者",
-        "text": "作者とされる三条宗近は、京都の三条で刀を作った。日本刀の始まりを支えた一人に数えられる。",
-        "source_urls": [
-          "https://www.ishikiri.or.jp/treasure/"
-        ]
-      }
-    ],
     "episodes": [
       {
         "text": "能の「小鍛冶」は、宗近が稲荷明神に相槌を打ってもらい、名剣を仕上げる物語。その剣の名が「小狐丸」で、神社の太刀がそれだと伝わる。",
@@ -5604,15 +5595,6 @@
     "holder_venue_id": "shusui-museum-of-art",
     "holder_text": "秋水美術館",
     "provenance": "島津家",
-    "highlights": [
-      {
-        "part": "作者",
-        "text": "三条宗近の子と伝わる、京都の刀工。備前にも同じ名で作風の似た人がいるが、京都の吉家の作は、残る数がとても少ない。",
-        "source_urls": [
-          "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%ae%b6%e4%bd%9c/"
-        ]
-      }
-    ],
     "sources": [
       {
         "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
@@ -5622,7 +5604,7 @@
       },
       {
         "url": "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e5%90%89%e5%ae%b6%e4%bd%9c/",
-        "title": "秋水美術館 コレクション「太刀 銘 吉家作」（作者が三条宗近の子と伝わること、同名の刀工、作品の少なさ）",
+        "title": "秋水美術館 コレクション「太刀 銘 吉家作」（重要文化財、平安時代後期・山城国、刃長75.7cm・反り3.0cm）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -5651,7 +5633,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "「次忠」の銘は、裏側の面にある。備中の古い刀工たち（古青江派）に共通する特徴。",
+        "text": "「次忠」の銘は裏側の面にあり、これは古青江派に共通する特徴。次忠の刀は、この太刀のほかに4口しか残っていないとされる。",
         "source_urls": [
           "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%ac%a1%e5%bf%a0/"
         ]
@@ -5659,13 +5641,6 @@
       {
         "part": "姿",
         "text": "背の側（棟）が厚い。これも古青江派らしい作りで、古風な引きしまった姿とされる。",
-        "source_urls": [
-          "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%ac%a1%e5%bf%a0/"
-        ]
-      },
-      {
-        "part": "作者",
-        "text": "次忠の刀は、これのほかに4口しか残っていない。国の指定を受けているのは、この太刀だけ。",
         "source_urls": [
           "https://www.shusui-museum.jp/collection/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98%e3%80%80%e6%ac%a1%e5%bf%a0/"
         ]
@@ -5706,15 +5681,6 @@
     "sori_cm": 1.4,
     "holder_venue_id": "shusui-museum-of-art",
     "holder_text": "秋水美術館",
-    "highlights": [
-      {
-        "part": "作者",
-        "text": "正宗は、日本刀の歴史でいちばん名の知られた刀工。明るく冴えた乱れ刃と、そのなかで光る筋が、作風の特徴。",
-        "source_urls": [
-          "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97/"
-        ]
-      }
-    ],
     "sources": [
       {
         "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
@@ -5724,7 +5690,7 @@
       },
       {
         "url": "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97/",
-        "title": "秋水美術館 コレクション「脇指 無銘 正宗」（正宗の作風の説明）",
+        "title": "秋水美術館 コレクション「脇指 無銘 正宗」（重要文化財、鎌倉時代末期）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -5886,13 +5852,6 @@
         "source_urls": [
           "https://www.kmuseum.pref.kagawa.lg.jp/collection-list/post-1726/"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "真守は伯耆（いまの鳥取県）の刀工。国宝の刀を残した名工・安綱の、弟子か子と考えられている。",
-        "source_urls": [
-          "https://www.kmuseum.pref.kagawa.lg.jp/collection-list/post-1726/"
-        ]
       }
     ],
     "episodes": [
@@ -5912,7 +5871,7 @@
       },
       {
         "url": "https://www.kmuseum.pref.kagawa.lg.jp/collection-list/post-1726/",
-        "title": "香川県立ミュージアム 主な収蔵品「太刀 銘 真守造」（刃長76.7cm・反り1.9cm、姿の特徴、作者、光圀から頼重への伝来）",
+        "title": "香川県立ミュージアム 主な収蔵品「太刀 銘 真守造」（刃長76.7cm・反り1.9cm、姿の特徴、光圀から頼重への伝来）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -6149,7 +6108,7 @@
     "highlights": [
       {
         "part": "姿",
-        "text": "切先は小さく、反りは高い。どこも出しゃばらない、優美でつり合いのとれた姿とされる。",
+        "text": "切先は小さく、反りは高い。全体のつり合いがとれた、優美な姿とされる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/295",
           "https://www.kyohaku.go.jp/jp/torarin/blog/2021/09/210903.html"
@@ -6200,7 +6159,7 @@
       },
       {
         "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2021/09/210903.html",
-        "title": "京都国立博物館 虎ブログ 2021-09-03「京の国宝」エピソードII（久国の最上作とされてきたこと、残る数の少なさ）",
+        "title": "京都国立博物館 虎ブログ 2021-09-03「京の国宝」エピソードII（姿と刃文のつり合い、久国の銘のある刀の少なさ）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -6226,7 +6185,7 @@
     "highlights": [
       {
         "part": "刃文",
-        "text": "まっすぐな刃文に、細かな乱れが交じる。刃のなかには、細い線のような働きがたくさん入る。",
+        "text": "まっすぐな刃文に、細かな乱れが交じる。刃のなかには、細い線や点のような働きがたくさん入る。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/203649"
         ]
@@ -6237,20 +6196,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/203649"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "備前には、正恒を名乗る刀工が何人もいた。この太刀は、最も古い「古備前」の作風をよく示すとされる。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/203649"
-        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/203649",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/203649",
-        "title": "文化遺産オンライン「太刀〈銘正恒〉」（刃文・姿・茎の特徴、古備前らしい作とされること）",
+        "title": "文化遺産オンライン「太刀〈銘正恒〉」（刃文・姿・茎の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀〈銘正恒／〉"
       },
@@ -6296,20 +6248,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192753"
         ]
-      },
-      {
-        "part": "作者",
-        "text": "鍛えも刃文も、正恒の持ち味をよく示すとされる。古備前派を代表する刀工の、代表作の一つ。",
-        "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/192753"
-        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/192753",
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/192753",
-        "title": "文化遺産オンライン「太刀〈銘正恒〉」（刃文・姿・地鉄の特徴、正恒の代表作の一つとされること）",
+        "title": "文化遺産オンライン「太刀〈銘正恒〉」（刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀〈銘正恒／〉"
       },
@@ -6743,10 +6688,9 @@
         ]
       },
       {
-        "part": "作者",
-        "text": "定利は京都の綾小路に住み、「綾小路定利」と呼ばれた。なかでもこの太刀は、代表作として知られる。",
+        "part": "彫刻",
+        "text": "表と裏の両方に、溝（棒樋）が通る。「定利」の2文字の銘は、その溝の下に刻まれている。",
         "source_urls": [
-          "https://online.bunka.go.jp/heritages/detail/464725",
           "https://online.bunka.go.jp/heritages/detail/125484"
         ]
       }
@@ -6764,13 +6708,13 @@
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/464725",
-        "title": "文化遺産オンライン「太刀 銘 定利」（姿・刃文の特徴、定利の代表作とされること）",
+        "title": "文化遺産オンライン「太刀 銘 定利」（姿・刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 銘文：銘 定利 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-9?locale=ja"
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/125484",
-        "title": "文化遺産オンライン「太刀〈銘定利〉」（刃文・彫刻の特徴、作者）",
+        "title": "文化遺産オンライン「太刀〈銘定利〉」（刃文・彫刻の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "太刀〈銘定利／〉"
       },
