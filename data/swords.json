@@ -27815,5 +27815,284 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "nobukuni-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "信国",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nobukuni",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・14〜15世紀",
+    "holder_text": "紀州東照宮",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐではなく、乱れた刃文。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6310"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏の両方に、太い溝（棒樋）を彫る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6310"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "長さを縮める「磨上」をしているが、「信国」の銘が残る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6310"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6310",
+        "title": "国指定文化財等データベース「太刀〈銘信国〉」（重要文化財、所有者は東照宮・和歌山県。寸法は尺寸、刃文、彫刻、磨上。時代は南北朝）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（9番。室町時代・14〜15世紀）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "motoshige-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "元重",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・14世紀",
+    "holder_text": "紀州東照宮",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "小さな丁子に、細かな乱れがまじる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6311"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏に、太い溝（棒樋）を彫る。溝は、茎のほうまで続いていく。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6311"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "茎が切り詰められず、作られたときの形で残っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6311"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6311",
+        "title": "国指定文化財等データベース「刀〈銘元重〉」（重要文化財、所有者は東照宮・和歌山県。寸法は尺寸、刃文、彫刻。時代は南北朝）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（26番。鎌倉時代・14世紀）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nagasone-kotetsu-katana-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "長曾禰興里入道虎徹",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "nagasone-kotetsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "江戸時代・17世紀",
+    "holder_text": "紀州東照宮",
+    "provenance": "紀州東照宮（近代に奉納。昭和2年〔1927〕の奉納目録が残る）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丸い山が並ぶ「互の目」が、変化をつけて乱れる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6312"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "2024年の特別展「紀州東照宮の宝刀」では、来館者が好きな刀を選ぶ「推し太刀」の投票で436票を集め、2位に300票以上の差をつけて1位になった。",
+        "source_urls": [
+          "https://hakubutu.wakayama.jp/information/%E7%89%B9%E5%88%A5%E5%B1%95%E3%80%8C%E7%B4%80%E5%B7%9E%E6%9D%B1%E7%85%A7%E5%AE%AE%E3%81%AE%E5%AE%9D%E5%88%80%E3%80%8D%E3%80%80%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E3%80%8C%E6%8E%A8%E3%81%97%E5%A4%AA-2/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6312",
+        "title": "国指定文化財等データベース「刀〈銘長曾禰興里入道虎徹〉」（重要文化財、所有者は東照宮・和歌山県。寸法は尺寸で「三尺二寸五分」、刃文）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（24番。時代。35番に昭和2年の「虎徹刀奉納目録」）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/information/%E7%89%B9%E5%88%A5%E5%B1%95%E3%80%8C%E7%B4%80%E5%B7%9E%E6%9D%B1%E7%85%A7%E5%AE%AE%E3%81%AE%E5%AE%9D%E5%88%80%E3%80%8D%E3%80%80%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E3%80%8C%E6%8E%A8%E3%81%97%E5%A4%AA-2/",
+        "title": "和歌山県立博物館「推し太刀」の最終結果（虎徹が436票で1位、近代の奉納）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-mitsutada-tachi-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "光忠",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-mitsutada",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代中期",
+    "blade_length_cm": 68.8,
+    "holder_text": "出雲大社",
+    "provenance": "豊臣秀頼→出雲大社（寄進）",
+    "highlights": [
+      {
+        "part": "外装",
+        "text": "県の文化財の一覧には、「絲巻太刀」の名で載る。柄などに糸を巻いた、糸巻太刀拵の太刀。",
+        "source_urls": [
+          "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shimane/kougeihin.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "豊臣秀吉の子・秀頼が、出雲大社に納めた太刀。",
+        "source_urls": [
+          "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shimane/kougeihin.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6332",
+        "title": "国指定文化財等データベース「太刀〈銘光忠〉」（重要文化財、長68.8cm、所有者は出雲大社）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shimane/kougeihin.html",
+        "title": "島根県 国指定文化財一覧【工芸品】（「絲巻太刀 銘光忠」、出雲大社、鎌倉時代中期、豊臣秀頼寄進）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-kuniyuki-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国行",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kuniyuki",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 69.8,
+    "sori_cm": 2.6,
+    "holder_text": "作楽神社（岡山県立博物館保管）",
+    "provenance": "徳川家宣→松平宣富（津山藩主）→津山松平家→作楽神社（寄進）",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丁子の刃文に、斜めにかたむいた細い筋（逆足）が入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/155891"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎を大きく切り詰めているが、「国行」の2字は残る。目釘を通す穴が4つもある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/155891",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6335"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "宝永7年（1710）に、6代将軍の徳川家宣が津山藩主に与えた太刀。明治の廃藩置県のときに、作楽神社へ納められた。",
+        "source_urls": [
+          "https://www.pref.okayama.jp/uploaded/attachment/260384.pdf"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/155891",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155891",
+        "title": "文化遺産オンライン「太刀〈銘国行〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘国行／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/155891",
+        "title": "文化遺産オンライン「太刀〈銘国行〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "身長69.8 反2.6 元幅2.8 先幅1.9 （㎝） 1口 岡山県岡山市北区後楽園1－5 重文指定年月日:19290406 国宝指定年月日: 登録年月日: 作楽神社"
+      },
+      {
+        "url": "https://www.pref.okayama.jp/uploaded/attachment/260384.pdf",
+        "title": "岡山県 国指定文化財「太刀 銘国行」（来派の国行の作、徳川家宣が津山藩主に与えたこと、作楽神社への奉納。刃長69.9・反り2.4）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6335",
+        "title": "国指定文化財等データベース「太刀〈銘国行〉」（重要文化財、所有者は作楽神社。徳川家宣から松平宣富への伝来、寄進状）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
