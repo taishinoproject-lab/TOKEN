@@ -40196,5 +40196,305 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "habaki-kuniyuki",
+    "go": "鎺国行",
+    "go_reading": "はばきくにゆき",
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "rai-kuniyuki",
+        "basis": "伝"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代中期",
+    "blade_length_cm": 72.1,
+    "sori_cm": 2.0,
+    "holder_text": "仙台市博物館",
+    "story": "鎺（刃の根元にはめる金具）の片面に「国」、もう片面に「行」とある。そこから「鎺国行」と呼ばれる。",
+    "provenance": "豊臣秀吉…伊達政宗（天正17年〔1589〕拝領）…仙台市博物館",
+    "highlights": [
+      {
+        "part": "鎺",
+        "text": "名のもとになった「国」と「行」の字は、刀身ではなく、根元の金具にある。",
+        "source_urls": [
+          "https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-05.html"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "刀身に銘はない。京都の来派をおこした、国行の作とされる。",
+        "source_urls": [
+          "https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-05.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "天正17年（1589）6月、伊達政宗は、珍しい鶴と、その鶴をとらえた鷹を、豊臣秀吉に贈った。お返しにもらったのが、この太刀。政宗の愛刀の1つになった。",
+        "source_urls": [
+          "https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-05.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-05.html",
+    "sources": [
+      {
+        "url": "https://www.city.sendai.jp/museum/shuzohin/shuzohin/shuzohin-05.html",
+        "title": "仙台市博物館「主な収蔵品 武器・武具」（太刀 無銘〔鎺国行〕、読み、作者 来国行、刃長72.1cm・反り2.0cm、名の由来、豊臣秀吉からの拝領）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "danjo-samonji",
+    "go": "弾正左文字",
+    "go_reading": "だんじょうさもんじ",
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "左",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "samonji",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "南北朝時代",
+    "blade_length_cm": 23.9,
+    "sori_cm": 0.2,
+    "holder_text": "株式会社ブレストシーブ",
+    "provenance": "上杉景勝…上杉家…株式会社ブレストシーブ",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "背の側の厚みを、途中から落とした「冠落造り」。左文字の作で、この形はほかに知られていないという。",
+        "source_urls": [
+          "https://www.nihontou.or.jp/collection_3.html"
+        ]
+      },
+      {
+        "part": "刃文と地鉄",
+        "text": "刃は明るく、さえている。地鉄は、きめが細かい。",
+        "source_urls": [
+          "https://www.nihontou.or.jp/collection_3.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "上杉景勝が愛用した短刀。上杉家の名刀「上杉三十五腰」の1つに数えられる。",
+        "source_urls": [
+          "https://www.nihontou.or.jp/collection_3.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.nihontou.or.jp/collection_3.html",
+    "sources": [
+      {
+        "url": "https://www.nihontou.or.jp/collection_3.html",
+        "title": "日本刀剣博物技術研究財団「刀剣 ご紹介／特別重要刀剣・重要刀剣 他」（弾正左文字、銘、時代、造り、上杉景勝の愛刀、上杉三十五腰）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E7%AD%91%E5%89%8D%E5%B7%A6%E6%96%87%E5%AD%97%E3%81%AE%E5%90%8D%E5%88%80%E7%9B%AE%E9%8C%B2.pdf",
+        "title": "刀剣博物館「筑前左文字の名刀」目録（2019年。「左（号 弾正左文字）」、刃長23.9cm・反り0.2cm、株式会社ブレストシーブ）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "konotegashiwa",
+    "go": "児手柏",
+    "go_reading": "このてがしわ",
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "包永",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "tegai-kanenaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "鎌倉時代",
+    "holder_text": "徳川ミュージアム",
+    "provenance": "細川藤孝…徳川家康…徳川ミュージアム",
+    "highlights": [
+      {
+        "part": "刀身",
+        "text": "大正12年（1923）の関東大震災で焼けた「被災刀」。焼け跡から集められ、今日まで守られてきた。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/278896",
+          "https://www.tokugawa.gr.jp/study/research/token/"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "鎌倉時代の、手掻派の刀工・包永の作。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/278896"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "はじめは細川藤孝が持っていて、のちに徳川家康へ贈られた。家康は、慶長5年（1600）の関ヶ原の合戦で、この刀を使ったと伝わる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/278896"
+        ]
+      },
+      {
+        "text": "震災で焼ける前の姿を取りもどそうと、刀工の月山貞利が写しを作った。2018年に完成した。",
+        "source_urls": [
+          "https://www.tokugawa.gr.jp/study/research/token/"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/278896",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/278896",
+        "title": "文化遺産オンライン「小太刀 児手柏 銘 包永」（号の読み、手掻派の包永の作、細川藤孝から徳川家康への献上、関ヶ原の合戦での使用の伝え、関東大震災での被災、所蔵）",
+        "retrieved_at": "2026-12-25",
+        "quote": "小太刀 児手柏 銘 包永 こだち このてがしわ めい かねなが"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/278896",
+        "title": "文化遺産オンライン「小太刀 児手柏 銘 包永」（寸法・所蔵など）",
+        "retrieved_at": "2026-12-25",
+        "quote": "長90.7 1 〒310-0912 茨城県水戸市 見川１丁目１２１５-１ 1号箱・刀3 公益財団法人徳川ミュージアム"
+      },
+      {
+        "url": "https://www.tokugawa.gr.jp/study/research/token/",
+        "title": "徳川ミュージアム「刀剣プロジェクト」（被災した「太刀 児手柏」の調査と、月山貞利による写しの制作、2018年の完成）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "atsuta-taito-odachi-1",
+    "go": "陰陽丸",
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "大太刀",
+    "mei": "不明",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "江戸時代・弘化4年（1847）",
+    "holder_text": "熱田神社（東京都台東区）",
+    "provenance": "川井久幸（作者）…熱田神社（弘化4年〔1847〕奉納）",
+    "highlights": [
+      {
+        "part": "大きさ",
+        "text": "刀身だけで280cm、茎（手に持つ部分）まで入れた全長は368.5cm。人の背たけの2倍ほどもある。",
+        "source_urls": [
+          "https://www.city.taito.lg.jp/gakushu/shogaigakushu/shakaikyoiku/bunkazai/yuukeiminzokubunkaza/innyoumaru.html"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "川井久幸は、江戸の小石川に住んだ幕臣の子。剣や槍が得意で、30代の半ばから刀を作り始めた。",
+        "source_urls": [
+          "https://www.city.taito.lg.jp/gakushu/shogaigakushu/shakaikyoiku/bunkazai/yuukeiminzokubunkaza/innyoumaru.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "安政5年（1858）、コレラが流行した。神社のある町では、病を追いはらうために、この大太刀が町の中をめぐった。",
+        "source_urls": [
+          "https://www.city.taito.lg.jp/gakushu/shogaigakushu/shakaikyoiku/bunkazai/yuukeiminzokubunkaza/innyoumaru.html"
+        ]
+      },
+      {
+        "text": "明治22年（1889）、憲法の発布を祝うお祭りでは、山車に仕立てられた。",
+        "source_urls": [
+          "https://www.city.taito.lg.jp/gakushu/shogaigakushu/shakaikyoiku/bunkazai/yuukeiminzokubunkaza/innyoumaru.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.city.taito.lg.jp/gakushu/shogaigakushu/shakaikyoiku/bunkazai/yuukeiminzokubunkaza/innyoumaru.html",
+    "sources": [
+      {
+        "url": "https://www.city.taito.lg.jp/gakushu/shogaigakushu/shakaikyoiku/bunkazai/yuukeiminzokubunkaza/innyoumaru.html",
+        "title": "台東区「大太刀（陰陽丸）」（台東区の有形民俗文化財、川井久幸の作、弘化4年の奉納、刀身長280cm・茎88.5cm・全長368.5cm、疫病除けの巡行、所蔵 熱田神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "akamatsu-kosaburo-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [
+      "赤松小三郎佩刀"
+    ],
+    "blade_type": "刀",
+    "mei": "殺活応機／赤松小三郎所佩",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "未指定",
+    "era": "江戸時代末期",
+    "holder_text": "上田市立博物館",
+    "provenance": "赤松小三郎…上田市立博物館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "切先は、剣のように両側に刃がある。日本刀では、とても珍しい形。",
+        "source_urls": [
+          "https://museum.umic.jp/bunkazai/document2/088.php"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "鐔は、西洋のサーベルに似た形。日本と西洋の作りを合わせた刀。",
+        "source_urls": [
+          "https://museum.umic.jp/bunkazai/document2/088.php"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "両面に「殺活応機」という言葉と、小三郎の持ち物であることを示す文字を刻む。",
+        "source_urls": [
+          "https://museum.umic.jp/bunkazai/document2/088.php"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "赤松小三郎は、幕末の上田藩士。西洋の兵学を教え、議会による政治も早くから唱えた。藩の兵に洋式の訓練をしたとき、この刀で指揮をとったと伝わる。",
+        "source_urls": [
+          "https://museum.umic.jp/bunkazai/document2/088.php"
+        ]
+      },
+      {
+        "text": "慶応3年（1867）4月に京都でとった写真で、小三郎が手に持つ刀は、鐔の形からこの1口とわかる。小三郎は、その年に暗殺された。",
+        "source_urls": [
+          "https://museum.umic.jp/bunkazai/document2/088.php"
+        ]
+      }
+    ],
+    "official_image_url": "https://museum.umic.jp/bunkazai/document2/088.php",
+    "sources": [
+      {
+        "url": "https://museum.umic.jp/bunkazai/document2/088.php",
+        "title": "上田市の文化財「赤松小三郎佩刀」（上田市指定、茎の文字、慶応3年の写真、作られた時期、鐔と切先の形、指揮刀として使った伝え、所在）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
