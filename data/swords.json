@@ -15439,6 +15439,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2570?locale=ja",
+    "image": {
+      "file": "ko-bizen-masatsune-katana-1.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2570?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/543264",
@@ -15460,6 +15469,11 @@
       {
         "url": "https://knmdb.kyohaku.go.jp/exhibitions/",
         "title": "京都国立博物館「館外での作品公開」（長野県立美術館「名刀物語」への出品に「刀 折返銘正恒」、E甲570）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2570?locale=ja",
+        "title": "ColBase（京都国立博物館、E甲570。写真）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -19932,6 +19946,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20109?locale=ja",
+    "image": {
+      "file": "fukushima-kanemitsu.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20109?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/439647",
@@ -20006,6 +20029,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20110?locale=ja",
+    "image": {
+      "file": "kiriha-sadamune.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20110?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/405414",
@@ -20080,6 +20112,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20112?locale=ja",
+    "image": {
+      "file": "o-hosho.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20112?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/562420",
@@ -20158,6 +20199,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20115?locale=ja",
+    "image": {
+      "file": "hitotsuyanagi-yasuyoshi.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20115?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/534632",
@@ -20224,6 +20274,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20106?locale=ja",
+    "image": {
+      "file": "hachiya-nagamitsu.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20106?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/572333",
@@ -20296,6 +20355,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20104?locale=ja",
+    "image": {
+      "file": "iwakiri-natsuka-toshiro.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20104?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/481842",
@@ -20312,6 +20380,11 @@
       {
         "url": "https://emuseum.nich.go.jp/detail?content_base_id=100497",
         "title": "e国宝「短刀 銘吉光（名物岩切長束藤四郎）」（読み、刃長、「岩切」の由来が不明なこと、豊臣秀吉から長束正家への伝来、本阿弥光温の折紙、刃文）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-20104?locale=ja",
+        "title": "ColBase（東京国立博物館、F-20104。写真）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -20433,6 +20506,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-151-2?locale=ja",
+    "image": {
+      "file": "hojo-tachi.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-151-2?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/580386",
@@ -20511,6 +20593,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-94?locale=ja",
+    "image": {
+      "file": "kotegiri-masamune.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-94?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/463201",
@@ -20576,6 +20667,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-208?locale=ja",
+    "image": {
+      "file": "kitano-go.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-208?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/439017",
@@ -20641,6 +20741,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2344?locale=ja",
+    "image": {
+      "file": "shimazu-masamune.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2344?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "横向きに回した、周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/565922",
@@ -20672,6 +20781,11 @@
       {
         "url": "https://www.kyohaku.go.jp/old/jp/theme/floor1_5/f1_5_koremade/kinko_20141015.html",
         "title": "京都国立博物館「秀吉の愛した天下三作」（2014年）展示作品リスト（「刀 無銘（名物島津正宗）」。国宝・重文と書く指定の欄が空欄）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2344?locale=ja",
+        "title": "ColBase（京都国立博物館、E甲344。写真）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -20714,6 +20828,15 @@
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-4-1?locale=ja",
+    "image": {
+      "file": "okayama-toshiro.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-4-1?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/559561",
