@@ -3056,6 +3056,7 @@
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "名前の「日光」は、日光権現社のこと。北条早雲がこの社からもらい受けたと伝わる。のちに北条氏直の手から、黒田如水に渡った（福岡市博物館の解説による）。",
+    "provenance": "日光権現社→北条早雲→北条氏直→黒田孝高（如水）→黒田家→福岡市博物館",
     "highlights": [
       {
         "part": "刃文",
@@ -6062,6 +6063,7 @@
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "黒田孝高（如水）が、淡路の安宅氏をこの刀で討ったという話が号の由来。",
+    "provenance": "黒田孝高（如水）…福岡市博物館",
     "highlights": [
       {
         "part": "外装",
@@ -7606,6 +7608,7 @@
     "sori_cm": 3.5,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
+    "provenance": "徳川家達→明治32年（1899）皇太子（のちの大正天皇）に献上…東京国立博物館",
     "highlights": [
       {
         "part": "姿",
@@ -8124,6 +8127,7 @@
     "holder_venue_id": "fukuyama-museum-of-art",
     "holder_text": "ふくやま美術館",
     "story": "会津の領主だった蒲生氏郷が愛用したことから、この名で呼ばれる。",
+    "provenance": "蒲生氏郷→前田利常→徳川綱吉→家千代（徳川家宣の子）…福山市（ふくやま美術館）",
     "highlights": [
       {
         "part": "刃文",
@@ -8863,6 +8867,7 @@
     "sori_cm": 2.0,
     "holder_text": "永青文庫",
     "story": "生駒讃岐守（親正）が所持したことを記した金象嵌の銘があり、この名で呼ばれる。",
+    "provenance": "生駒親正…永青文庫",
     "highlights": [
       {
         "part": "刃文",
@@ -9075,6 +9080,7 @@
     "holder_venue_id": "mitsui-memorial-museum",
     "holder_text": "三井記念美術館",
     "story": "前田徳善院が愛用したことから、この名で呼ばれる。",
+    "provenance": "前田徳善院…三井記念美術館",
     "highlights": [
       {
         "part": "刃文",
