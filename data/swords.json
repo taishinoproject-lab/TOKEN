@@ -773,6 +773,8 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 27.6,
+    "sori_cm": 0,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "刀身の長さや身幅に比べて、重ね（厚さ）が極端に厚いことに由来する。",
@@ -819,8 +821,8 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100183&content_part_id=0&content_pict_id=0",
-        "title": "e国宝「短刀 銘吉光（名物厚藤四郎）」（東京国立博物館。伝来）",
-        "retrieved_at": "2026-12-23"
+        "title": "e国宝「短刀 銘吉光（名物厚藤四郎）」（東京国立博物館。伝来）（刃長27.6cm・無反り）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -2299,6 +2301,7 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・14世紀",
+    "blade_length_cm": 64.4,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "能楽の観世家に伝わったことから、この名で呼ばれる。その観世家から徳川家康に献上され、明治になって徳川慶喜が有栖川宮熾仁親王に献上した。",
@@ -2338,7 +2341,7 @@
       },
       {
         "url": "https://emuseum.nich.go.jp/detail?content_base_id=100185",
-        "title": "e国宝「刀 無銘正宗（名物観世正宗）」（東京国立博物館、列品番号F-19916。地鉄・沸・身幅・茎の彫物の特徴）",
+        "title": "e国宝「刀 無銘正宗（名物観世正宗）」（東京国立博物館、列品番号F-19916。地鉄・沸・身幅・茎の彫物の特徴）（刃長64.4cm）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -2759,6 +2762,7 @@
     ],
     "designation": "重要文化財",
     "blade_length_cm": 62.3,
+    "sori_cm": 1.8,
     "holder_venue_id": "bizen-osafune-token-museum",
     "holder_text": "備前長船刀剣博物館",
     "provenance": "姫路酒井家（雅楽頭酒井家）→個人→瀬戸内市（備前長船刀剣博物館）",
@@ -2796,6 +2800,12 @@
         "url": "https://prtimes.jp/main/html/rd/p/000000052.000184040.html",
         "title": "瀬戸内市役所のプレスリリース 2026-07-06「国指定重要文化財の備前刀「太刀 銘 信房作」が備前長船刀剣博物館に寄贈されました」（刃長62.3cm、姿の特徴、姫路酒井家の伝来、寄贈の経緯、86年ぶりの公開）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.setouchi.lg.jp/site/token/1315.html",
+        "title": "備前長船刀剣博物館 冬季特別展「古備前―刀剣王国の黎明―」の作品リスト（No.32。館の所蔵、刃長62.3cm・反り1.8cm）",
+        "retrieved_at": "2026-12-24",
+        "quote": "32 太刀 銘 信房作 62.3 1.8 平安時代末期（12世紀） 当館蔵"
       }
     ],
     "confidence": "confirmed"
@@ -3282,6 +3292,7 @@
     "attributions": [],
     "designation": "重要文化財",
     "era": "奈良時代・8世紀",
+    "blade_length_cm": 62.3,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "もとは正倉院に伝わった奈良時代の直刀で、一説に聖武天皇の持ち物ともいう。明治時代に、金工の加納夏雄が水と龍の模様の金具で拵（外装）を作ったことから「水龍剣」と呼ばれる。",
@@ -3323,6 +3334,11 @@
         "title": "文化遺産オンライン「直刀 無銘（水龍剣）」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "刀身：奈良時代・8世紀、金具：明治6年（1873） 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-262?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100472&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「直刀 無銘」（東京国立博物館、F-262。刃長62.3cm、内反り）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3343,6 +3359,8 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 71.1,
+    "sori_cm": 2.2,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "highlights": [
@@ -3383,6 +3401,11 @@
         "title": "文化遺産オンライン「太刀（古青江貞次）」（指定・寸法・所蔵など。刃文・地鉄の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 銘文：銘 貞次 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19986?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100487&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「太刀 銘貞次」（東京国立博物館、F-19986。刃長71.1cm・反り2.2cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3403,6 +3426,8 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 69.1,
+    "sori_cm": 2.4,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "大きさの違う丁子の実を並べたような、躍動感のある刃文をもつ。荒波を思わせるその刃文から「今荒波」の名が付いたとみられている。",
@@ -3450,6 +3475,11 @@
         "title": "文化遺産オンライン「太刀（号 今荒波）」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 銘文：銘 一 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-140?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100465&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「太刀 銘一」（東京国立博物館、F-140。刃長69.1cm・反り2.4cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3537,6 +3567,7 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 25.2,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "provenance": "徳川家綱→伊達綱村→仙台伊達家→東京国立博物館",
@@ -3579,6 +3610,11 @@
         "title": "文化遺産オンライン「短刀（相州国光）」（指定・寸法・所蔵など。刃文・地鉄の特徴、伊達家への伝来）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 銘文：銘 国光 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-20113?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100505&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「短刀 銘 国光」（東京国立博物館、F-20113。刃長25.2cm、内反り）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3599,6 +3635,8 @@
     ],
     "designation": "重要文化財",
     "era": "南北朝時代・延文3年（1358）",
+    "blade_length_cm": 26.8,
+    "sori_cm": 0.1,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "highlights": [
@@ -3638,6 +3676,11 @@
         "title": "文化遺産オンライン「短刀〈銘備中国住次直作／延文三年十一月日〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-20",
         "quote": "1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19390527 国宝指定年月日: 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100506&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「短刀 銘備中国住次直作 延文三年十一月日」（東京国立博物館、F-20114。刃長26.8cm・反り0.1cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3658,6 +3701,8 @@
     ],
     "designation": "重要美術品",
     "era": "平安時代・12世紀",
+    "blade_length_cm": 71.7,
+    "sori_cm": 2.5,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "highlights": [
@@ -3705,6 +3750,11 @@
         "title": "文化遺産オンライン「太刀（伯耆安綱）」（指定・寸法・所蔵など。姿・刃文・銘の特徴、童子切安綱の作者であること）",
         "retrieved_at": "2026-12-20",
         "quote": "平安時代・10～12世紀 1口 銘文：銘 安綱 重要美術品 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19994?locale=ja"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/C0091470",
+        "title": "東京国立博物館 画像検索「太刀」（F-19994、伯耆安綱、重要美術品。刃長71.7cm・反り2.5cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -3812,6 +3862,8 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 68.4,
+    "sori_cm": 1.8,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "highlights": [
@@ -3845,6 +3897,11 @@
         "title": "文化遺産オンライン「太刀（長船光忠）」（指定・寸法・所蔵など。刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 銘文：銘 光忠 重要文化財 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-19968?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100482&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「太刀 銘光忠」（東京国立博物館、F-19968。刃長68.4cm・反り1.8cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -5502,6 +5559,7 @@
     "designation": "重要文化財",
     "era": "室町時代・大永4年（1524）",
     "blade_length_cm": 61.2,
+    "sori_cm": 2.4,
     "holder_venue_id": "fukuoka-city-museum",
     "holder_text": "福岡市博物館",
     "story": "黒田孝高（如水）が、淡路の安宅氏をこの刀で討ったという話が号の由来。",
@@ -5542,7 +5600,7 @@
     "sources": [
       {
         "url": "https://museum.city.fukuoka.jp/archives/leaflet/081/index.html",
-        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」（圧切長谷部の外装が、安宅切の外装を模したものであること）",
+        "title": "福岡市博物館 アーカイブズ No.081「名刀展－黒田家旧蔵を中心に－」（圧切長谷部の外装が、安宅切の外装を模したものであること）（刃長61.2cm・反り2.4cm）",
         "retrieved_at": "2026-12-18",
         "quote": "８ 重文 刀 名物「安宅切（あたぎぎり）」 金霰鮫打刀拵（きんあられさめうちがたなこしらえ）付 1口／長さ61.2cm 反り2.4cm／室町時代（大永4年・1524）"
       },
@@ -5554,7 +5612,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/156251",
-        "title": "文化遺産オンライン「金霰鮫打刀拵〈中身備州長船祐定〉」（指定・寸法・所蔵など）",
+        "title": "文化遺産オンライン「金霰鮫打刀拵〈中身備州長船祐定〉」（指定・寸法・所蔵など）（文化庁の記載は、中身の反り2.2cm）",
         "retrieved_at": "2026-12-20",
         "quote": "総長91.2 総反4.8 （㎝） 中身 長61.2 反2.2 元幅3.2 茎長15.8 （㎝） 1口 福岡県福岡市早良区百道浜3-1-1 重文指定年月日:19820605 国宝指定年月日: 登録年月日: 福岡市"
       },
@@ -6675,6 +6733,8 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 70.6,
+    "sori_cm": 2.7,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "provenance": "豊臣秀吉→竹腰正信（以後、竹腰家に伝来）",
@@ -6709,6 +6769,11 @@
         "title": "文化遺産オンライン「太刀 銘 吉房」",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・13世紀 1口 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-144?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100180&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「太刀 銘吉房」（東京国立博物館、F-144。刃長70.6cm・反り2.7cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -6985,6 +7050,8 @@
     ],
     "designation": "国宝",
     "era": "鎌倉時代・嘉暦2年（1327）",
+    "blade_length_cm": 79.1,
+    "sori_cm": 3.5,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "highlights": [
@@ -7026,6 +7093,11 @@
         "title": "文化遺産オンライン「太刀」（姿・地鉄・刃文の特徴）",
         "retrieved_at": "2026-12-20",
         "quote": "鎌倉時代・嘉暦2年(1327) 1口 銘文：銘 来国光 嘉暦二年二月日 国宝 所蔵館のウェブサイト: 東京国立博物館 https://colbase.nich.go.jp/collection_items/tnm/F-21?locale=ja"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100177&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「太刀 銘来国光 嘉暦二年二月日」（東京国立博物館、F-21。刃長79.1cm・反り3.5cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -11066,6 +11138,7 @@
     ],
     "designation": "未指定",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 26.5,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "毛利輝元の愛刀で、輝元から徳川家康に贈られたと伝わる。",
@@ -11104,6 +11177,11 @@
         "url": "https://www.kyohaku.go.jp/old/jp/special/pdf/2018_katana_list_Ja_7.pdf",
         "title": "京都国立博物館 特別展「京のかたな」（2018年）出品一覧（「51 短刀 銘吉光（名物毛利藤四郎） 1口 鎌倉時代 13世紀 東京国立博物館」。指定の欄は空欄）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/C0084089",
+        "title": "東京国立博物館 画像検索「短刀 銘吉光（名物 毛利籐四郎）」（F-5。刃長26.5cm）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
@@ -12509,6 +12587,8 @@
     ],
     "designation": "重要文化財",
     "era": "鎌倉時代",
+    "blade_length_cm": 79.1,
+    "sori_cm": 3.1,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/598559",
@@ -12536,6 +12616,11 @@
       {
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-168-1?locale=ja",
         "title": "ColBase「太刀」（東京国立博物館、列品番号 F-168-1、備前雲生、重要文化財、銘「雲生」。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100470&content_part_id=0&content_pict_id=0",
+        "title": "e国宝「太刀 銘雲生」（東京国立博物館、F-168。刃長79.1cm・反り3.1cm）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -20807,6 +20892,7 @@
     ],
     "designation": "不明",
     "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 25.8,
     "holder_venue_id": "tnm",
     "holder_text": "東京国立博物館",
     "story": "岡山城主の小早川秀秋が持っていたことにちなむ。「藤四郎」は作者・吉光の通称。",
@@ -20858,6 +20944,11 @@
       {
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-8?locale=ja",
         "title": "ColBase「刀 久国」（尾張徳川家に伝来し、文久3年に岡山藤四郎とともに朝廷へ献上されたこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/E0036274",
+        "title": "東京国立博物館 画像検索「短刀 銘 吉光」（F-4-1。刃長25.8cm、内反り）",
         "retrieved_at": "2026-12-24"
       }
     ],
