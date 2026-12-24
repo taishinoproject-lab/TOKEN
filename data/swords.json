@@ -28608,5 +28608,314 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "masatsune-tachi-7",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "正恒",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-masatsune",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代",
+    "blade_length_cm": 74.2,
+    "sori_cm": 2.5,
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "provenance": "大久保一翁（と伝わる）→水町袈裟六→篠原三千郎→林原美術館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "正恒の銘は何通りもあり、同じ名の刀工が何人かいたとされる。この太刀の銘は、中でもとくに古い形という。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波に、細かな乱れがまじる。光る粒（沸）もよくつく。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "鞘だけでなく、金具まで革で包んだ太刀拵。愛宕神社にある名高い拵「笹丸」をまねて作られた。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "勝海舟の才能を見いだした幕臣・大久保一翁が大切にした太刀とされる。明治になると、枢密顧問官の水町袈裟六が持ち主になった。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5",
+    "sources": [
+      {
+        "url": "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5",
+        "title": "林原美術館 コレクション「太刀 銘 正恒」（刃長74.2・反り2.5、姿と刃文、銘の古さ、持ち主、拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6096",
+        "title": "国指定文化財等データベース「太刀〈銘正恒〉」（重要文化財、林原美術館、平安時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fukuoka-ichimonji-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "一",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fukuoka-ichimonji",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 68.2,
+    "sori_cm": 2.1,
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "provenance": "大蔵公望→林原美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "大きな丁子が目立つ、はなやかな刃文。刀身の中ほどの筋（鎬）に届くほど、高く焼いたところもある。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "「一」の1字だけを、茎の背に近いところに、小さくさらりと刻む。この字の意味は、はっきりしていない。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "「一」の銘は、目印だとも、天下一を誇る意味だともいわれる。この太刀は大蔵公望男爵の持ち物で、戦前は長い間、遊就館に展示されていた。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5",
+    "sources": [
+      {
+        "url": "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5",
+        "title": "林原美術館 コレクション「太刀 銘 一」（刃長68.2・反り2.1、福岡一文字派の作、刃文、銘の説明、大蔵公望の旧蔵、遊就館への出品）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6551",
+        "title": "国指定文化財等データベース「太刀〈銘一〉」（重要文化財、林原美術館、鎌倉時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-mitsutada-tachi-6",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "光忠",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-mitsutada",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代",
+    "blade_length_cm": 68.8,
+    "sori_cm": 2.7,
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "provenance": "伊東巳代治→林原美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "八重の花のように重なった丁子や、おたまじゃくしのような形の丁子（蛙子）がまじる、変化のある刃文。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "長船派を開いた光忠の太刀で、銘の残るものは少ない。長さを縮めた後も、2字の銘が残っている。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "明治時代に作られた太刀拵。鞘の模様は、すべて光る貝をはめこんだ螺鈿。目貫は金の鳳凰。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "明治の政治家で、伊藤博文の内閣の大臣も務めた伊東巳代治が愛した太刀。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5",
+    "sources": [
+      {
+        "url": "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5",
+        "title": "林原美術館 コレクション「太刀 銘 光忠」（刃長68.8・反り2.7、刃文、銘の少なさ、伊東巳代治の旧蔵、明治時代の拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6150",
+        "title": "国指定文化財等データベース「太刀〈銘光忠〉」（重要文化財、林原美術館、鎌倉時代）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-kunimune-tachi-6",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-kunimune",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "鎌倉時代",
+    "blade_length_cm": 81.5,
+    "sori_cm": 3.7,
+    "holder_venue_id": "hayashibara-museum-of-art",
+    "holder_text": "林原美術館",
+    "provenance": "米沢藩主・上杉家→林原美術館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "長さ81.5cm、反り3.7cm。手元から深く反る、大きな太刀。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、小さな丁子と丸い山がまじる。刃のふちは、うるんだようにやわらかく見える。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "桃山時代ごろに上杉家が作らせたとされる、黒い鞘の太刀拵。柄には紫の糸を巻き、金具には波と巴を金であらわす。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "上杉家の刀の台帳に「乾第三十三号」として載る太刀。刀だけでなく、いま付いている拵も、台帳のものと一致する。",
+        "source_urls": [
+          "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5",
+    "sources": [
+      {
+        "url": "https://www.hayashibara-museumofart.jp/list/collection&S_56=%E5%88%80%E5%89%A3%E3%83%BB%E6%8B%B5",
+        "title": "林原美術館 コレクション「太刀 無銘 伝国宗」（重要美術品、刃長81.5・反り3.7、姿と刃文、上杉家の台帳、桃山時代の拵）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "horikawa-kunihiro-katana-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "慶長九年十一月吉日信濃守国広作／依賀茂祝重邦所望打之",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "horikawa-kunihiro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "桃山時代・慶長9年（1604）",
+    "blade_length_cm": 65.2,
+    "sori_cm": 1.4,
+    "holder_venue_id": "kurokawa-institute",
+    "holder_text": "公益財団法人黒川古文化研究所",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "慶長9年（1604）11月の年月に加えて、「賀茂祝重邦」の望みで打ったことを、裏に刻んでいる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6546"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "反りが浅く、切先が長めに延びる。南北朝時代の刀をならったような、力強い姿。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6546"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるやかな波に、丸い山やとがった山がまじる。先のほうが、少しにぎやかになる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6546"
+        ]
+      }
+    ],
+    "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6546",
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6546",
+        "title": "国指定文化財等データベース「刀〈銘慶長九年十一月吉日信濃守国広作／依賀茂祝重邦所望打之〉」（重要文化財、長65.2・反1.4、黒川古文化研究所。姿・刃文・銘）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

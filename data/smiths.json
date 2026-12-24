@@ -4442,5 +4442,31 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "samonji-kunihiro",
+    "name": "国弘",
+    "reading": "くにひろ",
+    "aliases": [
+      "左国弘"
+    ],
+    "school": "左文字派",
+    "province": "筑前国",
+    "era": "南北朝時代",
+    "description": "筑前国（福岡県）の左文字一派の刀工。東雲神社の短刀に「国弘作」の銘がある。「国広」と書く相模の刀工や堀川派の刀工とは、別人。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/183972",
+        "title": "文化遺産オンライン「短刀〈銘国弘作〉」（筑前の左一派の刀工であること、読み）",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘国弘作／〉"
+      },
+      {
+        "url": "https://www.pref.ehime.jp/ehimenotakara/171.html",
+        "title": "愛媛県「えひめの文化財」短刀（銘 国弘作）（筑前左一派の刀工という説明、読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
