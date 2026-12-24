@@ -4542,19 +4542,25 @@
     "periods": [],
     "exhibits": [
       {
-        "label": "刀 銘[表]家次"
+        "label": "刀 銘[表]家次",
+        "smith_id": "shogen-ietsugu"
       },
       {
-        "label": "刀 銘[表]加州藤原住家次作 [裏]大永弐年八月吉日"
+        "label": "刀 銘[表]加州藤原住家次作 [裏]大永弐年八月吉日",
+        "sword_id": "shogen-ietsugu-katana-1",
+        "smith_id": "shogen-ietsugu"
       },
       {
-        "label": "脇指 銘[表]加州住家次"
+        "label": "脇指 銘[表]加州住家次",
+        "smith_id": "shogen-ietsugu"
       },
       {
-        "label": "脇指 銘[表]加州藤原家次作"
+        "label": "脇指 銘[表]加州藤原家次作",
+        "smith_id": "shogen-ietsugu"
       },
       {
-        "label": "短刀 銘[表]家次"
+        "label": "短刀 銘[表]家次",
+        "smith_id": "shogen-ietsugu"
       }
     ],
     "sources": [
@@ -4569,7 +4575,7 @@
         "retrieved_at": "2026-12-22"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-24",
     "added_at": "2026-12-22",
     "confidence": "confirmed"
   },

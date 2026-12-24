@@ -11698,5 +11698,57 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "shogen-ietsugu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "加州藤原住家次作／大永弐年八月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "shogen-ietsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代・大永2年（1522）",
+    "blade_length_cm": 68.7,
+    "sori_cm": 2.0,
+    "holder_venue_id": "ishikawa-history-museum",
+    "holder_text": "石川県立歴史博物館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "裏に大永2年（1522）の年号がある。作られた年が分かるので、同じころの家次の作風や銘を知る基準になる。",
+        "source_urls": [
+          "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121001"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "第二次世界大戦のあとに連合国軍（GHQ）が接収した刀、いわゆる「赤羽刀」の1口。それより前に誰が持っていたかは分かっていない。",
+        "source_urls": [
+          "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121001"
+        ]
+      }
+    ],
+    "official_image_url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121001",
+    "sources": [
+      {
+        "url": "https://ishikawa-rekihaku.jp/pdf/2026/202612_list1.pdf",
+        "title": "石川県立歴史博物館 令和8年度テーマ展1 出品一覧（No.2「刀 銘[表]加州藤原住家次作 [裏]大永弐年八月吉日」、大永2年〔1522〕、所蔵はすべて同館）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://ishikawa-rekihaku.jp/special/special_top.php?cd=2026121001",
+        "title": "石川県立歴史博物館 催し物案内（同じ刀の解説。刃長68.7・反り2.0、年代の分かる基準作、赤羽刀で以前の伝来は不明）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
