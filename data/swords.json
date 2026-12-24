@@ -15333,6 +15333,30 @@
     "holder_venue_id": "fukuyama-museum-of-art",
     "holder_text": "ふくやま美術館",
     "provenance": "徳川綱吉→柳沢吉保→大和郡山柳沢家→小松安弘コレクション→ふくやま美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文が中心。同じ来派の国行や国俊よりも、沸が強く、刃の中の働きも太く大きい。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目に、丸い木目がまじって、肌がはっきり見える。黒く光る線（地景）も目立つ。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "元禄13年（1700）、将軍・徳川綱吉が、側近の柳沢吉保の病気が治った祝いに贈った刀。そのいきさつが、鞘に書き残されている。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/131744",
@@ -15354,6 +15378,11 @@
       {
         "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/11/0b7abe39413e4174175eea4745431ba0.pdf",
         "title": "徳川美術館「とくびとさのび 名刀のいろは」作品リスト（No.70「重要文化財 刀 無銘 伝来国光」徳川綱吉・柳沢吉保所持、大和郡山柳沢家伝来、ふくやま美術館〔小松安弘コレクション〕）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（刀 無銘 伝来国光。刃文・地鉄、鞘書と拝領のこと）",
         "retrieved_at": "2026-12-24"
       }
     ],
@@ -22748,6 +22777,411 @@
       {
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19888?locale=ja",
         "title": "ColBase「太刀 銘 弘 附 黒漆打刀」（東京国立博物館、列品番号 F-19888、重要文化財。写真）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ikkoku-kanemitsu",
+    "go": "一国兼光",
+    "go_reading": "いっこくかねみつ",
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国長船兼光／文和二二年乙未十二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・文和4年（1355）",
+    "blade_length_cm": 75.5,
+    "sori_cm": 2.1,
+    "holder_text": "高知県立高知城歴史博物館",
+    "story": "幕府に差し出すよう勧められた土佐藩主の山内家が、「土佐一国と引き換えでも手放せない」と断った、という言い伝えから付いた名。",
+    "provenance": "徳川秀忠→徳川家光→山内忠義（寛永13年〔1636〕拝領）→土佐山内家",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "同じくらいの大きさの丸い山（互の目）が、くり返し並ぶ。光の線のような縁（匂口）は深く、さえている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/265432",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6116"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏に太い溝（棒樋）があり、そのわきに細い溝が添えられている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6116"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "茎を切り詰めて短くしているが、作者の名と年月を刻んだ銘は、表と裏に残っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6116"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "寛永13年（1636）、2代土佐藩主の山内忠義が、亡くなった2代将軍・徳川秀忠の形見として、3代将軍の家光から受け取った。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/265432"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/265432",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/265432",
+        "title": "文化遺産オンライン「太刀 銘 備前国長船兼光／文和二二年乙未十二月日（通称一国兼光）」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 備前国長船兼光／文和二二年乙未十二月日（通称一国兼光）"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/265432",
+        "title": "文化遺産オンライン「太刀 銘 備前国長船兼光／文和二二年乙未十二月日（通称一国兼光）」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長：75.5cm（磨上）、反：2.1cm 1口 高知県立高知城歴史博物館 重要文化財/指定番号（登録番号）：01206(S6.12.14指定）"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6116",
+        "title": "国指定文化財等データベース「太刀〈銘備前国長船兼光／文和四年乙□十二月日〉」（所有者は高知県、「一国兼光」の号、刃文・切先・彫刻の特徴。寸法は長75.6・反2.1）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "imamura-kanemitsu",
+    "go": "今村兼光",
+    "go_reading": "いまむらかねみつ",
+    "aliases": [
+      "大兼光"
+    ],
+    "blade_type": "太刀",
+    "mei": "備前国長船兼光／建武三年丙子十二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kanemitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "南北朝時代・建武3年（1336）",
+    "blade_length_cm": 80.6,
+    "sori_cm": 1.9,
+    "holder_text": "高知県立高知城歴史博物館",
+    "story": "明治時代に、この太刀を山内家へ献上した、土佐出身の愛刀家・今村長賀の名にちなむ通称。",
+    "provenance": "大岡忠相→今村長賀→土佐山内家（明治時代に献上）",
+    "highlights": [
+      {
+        "part": "彫刻",
+        "text": "刀身の溝の中に、片面は梵字、もう片面は「八幡大菩薩」の文字を、浮き彫りにしている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6117"
+        ]
+      },
+      {
+        "part": "切先",
+        "text": "短くつまった形の切先（猪首切先）。長さ80cmをこえる刀身を、茎を切らずにもとの姿のまま残す。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6117",
+          "https://online.bunka.go.jp/heritages/detail/280033"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かく乱れる刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/280033",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6117"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "江戸の町奉行として知られる大岡越前守忠相が持っていた太刀。山内家では、先に伝わっていた「一国兼光」と並べて、こちらを「大兼光」と呼んだ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/280033"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/280033",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/280033",
+        "title": "文化遺産オンライン「太刀 銘 備前国長船兼光／建武三年丙子十二月日（通称今村兼光）」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘 備前国長船兼光／建武三年丙子十二月日（通称今村兼光）"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/280033",
+        "title": "文化遺産オンライン「太刀 銘 備前国長船兼光／建武三年丙子十二月日（通称今村兼光）」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "刃長：80.6cm、反り：1.9cm 1口 高知県立高知城歴史博物館 重要文化財/指定番号（登録番号）：01207(S11.5.6指定）"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6117",
+        "title": "国指定文化財等データベース「太刀〈銘備前国長船兼光／建武三年丙子十二月日〉」（所有者は高知県、切先の形、梵字と「八幡大菩薩」の浮き彫り。寸法は長80.7・反1.9）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shuban-sadamune",
+    "go": "朱判貞宗",
+    "go_reading": "しゅはんさだむね",
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "貞宗／本阿（花押）",
+    "mei_kind": "朱銘",
+    "attributions": [
+      {
+        "smith_id": "sadamune",
+        "basis": "極め"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉〜南北朝時代・14世紀",
+    "blade_length_cm": 33.8,
+    "sori_cm": 0.6,
+    "holder_venue_id": "fukuyama-museum-of-art",
+    "holder_text": "ふくやま美術館",
+    "story": "刀を鑑定する本阿弥家の光室が、茎に朱で「貞宗」と書き入れ、花押（サイン）を添えた。その朱の銘から付いた名。",
+    "provenance": "本阿弥家→土井利勝→徳川秀忠→前田利常→加賀前田家",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "ゆったりした波に、丸い山がまじる。先のほうで刃の幅が広がり、金色に光る筋や、砂を流したような模様が目立つ。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木の板のような模様に、厚く沸がつく。黒く光る太い線（地景）が、大きな模様になって何本も入る。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "茎の朱の銘と色をそろえたような、変わり塗りの鞘の拵が付いている。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/169145",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/169145",
+        "title": "文化遺産オンライン「短刀〈朱銘貞宗（名物朱判貞宗）／本阿（花押）〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈朱銘貞宗（名物朱判貞宗）／本阿（花押）〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/169145",
+        "title": "文化遺産オンライン「短刀〈朱銘貞宗（名物朱判貞宗）／本阿（花押）〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 ふくやま美術館 広島県福山市西町2-4-3 重文指定年月日:19540320 国宝指定年月日: 登録年月日: 福山市"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（朱判貞宗。読み、刃長、姿・地鉄・刃文の特徴、号の由来、付属の拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（朱判貞宗。種別は脇指、刃長33.8・反り0.6、徳川秀忠から前田利常が受けたこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/267744.pdf",
+        "title": "ふくやま美術館「正宗十哲」出品目録（No.49 脇指 朱銘 貞宗／本阿（花押）（名物 朱判貞宗）。伝来と所蔵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（短刀 朱銘貞宗（名物朱判貞宗）。号の由来と、名物帳に書かれた伝来）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kunikiyo-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "国清",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "awataguchi-kunikiyo",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "blade_length_cm": 79.4,
+    "sori_cm": 2.2,
+    "holder_venue_id": "fukuyama-museum-of-art",
+    "holder_text": "ふくやま美術館",
+    "provenance": "徳川綱吉→佐竹義処（天和元年〔1681〕拝領）→秋田佐竹家",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "国清の銘がある作は、ごくわずかしか残っていない。京都・粟田口の名工兄弟の四男と伝わる刀工。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+          "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "小さな乱れに、丁子や丸い山がまじる。沸の粒がよくつき、光る筋も入る。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広めで、手元のほうに高い反りがある。茎は、少し短くしただけで、もとの形をよく残す。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+          "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "天和元年（1681）、秋田藩主の佐竹義処が、国元へ帰るあいさつに上がったときに、5代将軍・徳川綱吉から受けた。佐竹家に明治時代まで伝わった。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/164935",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/164935",
+        "title": "文化遺産オンライン「太刀〈銘国清〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘国清／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/164935",
+        "title": "文化遺産オンライン「太刀〈銘国清〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 ふくやま美術館 広島県福山市西町2-4-3 重文指定年月日:19500829 国宝指定年月日: 登録年月日: 福山市"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（太刀 銘国清。刃長、姿・地鉄・刃文、佐竹家への伝来）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（太刀 銘国清。刃長79.4・反り2.2、六兄弟の四男とする刀剣書）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（太刀 銘國清。佐竹家への伝来、茎の形）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "rai-mitsukane-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "光包",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "rai-mitsukane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13〜14世紀",
+    "blade_length_cm": 26.4,
+    "holder_venue_id": "fukuyama-museum-of-art",
+    "holder_text": "ふくやま美術館",
+    "provenance": "徳川吉宗→伊達吉村（享保3年〔1718〕拝領）→仙台伊達家",
+    "highlights": [
+      {
+        "part": "切先",
+        "text": "切先の刃文が、大きく丸く返り、刃のほうへ傾く。師と伝わる来国俊には見られない、光包の持ち味。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "銘",
+        "text": "光包の銘がある作は、これを入れて6点ほどしか知られていない。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "ごくわずかに、刃のほうへ反る（内反り）。もとは厚みのある刀身だったが、研ぎを重ねて薄くなっている。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+          "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "享保3年（1718）、仙台藩主の伊達吉村が、国元へ帰るあいさつのときに、8代将軍・徳川吉宗から受けたと、伊達家の刀剣の台帳に書かれている。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      }
+    ],
+    "official_image_url": "https://online.bunka.go.jp/heritages/detail/165385",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165385",
+        "title": "文化遺産オンライン「短刀〈銘光包〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "短刀〈銘光包／〉"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/165385",
+        "title": "文化遺産オンライン「短刀〈銘光包〉」（指定・寸法・所蔵など）",
+        "retrieved_at": "2026-12-24",
+        "quote": "1口 ふくやま美術館 広島県福山市西町2-4-3 重文指定年月日:19531114 国宝指定年月日: 登録年月日: 福山市"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（短刀 銘光包。刃長、光包の特徴、仙台伊達家への伝来、拵の記録）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（短刀 銘光包。刃長26.4、内反り）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（短刀 銘光包。地鉄と刃文、東京国立博物館の光包と並ぶ作とされること）",
         "retrieved_at": "2026-12-24"
       }
     ],

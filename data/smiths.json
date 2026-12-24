@@ -3803,5 +3803,36 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "awataguchi-kunikiyo",
+    "name": "国清",
+    "reading": "くにきよ",
+    "aliases": [
+      "粟田口国清"
+    ],
+    "school": "粟田口派",
+    "province": "山城国",
+    "era": "鎌倉時代",
+    "description": "京都の粟田口派の刀工。国友・久国・国安・国清・有国・国綱の6人兄弟の、四男とされる。銘のある作は、きわめて少ない（ふくやま美術館による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/164935",
+        "title": "文化遺産オンライン「太刀〈銘国清〉」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀〈銘国清／〉"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
+        "title": "福山市「小松安弘コレクションについて」（太刀 銘国清。読み、六兄弟の四男とされること、作品が少ないこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf",
+        "title": "ふくやま美術館 所蔵品展示目録 No.149「日本の名刀」（国清。鎌倉時代の刀剣書にある系図）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
