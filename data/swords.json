@@ -42018,5 +42018,193 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bingo-masaie-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "bingo-masaie",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "南北朝時代",
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "provenance": "土浦藩主・土屋家→土浦市立博物館",
+    "episodes": [
+      {
+        "text": "土屋家の刀の台帳「御腰物」に「御陣刀」として出てくる刀が、これにあたると館は推定している。「金子三枚」と値を記した札が付く。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+        "title": "土浦市立博物館 今月の土屋家刀剣（資料番号54「刀 無銘（正家）」、備後、南北朝時代、「御陣刀」との推定、代金子三枚の下札。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mihara-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "備後国（広島県東部）の三原の刀工の作とされる。",
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代初期",
+    "holder_venue_id": "tsuchiura-city-museum",
+    "holder_text": "土浦市立博物館",
+    "provenance": "今治藩主・松平定郷→土浦藩主・土屋家→土浦市立博物館",
+    "episodes": [
+      {
+        "text": "土屋家の刀の台帳「御腰物」の記述から、今治藩主の松平定郷から贈られた刀とみられている。「金子十五枚」の値を記した鑑定書（折紙）が付く。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+        "title": "土浦市立博物館 今月の土屋家刀剣（資料番号55「刀 無銘（三原）」、備後、室町時代初期、松平伊予守定郷からの贈り物との見方、代金子拾五枚の折紙。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sanjo-munechika-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "sanjo-munechika",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "平安時代後期〜鎌倉時代初期",
+    "holder_text": "真清田神社（愛知県一宮市）",
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.43「太刀 無銘 伝 三条宗近」、真清田神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masumida-nagahiro-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "長廣作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代・16世紀",
+    "holder_text": "真清田神社（愛知県一宮市）",
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.44「太刀 銘「長廣作」」、真清田神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masumida-motouji-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "元亀元年庚午九月吉日濃州関住人大和守元氏作／奉寄進真清田宮御剣一腰 兼見",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代・元亀元年（1570）",
+    "holder_text": "真清田神社（愛知県一宮市）",
+    "provenance": "真清田神社に奉納",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "表に元亀元年（1570）の年と、美濃国の関（岐阜県関市）の刀工・元氏の名。裏に、真清田宮へ奉納したことを刻む。",
+        "source_urls": [
+          "https://h-am.jp/exhibition/2026/touken/touken.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.45「太刀 銘「元亀元年庚午九月吉日濃州関住人大和守元氏作／奉寄進真清田宮御剣一腰 兼見」」、真清田神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masumida-kanenobu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "兼信作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "天正8年（1580）",
+    "holder_text": "真清田神社（愛知県一宮市）",
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.46「刀 銘「兼信作」」、真清田神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "masumida-jumyo-ken-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "剣",
+    "mei": "法橋弘安斎寿命作",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代前期・元禄元年（1688）",
+    "holder_text": "真清田神社（愛知県一宮市）",
+    "sources": [
+      {
+        "url": "https://h-am.jp/exhibition/2026/touken/touken.html",
+        "title": "光ミュージアム 特別展「刀剣とやまと心」出品目録（No.47「剣 銘「法橋弘安斎寿命作」」、真清田神社所蔵。寸法の記載なし）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

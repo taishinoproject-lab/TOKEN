@@ -6089,5 +6089,22 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "bingo-masaie",
+    "name": "正家",
+    "reading": "まさいえ",
+    "aliases": [],
+    "province": "備後国",
+    "era": "南北朝時代",
+    "description": "備後国（広島県東部）の刀工。土浦藩主の土屋家に伝わった無銘の刀が、正家の作とされている（土浦市立博物館による）。",
+    "sources": [
+      {
+        "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html",
+        "title": "土浦市立博物館 今月の土屋家刀剣（資料番号54「刀 無銘（正家）」、備後、南北朝時代）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

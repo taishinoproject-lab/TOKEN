@@ -3850,6 +3850,7 @@
       },
       {
         "label": "太刀 無銘 伝 三条宗近",
+        "sword_id": "sanjo-munechika-tachi-3",
         "smith_id": "sanjo-munechika",
         "period_ids": [
           "11月19日〜12月27日"
@@ -3858,6 +3859,7 @@
       },
       {
         "label": "太刀 銘「長廣作」",
+        "sword_id": "masumida-nagahiro-tachi-1",
         "period_ids": [
           "11月19日〜12月27日"
         ],
@@ -3865,6 +3867,7 @@
       },
       {
         "label": "太刀 銘「元亀元年庚午九月吉日濃州関住人大和守元氏作／奉寄進真清田宮御剣一腰 兼見」",
+        "sword_id": "masumida-motouji-tachi-1",
         "period_ids": [
           "11月19日〜12月27日"
         ],
@@ -3872,6 +3875,7 @@
       },
       {
         "label": "刀 銘「兼信作」",
+        "sword_id": "masumida-kanenobu-katana-1",
         "period_ids": [
           "11月19日〜12月27日"
         ],
@@ -3879,6 +3883,7 @@
       },
       {
         "label": "剣 銘「法橋弘安斎寿命作」",
+        "sword_id": "masumida-jumyo-ken-1",
         "period_ids": [
           "11月19日〜12月27日"
         ],
@@ -4941,10 +4946,13 @@
       },
       {
         "label": "刀 無銘（正家）",
+        "sword_id": "bingo-masaie-katana-1",
+        "smith_id": "bingo-masaie",
         "note": "備後、南北朝時代"
       },
       {
         "label": "刀 無銘（三原）",
+        "sword_id": "mihara-katana-2",
         "note": "備後、室町時代初期"
       }
     ],
