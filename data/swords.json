@@ -27191,5 +27191,327 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sakon-kageyori-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "左近将監景依／正応二年十一月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sakon-kageyori",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・正応2年（1289）",
+    "holder_text": "紀州東照宮",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「左近将監」という役職の名につづけて、作者の名と、正応2年（1289）11月の年月を刻む。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6300",
+          "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "小さな丁子が続く刃文。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6300"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "江戸時代の初めの、きらびやかな糸巻太刀拵。金色の鞘に、蒔絵で菊と桐の紋を散らす。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6300",
+          "https://www.hakubutu.wakayama-c.ed.jp/toushougu2/midokoro/midokoro.htm"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "徳川家康の刀のうち、子で紀伊徳川家の初代・頼宣の手に渡ったとみられる太刀の1口として、和歌山県立博物館が紹介している。",
+        "source_urls": [
+          "https://www.hakubutu.wakayama-c.ed.jp/toushougu2/midokoro/midokoro.htm"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6300",
+        "title": "国指定文化財等データベース「太刀〈銘左近将監景依／正応二十一月日〉」（重要文化財、所有者は東照宮・和歌山県。寸法は尺寸、刃文、拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（1番。銘、年代、拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.hakubutu.wakayama-c.ed.jp/toushougu2/midokoro/midokoro.htm",
+        "title": "和歌山県立博物館 紀州東照宮の特別展「展示のみどころ」（家康ゆかりの太刀として、この太刀を紹介）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yasutsuna-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "安綱",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yasutsuna",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "平安時代・12世紀",
+    "holder_text": "紀州東照宮",
+    "provenance": "徳川家康（所用と伝える）→徳川頼宣→紀州東照宮（寛文5年〔1665〕に奉納）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "飾り気のない、がっしりとしたつくり。地鉄が少し黒っぽく見えるのも、安綱らしい特徴。",
+        "source_urls": [
+          "https://hakubutu.wakayama.jp/information/%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E7%B4%80%E4%BC%8A%E8%97%A9%E4%B8%BB%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E6%96%87%E9%9B%85%EF%BC%88%EF%BC%91%EF%BC%89%E3%80%80%E5%AE%B6%E5%BA%B7%E3%81%AE%E9%81%BA/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "幅の広い、まっすぐな刃文。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6301"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "奉納のときに作られたとみられる糸巻太刀拵。金色の鞘に、蒔絵で葵の紋を散らす。",
+        "source_urls": [
+          "https://hakubutu.wakayama.jp/information/%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E7%B4%80%E4%BC%8A%E8%97%A9%E4%B8%BB%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E6%96%87%E9%9B%85%EF%BC%88%EF%BC%91%EF%BC%89%E3%80%80%E5%AE%B6%E5%BA%B7%E3%81%AE%E9%81%BA/",
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6301"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "徳川家康が使ったとされる太刀。紀伊徳川家の初代・頼宣が受け継ぎ、家康の五十回忌にあたる寛文5年（1665）に、紀州東照宮へ納めた。",
+        "source_urls": [
+          "https://hakubutu.wakayama.jp/information/%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E7%B4%80%E4%BC%8A%E8%97%A9%E4%B8%BB%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E6%96%87%E9%9B%85%EF%BC%88%EF%BC%91%EF%BC%89%E3%80%80%E5%AE%B6%E5%BA%B7%E3%81%AE%E9%81%BA/",
+          "https://hakubutu.wakayama.jp/exhibit/toushougu-houtou2024/"
+        ]
+      },
+      {
+        "text": "この奉納が手本となり、のちの紀伊藩主も、藩主になるたびに、紀州東照宮へ名刀を納めるようになった。",
+        "source_urls": [
+          "https://hakubutu.wakayama.jp/information/%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E7%B4%80%E4%BC%8A%E8%97%A9%E4%B8%BB%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E6%96%87%E9%9B%85%EF%BC%88%EF%BC%91%EF%BC%89%E3%80%80%E5%AE%B6%E5%BA%B7%E3%81%AE%E9%81%BA/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6301",
+        "title": "国指定文化財等データベース「太刀〈銘安綱〉」（重要文化財、所有者は東照宮・和歌山県。寸法は尺寸、刃文、拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/exhibit/toushougu-houtou2024/",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」（安綱の時代、頼宣の奉納）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/information/%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%80%E7%B4%80%E4%BC%8A%E8%97%A9%E4%B8%BB%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E6%96%87%E9%9B%85%EF%BC%88%EF%BC%91%EF%BC%89%E3%80%80%E5%AE%B6%E5%BA%B7%E3%81%AE%E9%81%BA/",
+        "title": "和歌山県立博物館 コラム「家康の遺宝と頼宣」（家康の所用、寛文5年の奉納、安綱の作風、歴代藩主の先例）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（5番。時代、拵）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-mitsutada-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "光忠",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-mitsutada",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・13世紀",
+    "holder_text": "紀州東照宮",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "丸い山が連なる、丁子の刃文。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6302"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "茎が切り詰められず、作られたときの形で残っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6302"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "糸巻太刀拵には、葵ではなく桐の紋を散らす。黒い金具にも金色の鞘にも、桐がある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6302"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6302",
+        "title": "国指定文化財等データベース「太刀〈銘光忠〉」（重要文化財、所有者は東照宮・和歌山県。寸法は尺寸、刃文、拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（2番。時代、拵）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-sanenaga-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国（以下不明）",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-sanenaga",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・14世紀",
+    "holder_text": "紀州東照宮",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「備前国」より下の字が読めない。長船派の真長の作と伝わる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6303",
+          "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6303"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "金色の鞘に、蒔絵で葵の紋を散らした糸巻太刀拵が付く。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6303"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "この太刀には、寛文12年（1672）の「極札」（作者を鑑定した札）と、宝永7年（1710）の拵の目録も残っている。",
+        "source_urls": [
+          "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6303",
+        "title": "国指定文化財等データベース「太刀〈銘備前国（以下不明）（伝真長）〉」（重要文化財、所有者は東照宮・和歌山県。寸法は尺寸、刃文、拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（8番。時代、拵。33番に寛文12年の極札）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-sanenaga-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "真長",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-sanenaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "鎌倉時代・14世紀",
+    "holder_text": "紀州東照宮",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文に、丸い山が並ぶ「互の目」がまじる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6304"
+        ]
+      },
+      {
+        "part": "茎",
+        "text": "茎が切り詰められず、作られたときの形で残っている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6304"
+        ]
+      },
+      {
+        "part": "外装",
+        "text": "金色の鞘に、蒔絵で葵の紋を散らした糸巻太刀拵。江戸時代の二重の箱も残る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6304",
+          "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6304",
+        "title": "国指定文化財等データベース「太刀〈銘真長〉」（重要文化財、所有者は東照宮・和歌山県。寸法は尺寸、刃文、拵）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://hakubutu.wakayama.jp/cms/hakubutsu-management/contents/uploads/2024/04/list.pdf",
+        "title": "和歌山県立博物館 特別展「紀州東照宮の宝刀」展示資料目録（7番。時代、拵。28番に江戸時代の太刀箱）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

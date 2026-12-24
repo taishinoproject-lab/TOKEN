@@ -4248,5 +4248,59 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sakon-kageyori",
+    "name": "景依",
+    "reading": "かげより",
+    "aliases": [
+      "左近将監景依"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "「左近将監景依」と銘を切る備前の刀工。備前には「景依」を名のる刀工が何人かいて、関係には諸説がある（e国宝による）。二字で「景依」と切る刀工とは、分けて登録している。",
+    "sources": [
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=100477",
+        "title": "e国宝「太刀 銘景依」の解説（備前の景依が数人いて、「左近将監景依」と切る者もいること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6300",
+        "title": "国指定文化財等データベース「太刀〈銘左近将監景依…〉」（作者、時代、読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-sanenaga",
+    "name": "真長",
+    "reading": "さねなが",
+    "aliases": [
+      "長船真長"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "鎌倉時代末期",
+    "description": "備前の長船派の刀工。長船長光の門人と伝わる。まっすぐな刃文を得意とした。",
+    "sources": [
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19835?locale=ja",
+        "title": "ColBase「太刀 銘真長」（鎌倉時代末期の長船派の刀工で、直刃を得意としたこと）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6527",
+        "title": "国指定文化財等データベースの真長の太刀の解説（長船長光の門と伝えること）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6304",
+        "title": "国指定文化財等データベース「太刀〈銘真長〉」（読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
