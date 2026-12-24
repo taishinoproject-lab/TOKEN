@@ -3902,5 +3902,105 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "ko-aoe-kanetsugu",
+    "name": "包次",
+    "reading": "かねつぐ",
+    "aliases": [
+      "古青江包次"
+    ],
+    "school": "古青江派",
+    "province": "備中国",
+    "era": "鎌倉時代前期",
+    "description": "備中国の子井庄にいた青江の刀工で、「古青江」と呼ばれる一人（e国宝による）。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/510047",
+        "title": "文化遺産オンライン「太刀 銘包次」",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 銘包次 タチ メイカネツグ"
+      },
+      {
+        "url": "https://emuseum.nich.go.jp/detail?content_base_id=101125&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+        "title": "e国宝「太刀 銘包次」（備中国子井庄の青江で鎌倉時代前期に活動した「古青江」の刀工とあること）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikuzen-sairen",
+    "name": "西蓮",
+    "reading": "さいれん",
+    "aliases": [
+      "談議所西蓮"
+    ],
+    "province": "筑前国",
+    "era": "鎌倉時代末期",
+    "description": "筑前国の談議所（裁判所と役場を兼ねた役所）に勤めた刀工で、名を国吉という（広島県の文化財の解説による）。粟田口派の国吉とは、別の刀工として登録している。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（刀 銘談議所西蓮。作者の説明）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6349",
+        "title": "国指定文化財等データベース「刀〈銘談議所西蓮〉」（読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nio-kiyotsuna",
+    "name": "清綱",
+    "reading": "きよつな",
+    "aliases": [
+      "二王清綱"
+    ],
+    "school": "二王派",
+    "province": "周防国",
+    "era": "鎌倉時代中期",
+    "description": "周防国（山口県）の二王派の刀工。鎌倉時代の中ごろから室町時代にかけて、同じ名の刀工が数代いる（広島県の文化財の解説による）。このデータでは、代の区別はしていない。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（太刀 銘清綱、太刀 銘文永二年三月清綱。作者の説明）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6352",
+        "title": "国指定文化財等データベース「太刀〈銘清綱〉」（読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ko-mihara-yukiyoshi",
+    "name": "行吉",
+    "reading": "ゆきよし",
+    "aliases": [
+      "三原行吉"
+    ],
+    "school": "三原派",
+    "province": "備後国",
+    "era": "南北朝時代",
+    "description": "備後国（広島県）の三原派の刀工。延文・貞治のころ（1356〜68）に活躍した（広島県の文化財の解説による）。",
+    "sources": [
+      {
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/640309.pdf",
+        "title": "広島県 国・県指定文化財の一覧（大太刀 銘備後国住人行吉作。作者の説明）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6556",
+        "title": "国指定文化財等データベース「大太刀〈銘備後国住人行吉作〉」（読み）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
