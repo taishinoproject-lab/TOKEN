@@ -1,14 +1,14 @@
 // トップの「いま会える刀」（T-207）。目録の形式（docs/design/system.md §9）で、今日展示されている刀を並べる。
-// 有名な刀を先に10件まで選んで、終わりが近い順に並べ（D-054）、30日以内に終わる刀には「あと○日」を添える（D-020）。日付の判定し直しは TopSwords.tsx で行う。
+// 有名な刀を先に5件まで選んで、終わりが近い順に並べ（D-054、D-062）、30日以内に終わる刀には「あと○日」を添える（D-020）。日付の判定し直しは TopSwords.tsx で行う。
 import { formatMonthDayJa, untilLabel } from "../lib/date";
 import type { Confidence, Designation, NbthkRank } from "../lib/schema";
 import type { ExhibitionForStatus } from "../lib/status";
-import { famousFirstPicks, nowOnDisplay, remainingText } from "../lib/top-page";
+import { nowOnDisplay, nowPicks, remainingText } from "../lib/top-page";
 import Catalog, { type CatalogRow, type CatalogSmith } from "./ui/Catalog";
 import { displayRow } from "./display-row";
 
-/** 「いま会える刀」の最大件数（D-054）。超える分は、刀剣の目録で見せる */
-export const NOW_LIMIT = 10;
+/** 「いま会える刀」の最大件数（D-062）。超える分は、刀剣の目録で見せる */
+export const NOW_LIMIT = 5;
 
 export interface NowSword {
   id: string;
@@ -29,7 +29,7 @@ export interface NowExhibition extends ExhibitionForStatus {
 
 interface Props {
   swords: NowSword[];
-  /** 有名な刀（data/famous-swords.json）。10件を超えるときに、先に選ぶ */
+  /** 有名な刀（data/famous-swords.json）。5件を超えるときに、先に選ぶ */
   famousIds: readonly string[];
   exhibitions: NowExhibition[];
   today: string;
@@ -45,7 +45,7 @@ export function NowOnDisplayView({ swords, famousIds, exhibitions, today }: Prop
   ).filter((item) => swordById.has(item.swordId) && exhibitionById.has(item.exhibitionId));
   const limited = items.length > NOW_LIMIT;
 
-  const rows: CatalogRow[] = famousFirstPicks(items, new Set(famousIds), NOW_LIMIT).flatMap((item) => {
+  const rows: CatalogRow[] = nowPicks(items, new Set(famousIds), NOW_LIMIT).flatMap((item) => {
     const sword = swordById.get(item.swordId);
     const ex = exhibitionById.get(item.exhibitionId);
     if (!sword || !ex) return [];

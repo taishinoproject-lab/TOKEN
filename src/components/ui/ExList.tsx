@@ -39,15 +39,18 @@ interface Props {
   items: ExListItem[];
   /** 展覧会の一覧（/exhibitions）で使う、題名・会場・会える刀だけの短い形 */
   brief?: boolean;
+  /** はじめに見せる件数。残りは HTML に入れたまま隠す */
+  first?: number;
 }
 
-export default function ExList({ items, brief }: Props) {
+export default function ExList({ items, brief, first }: Props) {
   return (
     <ul className="ex-list" data-brief={brief || undefined}>
-      {items.map((item) => (
+      {items.map((item, i) => (
         <li
           key={item.key}
           data-days={item.daysLeft}
+          data-rest={first !== undefined && i >= first ? "" : undefined}
           style={item.daysLeft === undefined ? undefined : ({ "--left": Math.max(0, Math.min(30, item.daysLeft)) } as CSSProperties)}
         >
           <div className="date" data-soon={item.emphasis ? "" : undefined}>
