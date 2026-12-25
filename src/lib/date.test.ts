@@ -8,6 +8,7 @@ import {
   formatMonthDay,
   formatMonthDayJa,
   formatMonthDayWeek,
+  isYearEndSeason,
   todayJst,
   weekdayJa,
 } from "./date";
@@ -61,5 +62,25 @@ describe("曜日と月日の表示", () => {
     expect(formatMonthDayJa("2026-01-05")).toBe("1月5日");
     expect(formatMonthDayWeek("2026-10-25")).toBe("10月25日（日）");
     expect(formatDotDate("2026-10-05")).toBe("10.05");
+  });
+});
+
+describe("isYearEndSeason（年末年始の休みを知らせる時期。D-066）", () => {
+  it("12月21日から1月7日まで。年が変わっても同じ", () => {
+    for (const year of [2026, 2027, 2031]) {
+      expect(isYearEndSeason(`${year}-12-20`)).toBe(false);
+      expect(isYearEndSeason(`${year}-12-21`)).toBe(true);
+      expect(isYearEndSeason(`${year}-12-31`)).toBe(true);
+      expect(isYearEndSeason(`${year + 1}-01-01`)).toBe(true);
+      expect(isYearEndSeason(`${year + 1}-01-07`)).toBe(true);
+      expect(isYearEndSeason(`${year + 1}-01-08`)).toBe(false);
+      expect(isYearEndSeason(`${year}-07-01`)).toBe(false);
+    }
+  });
+
+  it("日本時間の日付で切り替わる", () => {
+    expect(isYearEndSeason(todayJst(new Date("2026-12-20T14:59:59Z")))).toBe(false);
+    expect(isYearEndSeason(todayJst(new Date("2026-12-20T15:00:00Z")))).toBe(true);
+    expect(isYearEndSeason(todayJst(new Date("2027-01-07T15:00:00Z")))).toBe(false);
   });
 });

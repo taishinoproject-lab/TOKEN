@@ -169,6 +169,14 @@
         "https://emuseum.nich.go.jp/detail?content_base_id=100186"
       ]
     },
+    "access_note": {
+      "text": "東京国立博物館の本館で、2024年3〜5月と2026年2〜5月に展示されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7275&lang=ja",
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7982&lang=ja",
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8579&lang=ja"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19931-1?locale=ja",
     "image": {
       "file": "dojigiri-yasutsuna.jpg",
@@ -211,6 +219,21 @@
         "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19931?locale=ja",
         "title": "ColBase「太刀 銘 安綱（名物 童子切安綱）」（東京国立博物館、列品番号 F-19931。足利将軍家・徳川将軍家から越前松平家・津山松平家への伝来）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7275&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2024年3月5日～5月26日。「太刀（名物 童子切安綱） F-19931-2」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7982&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2025年11月26日～2026年3月1日。「太刀（名物 童子切安綱） F-19931-2」は2026年2月25日から）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8579&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館3室、2026年4月8日～5月17日。「太刀（名物 童子切安綱） F-19931-2」。2026年2月25日～4月5日に本館の旧13室で展示した内容と同じとの注記）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -370,6 +393,13 @@
         "https://online.bunka.go.jp/heritages/detail/192523"
       ]
     },
+    "access_note": {
+      "text": "東京国立博物館の本館で、2023年9〜12月と2026年5〜8月に展示されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7273&lang=ja",
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8465&lang=ja"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19932?locale=ja",
     "image": {
       "file": "okanehira.jpg",
@@ -423,6 +453,16 @@
         "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000361292&page=ref_view",
         "title": "レファレンス協同データベース（東京国立博物館資料館の回答。大包平の1947年の展示、昭和43年度に同館の所蔵になったこと、昭和43年10月の陳列）",
         "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7273&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2023年9月26日～12月3日。「太刀（名物 大包平） F-19932」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8465&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館3室、2026年5月19日～8月2日。「太刀（名物 大包平） F-19932」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -458,12 +498,29 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "本興寺では11月3日に虫干会があり、2026年は宝物殿での公開が案内されていました。",
+      "source_urls": [
+        "https://honkoji.jp/info-067/",
+        "https://www.city.amagasaki.hyogo.jp/manabu/kanko/spots/055jisya.html"
+      ]
+    },
     "official_image_url": "https://www.city.amagasaki.hyogo.jp/manabu/bunkazai_0/1028308/1028310/1028861.html",
     "sources": [
       {
         "url": "https://www.city.amagasaki.hyogo.jp/manabu/bunkazai_0/1028308/1028310/1028861.html",
         "title": "尼崎市「本興寺 太刀銘恒次」（尼崎の指定文化財）（「本興寺 太刀銘恒次(ほんこうじ たちめいつねつぐ)」「指定 国指定重要文化財」「種別 工芸」。所在不明になったあとの再発見の経緯）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://honkoji.jp/info-067/",
+        "title": "本興寺「11月3日「虫干会 大宝物展」を開催いたします。」（2026年9月30日掲載。宝物殿で公開するものに「日蓮大聖人御所持太刀「数珠丸」」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.amagasaki.hyogo.jp/manabu/kanko/spots/055jisya.html",
+        "title": "尼崎市「寺社・史跡など」（本興寺の行事に「11月3日虫干会」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -812,6 +869,12 @@
         "https://emuseum.nich.go.jp/detail?content_base_id=100184&content_part_id=0&content_pict_id=0&langId=ja"
       ]
     },
+    "access_note": {
+      "text": "東京国立博物館の本館で、2025年6〜8月に展示されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7980&lang=ja"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19789?locale=ja",
     "image": {
       "file": "daihannya-nagamitsu.jpg",
@@ -862,6 +925,11 @@
         "title": "文化遺産オンライン「太刀〈銘長光（大般若長光）〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-24",
         "quote": "長光 東京都 鎌倉 長二尺四寸三分 反九分五厘 元幅一寸五厘 先幅七分五厘 鋒長一寸 1口 東京国立博物館 東京都台東区上野公園13-9 重文指定年月日:19311214 国宝指定年月日:19510609 登録年月日: 独立行政法人国立文化財機構"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7980&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2025年6月10日～8月31日。「太刀 長船長光（大般若長光） F-19789」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -1075,6 +1143,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年8〜10月と2026年7〜8月に、致道博物館の展覧会で展示されました。",
+      "source_urls": [
+        "https://www.chido.jp/sakaike-meihin2/",
+        "https://www.chido.jp/touken-kachu/"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/22914",
     "sources": [
       {
@@ -1088,6 +1163,16 @@
         "title": "文化遺産オンライン（致道博物館の登録）「短刀 銘 吉光 名物信濃藤四郎吉光 黒漆塗合口拵え」（寸法）",
         "retrieved_at": "2026-12-20",
         "quote": "長8寸2分5厘（25.0cm）"
+      },
+      {
+        "url": "https://www.chido.jp/sakaike-meihin2/",
+        "title": "致道博物館「出羽庄内藩主酒井家 受け継がれし名品」（2025年8月22日〜10月20日。主な出品に「短刀 銘 吉光 名物 信濃藤四郎」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.chido.jp/touken-kachu/",
+        "title": "致道博物館「武装美伝 ―刀剣と甲冑―」（2026年7月2日〜8月31日。主な出品に「短刀銘吉光（名物信濃藤四郎）」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -1270,6 +1355,13 @@
         "https://online.bunka.go.jp/heritages/detail/189036"
       ]
     },
+    "access_note": {
+      "text": "2024年3〜5月に石川県立美術館、2026年4〜6月に東京国立博物館の展覧会に出品されました。",
+      "source_urls": [
+        "https://www.ishibi.pref.ishikawa.jp/wp-content/upload/2023/03/list_20240326_m.pdf",
+        "https://www.tnm.jp/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=/exhibition/Special/20260414_maeda/uid000449_E789B9E588A5E5B195E3808CE799BEE4B887E79FB3EFBC81E58AA0E8B380E5898DE794B0E5AEB6E3808D2BE4BD9CE59381E383AAE382B9E383882E706466"
+      ]
+    },
     "sources": [
       {
         "url": "https://intojapanwaraku.com/rock/art-rock/41608/",
@@ -1296,6 +1388,16 @@
       {
         "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000289335&page=ref_view",
         "title": "レファレンス協同データベース「前田家の宝刀について」（金沢市図書館の回答。『金沢古蹟志』などにある「鳥とまらずの土蔵」の話、小鍛冶の薙刀と同じ蔵に納められたこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.ishibi.pref.ishikawa.jp/wp-content/upload/2023/03/list_20240326_m.pdf",
+        "title": "石川県立美術館 前田育徳会尊經閣文庫分館「加賀藩前田家の名刀」展示作品リスト（2024年3月26日～5月26日。「太刀 銘 光世作（名物大典太）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=/exhibition/Special/20260414_maeda/uid000449_E789B9E588A5E5B195E3808CE799BEE4B887E79FB3EFBC81E58AA0E8B380E5898DE794B0E5AEB6E3808D2BE4BD9CE59381E383AAE382B9E383882E706466",
+        "title": "東京国立博物館 特別展「百万石！加賀前田家」出品目録（2026年4月14日～6月7日。「93 太刀 銘 光世作（名物 大典太）」。期間の表記がなく、全期間展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -2813,6 +2915,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "所蔵する永青文庫に常設展示はなく、展覧会のテーマに合わせて展示作品が入れ替わります。",
+      "source_urls": [
+        "https://www.eiseibunko.com/exhibition.html"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.eiseibunko.com/end_exhibition/2016.html",
@@ -2843,6 +2951,11 @@
         "url": "https://www.pref.kumamoto.jp/site/museum/129243.html",
         "title": "熊本県立美術館「細川コレクション 雅―細川家の歴史と美―」（2022年）（歌仙拵は江戸時代前期（17世紀）。刀身と歌仙拵の展示期間が別々だったこと）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.eiseibunko.com/exhibition.html",
+        "title": "永青文庫「展覧会スケジュール」（「当館に常設展示はございません。展覧会のテーマに合わせ、毎回展示作品を入れ替えています。」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -4442,6 +4555,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "東京国立博物館の本館で、2025年1〜3月に展示されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7677&lang=ja"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-130?locale=ja",
     "image": {
       "file": "koryu-kagemitsu.jpg",
@@ -4480,6 +4599,11 @@
       {
         "url": "https://emuseum.nich.go.jp/detail?content_base_id=100178&content_part_id=0&content_pict_id=0&langId=ja",
         "title": "e国宝「太刀 銘備前国長船住景光 元享二年五月 日(号小龍景光)」（「のぞき龍景光」の呼び名、幕末に山田浅右衛門家の所有となり明治天皇に献上されたこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7677&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2025年1月2日～3月16日。「太刀（小龍景光） F-130」）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -4533,6 +4657,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2022年10〜12月に、東京国立博物館の国宝をすべて展示する特別展に出品されました。",
+      "source_urls": [
+        "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html",
+        "https://www.nich.go.jp/wp-content/uploads/2023/07/2022_jikohyokasyo.pdf"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19975?locale=ja",
     "image": {
       "file": "jo-izumi-masamune.jpg",
@@ -4572,6 +4703,16 @@
         "url": "https://www.touken-world.jp/search-noted-sword/tengasansaku/56572/",
         "title": "刀剣ワールド。「津軽正宗(城和泉正宗)（つがるまさむね（じょういずみまさむね））」と記載",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html",
+        "title": "東京国立博物館 創立150年記念 特別展「国宝 東京国立博物館のすべて」（2022年10月18日～12月18日。「所蔵する国宝89件すべてを展示（会期中展示替えあり）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.nich.go.jp/wp-content/uploads/2023/07/2022_jikohyokasyo.pdf",
+        "title": "国立文化財機構「令和4年度自己評価書」（2023年6月30日。特別展「国宝 東京国立博物館のすべて」で、東京国立博物館が所蔵するすべての国宝（89件）を公開したという、会期後の報告。PDFの16ページ）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -4614,6 +4755,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "東京国立博物館の本館で、2023年9〜12月に展示されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7273&lang=ja"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20111?locale=ja",
     "image": {
       "file": "nakigitsune.jpg",
@@ -4641,6 +4788,11 @@
         "url": "https://emuseum.nich.go.jp/detail?content_base_id=100503&content_part_id=0&content_pict_id=0&langId=ja",
         "title": "e国宝「刀 銘左兵衛尉藤原国吉（号鳴狐）」（東京国立博物館。寸法、地鉄、刃文）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7273&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2023年9月26日～12月3日。「刀（号 鳴狐） F-20111」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -5917,6 +6069,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "所蔵する永青文庫に常設展示はなく、展覧会のテーマに合わせて展示作品が入れ替わります。",
+      "source_urls": [
+        "https://www.eiseibunko.com/exhibition.html"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/192583",
     "sources": [
       {
@@ -5945,6 +6103,11 @@
         "url": "https://eiseibunko.com/images_exhibition/2022/221122_pressrelease.pdf",
         "title": "永青文庫 プレスリリース 2022-11-22（名物庖丁正宗は伊東巳代治の旧蔵で、細川護立の収集品との記載。伊東巳代治の旧蔵であること、細川護立が『刀剣回顧談』で庖丁の美しさを称えたこと）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.eiseibunko.com/exhibition.html",
+        "title": "永青文庫「展覧会スケジュール」（「当館に常設展示はございません。展覧会のテーマに合わせ、毎回展示作品を入れ替えています。」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -6001,6 +6164,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "所蔵する永青文庫に常設展示はなく、展覧会のテーマに合わせて展示作品が入れ替わります。",
+      "source_urls": [
+        "https://www.eiseibunko.com/exhibition.html"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/203609",
     "sources": [
       {
@@ -6033,6 +6202,11 @@
       {
         "url": "https://www.eiseibunko.com/collection/bugu3.html",
         "title": "永青文庫 コレクション「古今伝授の太刀」（田辺城に60日籠城したこと、烏丸光広に贈られた太刀とされること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.eiseibunko.com/exhibition.html",
+        "title": "永青文庫「展覧会スケジュール」（「当館に常設展示はございません。展覧会のテーマに合わせ、毎回展示作品を入れ替えています。」）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -6680,6 +6854,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "東京国立博物館の本館で、2024年5〜8月と2026年5〜8月に展示されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7675&lang=ja",
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8465&lang=ja"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20107?locale=ja",
     "image": {
       "file": "kikko-sadamune.jpg",
@@ -6723,6 +6904,16 @@
       {
         "url": "https://dl.ndl.go.jp/pid/951683/1/75",
         "title": "国立国会図書館デジタルコレクション『詳註刀剣名物帳』（大正2年。75コマの「亀甲貞宗」。松平出羽守、土方家、本阿弥光甫、南部家、尾張徳川家を経て、元禄11年に徳川綱吉へ献上されたこと。長さ2尺3寸4分＝約70.9cm）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7675&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2024年5月28日～8月25日。「刀（名物 亀甲貞宗） F-20107」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8465&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館3室、2026年5月19日～8月2日。「刀（名物 亀甲貞宗） F-20107」）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -7209,6 +7400,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年7〜9月に、徳川美術館の特別展「時をかける名刀」の出品作に挙げられました。",
+      "source_urls": [
+        "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
+        "https://www.tokugawa-art-museum.jp/touken2025/"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-141-1?locale=ja",
     "image": {
       "file": "okada-giri.jpg",
@@ -7248,6 +7446,16 @@
         "url": "https://emuseum.nich.go.jp/detail?content_base_id=100179",
         "title": "e国宝「太刀 銘吉房（号岡田切）」（東京国立博物館。寸法、姿、吉房の作でもっとも華やかな作風）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
+        "title": "徳川美術館・蓬左文庫 特別展「時をかける名刀」展示リスト（2025年6月14日～9月7日。No.88「太刀 銘 吉房（号 岡田切）」東京国立博物館、後期〔7月29日～9月7日〕）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/touken2025/",
+        "title": "徳川美術館 特別展「時をかける名刀」特設ページの公開刀剣リスト（「太刀 銘 吉房 号 岡田切」東京国立博物館蔵、後期日程 7月29日～9月7日）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -7379,6 +7587,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2022年10〜12月に、東京国立博物館の国宝をすべて展示する特別展に出品されました。",
+      "source_urls": [
+        "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html",
+        "https://www.nich.go.jp/wp-content/uploads/2023/07/2022_jikohyokasyo.pdf"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-147-1?locale=ja",
     "image": {
       "file": "uesugi-tachi.jpg",
@@ -7435,6 +7650,16 @@
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100181&content_part_id=0&content_pict_id=0",
         "title": "e国宝「群鳥文兵庫鎖太刀（号上杉太刀）」（鎖の付いた拵、刀身と拵がほぼ同じ時代であること）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html",
+        "title": "東京国立博物館 創立150年記念 特別展「国宝 東京国立博物館のすべて」（2022年10月18日～12月18日。「所蔵する国宝89件すべてを展示（会期中展示替えあり）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.nich.go.jp/wp-content/uploads/2023/07/2022_jikohyokasyo.pdf",
+        "title": "国立文化財機構「令和4年度自己評価書」（2023年6月30日。特別展「国宝 東京国立博物館のすべて」で、東京国立博物館が所蔵するすべての国宝（89件）を公開したという、会期後の報告。PDFの16ページ）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -8002,6 +8227,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、ふくやま美術館の春季所蔵品展で展示されました。",
+      "source_urls": [
+        "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/149891",
     "sources": [
       {
@@ -8025,6 +8256,11 @@
         "url": "https://nact.jp/artcommons/user/detail/72879",
         "title": "国立新美術館「アートコモンズ」特別展「名刀 江雪左文字」（2023年、ふくやま美術館）の概要（徳川頼宣の初陣の話）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html",
+        "title": "ふくやま美術館「小松安弘コレクション展示情報」（春季所蔵品展「ベストセレクション」2025年4月3日〜6月29日に「国宝「太刀 銘筑州住左（号江雪左文字）」」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -8076,6 +8312,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、大阪市立美術館の「日本国宝展」に出品されました。",
+      "source_urls": [
+        "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/203679",
     "sources": [
       {
@@ -8103,6 +8345,11 @@
       {
         "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
         "title": "ふくやま美術館「小松安弘コレクション」（国宝 短刀 銘左／筑州住（号 じゅらく（太閤左文字）））（号の由来、豊臣秀吉から井上家までの伝来、姿の特徴）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf",
+        "title": "大阪市立美術館「日本国宝展」出品作品リスト（2025年4月26日〜6月15日。「短刀 銘左／筑州住（号じゅらく（太閤左文字））」広島・ふくやま美術館（小松安弘コレクション）。全会期の展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -8154,6 +8401,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、ふくやま美術館の春季所蔵品展で展示されました。",
+      "source_urls": [
+        "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/148378",
     "sources": [
       {
@@ -8178,6 +8431,11 @@
         "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
         "title": "福山市「小松安弘コレクションについて」（会津新藤五の伝来。徳川綱吉への献上と、宝永4年の贈り物）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html",
+        "title": "ふくやま美術館「小松安弘コレクション展示情報」（春季所蔵品展「ベストセレクション」2025年4月3日〜6月29日に「国宝「短刀 銘国光（名物会津新藤五）」」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -8641,6 +8899,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年6〜7月に、刀剣博物館の展覧会で展示されました。",
+      "source_urls": [
+        "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E3%80%90%E7%9B%AE%E9%8C%B2%E3%80%91%E6%97%A5%E6%9C%AC%E5%88%80-%E7%BE%8E%E3%81%AE%E8%A1%A8%E7%8F%BE%E3%81%A8%E8%96%A9%E6%91%A9%E9%87%91%E5%B7%A5%E3%81%AE%E7%B2%BE%E9%AB%84.pdf"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/192613",
     "sources": [
       {
@@ -8669,6 +8933,11 @@
         "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=18&dispmid=650",
         "title": "刀剣博物館 所蔵品「国宝 太刀 銘 国行（来）」（76.6cm、三鈷剣の浮き彫り、明石松平家の伝来）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E3%80%90%E7%9B%AE%E9%8C%B2%E3%80%91%E6%97%A5%E6%9C%AC%E5%88%80-%E7%BE%8E%E3%81%AE%E8%A1%A8%E7%8F%BE%E3%81%A8%E8%96%A9%E6%91%A9%E9%87%91%E5%B7%A5%E3%81%AE%E7%B2%BE%E9%AB%84.pdf",
+        "title": "刀剣博物館「日本刀 美の表現と薩摩金工の精髄」目録（会期は2025年5月24日〜7月21日。「国行（来）（明石国行）」の展示は6月24日から）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -9496,6 +9765,14 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "吉川史料館で、毎年秋に期間を限って展示されています。2026年は10月2日〜11月29日でした。",
+      "source_urls": [
+        "https://www.kikkawa7.or.jp/news/20251004/",
+        "https://www.kikkawa7.or.jp/news/20260817/",
+        "https://www.kikkawa7.or.jp/news/20261203/"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/177952",
     "sources": [
       {
@@ -9518,6 +9795,21 @@
       {
         "url": "https://iwakuni-bunkazai.jp/bunkazai/%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E7%82%BA%E6%AC%A1%EF%BC%88%E7%8B%90%E3%83%B6%E5%B4%8E%EF%BC%89%E4%BB%98%E3%80%80%E9%BB%92%E6%BC%86%E5%A4%AA%E5%88%80%E6%8B%B5/",
         "title": "いわくに文化財探訪（岩国市）「太刀 銘 為次（狐ヶ崎）付 黒漆太刀拵」（使わずに家宝とされたこと、刀身の健全さ、当初の革着せ黒漆太刀拵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kikkawa7.or.jp/news/20251004/",
+        "title": "吉川史料館「狐ヶ崎展示開始＆ギャラリートークのお知らせ」（2025年10月4日掲載。「毎年この時期しか見ることのできない狐ヶ崎の太刀」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kikkawa7.or.jp/news/20260817/",
+        "title": "吉川史料館「国宝・狐ヶ崎の太刀展示について」（2026年は10月2日〜11月29日に展示）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kikkawa7.or.jp/news/20261203/",
+        "title": "吉川史料館「狐ヶ崎ポストカード配布につきまして」（2026年12月3日掲載。特別展示が11月29日で終わったこと）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -9647,6 +9939,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "ふだんは非公開。東京国立博物館で不定期に公開されることがあります。",
+      "source_urls": [
+        "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%8A%A9%E7%9C%9F%E3%80%80%E9%99%84%E3%80%80%E6%89%93%E5%88%80%E6%8B%B5%E3%80%91/"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/188826",
     "sources": [
       {
@@ -9678,7 +9976,7 @@
       },
       {
         "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%8A%A9%E7%9C%9F%E3%80%80%E9%99%84%E3%80%80%E6%89%93%E5%88%80%E6%8B%B5%E3%80%91/",
-        "title": "とちぎの文化財「太刀 銘 助真 附 打刀拵」（加藤清正から贈られた家康の愛刀で、家康が磨り上げたとみられること。東照宮の神宝としての伝来、打刀拵の特徴）",
+        "title": "とちぎの文化財「太刀 銘 助真 附 打刀拵」（加藤清正から贈られた家康の愛刀で、家康が磨り上げたとみられること。東照宮の神宝としての伝来、打刀拵の特徴、公開の状況）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -10203,6 +10501,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、大阪市立美術館の「日本国宝展」に出品されました。",
+      "source_urls": [
+        "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/125737",
     "sources": [
       {
@@ -10210,6 +10514,11 @@
         "title": "文化遺産オンライン「丙子椒林剣」（古くは「丙毛槐林」と読み、蘇我馬子と大臣の意とされたこと）",
         "retrieved_at": "2026-12-20",
         "quote": "刃長65.8 元幅2.5 先幅1.7 鋒長1.6 （㎝） 1口 重文指定年月日:19120903 国宝指定年月日:19520329 登録年月日: 四天王寺"
+      },
+      {
+        "url": "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf",
+        "title": "大阪市立美術館「日本国宝展」出品作品リスト（2025年4月26日〜6月15日。「丙子椒林剣」大阪・四天王寺。全会期の展示）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -10244,6 +10553,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、大阪市立美術館の「日本国宝展」に出品されました。",
+      "source_urls": [
+        "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/148428",
     "sources": [
       {
@@ -10256,6 +10571,11 @@
         "url": "https://www.museum.or.jp/report/104870",
         "title": "インターネットミュージアム 展覧会レポート（四天王寺の七星剣の刀身に、雲や北斗七星などが金で表されているとの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf",
+        "title": "大阪市立美術館「日本国宝展」出品作品リスト（2025年4月26日〜6月15日。「七星剣」大阪・四天王寺。全会期の展示）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -10908,6 +11228,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "徳川ミュージアムの2025年と2026年の展覧会で、展示品として案内されていました。",
+      "source_urls": [
+        "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
+        "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/"
+      ]
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/238448",
@@ -10919,6 +11246,16 @@
         "url": "https://www.tokugawa.gr.jp/study/research/token/",
         "title": "徳川ミュージアム「刀剣プロジェクト」（関東大震災での被災、2018年に写しが完成したこと）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
+        "title": "徳川ミュージアム「2025年展覧会のご案内「水戸徳川家名宝展-學び-」」（2025年1月4日〜12月7日。第三室に「刀 燭台切 光忠作」と、宮入法廣による再現作）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/",
+        "title": "徳川ミュージアム「2026企画展 水戸徳川家名宝展ー伝えるー」（主な展示品に「刀 銘 燭台切光忠」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -10975,11 +11312,23 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年6月に宮城県大崎市で開かれた日本刀展示会で、展示品として案内されていました。",
+      "source_urls": [
+        "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
+        "https://www.city.osaki.miyagi.jp/material/files/group/10/R0702gyouseihoukoku.pdf"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
-        "title": "宮城県大崎市 教育部文化財課「令和7年度 大崎市日本刀展示会の開催について」（展示内容に「重要美術品「名物 大俱利伽羅広光」〈伊達家伝来〉」）",
-        "retrieved_at": "2026-12-22"
+        "title": "宮城県大崎市 教育部文化財課「令和7年度 大崎市日本刀展示会の開催について」（2025年6月7日〜15日。展示内容に「重要美術品「名物 大俱利伽羅広光」〈伊達家伝来〉」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.osaki.miyagi.jp/material/files/group/10/R0702gyouseihoukoku.pdf",
+        "title": "大崎市 令和7年第2回市議会定例会 行政報告（2025年6月12日。「目で観る刀の教科書展」を6月7日〜15日の日程で開催中との報告）",
+        "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://www.nihontou.or.jp/yakushiji2016_7.html",
@@ -11045,6 +11394,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2026年9月19日〜10月2日に、京都文化博物館の特別展「寛永」に出品されました。",
+      "source_urls": [
+        "https://www.bunpaku.or.jp/exhi_special_post/20260919-1115/",
+        "https://www.bunpaku.or.jp/wp-content/uploads/2026/03/kanei_list.pdf"
+      ]
+    },
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6250",
@@ -11070,6 +11426,16 @@
         "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2016/01/160114.html",
         "title": "京都国立博物館 虎ブログ 2016-01-14「刀剣を楽しむ」（斬るまねだけで骨が砕けるという伝説）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.bunpaku.or.jp/exhi_special_post/20260919-1115/",
+        "title": "京都文化博物館 特別展「寛永 太平がはぐくむ美」（「重要文化財《薙刀直シ刀 骨喰藤四郎》京都・豊国神社（展示期間：9月19日～10月2日）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.bunpaku.or.jp/wp-content/uploads/2026/03/kanei_list.pdf",
+        "title": "京都文化博物館 特別展「寛永 太平がはぐくむ美」出品一覧・展示替予定表（No.9「薙刀直シ刀 無銘伝粟田口吉光（名物骨喰藤四郎）」京都・豊国神社、10月2日まで）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -11127,6 +11493,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年6〜9月と2026年4〜6月に、徳川美術館の特別展に出品されました。",
+      "source_urls": [
+        "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
+        "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/04/%E8%B1%8A%E8%87%A3%E5%85%84%E5%BC%9F%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%8820260408%E7%8F%BE%E5%9C%A8.pdf"
+      ]
+    },
     "official_image_url": "https://www.tokugawa-art-museum.jp/collections/%E8%84%87%E6%8C%87%E3%80%80%E9%8A%98-%E5%90%89%E5%85%89%E3%80%80%E5%90%8D%E7%89%A9-%E9%AF%B0%E5%B0%BE%E8%97%A4%E5%9B%9B%E9%83%8E/",
     "sources": [
       {
@@ -11139,6 +11512,11 @@
         "url": "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
         "title": "徳川美術館・蓬左文庫 特別展「時をかける名刀」展示リスト（No.89「脇指 銘 吉光 名物 鯰尾藤四郎」。指定の欄に印がない。所持者、初代越前康継の再刃）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/04/%E8%B1%8A%E8%87%A3%E5%85%84%E5%BC%9F%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%8820260408%E7%8F%BE%E5%9C%A8.pdf",
+        "title": "徳川美術館・蓬左文庫 2026年春の特別展の展示作品リスト（名古屋展、2026年4月18日～6月14日。No.232「脇指 銘 吉光 名物 鯰尾藤四郎」。期間の欄は空欄で、全期間展示）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -11629,6 +12007,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年1〜3月に、京都国立博物館の特集展示「新時代の山城鍛冶」で展示されました。",
+      "source_urls": [
+        "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2025_yamashiro/",
+        "https://www.kyohaku.go.jp/jp/torarin/blog/2025/02/250205.html"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/509187",
     "image": {
       "file": "mutsunokami-yoshiyuki-katana-1.jpg",
@@ -11675,6 +12060,16 @@
         "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2016/11/161118.html",
         "title": "京都国立博物館「虎ブログ」（2016年。釧路の大火の熱で、反りが伸び、刃文が消えたこと）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2025_yamashiro/",
+        "title": "京都国立博物館 特集展示「新時代の山城鍛冶―三品派と堀川派―」（2025年1月2日～3月23日。「刀 銘 吉行（坂本龍馬所用） 京都国立博物館（坂本彌太郎氏寄贈）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2025/02/250205.html",
+        "title": "京都国立博物館「虎ブログ」（2025年2月5日。特集展示「新時代の山城鍛冶」の会期中に、1階4室の「刀 銘 吉行（坂本龍馬所用）」を紹介）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -11808,6 +12203,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "石川県立美術館で、2024年4〜5月と2025年10〜11月に展示されました。",
+      "source_urls": [
+        "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-16306/",
+        "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-3-3-3-2-3-2/"
+      ]
+    },
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/335",
@@ -11821,8 +12223,8 @@
       },
       {
         "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-16306/",
-        "title": "石川県立美術館「国宝《剣 銘 吉光》と刀絵図」（白山比咩神社蔵、清泰院の持参品、1657年に綱紀が奉納）",
-        "retrieved_at": "2026-12-22"
+        "title": "石川県立美術館「国宝《剣 銘 吉光》と刀絵図」（2024年4月21日〜5月26日。白山比咩神社蔵、清泰院の持参品、1657年に綱紀が奉納）",
+        "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/149921",
@@ -11835,6 +12237,11 @@
         "title": "文化遺産オンライン「剣〈銘吉光〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-24",
         "quote": "刃長22.9 元幅2.2 （㎝） 1口 重文指定年月日:19090921 国宝指定年月日:19520329 登録年月日: 白山比咩神社"
+      },
+      {
+        "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-3-3-3-2-3-2/",
+        "title": "石川県立美術館「石川県の文化財」（2025年10月10日〜11月9日。白山比咩神社所蔵の国宝《剣 銘吉光》を紹介）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -11883,6 +12290,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2024年3〜5月に石川県立美術館、2026年4〜6月に東京国立博物館の展覧会に出品されました。",
+      "source_urls": [
+        "https://www.ishibi.pref.ishikawa.jp/wp-content/upload/2023/03/list_20240326_m.pdf",
+        "https://www.tnm.jp/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=/exhibition/Special/20260414_maeda/uid000449_E789B9E588A5E5B195E3808CE799BEE4B887E79FB3EFBC81E58AA0E8B380E5898DE794B0E5AEB6E3808D2BE4BD9CE59381E383AAE382B9E383882E706466"
+      ]
+    },
     "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6107",
     "sources": [
       {
@@ -11904,6 +12318,16 @@
         "url": "https://www.tnm.jp/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=%2Fexhibition%2FSpecial%2F20260414_maeda%2Fuid000449_5370656369616C2B45786869626974696F6E2B5468652B4D616564612B4C65676163792B6F662B612B50726F737065726F75732B53616D757261692B46616D696C795F4C6973742B6F662B576F726B732E706466",
         "title": "東京国立博物館 前田育徳会創立100周年の特別展（2026年）の英語の作品リスト（No.96 重要文化財の短刀、吉光、前田育徳会。号の読み「Maeda Tōshirō」）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.ishibi.pref.ishikawa.jp/wp-content/upload/2023/03/list_20240326_m.pdf",
+        "title": "石川県立美術館 前田育徳会尊經閣文庫分館「加賀藩前田家の名刀」展示作品リスト（2024年3月26日～5月26日。「短刀 銘 吉光（名物前田藤四郎）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=/exhibition/Special/20260414_maeda/uid000449_E789B9E588A5E5B195E3808CE799BEE4B887E79FB3EFBC81E58AA0E8B380E5898DE794B0E5AEB6E3808D2BE4BD9CE59381E383AAE382B9E383882E706466",
+        "title": "東京国立博物館 特別展「百万石！加賀前田家」出品目録（2026年4月14日～6月7日。「96 短刀 銘 吉光（名物 前田藤四郎）」。期間の表記がなく、全期間展示）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -11943,6 +12367,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "東京国立博物館の本館で、2023年4〜7月に展示されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7271&lang=ja"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/165295",
     "sources": [
       {
@@ -11961,6 +12391,11 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6399",
         "title": "国指定文化財等データベース「短刀〈銘吉光（博多藤四郎）〉」（所有者は国（文化庁）、保管は東京国立博物館。伝来の解説）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7271&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2023年4月11日～7月2日。「短刀（名物 博多藤四郎） 文化庁蔵」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12002,6 +12437,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "東京国立博物館の本館で、2023年9〜12月に展示されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7273&lang=ja"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-5?locale=ja",
     "sources": [
       {
@@ -12025,6 +12466,11 @@
         "url": "https://webarchives.tnm.jp/imgsearch/show/C0084089",
         "title": "東京国立博物館 画像検索「短刀 銘吉光（名物 毛利籐四郎）」（F-5。刃長26.5cm）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7273&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2023年9月26日～12月3日。「短刀（名物 毛利藤四郎） F-5」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12152,6 +12598,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2026年5〜6月に、米沢市上杉博物館の特別展「上杉謙信と川中島合戦」で展示されました。",
+      "source_urls": [
+        "https://www.denkoku-no-mori.yonezawa.yamagata.jp/145kawanakajima.html"
+      ]
+    },
     "official_image_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/101meitou.htm",
     "sources": [
       {
@@ -12178,6 +12630,11 @@
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo31.pdf",
         "title": "米沢市上杉博物館 年報 VOL.31（平成30年度）（上杉謙信が正親町天皇から拝領した五虎退の短刀）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/145kawanakajima.html",
+        "title": "米沢市上杉博物館 特別展「上杉謙信と川中島合戦」（後期は2026年5月23日〜6月21日。後期の展示に「短刀 銘 吉光（号 五虎退）（個人蔵）」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12216,11 +12673,23 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年6月に宮城県大崎市で開かれた日本刀展示会で、展示品として案内されていました。",
+      "source_urls": [
+        "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
+        "https://www.city.osaki.miyagi.jp/material/files/group/10/R0702gyouseihoukoku.pdf"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
-        "title": "大崎市 令和7年度大崎市日本刀展示会「見どころ学べる！目で観る刀の教科書展」の開催について（展示内容に「名物 乱藤四郎」。刀剣の提供は株式会社ブレストシーブ）",
-        "retrieved_at": "2026-12-22"
+        "title": "大崎市 令和7年度大崎市日本刀展示会「見どころ学べる！目で観る刀の教科書展」の開催について（2025年6月7日〜15日。展示内容に「名物 乱藤四郎」。刀剣の提供は株式会社ブレストシーブ）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.osaki.miyagi.jp/material/files/group/10/R0702gyouseihoukoku.pdf",
+        "title": "大崎市 令和7年第2回市議会定例会 行政報告（2025年6月12日。「目で観る刀の教科書展」を6月7日〜15日の日程で開催中との報告）",
+        "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://www.city.osaki.miyagi.jp/material/files/group/4/202505_koho0607.pdf",
@@ -12324,6 +12793,12 @@
     "blade_length_cm": 24.85,
     "holder_text": "個人蔵",
     "provenance": "太鼓鐘家→徳川秀忠→伊達忠宗→個人",
+    "access_note": {
+      "text": "2025年5〜6月に、刀剣博物館の展覧会で展示されました。",
+      "source_urls": [
+        "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E3%80%90%E7%9B%AE%E9%8C%B2%E3%80%91%E6%97%A5%E6%9C%AC%E5%88%80-%E7%BE%8E%E3%81%AE%E8%A1%A8%E7%8F%BE%E3%81%A8%E8%96%A9%E6%91%A9%E9%87%91%E5%B7%A5%E3%81%AE%E7%B2%BE%E9%AB%84.pdf"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
@@ -12339,6 +12814,11 @@
         "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/267744.pdf",
         "title": "ふくやま美術館「正宗十哲―名刀匠正宗とその弟子たち―」出品目録（「重要文化財 短刀 無銘 伝貞宗（名物 太鼓鐘貞宗） 24.85 太鼓鐘家→徳川秀忠→伊達忠宗 個人」）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E3%80%90%E7%9B%AE%E9%8C%B2%E3%80%91%E6%97%A5%E6%9C%AC%E5%88%80-%E7%BE%8E%E3%81%AE%E8%A1%A8%E7%8F%BE%E3%81%A8%E8%96%A9%E6%91%A9%E9%87%91%E5%B7%A5%E3%81%AE%E7%B2%BE%E9%AB%84.pdf",
+        "title": "刀剣博物館「日本刀 美の表現と薩摩金工の精髄」目録（会期は2025年5月24日〜7月21日。「伝貞宗（名物太鼓鐘貞宗）」個人蔵の展示は6月22日まで）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12376,6 +12856,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2020年10〜12月に、大阪歴史博物館の特別展「埋忠」に出品されました。",
+      "source_urls": [
+        "https://www.touken.or.jp/Portals/0/pdf/mokuroku/umetada2020list.pdf"
+      ]
+    },
     "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6545",
     "sources": [
       {
@@ -12431,6 +12917,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年7〜8月に、那覇市歴史博物館で、治金丸・北谷菜切と同時に展示されました。",
+      "source_urls": [
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500"
+      ]
+    },
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109782",
     "sources": [
       {
@@ -12451,6 +12944,16 @@
       {
         "url": "https://www.mlit.go.jp/tagengo-db/en/R1-00850.html",
         "title": "観光庁 多言語解説文データベース「The Chiyoganemaru Sword」（日本語の解説文あり。攀安知が石を砕き、刀を川に投げた伝説）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "title": "那覇市歴史博物館 特別展「琉球国王の衣裳／王家の宝刀」（2025年7月4日〜30日。千代金丸・治金丸・北谷菜切の3口を同時に展示）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500",
+        "title": "那覇市歴史博物館 特別展「ロイヤルカラーの黄色地衣裳／王家の宝刀」（2025年8月1日〜31日。前の月に続き、千代金丸・治金丸・北谷菜切の3口を同時に展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -12505,6 +13008,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年7〜8月に、那覇市歴史博物館で、千代金丸・北谷菜切と同時に展示されました。",
+      "source_urls": [
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500"
+      ]
+    },
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109783",
     "sources": [
       {
@@ -12520,6 +13030,16 @@
       {
         "url": "https://www.city.miyakojima.lg.jp/soshiki/kyouiku/syougaigakusyu/hakubutsukan/files/s017simojitoshi.pdf",
         "title": "宮古島市のサイトに載る博物館の論文（『根馬氏系図家譜正統』の記録について。PDF）（『球陽』によれば、仲宗根豊見親は1522年の宝剣・宝玉の献上までは「鯖祖氏」、のちに「忠導氏」を名乗ったこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "title": "那覇市歴史博物館 特別展「琉球国王の衣裳／王家の宝刀」（2025年7月4日〜30日。千代金丸・治金丸・北谷菜切の3口を同時に展示）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500",
+        "title": "那覇市歴史博物館 特別展「ロイヤルカラーの黄色地衣裳／王家の宝刀」（2025年8月1日〜31日。前の月に続き、千代金丸・治金丸・北谷菜切の3口を同時に展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -12573,6 +13093,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年7〜8月に、那覇市歴史博物館で、千代金丸・治金丸と同時に展示されました。",
+      "source_urls": [
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500"
+      ]
+    },
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109784",
     "sources": [
       {
@@ -12584,6 +13111,11 @@
         "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
         "title": "那覇市歴史博物館 特別展「琉球国王の衣裳／王家の宝刀」（2025年7月。鞘や鍔は琉球製、刀身は日本製とされるとの記載。王府との関わりを示す印）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500",
+        "title": "那覇市歴史博物館 特別展「ロイヤルカラーの黄色地衣裳／王家の宝刀」（2025年8月1日〜31日。前の月に続き、千代金丸・治金丸・北谷菜切の3口を同時に展示）",
+        "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://www.rekishi-archive.city.naha.okinawa.jp/news/486",
@@ -12641,6 +13173,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "東京国立博物館の本館で、2025年6〜8月に展示されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7987&lang=ja",
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7995&lang=ja"
+      ]
+    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-152?locale=ja",
     "image": {
       "file": "shishio.jpg",
@@ -12672,6 +13211,16 @@
         "url": "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100467&content_part_id=2",
         "title": "e国宝「太刀 無銘（号獅子王） 黒漆太刀」（姿、刃文、拵、伝来）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7987&lang=ja",
+        "title": "東京国立博物館「武士の装い」展示作品リスト（本館5室・6室、2025年5月27日～8月17日。「太刀 大和物（号 獅子王） F-152-1」は2025年6月3日から）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7995&lang=ja",
+        "title": "東京国立博物館「武士の装い」展示作品リスト（本館5室・6室、2025年8月19日～11月9日。「太刀 大和物（号 獅子王） F-152-1」は2025年8月24日まで）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12837,6 +13386,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年と2026年は、久能山東照宮博物館の新春の企画展で展示されました。",
+      "source_urls": [
+        "https://www.toshogu.or.jp/kt_museum/exhibi/"
+      ]
+    },
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6185",
@@ -12850,8 +13405,8 @@
       },
       {
         "url": "https://www.toshogu.or.jp/kt_museum/exhibi/",
-        "title": "久能山東照宮博物館「展示の紹介」（ソハヤノツルキが、江戸時代に御神体と同等に扱われたこと）",
-        "retrieved_at": "2026-12-23"
+        "title": "久能山東照宮博物館「展示の紹介」（ソハヤノツルキが、江戸時代に御神体と同等に扱われたこと。令和7年・令和8年の新春企画展での展示）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12921,6 +13476,13 @@
         "https://online.bunka.go.jp/heritages/detail/197520"
       ]
     },
+    "access_note": {
+      "text": "2024年3〜5月に石川県立美術館、2026年4〜6月に東京国立博物館の展覧会に出品されました。",
+      "source_urls": [
+        "https://www.ishibi.pref.ishikawa.jp/wp-content/upload/2023/03/list_20240326_m.pdf",
+        "https://www.tnm.jp/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=/exhibition/Special/20260414_maeda/uid000449_E789B9E588A5E5B195E3808CE799BEE4B887E79FB3EFBC81E58AA0E8B380E5898DE794B0E5AEB6E3808D2BE4BD9CE59381E383AAE382B9E383882E706466"
+      ]
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/197520",
@@ -12941,6 +13503,16 @@
       {
         "url": "https://dl.ndl.go.jp/pid/951683/1/43",
         "title": "国立国会図書館デジタルコレクション『詳註刀剣名物帳』（大正2年。43コマの「富田郷」。「天下一の郷」とあること、寛永の頃に代付けを試みて決まらなかったこと。長さ2尺1寸4分＝約64.8cm）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.ishibi.pref.ishikawa.jp/wp-content/upload/2023/03/list_20240326_m.pdf",
+        "title": "石川県立美術館 前田育徳会尊經閣文庫分館「加賀藩前田家の名刀」展示作品リスト（2024年3月26日～5月26日。「刀 無銘義弘（名物富田江）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/common/fckeditor/editor/filemanager/connectors/php/transfer.php?file=/exhibition/Special/20260414_maeda/uid000449_E789B9E588A5E5B195E3808CE799BEE4B887E79FB3EFBC81E58AA0E8B380E5898DE794B0E5AEB6E3808D2BE4BD9CE59381E383AAE382B9E383882E706466",
+        "title": "東京国立博物館 特別展「百万石！加賀前田家」出品目録（2026年4月14日～6月7日。「99 刀 無銘 義弘（名物 富田江）」。期間の表記がなく、全期間展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -12989,6 +13561,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2011年9〜10月に、富山県水墨美術館の「日本刀の世界」に出品されました。",
+      "source_urls": [
+        "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf"
+      ]
+    },
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6434",
@@ -13056,6 +13634,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2023年4〜5月に、米沢市上杉博物館の特別展「上杉景勝と関ヶ原合戦」で展示されました。",
+      "source_urls": [
+        "https://www.denkoku-no-mori.yonezawa.yamagata.jp/130sekigahara.html"
+      ]
+    },
     "official_image_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/togodb/capt.php?ID=17039&lib_flg=0",
     "sources": [
       {
@@ -13072,6 +13656,11 @@
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
         "title": "米沢市上杉博物館 年報 VOL.24（平成23年度）（「重文 太刀 銘一（号姫鶴一文字）」、館の所蔵、長71.5cm・反り2.0cm）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/130sekigahara.html",
+        "title": "米沢市上杉博物館 特別展「上杉景勝と関ヶ原合戦」（前期は2023年4月22日〜5月21日。「太刀 銘一 号姫鶴一文字（当館蔵）【前期】」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -13201,6 +13790,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2009年に、東京国立博物館の特別展「皇室の名宝」に出品されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_free_page/index.php?id=77&lang=ja"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=77&lang=ja",
@@ -13640,6 +14235,13 @@
     "designation": "不明",
     "holder_text": "徳川ミュージアム",
     "story": "この刀で斬られた人が、八丁（約900メートル）も歩き、そこでやっと倒れたという伝説がある。名前は、ここから付いたとされる。",
+    "access_note": {
+      "text": "徳川ミュージアムの2025年と2026年の展覧会で、展示品として案内されていました。",
+      "source_urls": [
+        "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
+        "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
@@ -13650,6 +14252,11 @@
         "url": "https://www.city.mito.lg.jp/site/kankouinfo/116275.html",
         "title": "水戸市「【徳川ミュージアム】2026企画展「水戸徳川家名宝展―伝える―」開催のお知らせ」（号の読み「はっちょうねんぶつ」、号の由来の伝説、「古備前の名刀」）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/",
+        "title": "徳川ミュージアム「2026企画展 水戸徳川家名宝展ー伝えるー」（主な展示品に「太刀 銘 八丁念仏」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"

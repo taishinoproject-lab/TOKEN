@@ -59,7 +59,9 @@ describe("SwordLeadView（刀のページの先頭の結論。D-058）", () => {
   const inPrefecture = exhibitions.map((e) => ({ ...e, venue: { name: "東京国立博物館", prefecture: "東京都" } }));
 
   it("いま会える刀：状態・終わりの日・館を、この順に出す", () => {
-    expect(text(lead("2026-10-07", inPrefecture))).toBe("いま会えます 10月25日（日）まで 東京国立博物館（東京都）");
+    expect(text(lead("2026-10-07", inPrefecture))).toBe(
+      "いま会えます 10月25日（日）まで 東京国立博物館（東京都） 休館日のある館があります。 お出かけ前に 展覧会の公式ページ をご確認ください。",
+    );
   });
 
   it("これから会える刀：始まりの日を出す。来年なら年を付け、未確認なら要確認と出す", () => {
@@ -874,14 +876,66 @@ describe("館のお知らせ（D-033）", () => {
   });
 });
 
+describe("休館日の注意（D-066）", () => {
+  const usual = "休館日のある館があります。";
+  const yearEnd = "年末年始は休む館があります。";
+  const guide_url = "https://example.com/guide";
+  const long: SwordExhibitionView[] = [{ ...exhibitions[0], end_date: "2027-01-31", periods: [], exhibits: [{ sword_id: "s" }] }];
+  const withGuide = long.map((e) => ({ ...e, venue: { name: "館A", guide_url } }));
+
+  it("刀のページの先頭：いま展示中のときだけ、時期に合う文を1回出す", () => {
+    for (const [today, shown, hidden] of [
+      ["2026-12-20", usual, yearEnd],
+      ["2026-12-21", yearEnd, usual],
+      ["2027-01-07", yearEnd, usual],
+      ["2027-01-08", usual, yearEnd],
+    ]) {
+      const out = lead(today, long);
+      expect(out.split(shown)).toHaveLength(2);
+      expect(out).not.toContain(hidden);
+    }
+    const announced = [{ ...long[0], exhibits: [{ sword_id: "s", dates_unconfirmed: true as const }] }];
+    for (const out of [lead("2026-08-01", long), lead("2027-02-01", long), lead("2026-12-31", announced), lead("2026-12-31", [])]) {
+      expect(out).not.toContain("closed-day");
+    }
+  });
+
+  it("館の利用案内へリンクし、なければ展覧会の公式ページへリンクする", () => {
+    expect(lead("2026-12-31", withGuide)).toContain(`<a href="${guide_url}" rel="noopener noreferrer" target="_blank">公式の利用案内</a>`);
+    expect(lead("2026-12-31", long)).toContain('<a href="https://example.com/ex" rel="noopener noreferrer" target="_blank">展覧会の公式ページ</a>');
+  });
+
+  it("展示の欄では、先頭に出した注意と利用案内へのリンクをくり返さない。公式ページへのリンクは残す", () => {
+    for (const confidence of ["confirmed", "unverified"] as const) {
+      const out = render("2026-12-31", withGuide.map((e) => ({ ...e, confidence })));
+      expect(out).not.toContain(guide_url);
+      expect(out).not.toContain("お出かけ前に");
+      expect(out).toContain("https://example.com/ex");
+      expect(out).toContain("最終確認日：2026年10月7日");
+    }
+  });
+
+  it("トップの「いま会える刀」：欄に1回だけ出す。展示中の刀がなければ出さない", () => {
+    const sword = (id: string): NowSword => ({ id, heading: id, subtitle: "", designation: "未指定", smiths: [] });
+    const ex: NowExhibition = { ...long[0], venueName: "館A", exhibits: [{ sword_id: "a" }, { sword_id: "b" }] };
+    const now = (today: string) =>
+      renderToStaticMarkup(<NowOnDisplayView swords={[sword("a"), sword("b")]} famousIds={[]} exhibitions={[ex]} today={today} />);
+    expect(now("2026-12-31").split(yearEnd)).toHaveLength(2);
+    expect(now("2027-01-09").split(usual)).toHaveLength(2);
+    expect(now("2027-01-09")).not.toContain(yearEnd);
+    expect(now("2027-02-01")).not.toContain("closed-day");
+  });
+});
+
 describe("館の実用情報（D-040）", () => {
   const link = "開館時間・休館日を確認する";
   const guide_url = "https://example.com/guide";
 
-  it("刀のページ：展示中の会場に利用案内があるときだけ、リンクを出す", () => {
+  it("刀のページ：これから会える会場に利用案内があるときだけ、リンクを出す（展示中は先頭に出す。D-066）", () => {
     const withGuide = exhibitions.map((e) => ({ ...e, venue: { name: "館A", guide_url } }));
-    expect(render("2026-10-07", withGuide)).toContain(link);
-    expect(render("2026-10-07")).not.toContain(link);
+    expect(render("2026-11-01", withGuide)).toContain(link);
+    expect(render("2026-11-01")).not.toContain(link);
+    expect(render("2026-10-07", withGuide)).not.toContain(link);
     expect(render("2027-04-01", withGuide)).not.toContain(link);
   });
 

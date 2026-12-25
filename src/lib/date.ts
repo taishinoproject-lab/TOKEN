@@ -88,6 +88,15 @@ export function formatMonthDayWeek(date: IsoDate): string {
 export const dateWithYear = (date: IsoDate, today: IsoDate): string =>
   `${date.slice(0, 4) === today.slice(0, 4) ? "" : `${date.slice(0, 4)}年`}${formatMonthDayWeek(date)}`;
 
+/**
+ * 年末年始の休みを知らせる時期か（12月21日〜1月7日。D-066）。
+ * 月と日だけで決めるので、年が変わっても直さなくてよい。
+ */
+export function isYearEndSeason(date: IsoDate): boolean {
+  const monthDay = date.slice(5);
+  return monthDay >= "12-21" || monthDay <= "01-07";
+}
+
 /** "2026-10-25" → "10.25"（目録の日付欄） */
 export function formatDotDate(date: IsoDate): string {
   const [, m, d] = date.split("-");

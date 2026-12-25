@@ -7,6 +7,7 @@ import { swordStatus } from "../lib/status";
 import { formatSession } from "../lib/status-view";
 import { venueWithPrefecture } from "../lib/ui-format";
 import type { SwordExhibitionView } from "./SwordExhibit";
+import ClosedDayNote from "./ClosedDayNote";
 import StatusBadge from "./ui/StatusBadge";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
 
@@ -52,6 +53,12 @@ export function SwordLeadView({ swordId, exhibitions, today }: Omit<Props, "buil
           {venueWithPrefecture(ex.venue.name, ex.venue.prefecture)}
           {status.kind === "announced" && <span className="session">会期 {formatSession(ex.start_date, ex.end_date, ex.permanent)}</span>}
         </p>
+      )}
+      {onDisplay && ex && (
+        <ClosedDayNote
+          today={today}
+          link={ex.venue?.guide_url ? { label: "公式の利用案内", href: ex.venue.guide_url } : { label: "展覧会の公式ページ", href: ex.official_url }}
+        />
       )}
     </div>
   );
