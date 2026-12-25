@@ -16,7 +16,7 @@ export interface SmithIndexEntry {
   reading: string;
   generation?: string;
   school?: string;
-  /** 照合用（name、reading、aliases、school を正規化したもの） */
+  /** 照合用（name、reading、aliases、search_readings の読み、school を正規化したもの） */
   keys: string[];
 }
 
@@ -97,7 +97,7 @@ const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[
   ...new Set(values.filter((v): v is string => Boolean(v)).map(normalizeForSearch).filter((v) => v.length > 0)),
 ];
 
-type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
+type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "search_readings" | "generation" | "school">;
 type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "formal_name" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"> &
   Partial<Pick<Sword, "sources">>;
 
@@ -156,7 +156,7 @@ export function buildSearchIndex(
       reading: s.reading,
       ...(s.generation ? { generation: s.generation } : {}),
       ...(s.school ? { school: s.school } : {}),
-      keys: uniqueNonEmpty([s.name, s.reading, ...s.aliases, s.school]),
+      keys: uniqueNonEmpty([s.name, s.reading, ...s.aliases, ...(s.search_readings ?? []).map((r) => r.reading), s.school]),
     })),
     swords: swords.map((sw, i) => {
       const name = swordDisplayName(sw, smiths);
@@ -223,6 +223,7 @@ const compareStrings = (a: string, b: string): number => (a < b ? -1 : a > b ? 1
  *   同じ順位の中では、一致した刀匠に帰属する刀剣を先に、在銘 ＞ 極め ＞ 伝 の順に並べる。
  * - 号または別名（それぞれの読みを含む）の完全一致で刀剣が1件だけのときは、その刀を featured にする（D-013）。
  *   検索でだけ使う呼び名（D-035）の完全一致も同じ扱いにし、viaTerm で区別する。
+ *   ただし、刀匠名にも完全一致するとき（「堀川国広」）は、どの1口を探しているか決められないので featured にせず、刀剣の先頭に置く（D-070）。
  */
 export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult {
   const query = normalizeForSearch(rawQuery);
@@ -278,13 +279,15 @@ export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult 
   ranked.sort(
     (a, b) =>
       a.level - b.level ||
+      Number(b.goExact) - Number(a.goExact) ||
       Number(b.viaSmith) - Number(a.viaSmith) ||
       a.basis - b.basis ||
       compareStrings(a.sword.sortKey, b.sword.sortKey),
   );
 
   const goExact = ranked.filter((r) => r.goExact);
-  const featuredRanked = goExact.length === 1 ? goExact[0] : null;
+  const smithExact = smithHits[0]?.level === MatchLevel.Exact;
+  const featuredRanked = goExact.length === 1 && !smithExact ? goExact[0] : null;
   const toHit = ({ sword, level, viaSmith, viaTerm, alias }: Ranked): SwordHit => ({ sword, level, viaSmith, viaTerm, ...(alias ? { alias } : {}) });
   const featured = featuredRanked ? toHit(featuredRanked) : null;
   const swordHits = ranked.filter((r) => r !== featuredRanked).map(toHit);

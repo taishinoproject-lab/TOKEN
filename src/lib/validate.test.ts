@@ -472,6 +472,27 @@ describe("検索でだけ使う読み（D-055）", () => {
   });
 });
 
+describe("刀匠の、検索でだけ使う読み（D-070）", () => {
+  const run = (search_readings: unknown) => {
+    const data = validData();
+    Object.assign(data.smiths[0], { reading: "かくうまさ", search_readings });
+    return validateData(data as RawData, today).errors.map((e) => e.message).join("\n");
+  };
+  const yomi = (reading: string, extra: object = {}) => ({ reading, source_url: "https://example.com/yomi", source_text: "架州架空正", retrieved_at: "2026-10-01", ...extra });
+
+  it("ひらがなの読みと根拠があれば通る", () => {
+    expect(run([yomi("かしゅうかくうまさ")])).toBe("");
+  });
+
+  it("ひらがな以外、空の配列、根拠のないもの、reading やほかの読みとの重なりはエラー", () => {
+    expect(run([yomi("カシュウ")])).toContain("ひらがなだけ");
+    expect(run([])).not.toBe("");
+    expect(run([yomi("かしゅう", { source_url: undefined })])).not.toBe("");
+    expect(run([yomi("かくうまさ")])).toContain("重なっています");
+    expect(run([yomi("かしゅう"), yomi("かしゅう")])).toContain("重なっています");
+  });
+});
+
 describe("検索でだけ使う呼び名（D-035）", () => {
   it("search_terms には name_note が必要", () => {
     const run = (extra: Record<string, unknown>) => {

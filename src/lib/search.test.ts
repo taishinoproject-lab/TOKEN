@@ -6,7 +6,7 @@ import swordsData from "../../data/swords.json";
 import type { Smith, Sword } from "./schema";
 import { MatchLevel, attributionLabels, buildSearchIndex, searchIndex } from "./search";
 
-type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
+type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "search_readings" | "generation" | "school">;
 type SwordFixture = Pick<
   Sword,
   "id" | "go" | "go_reading" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"
@@ -228,6 +228,42 @@ describe("searchIndex（表記ゆれと順位）", () => {
   });
 });
 
+describe("刀匠の検索用の読み（D-070）", () => {
+  const evidence = { source_url: "https://example.com/smith-yomi", source_text: "架州国広（かしゅうくにひろ）", retrieved_at: "2026-12-25" };
+  const list = [
+    ...smiths.filter((s) => s.id !== "fx-kunihiro"),
+    smith("fx-kunihiro", "国広", "くにひろ", { aliases: ["架州国広"], search_readings: [{ reading: "かしゅうくにひろ", ...evidence }] }),
+    smith("fx-kunihiro-2", "国広", "くにひろ", { aliases: ["別国国広"] }),
+  ];
+  const built = buildSearchIndex(swords, list);
+
+  it("姓まで入れたかな・姓だけのかな・カタカナで、刀匠を先に、その作を続けて出す。1口を強調しない", () => {
+    for (const query of ["かしゅうくにひろ", "かしゅう", "カシュウクニヒロ"]) {
+      const r = searchIndex(built, query);
+      expect(r.smiths.map((h) => h.smith.id), query).toEqual(["fx-kunihiro"]);
+      expect(r.smithsFirst, query).toBe(true);
+      expect(r.featured, query).toBeNull();
+      expect(ids(r.swords), query).toEqual(["fx-kunihiro-1"]);
+    }
+  });
+
+  it("名だけのかなでは、同じ名前の刀匠がどちらも見つかる", () => {
+    expect(searchIndex(built, "くにひろ").smiths.map((h) => h.smith.id).sort()).toEqual(["fx-kunihiro", "fx-kunihiro-2"]);
+  });
+
+  it("読みの根拠は、検索用のデータに入れない", () => {
+    expect(JSON.stringify(built)).not.toContain("example.com/smith-yomi");
+  });
+
+  it("刀匠名と、刀1口の名前の両方に完全一致するときは、その刀を強調せず、刀剣の先頭に置く", () => {
+    const named = sword("fx-named", { go: "架州国広", attributions: [{ smith_id: "fx-kunihiro", basis: "伝" }] });
+    const r = searchIndex(buildSearchIndex([...swords, named], list), "架州国広");
+    expect(r.featured).toBeNull();
+    expect(r.smithsFirst).toBe(true);
+    expect(ids(r.swords)).toEqual(["fx-named", "fx-kunihiro-1"]);
+  });
+});
+
 describe("流派単位の刀匠（D-012）", () => {
   const schoolIndex = buildSearchIndex(
     [sword("fx-ichi", { mei: "一", attributions: [{ smith_id: "fx-ichimonji", basis: "在銘" }] })],
@@ -404,6 +440,29 @@ describe("公開データでの検索", () => {
   ])("「%s」で見つかった刀に添える別名は %s", (query, alias) => {
     const r = searchIndex(real, query);
     expect((r.featured ?? r.swords[0]).alias).toBe(alias);
+  });
+
+  // 刀匠の作が何口もあり、どの1口か決まらない呼び名（D-070）。姓つきのかな・姓だけのかなで、刀匠を先に出す
+  it.each([
+    ["kashu-kiyomitsu", ["かしゅうきよみつ", "かしゅう", "加州清光"]],
+    ["yamato-no-kami-yasusada", ["やまとのかみやすさだ", "やまとのかみ", "大和守安定"]],
+    ["horikawa-kunihiro", ["ほりかわくにひろ", "ほりかわ", "堀川国広"]],
+    ["nagasone-kotetsu", ["ながそねこてつ", "ながそね", "長曽祢虎徹"]],
+    ["suishinshi-masahide", ["すいしんしまさひで", "すいしんし", "水心子正秀"]],
+    ["minamoto-kiyomaro", ["みなもときよまろ", "みなもとのきよまろ", "みなもと", "源清麿"]],
+    ["taikei-naotane", ["たいけいなおたね", "たいけい", "大慶直胤"]],
+    ["hizen-tadahiro", ["ひぜんただひろ", "ひぜん", "肥前忠広"]],
+    ["nankai-taro-choson", ["なんかいたろうちょうそん", "なんかいたろうともたか", "なんかいたろう", "南海太郎朝尊"]],
+    ["magoroku-kanemoto", ["まごろくかねもと", "まごろく", "孫六兼元"]],
+    ["naminohira-yukiyasu", ["なみのひらゆきやす", "なみのひら", "波平行安"]],
+  ])("刀匠 %s を、%j で先頭に出し、1口を強調しない", (id, queries) => {
+    for (const query of queries) {
+      const r = searchIndex(real, query);
+      expect(r.smiths[0]?.smith.id, query).toBe(id);
+      expect(r.smithsFirst, query).toBe(true);
+      expect(r.featured, query).toBeNull();
+      expect(r.swords[0].viaSmith, query).toBe(true);
+    }
   });
 
   it("名前の横の添え書きが同じ刀には、見分けるための印（twin）と所蔵先が入っている", () => {
