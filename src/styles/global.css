@@ -1955,6 +1955,15 @@
     margin: 0;
     font-size: var(--text-callout);
   }
+  /* 見どころの専門用語（D-074）。ふつうのリンクと見分けられるように、下線を点線にする */
+  .highlights a.term {
+    padding-block: 4px;
+    text-decoration: underline dotted 1.5px;
+    text-underline-offset: 5px;
+  }
+  .highlights a.term:hover {
+    text-decoration-style: solid;
+  }
   /* 出典の欄の番号 */
   .ref {
     position: relative;
