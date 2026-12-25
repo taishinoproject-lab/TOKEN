@@ -5857,6 +5857,12 @@
         "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html"
       ]
     },
+    "access_note": {
+      "text": "静岡県の文化財の案内では、一般公開は「無」で、佐野美術館に寄託とされています。",
+      "source_urls": [
+        "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html"
+      ]
+    },
     "sources": [
       {
         "url": "https://sanobi.or.jp/exhibition/japaneseswords_2026/",
@@ -5886,8 +5892,8 @@
       },
       {
         "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html",
-        "title": "静岡県「しずおか文化財ナビ」槍 名物蜻蛉切（県指定の工芸品。長さ一尺四寸四分〔約43.6cm〕、藤原正真作、本多忠勝所持。佐野美術館への寄託）",
-        "retrieved_at": "2026-12-24"
+        "title": "静岡県「しずおか文化財ナビ」槍 名物蜻蛉切（県指定の工芸品。長さ一尺四寸四分〔約43.6cm〕、藤原正真作、本多忠勝所持。佐野美術館への寄託、一般公開は「無」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -8702,6 +8708,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年6〜7月に、刀剣博物館の展覧会で展示されました。",
+      "source_urls": [
+        "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E3%80%90%E7%9B%AE%E9%8C%B2%E3%80%91%E6%97%A5%E6%9C%AC%E5%88%80-%E7%BE%8E%E3%81%AE%E8%A1%A8%E7%8F%BE%E3%81%A8%E8%96%A9%E6%91%A9%E9%87%91%E5%B7%A5%E3%81%AE%E7%B2%BE%E9%AB%84.pdf"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/192613",
     "sources": [
       {
@@ -8730,6 +8742,11 @@
         "url": "https://www.touken.or.jp/museum/about/collection.html?itemid=18&dispmid=650",
         "title": "刀剣博物館 所蔵品「国宝 太刀 銘 国行（来）」（76.6cm、三鈷剣の浮き彫り、明石松平家の伝来）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E3%80%90%E7%9B%AE%E9%8C%B2%E3%80%91%E6%97%A5%E6%9C%AC%E5%88%80-%E7%BE%8E%E3%81%AE%E8%A1%A8%E7%8F%BE%E3%81%A8%E8%96%A9%E6%91%A9%E9%87%91%E5%B7%A5%E3%81%AE%E7%B2%BE%E9%AB%84.pdf",
+        "title": "刀剣博物館「日本刀 美の表現と薩摩金工の精髄」目録（会期は2025年5月24日〜7月21日。「国行（来）（明石国行）」の展示は6月24日から）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -9557,6 +9574,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "吉川史料館で、2025年は4〜5月、2026年は10〜11月に、期間を限って展示されました。",
+      "source_urls": [
+        "https://www.kikkawa7.or.jp/news/20250417/",
+        "https://www.kikkawa7.or.jp/news/20260817/"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/177952",
     "sources": [
       {
@@ -9579,6 +9603,16 @@
       {
         "url": "https://iwakuni-bunkazai.jp/bunkazai/%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E7%82%BA%E6%AC%A1%EF%BC%88%E7%8B%90%E3%83%B6%E5%B4%8E%EF%BC%89%E4%BB%98%E3%80%80%E9%BB%92%E6%BC%86%E5%A4%AA%E5%88%80%E6%8B%B5/",
         "title": "いわくに文化財探訪（岩国市）「太刀 銘 為次（狐ヶ崎）付 黒漆太刀拵」（使わずに家宝とされたこと、刀身の健全さ、当初の革着せ黒漆太刀拵）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kikkawa7.or.jp/news/20250417/",
+        "title": "吉川史料館「【記念特別展示】国宝狐ヶ崎・近隣博物館刀剣展示のご案内」（2025年4月29日〜5月6日に特別に展示）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kikkawa7.or.jp/news/20260817/",
+        "title": "吉川史料館「国宝・狐ヶ崎の太刀展示について」（2026年は10月2日〜11月29日に展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -9708,6 +9742,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "ふだんは非公開。東京国立博物館で不定期に公開されることがあります。",
+      "source_urls": [
+        "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%8A%A9%E7%9C%9F%E3%80%80%E9%99%84%E3%80%80%E6%89%93%E5%88%80%E6%8B%B5%E3%80%91/"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/188826",
     "sources": [
       {
@@ -9739,7 +9779,7 @@
       },
       {
         "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%8A%A9%E7%9C%9F%E3%80%80%E9%99%84%E3%80%80%E6%89%93%E5%88%80%E6%8B%B5%E3%80%91/",
-        "title": "とちぎの文化財「太刀 銘 助真 附 打刀拵」（加藤清正から贈られた家康の愛刀で、家康が磨り上げたとみられること。東照宮の神宝としての伝来、打刀拵の特徴）",
+        "title": "とちぎの文化財「太刀 銘 助真 附 打刀拵」（加藤清正から贈られた家康の愛刀で、家康が磨り上げたとみられること。東照宮の神宝としての伝来、打刀拵の特徴、公開の状況）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -11920,6 +11960,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "石川県立美術館で、2024年4〜5月と2025年10〜11月に展示されました。",
+      "source_urls": [
+        "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-16306/",
+        "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-3-3-3-2-3-2/"
+      ]
+    },
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/335",
@@ -11933,8 +11980,8 @@
       },
       {
         "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-16306/",
-        "title": "石川県立美術館「国宝《剣 銘 吉光》と刀絵図」（白山比咩神社蔵、清泰院の持参品、1657年に綱紀が奉納）",
-        "retrieved_at": "2026-12-22"
+        "title": "石川県立美術館「国宝《剣 銘 吉光》と刀絵図」（2024年4月21日〜5月26日。白山比咩神社蔵、清泰院の持参品、1657年に綱紀が奉納）",
+        "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/149921",
@@ -11947,6 +11994,11 @@
         "title": "文化遺産オンライン「剣〈銘吉光〉」（指定・寸法・所蔵など）",
         "retrieved_at": "2026-12-24",
         "quote": "刃長22.9 元幅2.2 （㎝） 1口 重文指定年月日:19090921 国宝指定年月日:19520329 登録年月日: 白山比咩神社"
+      },
+      {
+        "url": "https://www.ishibi.pref.ishikawa.jp/exhibition/exhibition-17400-3-3-3-2-3-2/",
+        "title": "石川県立美術館「石川県の文化財」（2025年10月10日〜11月9日。白山比咩神社所蔵の国宝《剣 銘吉光》を紹介）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12459,6 +12511,12 @@
     "blade_length_cm": 24.85,
     "holder_text": "個人蔵",
     "provenance": "太鼓鐘家→徳川秀忠→伊達忠宗→個人",
+    "access_note": {
+      "text": "2025年5〜6月に、刀剣博物館の展覧会で展示されました。",
+      "source_urls": [
+        "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E3%80%90%E7%9B%AE%E9%8C%B2%E3%80%91%E6%97%A5%E6%9C%AC%E5%88%80-%E7%BE%8E%E3%81%AE%E8%A1%A8%E7%8F%BE%E3%81%A8%E8%96%A9%E6%91%A9%E9%87%91%E5%B7%A5%E3%81%AE%E7%B2%BE%E9%AB%84.pdf"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf",
@@ -12474,6 +12532,11 @@
         "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/267744.pdf",
         "title": "ふくやま美術館「正宗十哲―名刀匠正宗とその弟子たち―」出品目録（「重要文化財 短刀 無銘 伝貞宗（名物 太鼓鐘貞宗） 24.85 太鼓鐘家→徳川秀忠→伊達忠宗 個人」）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/mokuroku/%E3%80%90%E7%9B%AE%E9%8C%B2%E3%80%91%E6%97%A5%E6%9C%AC%E5%88%80-%E7%BE%8E%E3%81%AE%E8%A1%A8%E7%8F%BE%E3%81%A8%E8%96%A9%E6%91%A9%E9%87%91%E5%B7%A5%E3%81%AE%E7%B2%BE%E9%AB%84.pdf",
+        "title": "刀剣博物館「日本刀 美の表現と薩摩金工の精髄」目録（会期は2025年5月24日〜7月21日。「伝貞宗（名物太鼓鐘貞宗）」個人蔵の展示は6月22日まで）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12511,6 +12574,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2020年10〜12月に、大阪歴史博物館の特別展「埋忠」に出品されました。",
+      "source_urls": [
+        "https://www.touken.or.jp/Portals/0/pdf/mokuroku/umetada2020list.pdf"
+      ]
+    },
     "official_image_url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6545",
     "sources": [
       {
@@ -13000,6 +13069,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年と2026年は、久能山東照宮博物館の新春の企画展で展示されました。",
+      "source_urls": [
+        "https://www.toshogu.or.jp/kt_museum/exhibi/"
+      ]
+    },
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6185",
@@ -13013,8 +13088,8 @@
       },
       {
         "url": "https://www.toshogu.or.jp/kt_museum/exhibi/",
-        "title": "久能山東照宮博物館「展示の紹介」（ソハヤノツルキが、江戸時代に御神体と同等に扱われたこと）",
-        "retrieved_at": "2026-12-23"
+        "title": "久能山東照宮博物館「展示の紹介」（ソハヤノツルキが、江戸時代に御神体と同等に扱われたこと。令和7年・令和8年の新春企画展での展示）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -13152,6 +13227,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2011年9〜10月に、富山県水墨美術館の「日本刀の世界」に出品されました。",
+      "source_urls": [
+        "https://www.pref.toyama.jp/documents/11075/nihonto_no_sekai_mokuroku.pdf"
+      ]
+    },
     "sources": [
       {
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6434",
