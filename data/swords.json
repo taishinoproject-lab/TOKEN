@@ -629,24 +629,18 @@
         "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
         "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」（寄贈の経緯、「安土桃山時代の名工堀川国広作の脇差」）",
         "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://www.tousyoukai.jp/20150901-2/",
-        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
-        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed",
     "blade_length_cm": 39.1,
     "sori_cm": 0.45,
     "official_image_url": "https://www.tetsu-museum.info/token/%e5%9c%8b%e5%bb%a3/",
-    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。",
+    "provenance": "俳優・高倉健の旧蔵品。高倉が亡くなった翌年に、遺族が刀剣類8点を鉄の展示館へ寄贈した。そのうちの1点。",
     "episodes": [
       {
-        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
+        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長年の付き合いがあった。刀を相続した遺族がこの刀匠に託し、町の鉄の展示館に入ったという。",
         "source_urls": [
-          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
-          "https://www.tousyoukai.jp/20150901-2/"
+          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html"
         ]
       }
     ]
@@ -45833,8 +45827,7 @@
         "part": "銘",
         "text": "「陸奥守包保」の文字を、左右を逆にして切っている。",
         "source_urls": [
-          "https://www.tetsu-museum.info/token/%e9%99%b8%e5%a5%a5%e5%ae%88%e5%8c%85%e4%bf%9d/",
-          "https://uniquejapan.com/?p=3860"
+          "https://www.tetsu-museum.info/token/%e9%99%b8%e5%a5%a5%e5%ae%88%e5%8c%85%e4%bf%9d/"
         ]
       }
     ],
@@ -45842,12 +45835,7 @@
     "sources": [
       {
         "url": "https://www.tetsu-museum.info/token/%e9%99%b8%e5%a5%a5%e5%ae%88%e5%8c%85%e4%bf%9d/",
-        "title": "坂城町 鉄の展示館 展示品／所蔵品「陸奥守包保」（刀、刃長67.7cm、反り1.9cm、新刀）",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://uniquejapan.com/?p=3860",
-        "title": "Unique Japan 陸奥守包保の脇差の解説（初代は銘の文字を左右逆に切ること）",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「陸奥守包保」（刀、刃長67.7cm、反り1.9cm、新刀。写真の銘の文字が左右逆）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -45907,16 +45895,7 @@
     "sori_cm": 1.1,
     "holder_venue_id": "sakaki-tetsu-no-tenjikan",
     "holder_text": "坂城町 鉄の展示館",
-    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。",
-    "episodes": [
-      {
-        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
-        "source_urls": [
-          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
-          "https://www.tousyoukai.jp/20150901-2/"
-        ]
-      }
-    ],
+    "provenance": "鉄の展示館は、所蔵品のページの備考に、俳優の「高倉健」の名を記している。",
     "official_image_url": "https://www.tetsu-museum.info/token/%e5%a4%a7%e5%92%8c%e5%a4%a7%e6%8e%be%e8%97%a4%e5%8e%9f%e8%b2%9e%e8%a1%8c/",
     "sources": [
       {
@@ -45926,12 +45905,7 @@
       },
       {
         "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
-        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://www.tousyoukai.jp/20150901-2/",
-        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
+        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」（高倉健が所蔵した刀剣類8点を、遺族が鉄の展示館に寄贈したこと。この刀の名は書かれていない）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -45987,16 +45961,7 @@
     "sori_cm": 1.9,
     "holder_venue_id": "sakaki-tetsu-no-tenjikan",
     "holder_text": "坂城町 鉄の展示館",
-    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。「脇差（大・小）」と記された2口の一方。",
-    "episodes": [
-      {
-        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
-        "source_urls": [
-          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
-          "https://www.tousyoukai.jp/20150901-2/"
-        ]
-      }
-    ],
+    "provenance": "鉄の展示館は、所蔵品のページの備考に、俳優の「高倉健」の名を記している。",
     "official_image_url": "https://www.tetsu-museum.info/token/%e6%a8%aa%e5%b1%b1%e5%8a%a0%e8%b3%80%e4%bb%8b%e8%97%a4%e5%8e%9f%e7%a5%90%e6%b0%b8%e5%a4%a9%e4%bf%9d%e5%8d%81%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e5%82%99%e9%99%bd%e9%95%b7%e8%88%b9%e4%bd%8f/",
     "sources": [
       {
@@ -46006,12 +45971,7 @@
       },
       {
         "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
-        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://www.tousyoukai.jp/20150901-2/",
-        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
+        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」（高倉健が所蔵した刀剣類8点を、遺族が鉄の展示館に寄贈したこと。この刀の名は書かれていない）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -46037,16 +45997,7 @@
     "sori_cm": 0.8,
     "holder_venue_id": "sakaki-tetsu-no-tenjikan",
     "holder_text": "坂城町 鉄の展示館",
-    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。「脇差（大・小）」と記された2口の一方。",
-    "episodes": [
-      {
-        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
-        "source_urls": [
-          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
-          "https://www.tousyoukai.jp/20150901-2/"
-        ]
-      }
-    ],
+    "provenance": "鉄の展示館は、所蔵品のページの備考に、俳優の「高倉健」の名を記している。",
     "official_image_url": "https://www.tetsu-museum.info/token/%e6%a8%aa%e5%b1%b1%e5%8a%a0%e8%b3%80%e4%bb%8b%e8%97%a4%e5%8e%9f%e7%a5%90%e6%b0%b8%e5%a4%a9%e4%bf%9d%e5%8d%81%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e5%82%99%e9%99%bd%e9%95%b7%e8%88%b9%e4%bd%8f-2/",
     "sources": [
       {
@@ -46056,12 +46007,7 @@
       },
       {
         "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
-        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://www.tousyoukai.jp/20150901-2/",
-        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
+        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」（高倉健が所蔵した刀剣類8点を、遺族が鉄の展示館に寄贈したこと。この刀の名は書かれていない）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -46087,7 +46033,7 @@
     "sori_cm": 1.1,
     "holder_venue_id": "sakaki-tetsu-no-tenjikan",
     "holder_text": "坂城町 鉄の展示館",
-    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の倉庫に置かれていた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年以降、各地の公立博物館などへ譲られた。",
+    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の米軍の施設に保管していた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年に、各地の公立博物館などへ譲ることが決まった。",
     "official_image_url": "https://www.tetsu-museum.info/token/%e8%bf%91%e6%b1%9f%e5%a4%a7%e6%8e%be%e8%97%a4%e5%8e%9f%e5%bf%a0%e5%ba%83/",
     "sources": [
       {
@@ -46097,7 +46043,7 @@
       },
       {
         "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/event/3000719/3000763.html",
-        "title": "板橋区立郷土資料館「赤羽刀の公開」",
+        "title": "板橋区立郷土資料館「赤羽刀の公開」（赤羽刀の説明。接収、保管場所、国への帰属、公立博物館などへの譲渡）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -46123,16 +46069,7 @@
     "sori_cm": 0,
     "holder_venue_id": "sakaki-tetsu-no-tenjikan",
     "holder_text": "坂城町 鉄の展示館",
-    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。",
-    "episodes": [
-      {
-        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
-        "source_urls": [
-          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
-          "https://www.tousyoukai.jp/20150901-2/"
-        ]
-      }
-    ],
+    "provenance": "鉄の展示館は、所蔵品のページの備考に、俳優の「高倉健」の名を記している。",
     "official_image_url": "https://www.tetsu-museum.info/token/%e7%ad%91%e5%89%8d%e5%ae%88%e4%bf%a1%e7%a7%80%e6%85%b6%e6%87%89%e5%9b%9b%e5%b9%b4%e5%85%ad%e6%9c%88%e6%97%a5/",
     "sources": [
       {
@@ -46142,12 +46079,7 @@
       },
       {
         "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
-        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://www.tousyoukai.jp/20150901-2/",
-        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
+        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」（高倉健が所蔵した刀剣類8点を、遺族が鉄の展示館に寄贈したこと。この刀の名は書かれていない）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -46233,7 +46165,7 @@
     "sori_cm": 1.3,
     "holder_venue_id": "sakaki-tetsu-no-tenjikan",
     "holder_text": "坂城町 鉄の展示館",
-    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の倉庫に置かれていた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年以降、各地の公立博物館などへ譲られた。",
+    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の米軍の施設に保管していた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年に、各地の公立博物館などへ譲ることが決まった。",
     "official_image_url": "https://www.tetsu-museum.info/token/%e6%b0%b4%e5%bf%83%e5%ad%90%e6%ad%a3%e7%a7%80%e5%af%9b%e6%94%bf%e5%9b%9b%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
     "sources": [
       {
@@ -46243,7 +46175,7 @@
       },
       {
         "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/event/3000719/3000763.html",
-        "title": "板橋区立郷土資料館「赤羽刀の公開」",
+        "title": "板橋区立郷土資料館「赤羽刀の公開」（赤羽刀の説明。接収、保管場所、国への帰属、公立博物館などへの譲渡）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -46273,7 +46205,7 @@
     "sources": [
       {
         "url": "https://www.tetsu-museum.info/token/%e4%bf%ae%e7%90%86%e4%ba%ae%e7%9b%9b%e5%85%89%e6%87%89%e6%b0%b8%e4%b8%97%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
-        "title": "坂城町 鉄の展示館 展示品／所蔵品「修理亮盛光 應永丗二年二月日」（脇差、刃長38.5cm、反り0.5cm、古刀）",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「修理亮盛光 應永丗二年二月日」（脇差、刃長38.5cm、反り0.5cm、古刀。写真の銘は「修理亮盛光」の上に「長」の字が読める）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -46392,7 +46324,7 @@
     "highlights": [
       {
         "part": "銘",
-        "text": "「昭和五十三年秋日 次平銘之」とある。宮入行平が亡くなったのは、その前の年の11月。",
+        "text": "「昭和五十三年秋日 次平銘之」とある。宮入行平が亡くなったのは、その前の年の11月。館のページの備考には「1977」と書かれている。",
         "source_urls": [
           "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%b8%89%e5%b9%b4%e7%a7%8b%e6%97%a5%e6%ac%a1%e5%b9%b3%e9%8a%98%e4%b9%8b/",
           "https://www.tetsu-museum.info/tosho/miyairi-yukihira/"
