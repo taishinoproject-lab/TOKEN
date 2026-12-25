@@ -1,0 +1,522 @@
+{
+  "$comment": "刀の基礎知識（/guide）の用語集（D-073）。match は、刀のページの「見どころ」の文から、この用語へのリンクを付ける言葉。photo は、登録済みの刀の写真から切り出す所（向きを直したあとの写真での中心 x・y、幅、傾き）で、変えたら npm run glossary で画像を作り直す。写真は、公的な解説がその用語を挙げている刀だけを使う。",
+  "groups": [
+    {
+      "id": "hamon",
+      "title": "刃文の種類",
+      "lead": "刃文は、まっすぐな直刃と、それ以外の乱刃（みだれば）に大きく分かれます。1口の中に、いくつもの形が交じることもよくあります。写真は、どれも下が刃先です。",
+      "sources": [
+        "kyohakuGuide",
+        "meihakuHamon",
+        "fukuokaKanemitsu",
+        "kanumaTerms",
+        "bunkaSukehiro",
+        "colbaseKotetsu",
+        "bunkaMotoshige",
+        "emuseumMitsutada"
+      ],
+      "terms": [
+        {
+          "id": "suguha",
+          "name": "直刃",
+          "reading": "すぐは",
+          "text": "まっすぐな刃文。よく見ると、わずかに波打つものが多い。",
+          "match": [
+            "直刃"
+          ],
+          "photo": {
+            "sword_id": "atsu-toshiro",
+            "rotate180": true,
+            "x": 1140,
+            "y": 163,
+            "width": 480,
+            "angle": -1.0,
+            "white": 130
+          }
+        },
+        {
+          "id": "notare",
+          "name": "湾れ",
+          "reading": "のたれ",
+          "text": "ゆったりと、大きく波打つ刃文。",
+          "match": [
+            "湾れ",
+            "のたれ"
+          ],
+          "photo": {
+            "sword_id": "osafune-kanemitsu-otachi-1",
+            "rotate180": false,
+            "x": 1710,
+            "y": 211,
+            "width": 300,
+            "angle": 3.1,
+            "white": 170
+          }
+        },
+        {
+          "id": "gunome",
+          "name": "互の目",
+          "reading": "ぐのめ",
+          "text": "丸い山やとがった山が、互い違いに連なる刃文。",
+          "match": [
+            "互の目"
+          ],
+          "photo": {
+            "sword_id": "takada-hisamori-tachi-1",
+            "rotate180": false,
+            "x": 985,
+            "y": 319,
+            "width": 270,
+            "angle": -3.8,
+            "white": 215
+          }
+        },
+        {
+          "id": "kataochi-gunome",
+          "name": "片落ち互の目",
+          "reading": "かたおちぐのめ",
+          "text": "互の目のうち、山の片側だけが斜めに落ちるもの。のこぎりの歯のように、同じ側へ傾いて見える。",
+          "match": [
+            "片落ち互の目"
+          ],
+          "photo": {
+            "sword_id": "osafune-kanemitsu-katana-2",
+            "rotate180": true,
+            "x": 1840,
+            "y": 185,
+            "width": 300,
+            "angle": 2.1,
+            "white": 205
+          }
+        },
+        {
+          "id": "choji",
+          "name": "丁子",
+          "reading": "ちょうじ",
+          "text": "頭の丸くふくらんだ山が、込み合って並ぶ刃文。名前は、香料の丁子のつぼみに似ていることから。",
+          "match": [
+            "丁子"
+          ],
+          "photo": {
+            "sword_id": "fukuoka-ichimonji-sukehisa-tachi-1",
+            "rotate180": true,
+            "x": 1320,
+            "y": 319,
+            "width": 270,
+            "angle": -2.5,
+            "white": 165
+          }
+        },
+        {
+          "id": "juka-choji",
+          "name": "重花丁子",
+          "reading": "じゅうかちょうじ",
+          "text": "丁子の花が、重なり合って咲くように見えるもの。丁子の中でも、とりわけはなやか。",
+          "match": [
+            "重花丁子"
+          ],
+          "example": "fukuoka-ichimonji-sukehisa-tachi-1"
+        },
+        {
+          "id": "kawazuko-choji",
+          "name": "蛙子丁子",
+          "reading": "かわずこちょうじ",
+          "text": "頭が丸くふくらみ、根元がくびれた丁子。蛙子は、おたまじゃくしのこと。",
+          "match": [
+            "蛙子丁子"
+          ],
+          "photo": {
+            "sword_id": "osafune-mitsutada-katana-3",
+            "rotate180": true,
+            "x": 1140,
+            "y": 184,
+            "width": 280,
+            "angle": -2.9,
+            "white": 130
+          }
+        },
+        {
+          "id": "saka-choji",
+          "name": "逆丁子",
+          "reading": "さかちょうじ",
+          "text": "山が、切先のほうへ斜めに傾いた丁子。",
+          "match": [
+            "逆丁子"
+          ],
+          "photo": {
+            "sword_id": "aoe-tsuginao-tanto-1",
+            "rotate180": true,
+            "x": 940,
+            "y": 216,
+            "width": 480,
+            "angle": -1.9,
+            "white": 175
+          }
+        },
+        {
+          "id": "ko-midare",
+          "name": "小乱れ",
+          "reading": "こみだれ",
+          "text": "小さな山や波が、ふぞろいに続く刃文。",
+          "match": [
+            "小乱れ"
+          ],
+          "photo": {
+            "sword_id": "okanehira",
+            "rotate180": false,
+            "x": 1635,
+            "y": 272,
+            "width": 270,
+            "angle": 3.0,
+            "white": 125
+          }
+        },
+        {
+          "id": "sanbonsugi",
+          "name": "三本杉",
+          "reading": "さんぼんすぎ",
+          "text": "とがった山が、杉並木のように並ぶ刃文。美濃国関（岐阜県関市）の孫六兼元で知られる。",
+          "match": [
+            "三本杉"
+          ]
+        },
+        {
+          "id": "toran",
+          "name": "濤瀾刃",
+          "reading": "とうらんば",
+          "text": "打ち寄せる大波のような刃文。江戸時代の大坂の刀工、津田助広が始めた。",
+          "match": [
+            "濤瀾刃",
+            "濤瀾"
+          ],
+          "photo": {
+            "sword_id": "tsuda-sukehiro-katana-1",
+            "rotate180": true,
+            "x": 1590,
+            "y": 170,
+            "width": 300,
+            "angle": 0.2,
+            "white": 105
+          }
+        },
+        {
+          "id": "juzuba",
+          "name": "数珠刃",
+          "reading": "じゅずば",
+          "text": "丸い山が、数珠の玉をつないだように並ぶ刃文。江戸の刀工、長曽祢虎徹の刀で知られる。",
+          "match": [
+            "数珠刃"
+          ],
+          "photo": {
+            "sword_id": "nagasone-kotetsu-katana-4",
+            "rotate180": true,
+            "x": 1190,
+            "y": 170,
+            "width": 280,
+            "angle": -0.2,
+            "white": 56
+          }
+        },
+        {
+          "id": "hitatsura",
+          "name": "皆焼",
+          "reading": "ひたつら",
+          "text": "刃のふちだけでなく、地鉄のほうまで広く焼きが入り、模様が飛び散って見える刃文。",
+          "match": [
+            "皆焼"
+          ],
+          "photo": {
+            "sword_id": "kanabo-masatsugu-wakizashi-1",
+            "rotate180": true,
+            "x": 1490,
+            "y": 275,
+            "width": 400,
+            "angle": 0.3,
+            "white": 200
+          }
+        }
+      ]
+    },
+    {
+      "id": "hataraki",
+      "title": "刃と地に現れる模様",
+      "lead": "近くで見ると、刃文の線のほかにも、細かな模様があります。刀のページでは「刃の中の光る筋」のように書くこともあります。",
+      "sources": [
+        "toukenCharm",
+        "kanumaTerms",
+        "meihakuHamon",
+        "emuseumMitsutada"
+      ],
+      "terms": [
+        {
+          "id": "nie",
+          "name": "沸",
+          "reading": "にえ",
+          "text": "刃文のふちなどで、星のように光る粒。目で見える大きさのものをいう。",
+          "match": [
+            "沸"
+          ]
+        },
+        {
+          "id": "nioi",
+          "name": "匂",
+          "reading": "におい",
+          "text": "沸と同じもので、粒がずっと細かいもの。1粒ずつは見えず、白くかすんで見える。",
+          "match": [
+            "匂"
+          ]
+        },
+        {
+          "id": "ashi",
+          "name": "足",
+          "reading": "あし",
+          "text": "刃文のふちから、刃先へ向かって入る短い線。",
+          "match": [
+            "（足）",
+            "（足・",
+            "（逆足）"
+          ]
+        },
+        {
+          "id": "yo",
+          "name": "葉",
+          "reading": "よう",
+          "text": "刃の中に、木の葉を散らしたように入る模様。",
+          "match": [
+            "・葉）"
+          ]
+        },
+        {
+          "id": "kinsuji",
+          "name": "金筋",
+          "reading": "きんすじ",
+          "text": "刃の中で、沸がつながって細く光る線。太く長いものは稲妻（いなづま）という。",
+          "match": [
+            "金筋"
+          ]
+        },
+        {
+          "id": "sunagashi",
+          "name": "砂流し",
+          "reading": "すながし",
+          "text": "刃のふちや刃の中に、砂を掃いたように入るしま模様。",
+          "match": [
+            "砂流し"
+          ]
+        },
+        {
+          "id": "tobiyaki",
+          "name": "飛焼",
+          "reading": "とびやき",
+          "text": "刃文から離れて、島のように焼きが入ったところ。",
+          "match": [
+            "飛焼"
+          ]
+        },
+        {
+          "id": "utsuri",
+          "name": "映り",
+          "reading": "うつり",
+          "text": "地鉄に、刃文の影のように白くかすんで見える模様。備前（岡山県）の刀の、大きな見どころ。",
+          "match": [
+            "映り"
+          ]
+        },
+        {
+          "id": "chikei",
+          "name": "地景",
+          "reading": "ちけい",
+          "text": "地鉄の中に入る、光る線。刃の中に出れば金筋と呼ばれるものが、地に出たもの。",
+          "match": [
+            "地景"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jihada",
+      "title": "地鉄の肌",
+      "lead": "鉄を折り返して鍛えたあとが、木目のような模様になって見えます。呼び名も、木の言葉から取ったものがほとんどです。1口の中で、2つ以上の肌が交じることもあります。",
+      "note": "肌の図は、模様の違いを示すための略図で、実在の刀を写したものではありません。実物の模様は、もっと細かく、かすかです。",
+      "sources": [
+        "kyohakuGuide",
+        "toukenCharm",
+        "mieTerms",
+        "meihakuJigane"
+      ],
+      "terms": [
+        {
+          "id": "itame",
+          "name": "板目",
+          "reading": "いため",
+          "text": "板の木目のような、不規則な山や波の模様。最も多く見られる。",
+          "match": [
+            "板目"
+          ],
+          "figure": true
+        },
+        {
+          "id": "mokume",
+          "name": "杢目",
+          "reading": "もくめ",
+          "text": "木のこぶの断面に見られるような、丸い輪が重なる模様。板目に交じって現れることが多い。",
+          "match": [
+            "杢目"
+          ],
+          "figure": true
+        },
+        {
+          "id": "masame",
+          "name": "柾目",
+          "reading": "まさめ",
+          "text": "まっすぐな線が、ほぼ平行に並ぶ模様。大和（奈良県）の刀の特色とされる。",
+          "match": [
+            "柾目"
+          ],
+          "figure": true
+        },
+        {
+          "id": "ayasugi",
+          "name": "綾杉肌",
+          "reading": "あやすぎはだ",
+          "text": "波がうねるような模様。出羽（山形県・秋田県）の刀工、月山の作に多い。",
+          "match": [
+            "綾杉"
+          ],
+          "figure": true
+        },
+        {
+          "id": "nashiji",
+          "name": "梨子地",
+          "reading": "なしじ",
+          "text": "とくに細かく、きれいにつまった肌。梨の実の切り口に似ていることから。",
+          "match": [
+            "梨子地"
+          ],
+          "figure": true
+        }
+      ]
+    },
+    {
+      "id": "horimono",
+      "title": "彫りもの",
+      "lead": "刀身の彫りものには、溝のように実用から始まったもの、仏への信仰を表すもの、飾りとしてのものがあります。信仰の彫りものでは、不動明王にまつわる図柄がよく選ばれました。",
+      "sources": [
+        "toukenCharm",
+        "bunkaKoryu",
+        "bunkaYoshimitsu",
+        "meihakuBonji",
+        "kanumaTerms",
+        "gifuTerms"
+      ],
+      "terms": [
+        {
+          "id": "bohi",
+          "name": "棒樋",
+          "reading": "ぼうひ",
+          "text": "棟寄りの面に、刀身に沿って長く彫った太い溝。溝のことを樋（ひ）という。",
+          "match": [
+            "棒樋"
+          ],
+          "photo": {
+            "sword_id": "satsuma-masayoshi-wakizashi-1",
+            "rotate180": true,
+            "x": 630,
+            "y": 191,
+            "width": 520,
+            "angle": 0
+          }
+        },
+        {
+          "id": "futasujihi",
+          "name": "二筋樋",
+          "reading": "ふたすじひ",
+          "text": "細い溝を、2本並べて彫ったもの。",
+          "match": [
+            "二筋樋"
+          ],
+          "example": "minamoto-kiyomaro-tachi-1"
+        },
+        {
+          "id": "suken",
+          "name": "素剣",
+          "reading": "すけん",
+          "text": "龍などを添えず、剣の形だけを彫ったもの。",
+          "match": [
+            "素剣"
+          ],
+          "photo": {
+            "sword_id": "tosa-yoshimitsu-tanto-1",
+            "rotate180": false,
+            "x": 1060,
+            "y": 180,
+            "width": 560,
+            "angle": 0
+          }
+        },
+        {
+          "id": "gomabashi",
+          "name": "護摩箸",
+          "reading": "ごまばし",
+          "text": "箸のような、2本の細い溝。護摩（火をたく密教の儀式）で使う箸の形で、不動明王を表すとされる。",
+          "match": [
+            "護摩箸"
+          ],
+          "example": "shinano-toshiro"
+        },
+        {
+          "id": "kurikara",
+          "name": "倶利伽羅",
+          "reading": "くりから",
+          "text": "剣に巻きつく龍。不動明王が姿を変えたものとされる。",
+          "match": [
+            "倶利伽羅",
+            "倶利迦羅"
+          ],
+          "photo": {
+            "sword_id": "fukushima-kanemitsu",
+            "rotate180": false,
+            "x": 920,
+            "y": 147,
+            "width": 440,
+            "angle": 0
+          }
+        },
+        {
+          "id": "bonji",
+          "name": "梵字",
+          "reading": "ぼんじ",
+          "text": "古代インドの文字。1文字で1体の仏を表す。刀では、不動明王を表すものが多い。",
+          "match": [
+            "梵字"
+          ],
+          "photo": {
+            "sword_id": "umetada-myoju-katana-1",
+            "rotate180": false,
+            "x": 975,
+            "y": 162,
+            "width": 240,
+            "angle": 0
+          }
+        },
+        {
+          "id": "fudo",
+          "name": "不動明王",
+          "reading": "ふどうみょうおう",
+          "text": "仏教で信仰された仏。困りごとを焼き払ってくれると信じられ、刀の彫りものに盛んに使われた。",
+          "match": [
+            "不動明王"
+          ],
+          "photo": {
+            "sword_id": "umetada-myoju-katana-1",
+            "rotate180": false,
+            "x": 850,
+            "y": 158,
+            "width": 460,
+            "angle": 0
+          }
+        }
+      ]
+    }
+  ]
+}

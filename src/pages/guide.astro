@@ -7,11 +7,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHeader from "../components/ui/PageHeader.astro";
 import BladeFacing from "../components/guide/BladeFacing.astro";
 import BladeParts from "../components/guide/BladeParts.astro";
+import Glossary from "../components/guide/Glossary.astro";
 import ExampleLink from "../components/guide/ExampleLink.astro";
 import GuideSources from "../components/guide/GuideSources.astro";
-import HamonTypes from "../components/guide/HamonTypes.astro";
 import { termSetLd } from "../lib/seo";
 import { formatFullDate } from "../lib/date";
+import { GLOSSARY } from "../lib/glossary";
 import { GUIDE_CHECKED_AT, GUIDE_TERMS } from "../lib/guide";
 import "../styles/doc.css";
 import "../components/guide/guide.css";
@@ -21,6 +22,7 @@ const toc = [
   { id: "points", label: "見どころは3つ" },
   { id: "label", label: "札と目録の読み方" },
   { id: "types", label: "刀の種類と時代" },
+  { id: GUIDE_TERMS.words, label: "見どころに出てくる言葉" },
 ];
 
 const parts = [
@@ -36,16 +38,6 @@ const parts = [
   { name: "銘", text: "茎に刻まれた、作者の名前や年など。" },
 ];
 
-// 見どころ（D-051）の文に残している専門用語。刀の読み物に新しい用語を使うときは、ここにも足す
-const words = [
-  { name: "小乱れ", reading: "こみだれ", text: "乱刃の一つ。名前のとおり、小さく乱れた模様。" },
-  { name: "丁子", reading: "ちょうじ", text: "乱刃の一つ。丸くふくらんだ山が並ぶ模様で、名前は、香料の丁子のつぼみに似ていることから。" },
-  { name: "互の目", reading: "ぐのめ", text: "乱刃の一つ。丸い山やとがった山が、互い違いに連なる模様。" },
-  { name: "皆焼", reading: "ひたつら", text: "点が飛び散ったように見える模様。" },
-  { name: "沸", reading: "にえ", text: "刃文のふちなどで、星のように光る粒。目で見える大きさのものをいい、もっと細かくて見えにくいものは匂（におい）という。" },
-  { name: "棒樋", reading: "ぼうひ", text: "棟寄りの面に、刀身に沿って長く彫った溝。溝のことを樋（ひ）という。" },
-];
-
 // 札の読み方の例は、刀剣のデータからそのまま組み立てる
 const sample = (await getEntry("swords", "mikazuki-munechika"))?.data;
 if (!sample) throw new Error("札の読み方の例に使う刀が、データにありません");
@@ -54,11 +46,11 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
 <BaseLayout current="guide"
   title="刀の基礎知識"
   seoTitle="刀の基礎知識（部分の名前・見どころ・札の読み方・種類）"
-  jsonLd={[Astro.site ? termSetLd("刀の部分の名前", parts, "/guide", Astro.site) : null]}
+  jsonLd={[Astro.site ? termSetLd("刀の用語", [...parts, ...GLOSSARY], "/guide", Astro.site) : null]}
   modified={GUIDE_CHECKED_AT}
-  description="刀の部分の名前、3つの見どころ、札の読み方、種類と時代。展示を見る前に知っておきたい基本を、短くまとめました。"
+  description="刀の部分の名前、3つの見どころ、札の読み方、種類と時代。丁子・互の目などの刃文や、地鉄の肌、彫りものの用語を、実物の写真と図で説明します。"
 >
-  <PageHeader title="刀の基礎知識" lead="部分の名前、見どころ、札の読み方、種類と時代。知っていると展示がもっと面白くなる基本を、短くまとめました。" />
+  <PageHeader title="刀の基礎知識" lead="部分の名前、見どころ、札の読み方、種類と時代、用語集。知っていると展示がもっと面白くなる基本を、短くまとめました。" />
   <article class="doc guide">
 
     <nav class="g-toc" aria-label="このページの目次">
@@ -95,29 +87,13 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
       </p>
 
       <h3>2. 刃文（はもん）</h3>
-      <p>白く見える部分と黒く見える部分の、さかい目を見ます。光が当たると輝く模様が刃文です。</p>
-      <HamonTypes />
+      <p>白く見える部分と黒く見える部分の、さかい目を見ます。光が当たると輝く模様が刃文です。まっすぐなもの、波のようなもの、花のつぼみが並んだようなものなど、形はさまざま。実物の写真は、<a href="#words-hamon">刃文の種類</a>で見られます。</p>
 
       <h3>3. 地鉄（じがね）</h3>
       <p>
-        黒く見える部分をのぞき込むと、木の肌のような細かい模様があります。鉄を折り返して鍛えたあとで、時代や流派で違いが出ます。3つの中では見つけにくいので、最後にゆっくりどうぞ。
+        黒く見える部分をのぞき込むと、木の肌のような細かい模様があります。鉄を折り返して鍛えたあとで、時代や流派で違いが出ます。3つの中では見つけにくいので、最後にゆっくりどうぞ。模様の名前は、<a href="#words-jihada">地鉄の肌</a>にまとめました。
       </p>
       <GuideSources keys={["toukenCharm", "toukenHistory", "kyohakuGuide", "bunkaIshida", "tetsuMuseum"]} />
-
-      <h3 id={GUIDE_TERMS.words}>見どころに出てくる言葉</h3>
-      <p>刀のページの「見どころ」で使っている言葉です。上の5つは刃文、最後の1つは彫りものの言葉です。</p>
-      <dl class="g-dl">
-        {
-          words.map((w) => (
-            <div>
-              <dt>{w.name}<small>{w.reading}</small></dt>
-              <dd>{w.text}</dd>
-            </div>
-          ))
-        }
-      </dl>
-      <p class="g-exs">例の刀 <ExampleLink id="okanehira" text="大包平（小乱れ・棒樋）" /><ExampleLink id="yamatorige" text="山鳥毛（丁子・沸）" /><ExampleLink id="hizamaru" text="膝丸（丁子・互の目）" /><ExampleLink id="heshikiri-hasebe" text="圧切長谷部（皆焼）" /></p>
-      <GuideSources keys={["kyohakuGuide", "toukenCharm", "fukuokaKanemitsu", "kanumaTerms", "gifuTerms"]} />
     </section>
 
     <section aria-labelledby="label">
@@ -233,6 +209,8 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
       </table>
       <GuideSources keys={["toukenTypes", "osafuneTypes", "fukuokaYari", "bunkaNaginata"]} />
     </section>
+
+    <Glossary />
 
     <div class="actions">
       <a class="btn" data-primary href="/swords">会いたい刀を探す</a>

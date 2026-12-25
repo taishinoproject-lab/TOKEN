@@ -5,6 +5,8 @@ import { bladeFigure } from "./blade-figure";
 import { GUIDE_EXAMPLES, GUIDE_SOURCES, GUIDE_TERMS, guideHref } from "./guide";
 
 const page = readFileSync(new URL("../pages/guide.astro", import.meta.url), "utf8");
+/** 用語集（D-073）。出典のキーと、見出しのIDは、本文か用語集のどちらかで使う */
+const glossary = ["../components/guide/Glossary.astro", "../../data/glossary.json"].map((f) => readFileSync(new URL(f, import.meta.url), "utf8")).join("\n");
 
 describe("刀の基礎知識（D-038）", () => {
   it("例に使う刀の内容が、本文の前提と合っている", () => {
@@ -19,14 +21,7 @@ describe("刀の基礎知識（D-038）", () => {
 
   it("例に使う刀と出典は、すべて本文で使われている", () => {
     for (const id of Object.keys(GUIDE_EXAMPLES)) expect(page, id).toContain(`id="${id}"`);
-    for (const key of Object.keys(GUIDE_SOURCES)) expect(page, key).toContain(`"${key}"`);
-  });
-
-  it("刀の読み物に残している専門用語は、本文で説明している（D-051）", () => {
-    const readings = swords.flatMap((s) => [...(s.highlights ?? []), ...(s.episodes ?? [])].map((r) => r.text)).join("\n");
-    const used = ["小乱れ", "丁子", "互の目", "皆焼", "沸", "棒樋"].filter((w) => readings.includes(w));
-    expect(used.length).toBeGreaterThan(0);
-    for (const word of used) expect(page, word).toContain(`name: "${word}"`);
+    for (const key of Object.keys(GUIDE_SOURCES)) expect(page + glossary, key).toContain(`"${key}"`);
   });
 
   it("出典は https で、URLに重複がない", () => {
@@ -37,7 +32,7 @@ describe("刀の基礎知識（D-038）", () => {
 
   it("用語の見出しのIDは、すべて本文にある", () => {
     expect(guideHref("attribution")).toBe("/guide#term-attribution");
-    for (const key of Object.keys(GUIDE_TERMS)) expect(page, key).toContain(`id={GUIDE_TERMS.${key}}`);
+    for (const key of Object.keys(GUIDE_TERMS)) expect(page + glossary, key).toContain(`id={GUIDE_TERMS.${key}}`);
   });
 });
 

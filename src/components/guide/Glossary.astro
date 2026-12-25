@@ -1,0 +1,100 @@
+---
+// 見どころに出てくる言葉（用語集、D-073）。中身は data/glossary.json、画像は npm run glossary で作る。
+// 刀のページの用語のリンク（D-074）で来たときは、畳んである分野を開いて、その用語まで動かす。
+import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
+import type { ImageMetadata } from "astro";
+import { catalogSwordName } from "../../lib/display-name";
+import { GLOSSARY_GROUPS, glossaryAnchor, type GlossaryTerm } from "../../lib/glossary";
+import { GUIDE_TERMS, type GuideSourceKey } from "../../lib/guide";
+import GuideSources from "./GuideSources.astro";
+
+const files = import.meta.glob<{ default: ImageMetadata }>("../../assets/glossary/*.jpg", { eager: true });
+const swords = (await getCollection("swords")).map((e) => e.data);
+const smiths = (await getCollection("smiths")).map((e) => e.data);
+
+function picture(term: GlossaryTerm): ImageMetadata | null {
+  if (!term.photo && !term.figure) return null;
+  const file = files[`../../assets/glossary/${term.id}.jpg`];
+  if (!file) throw new Error(`用語集の画像がありません（npm run glossary）: ${term.id}`);
+  return file.default;
+}
+function swordOf(id: string) {
+  const sword = swords.find((s) => s.id === id);
+  if (!sword) throw new Error(`用語集の例の刀が、データにありません: ${id}`);
+  return { name: sword.go ?? `${catalogSwordName(sword, smiths).heading}`, image: sword.image };
+}
+---
+
+<section aria-labelledby={GUIDE_TERMS.words}>
+  <h2 id={GUIDE_TERMS.words}>見どころに出てくる言葉</h2>
+  <p>刀のページや、展覧会の解説でよく出てくる言葉です。</p>
+  {
+    GLOSSARY_GROUPS.map((group, i) => (
+      <details class="g-words" id={`words-${group.id}`} open={i === 0}>
+        <summary>
+          <h3>
+            {group.title}
+            <span>{group.terms.length}語</span>
+          </h3>
+          <small>{group.terms.map((t) => t.name).join("・")}</small>
+        </summary>
+        <p class="g-lead">{group.lead}</p>
+        <dl class="g-terms">
+          {group.terms.map((term) => {
+            const image = picture(term);
+            const sword = term.photo && swordOf(term.photo.sword_id);
+            const example = term.example && swordOf(term.example);
+            return (
+              <div id={glossaryAnchor(term.id)}>
+                <dt>
+                  {term.name}
+                  <small>{term.reading}</small>
+                </dt>
+                <dd>
+                  {term.text}
+                  {image && (
+                    <figure>
+                      <Image src={image} alt={sword ? `${term.name}の実例。${sword.name}の刀身の一部` : `${term.name}の略図`} widths={[450, 900]} sizes="(min-width: 720px) 400px, calc(100vw - 40px)" />
+                      {sword && (
+                        <figcaption>
+                          <a href={`/swords/${term.photo!.sword_id}`}>{sword.name}</a>
+                          <span>（<a href={sword.image!.source_url} rel="noopener noreferrer" target="_blank">写真の出典</a>）</span>
+                        </figcaption>
+                      )}
+                    </figure>
+                  )}
+                  {example && (
+                    <p class="g-eg">
+                      例の刀 <a href={`/swords/${term.example}`}>{example.name}</a>
+                    </p>
+                  )}
+                </dd>
+              </div>
+            );
+          })}
+        </dl>
+        {group.note && <p class="small">{group.note}</p>}
+        {group.terms.some((t) => t.photo) && (
+          <p class="small">
+            写真は、<a href="https://colbase.nich.go.jp/" rel="noopener noreferrer" target="_blank">出典：ColBase（https://colbase.nich.go.jp/）</a>を加工して作成。一部を拡大し、白黒にして、向きと濃淡を整えています。
+          </p>
+        )}
+        <GuideSources keys={group.sources as GuideSourceKey[]} />
+      </details>
+    ))
+  }
+</section>
+
+<script>
+  // 畳んである分野の中の用語（#word-…）や分野（#words-…）へ来たら、開いてから動かす
+  const reveal = () => {
+    const target = location.hash.startsWith("#word") ? document.getElementById(location.hash.slice(1)) : null;
+    const box = target?.closest<HTMLDetailsElement>("details.g-words");
+    if (!target || !box) return;
+    box.open = true;
+    target.scrollIntoView();
+  };
+  window.addEventListener("hashchange", reveal);
+  reveal();
+</script>
