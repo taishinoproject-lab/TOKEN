@@ -796,6 +796,53 @@ describe("館のお知らせ（D-033）", () => {
   });
 });
 
+describe("同じ刀匠の別の作に会える展覧会（D-067）", () => {
+  type Data = NonNullable<Parameters<typeof SwordExhibitView>[0]["sameSmith"]>;
+  const work = (id: string, end_date: string, rows: Data["exhibitions"][number]["rows"]): Data["exhibitions"][number] => ({
+    id, start_date: "2026-12-01", end_date, periods: [], status: undefined, permanent: undefined, confidence: "confirmed", rows, venueName: `${id}館`, prefecture: "高知県",
+  });
+  const smith = { id: "a", name: "吉行", basis: "在銘" as const };
+  const view = (sameSmith: Data | undefined, today = "2026-12-25", list: SwordExhibitionView[] = []) =>
+    renderToStaticMarkup(<SwordExhibitView swordId="s" holder={{ text: "館" }} sameSmith={sameSmith} exhibitions={list} today={today} />);
+  const row = { smithId: "a" };
+
+  it("予定がないときだけ、「この刀とは別の」を付けて出す", () => {
+    const data: Data = { smiths: [smith], exhibitions: [work("甲", "2027-04-04", [row])] };
+    expect(text(view(data))).toBe("この刀の展示情報 同じ刀匠 この刀とは別の、 吉行の作に会える展覧会 甲館 （高知県） 2027年4月4日（日）まで");
+    expect(view(data)).toContain('href="/exhibitions/甲"');
+    expect(view(data, "2026-10-07", exhibitions)).not.toContain("この刀とは別の");
+  });
+
+  it("該当がなければ、行も表も残さない", () => {
+    const empty = '<div data-status="none"></div>';
+    expect(view(undefined)).toBe(empty);
+    expect(view({ smiths: [smith], exhibitions: [work("甲", "2026-12-24", [row])] })).toBe(empty);
+  });
+
+  it("2件を超えたら、残りは刀匠のページへ送る", () => {
+    const three = ["甲", "乙", "丙"].map((id, i) => work(id, `2027-0${i + 1}-01`, [row]));
+    expect(view({ smiths: [smith], exhibitions: three })).toContain('<a href="/smiths/a#h-exhibitions">吉行のほかの展覧会を見る</a>');
+    expect(view({ smiths: [smith], exhibitions: three })).not.toContain("丙館");
+    expect(view({ smiths: [smith], exhibitions: three.slice(1) })).not.toContain("ほかの展覧会");
+  });
+
+  it("「伝」の作しかなければ「伝○○」。展覧会で違うときは、それぞれに添える", () => {
+    const den = work("甲", "2027-01-01", [{ ...row, tradition: true }]);
+    expect(text(view({ smiths: [smith], exhibitions: [den] }))).toContain("この刀とは別の、 伝吉行の作に会える");
+    const mixed = text(view({ smiths: [smith], exhibitions: [den, work("乙", "2027-02-01", [row])] }));
+    expect(mixed).toContain("この刀とは別の、 吉行の作に会える");
+    expect(mixed).toMatch(/甲館.*まで　伝吉行の作.*乙館.*まで　吉行の作/);
+  });
+
+  it("この刀が「伝」なら「同じ刀匠」と言い切らない。説の分かれる刀は、どちらの作かを添える", () => {
+    const b = { id: "b", name: "信国", basis: "伝" as const };
+    const out = text(view({ smiths: [{ ...smith, basis: "伝" }, b], exhibitions: [work("甲", "2027-01-01", [row]), work("乙", "2027-02-01", [{ smithId: "b" }])] }));
+    expect(out).toContain("伝わる刀匠 この刀とは別の、 吉行か信国の作に会える展覧会");
+    expect(out).toMatch(/甲館.*吉行の作 乙館.*信国の作/);
+    expect(out).not.toContain("同じ刀匠");
+  });
+});
+
 describe("見出しの横の別名（D-065）", () => {
   const known: NowSword = { id: "s", heading: "鬼切丸", knownAs: "髭切", subtitle: "太刀", designation: "重要文化財", smiths: [] };
   const plain: NowSword = { id: "t", heading: "膝丸", subtitle: "太刀", designation: "重要文化財", smiths: [] };

@@ -23,6 +23,8 @@ import { catalogSwordName, swordDisplayName, withKnownAs } from "../../lib/displ
 import { todayJst } from "../../lib/date";
 import type { SwordShareInput } from "../../lib/share-text";
 import { swordCalendarEvents } from "../../lib/ics";
+import { sameSmithRows } from "../../lib/same-smith";
+import type { SameSmithData } from "../../components/SameSmith.tsx";
 import { hasDesignationMark, latestRetrievedAt, sourceNumbers } from "../../lib/ui-format";
 
 export const getStaticPaths = (async () => {
@@ -33,9 +35,9 @@ export const getStaticPaths = (async () => {
 const { sword } = Astro.props;
 const smiths = (await getCollection("smiths")).map((e) => e.data);
 const venues = (await getCollection("venues")).map((e) => e.data);
-const exhibitions = (await getCollection("exhibitions"))
-  .map((e) => e.data)
-  .filter((ex) => ex.exhibits.some((exhibit) => exhibit.sword_id === sword.id));
+const allExhibitions = (await getCollection("exhibitions")).map((e) => e.data);
+const exhibitions = allExhibitions.filter((ex) => ex.exhibits.some((exhibit) => exhibit.sword_id === sword.id));
+const allSwords = (await getCollection("swords")).map((e) => e.data);
 
 // ブラウザでの再判定と表示に使う項目だけを渡す
 const exhibitionViews: SwordExhibitionView[] = exhibitions.map((ex) => {
@@ -100,6 +102,28 @@ const accessNote = sword.access_note && {
 };
 const firstSmith = sword.attributions.map((a) => smiths.find((s) => s.id === a.smith_id)).find((s) => s !== undefined);
 
+// 同じ刀匠の別の作に会える展覧会（D-067）。ビルドの時点で終わっているものは、あとで開催中に戻らないので渡さない
+const today = todayJst();
+const sameSmithExhibitions = sameSmithRows(
+  sword,
+  allSwords,
+  smiths,
+  allExhibitions.filter((ex) => ["ongoing", "upcoming"].includes(exhibitionStatus(ex, today))),
+).flatMap((ex) => {
+  const venue = venues.find((v) => v.id === allExhibitions.find((e) => e.id === ex.id)?.venue_id);
+  return venue ? [{ ...ex, venueName: venue.name, prefecture: venue.prefecture }] : [];
+});
+const sameSmith: SameSmithData | undefined =
+  sameSmithExhibitions.length > 0
+    ? {
+        smiths: sword.attributions.flatMap((a) => {
+          const smith = smiths.find((s) => s.id === a.smith_id);
+          return smith && smith.kind !== "school" ? [{ id: smith.id, name: smith.name, basis: a.basis }] : [];
+        }),
+        exhibitions: sameSmithExhibitions,
+      }
+    : undefined;
+
 const tags = [
   hasDesignationMark(sword.designation) ? { text: sword.designation, kind: sword.designation } : null,
   sword.nbthk_rank ? { text: sword.nbthk_rank, kind: "sub", title: "日本美術刀剣保存協会の認定" } : null,
@@ -119,7 +143,7 @@ const exhibitionSourceGroups = exhibitions.map((ex) => ({
 const lastChecked = latestRetrievedAt(sword.sources);
 
 // 検索エンジン向けの情報（D-050）
-const seoTitle = `${swordTitles((await getCollection("swords")).map((e) => e.data), smiths).get(sword.id) ?? withKnownAs(name.heading, sword.known_as)}の展示情報`;
+const seoTitle = `${swordTitles(allSwords, smiths).get(sword.id) ?? withKnownAs(name.heading, sword.known_as)}の展示情報`;
 const trail = [
   { label: "トップ", href: "/" },
   { label: "刀剣", href: "/swords" },
@@ -128,7 +152,6 @@ const trail = [
 ];
 const site = Astro.site;
 const ldPhoto = sword.image ? await getImage({ src: swordImageAsset(sword.image), width: 1920, format: "webp" }) : null;
-const today = todayJst();
 const ld = site
   ? swordLd({
       sword,
@@ -217,7 +240,7 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
         <div class="stack">
           <section aria-labelledby="h-exhibit">
             <h2 id="h-exhibit" class="cap">展示</h2>
-            <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} accessNote={accessNote} exhibitions={exhibitionViews} buildToday={todayJst()} />
+            <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} accessNote={accessNote} sameSmith={sameSmith} exhibitions={exhibitionViews} buildToday={todayJst()} />
           </section>
 
           <CalendarLinks swordId={sword.id} events={calendarEvents} />

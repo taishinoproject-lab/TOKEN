@@ -1015,6 +1015,15 @@
   .exhibit .place {
     display: block;
   }
+  /* 同じ刀匠の別の作に会える展覧会（SameSmith.tsx）と、残りへのリンク */
+  .exhibit .other-work {
+    display: block;
+    margin-top: 6px;
+  }
+  /* 書くことが1つもないとき（所蔵先のページも、公開の記録もない刀）は、「展示」の見出しも出さない */
+  .sword-body section:has(> astro-island > [data-status="none"]:empty) {
+    display: none;
+  }
   .exhibit .place .sub {
     margin-top: 2px;
   }
