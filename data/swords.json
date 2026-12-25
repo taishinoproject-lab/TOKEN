@@ -11025,6 +11025,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年に宮城県大崎市、2026年10〜11月に石川県の倶利迦羅不動寺で展示されました。",
+      "source_urls": [
+        "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
+        "https://www.kurikara.or.jp/topics/2026/13.html"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
@@ -11040,6 +11047,11 @@
         "url": "https://www.nihontou.or.jp/q_a_ookurikara.html",
         "title": "日本刀剣博物技術研究財団「Ｑ＆Ａ：大倶利伽羅広光の展示について」（刃文のなかの長い金筋と「もう一匹の龍」）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kurikara.or.jp/topics/2026/13.html",
+        "title": "倶利迦羅不動寺「「目で観る刀の教科書展」不動寺会場 開催のお知らせ」（2026年10月30日〜11月4日。展示する刀に「重要美術品 … 名物 大倶利伽羅広光〈伊達家伝来〉」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12266,6 +12278,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年に宮城県大崎市、2026年10〜11月に石川県の倶利迦羅不動寺で展示されました。",
+      "source_urls": [
+        "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
+        "https://www.kurikara.or.jp/topics/2026/13.html"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
@@ -12291,6 +12310,11 @@
         "url": "https://www.nihontou.or.jp/collection_3.html",
         "title": "日本刀剣博物技術研究財団「刀剣 ご紹介／特別重要刀剣・重要刀剣 他」（吉光のほとんどの作が直刃で、乱藤四郎は珍しく乱れること、保存状態）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.kurikara.or.jp/topics/2026/13.html",
+        "title": "倶利迦羅不動寺「「目で観る刀の教科書展」不動寺会場 開催のお知らせ」（2026年10月30日〜11月4日。展示する刀に「名物 乱藤四郎」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12481,6 +12505,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年7月に、那覇市歴史博物館で、治金丸・北谷菜切と同時に展示されました。",
+      "source_urls": [
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489"
+      ]
+    },
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109782",
     "sources": [
       {
@@ -12501,6 +12531,11 @@
       {
         "url": "https://www.mlit.go.jp/tagengo-db/en/R1-00850.html",
         "title": "観光庁 多言語解説文データベース「The Chiyoganemaru Sword」（日本語の解説文あり。攀安知が石を砕き、刀を川に投げた伝説）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "title": "那覇市歴史博物館 特別展「琉球国王の衣裳／王家の宝刀」（2025年7月4日〜30日。千代金丸・治金丸・北谷菜切の3口を同時に展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -12555,6 +12590,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年7月に、那覇市歴史博物館で、千代金丸・北谷菜切と同時に展示されました。",
+      "source_urls": [
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489"
+      ]
+    },
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109783",
     "sources": [
       {
@@ -12570,6 +12611,11 @@
       {
         "url": "https://www.city.miyakojima.lg.jp/soshiki/kyouiku/syougaigakusyu/hakubutsukan/files/s017simojitoshi.pdf",
         "title": "宮古島市のサイトに載る博物館の論文（『根馬氏系図家譜正統』の記録について。PDF）（『球陽』によれば、仲宗根豊見親は1522年の宝剣・宝玉の献上までは「鯖祖氏」、のちに「忠導氏」を名乗ったこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "title": "那覇市歴史博物館 特別展「琉球国王の衣裳／王家の宝刀」（2025年7月4日〜30日。千代金丸・治金丸・北谷菜切の3口を同時に展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -12623,6 +12669,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年7月に、那覇市歴史博物館で、千代金丸・治金丸と同時に展示されました。",
+      "source_urls": [
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489"
+      ]
+    },
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109784",
     "sources": [
       {
