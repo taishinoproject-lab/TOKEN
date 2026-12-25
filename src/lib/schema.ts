@@ -270,6 +270,34 @@ export const famousSwordsSchema = z.strictObject({
   sword_ids: z.array(idSchema),
 });
 
+/** 失われた刀などの種類（D-069）。どれに当たるかは、出典で決める */
+export const lostSwordStateSchema = z.enum(["失われた", "所在が分からない", "言い伝え・物語の中の刀"]);
+
+/**
+ * 失われた刀・所在の分からない刀・言い伝えの刀（data/lost-swords.json、D-069）。
+ * 検索の答えにだけ使う。刀としては登録しないので、刀のページ・目録・サイトマップには出ない
+ */
+export const lostSwordSchema = z.strictObject({
+  id: idSchema,
+  name: z.string().min(1),
+  reading: z.string().min(1).nullable(),
+  aliases: z.array(z.string().min(1)),
+  state: lostSwordStateSchema,
+  text: z.string().trim().min(1).max(60, { error: "説明（text）は60字までにしてください（D-069）" }),
+  // 写しや復元が見られる場所。本物と取り違えないよう、文に必ず「写し」と書く
+  copies: z
+    .array(
+      z.strictObject({
+        text: z.string().trim().min(1).includes("写し", { error: "copies の文には、必ず「写し」と書いてください（D-069）" }),
+        venue_id: z.string().optional(),
+        sources: z.array(sourceSchema).min(1, { error: "写しの情報には出典（sources）が1件以上必要です（D-069）" }),
+      }),
+    )
+    .min(1)
+    .optional(),
+  sources: z.array(sourceSchema).min(1, { error: "出典（sources）が1件以上必要です（D-069）" }),
+});
+
 export type Source = z.infer<typeof sourceSchema>;
 export type Confidence = z.infer<typeof confidenceSchema>;
 export type Notice = z.infer<typeof noticeSchema>;
@@ -285,3 +313,5 @@ export type Sword = z.infer<typeof swordSchema>;
 export type Period = z.infer<typeof periodSchema>;
 export type Exhibit = z.infer<typeof exhibitSchema>;
 export type Exhibition = z.infer<typeof exhibitionSchema>;
+export type LostSwordState = z.infer<typeof lostSwordStateSchema>;
+export type LostSword = z.infer<typeof lostSwordSchema>;

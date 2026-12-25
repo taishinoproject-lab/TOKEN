@@ -3,10 +3,10 @@
 // インデックスには、正規化済みの照合用の文字列（keys）と、結果の表示に必要な項目だけを入れる。
 import { MEI_UNKNOWN, bladeAndMei, catalogSwordName, smithDisplayName, swordDisplayName } from "./display-name";
 import { normalizeForSearch } from "./normalize";
-import type { AttributionBasis, Smith, Sword } from "./schema";
+import type { AttributionBasis, LostSword, LostSwordState, Smith, Source, Sword } from "./schema";
 import { NO_DISPLAY_DATA, type SearchDisplayData, type SearchVenue } from "./search-display";
 
-export const SEARCH_INDEX_VERSION = 8;
+export const SEARCH_INDEX_VERSION = 9;
 
 export interface SmithIndexEntry {
   id: string;
@@ -47,10 +47,27 @@ export interface SwordIndexEntry {
   sortKey: string;
 }
 
+/** 失われた刀・所在の分からない刀・言い伝えの刀（D-069）。検索の答えにだけ使う */
+export interface LostIndexEntry {
+  id: string;
+  name: string;
+  reading?: string;
+  state: LostSwordState;
+  text: string;
+  copies?: { text: string; venue_id?: string }[];
+  /** 出典（写しの情報の出典も含む）。title は、題名の先頭の、補足の括弧より前だけ */
+  sources: { url: string; title: string }[];
+  /** 出典を最後に確かめた日 */
+  checked: string;
+  /** 照合用（name、reading、aliases を正規化したもの） */
+  keys: string[];
+}
+
 export interface SearchIndex {
   version: typeof SEARCH_INDEX_VERSION;
   smiths: SmithIndexEntry[];
   swords: SwordIndexEntry[];
+  lost: LostIndexEntry[];
   /** 会えるかどうかの判定に使う、開催中・開催予定の展覧会と、すべての館（search-display.ts） */
   display: SearchDisplayData;
 }
@@ -82,6 +99,11 @@ export interface SwordHit {
   alias?: string;
 }
 
+export interface LostHit {
+  lost: LostIndexEntry;
+  level: MatchLevel;
+}
+
 export interface SearchResult {
   /** 正規化した検索語 */
   query: string;
@@ -91,6 +113,10 @@ export interface SearchResult {
   swords: SwordHit[];
   /** 刀匠の結果を刀剣の結果より先に出すか（同順位では刀匠が上） */
   smithsFirst: boolean;
+  /** 失われた刀など（D-069）のうち、登録済みの刀・刀匠より上の順位で一致したもの。答えとして先頭に出す */
+  lostAnswers: LostHit[];
+  /** 登録済みの刀・刀匠と同じか、下の順位で一致した、失われた刀など（「藤四郎」など）。名前だけを最後に添える */
+  lostOthers: LostHit[];
 }
 
 const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[] => [
@@ -132,10 +158,36 @@ function aliasNamesOf(sword: SwordForIndex, names: readonly string[]): SwordInde
   return list.length > 0 ? list : undefined;
 }
 
+/** 検索結果に出す、短い出典。同じページは1つにまとめる */
+function shortSources(sources: readonly Source[]): LostIndexEntry["sources"] {
+  const byUrl = new Map<string, string>();
+  for (const { url, title } of sources) {
+    if (!byUrl.has(url)) byUrl.set(url, title?.split("（")[0].trim() || new URL(url).hostname);
+  }
+  return [...byUrl].map(([url, title]) => ({ url, title }));
+}
+
+function lostIndexEntry(lost: LostSword): LostIndexEntry {
+  const sources = [...lost.sources, ...(lost.copies ?? []).flatMap((c) => c.sources)];
+  return {
+    id: lost.id,
+    name: lost.name,
+    ...(lost.reading ? { reading: lost.reading } : {}),
+    state: lost.state,
+    text: lost.text,
+    ...(lost.copies ? { copies: lost.copies.map(({ text, venue_id }) => ({ text, ...(venue_id ? { venue_id } : {}) })) } : {}),
+    sources: shortSources(sources),
+    // 1つでも古い出典があれば、その日を書く（新しく確かめたように見せないため）
+    checked: sources.map((s) => s.retrieved_at).sort()[0],
+    keys: uniqueNonEmpty([lost.name, lost.reading, ...lost.aliases]),
+  };
+}
+
 export function buildSearchIndex(
   swords: readonly SwordForIndex[],
   smiths: readonly SmithForIndex[],
   display: SearchDisplayData = NO_DISPLAY_DATA,
+  lostSwords: readonly LostSword[] = [],
 ): SearchIndex {
   const smithNameById = new Map(smiths.map((s) => [s.id, smithDisplayName(s)]));
   // 号がない刀は、目録と同じく銘の先頭だけを見出しにする（銘の全文は照合にだけ使う）
@@ -183,6 +235,7 @@ export function buildSearchIndex(
         sortKey: normalizeForSearch(sw.go_reading ?? name.heading),
       };
     }),
+    lost: lostSwords.map(lostIndexEntry),
     display,
   };
 }
@@ -228,7 +281,7 @@ const compareStrings = (a: string, b: string): number => (a < b ? -1 : a > b ? 1
 export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult {
   const query = normalizeForSearch(rawQuery);
   if (query.length === 0) {
-    return { query, featured: null, smiths: [], swords: [], smithsFirst: true };
+    return { query, featured: null, smiths: [], swords: [], smithsFirst: true, lostAnswers: [], lostOthers: [] };
   }
 
   const smithHits: SmithHit[] = [];
@@ -295,7 +348,21 @@ export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult 
   const bestSmith = smithHits[0]?.level ?? Number.POSITIVE_INFINITY;
   const bestSword = Math.min(featured?.level ?? Number.POSITIVE_INFINITY, swordHits[0]?.level ?? Number.POSITIVE_INFINITY);
 
-  return { query, featured, smiths: smithHits, swords: swordHits, smithsFirst: bestSmith <= bestSword };
+  const lostHits = index.lost
+    .map((lost) => ({ lost, level: matchLevel(lost.keys, query) }))
+    .filter((h): h is LostHit => h.level !== null)
+    .sort((a, b) => a.level - b.level || compareStrings(a.lost.reading ?? a.lost.name, b.lost.reading ?? b.lost.name));
+  const isAnswer = (h: LostHit) => h.level < Math.min(bestSmith, bestSword);
+
+  return {
+    query,
+    featured,
+    smiths: smithHits,
+    swords: swordHits,
+    smithsFirst: bestSmith <= bestSword,
+    lostAnswers: lostHits.filter(isAnswer),
+    lostOthers: lostHits.filter((h) => !isAnswer(h)),
+  };
 }
 
 export interface VenueMatch {
@@ -369,7 +436,7 @@ function nameDistance(a: string, b: string): { whole: number; head: number } {
   return { whole: prev[b.length], head: Math.min(...prev) };
 }
 
-/** 候補に出す名前と、その照合用。name は、そのまま検索語にすると見つかるもの。owner は、どの刀・刀匠・館の名前か */
+/** 候補に出す名前と、その照合用。name は、そのまま検索語にすると見つかるもの。owner は、どの刀・刀匠・館・失われた刀の名前か */
 function* suggestibleNames(index: SearchIndex): Generator<{ owner: object; name: string; key: string }> {
   for (const sword of index.swords) {
     const aliasKeys = new Set<string>();
@@ -387,6 +454,7 @@ function* suggestibleNames(index: SearchIndex): Generator<{ owner: object; name:
     const names = new Set([smith.name, smith.reading].map(normalizeForSearch));
     for (const key of smith.keys) yield { owner: smith, name: names.has(key) ? smith.name : key, key };
   }
+  for (const lost of index.lost) for (const key of lost.keys) yield { owner: lost, name: lost.name, key };
   for (const venue of index.display.venues) yield { owner: venue, name: venue.name, key: normalizeForSearch(venue.name) };
 }
 

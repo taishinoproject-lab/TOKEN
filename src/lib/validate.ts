@@ -4,17 +4,20 @@ import { daysBetween, type IsoDate } from "./date";
 import {
   exhibitionSchema,
   famousSwordsSchema,
+  lostSwordSchema,
   smithSchema,
   swordSchema,
   venueSchema,
   type Exhibition,
+  type LostSword,
   type Smith,
   type Sword,
   type Venue,
 } from "./schema";
+import { normalizeForSearch } from "./normalize";
 import { exhibitionStatus } from "./status";
 
-export type DataFile = "venues.json" | "smiths.json" | "swords.json" | "exhibitions.json" | "famous-swords.json";
+export type DataFile = "venues.json" | "smiths.json" | "swords.json" | "exhibitions.json" | "famous-swords.json" | "lost-swords.json";
 
 export interface Issue {
   file: DataFile | "data/*.json";
@@ -35,6 +38,8 @@ export interface RawData {
   exhibitions: unknown;
   /** data/famous-swords.json。省略すると確認しない（自動抽出の検証では扱わないため） */
   famousSwords?: unknown;
+  /** data/lost-swords.json（D-069）。省略すると確認しない */
+  lostSwords?: unknown;
 }
 
 export const ID_PATTERN = /^[a-z0-9-]+$/;
@@ -165,6 +170,25 @@ function checkFamousSwords(raw: unknown, swordIds: ReadonlySet<string>, errors: 
   }
 }
 
+/**
+ * 失われた刀などの、検索の答え（D-069）。
+ * 名前か別名が登録済みの刀と同じなら、登録済みの刀を「失われた」と案内しかねないので、警告する。
+ */
+function checkLostSwords(raw: unknown, swords: readonly Sword[], venueIds: ReadonlySet<string>, errors: Issue[], warnings: Issue[]): void {
+  const file = "lost-swords.json" as const;
+  const { items, rawItems } = parseArray<LostSword>(file, raw, lostSwordSchema, errors);
+  checkIds(file, rawItems, errors);
+  const registered = new Map(swords.flatMap((s) => [s.go ?? "", ...s.aliases].filter(Boolean).map((name) => [normalizeForSearch(name), s.id] as const)));
+  for (const lost of items) {
+    const at = { file, target: lost.id };
+    for (const copy of lost.copies ?? []) checkRef(venueIds, copy.venue_id, at, "copies の館", errors);
+    for (const name of [lost.name, ...lost.aliases]) {
+      const swordId = registered.get(normalizeForSearch(name));
+      if (swordId) warnings.push({ ...at, message: `「${name}」は、登録済みの刀（${swordId}）の号か別名と同じです。別の刀かどうかを確かめてください（D-069）` });
+    }
+  }
+}
+
 export function validateData(raw: RawData, today: IsoDate): ValidationResult {
   const errors: Issue[] = [];
   const warnings: Issue[] = [];
@@ -186,6 +210,7 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
   const swordIds = idSet(swords.rawItems);
 
   if (raw.famousSwords !== undefined) checkFamousSwords(raw.famousSwords, swordIds, errors);
+  if (raw.lostSwords !== undefined) checkLostSwords(raw.lostSwords, swords.items, venueIds, errors, warnings);
 
   for (const venue of venues.items) {
     checkConfirmedSources("venues.json", venue, errors, warnings);

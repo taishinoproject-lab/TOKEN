@@ -1,7 +1,9 @@
 // 検索用のインデックス（data-model.md §10）。ビルド時に /search-index.json として出力する。
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
+import lostSwordsData from "../../data/lost-swords.json";
 import { todayJst } from "../lib/date";
+import { lostSwordSchema } from "../lib/schema";
 import { buildSearchIndex } from "../lib/search";
 import { toSearchDisplay } from "../lib/search-display";
 
@@ -11,7 +13,9 @@ export const GET: APIRoute = async () => {
   const exhibitions = (await getCollection("exhibitions")).map((e) => e.data);
   const venues = (await getCollection("venues")).map((e) => e.data);
   const display = toSearchDisplay(exhibitions, venues, todayJst());
-  return new Response(JSON.stringify(buildSearchIndex(swords, smiths, display)), {
+  // 失われた刀など（D-069）は検索でだけ使うので、content collection にはしない
+  const lostSwords = lostSwordSchema.array().parse(lostSwordsData);
+  return new Response(JSON.stringify(buildSearchIndex(swords, smiths, display, lostSwords)), {
     headers: { "Content-Type": "application/json; charset=utf-8" },
   });
 };
