@@ -2,7 +2,7 @@
 // 今日の日付（日本時間）を引数で受け取り、ビルド時とブラウザ側の両方で同じ関数を使う。
 import { daysBetween, formatMonthDayJa, type IsoDate } from "./date";
 import { catalogSwordName } from "./display-name";
-import type { Exhibit, Exhibition, Sword, Venue } from "./schema";
+import type { Exhibit, Exhibition, Smith, Sword, Venue } from "./schema";
 import { compareEndDates, exhibitionStatus, swordStatus, type ExhibitionStatus } from "./status";
 
 export interface NewsOptions {
@@ -43,12 +43,13 @@ export interface NewsItem {
 export function famousExhibits(
   ex: Pick<Exhibition, "exhibits">,
   swordById: ReadonlyMap<string, Sword>,
+  smiths: readonly Smith[],
   famousIds: readonly string[],
 ): FamousExhibits {
   const shown = new Set(ex.exhibits.map((e) => e.sword_id));
   const famousSwords = famousIds.flatMap((id) => {
     const sword = shown.has(id) ? swordById.get(id) : undefined;
-    return sword ? [{ id, name: catalogSwordName(sword).heading }] : [];
+    return sword ? [{ id, name: catalogSwordName(sword, smiths).heading }] : [];
   });
   const famousInExhibition = new Set(famousSwords.map((s) => s.id));
   return {
@@ -64,6 +65,7 @@ export function toNewsExhibitions(
   exhibitions: readonly Exhibition[],
   venues: readonly Venue[],
   swords: readonly Sword[],
+  smiths: readonly Smith[],
   famousIds: readonly string[],
   buildToday: IsoDate,
 ): NewsExhibition[] {
@@ -85,7 +87,7 @@ export function toNewsExhibitions(
         added_at: ex.added_at,
         venueName: venue ? `${venue.name}${ex.room ? ` ${ex.room}` : ""}` : ex.venue_id,
         area: venue ? `${venue.prefecture}${venue.city}` : "",
-        ...famousExhibits(ex, swordById, famousIds),
+        ...famousExhibits(ex, swordById, smiths, famousIds),
       },
     ];
   });

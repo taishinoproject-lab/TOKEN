@@ -227,12 +227,18 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
       checkRef(smithIds, a.smith_id, at, "attributions の刀匠", errors);
     }
     checkRef(venueIds, sword.holder_venue_id, at, "holder_venue_id の館", errors);
+    // 号ではない名称（D-063）
+    if (sword.formal_name) {
+      const unsigned = sword.mei === "無銘" || sword.mei_kind === "無銘" || sword.mei === "不明";
+      if (sword.go || !unsigned) errors.push({ ...at, message: "formal_name は、号がなく、無銘か銘の分からない刀だけに付けます（D-063）" });
+      if (sword.aliases.includes(sword.formal_name)) errors.push({ ...at, message: `formal_name の「${sword.formal_name}」が aliases にもあります（D-063）` });
+    }
     // 検索でだけ使う読み（D-055）
-    const hasName = Boolean(sword.go) || sword.aliases.length > 0 || Boolean(sword.search_terms);
+    const hasName = Boolean(sword.go) || Boolean(sword.formal_name) || sword.aliases.length > 0 || Boolean(sword.search_terms);
     const knownReadings = new Set([sword.go_reading]);
     for (const { reading, identified_by } of sword.search_readings ?? []) {
       if (!hasName && !identified_by) {
-        errors.push({ ...at, message: `呼び名（go・aliases・search_terms）のない刀の search_readings「${reading}」には、この刀を指すと分かる根拠（identified_by）が必要です（D-055）` });
+        errors.push({ ...at, message: `呼び名（go・formal_name・aliases・search_terms）のない刀の search_readings「${reading}」には、この刀を指すと分かる根拠（identified_by）が必要です（D-055）` });
       }
       if (knownReadings.has(reading)) {
         errors.push({ ...at, message: `search_readings の「${reading}」が、go_reading かほかの読みと重なっています（D-055）` });

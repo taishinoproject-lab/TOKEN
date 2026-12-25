@@ -110,7 +110,7 @@ interface SwordItemProps {
 export function SwordItem({ hit, line, featured = false, inPrefecture = false }: SwordItemProps) {
   const { sword, alias, viaTerm } = hit;
   if (featured) {
-    const label = viaTerm ? "この呼び名で探されることのある刀" : alias ? `別名 ${alias}` : "号・別名が一致した刀";
+    const label = viaTerm ? "この呼び名で探されることのある刀" : alias ? `別名 ${alias}` : "名前が一致した刀";
     return (
       <li className="search-featured">
         <p className="search-featured-label">{label}</p>

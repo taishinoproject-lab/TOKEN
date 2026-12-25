@@ -651,7 +651,7 @@ describe("SwordItem（検索結果の刀）", () => {
   });
 
   it("別名で見つかったときは、強調表示では札に、一覧では名前の横に、その別名を出す", () => {
-    expect(show({}, true)).toContain("号・別名が一致した刀架空丸");
+    expect(show({}, true)).toContain("名前が一致した刀架空丸");
     expect(show({ alias: "髭架空" }, true)).toBe("別名 髭架空架空丸太刀 銘 架空予定なし");
     expect(show({ alias: "髭架空" })).toBe("架空丸別名 髭架空　太刀 銘 架空予定なし");
   });

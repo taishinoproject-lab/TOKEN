@@ -20,7 +20,7 @@ const smithById = new Map(smiths.map((s) => [s.id, s]));
 
 // よく知られた別名（髭切など）を、目録でも分かるようにする。号と表記が違うだけの別名（小竜景光など）は省く
 const aliasNote = (sword: (typeof swords)[number]) => {
-  const shown = new Set([normalizeForSearch(sword.go ?? "")]);
+  const shown = new Set([normalizeForSearch(sword.go ?? sword.formal_name ?? "")]);
   const names = sword.aliases.filter((a) => {
     const key = normalizeForSearch(a);
     if (shown.has(key) || !/\p{Script=Han}/u.test(a)) return false;
@@ -38,9 +38,9 @@ const exhibitions = toNowExhibitions(
 );
 
 const rows: IndexSword[] = [...swords]
-  .sort((a, b) => compareSwordsForIndex(a, b, (s) => catalogSwordName(s).heading))
+  .sort((a, b) => compareSwordsForIndex(a, b, (s) => catalogSwordName(s, smiths).heading))
   .map((sword) => {
-    const name = catalogSwordName(sword);
+    const name = catalogSwordName(sword, smiths);
     return {
       id: sword.id,
       heading: name.heading,

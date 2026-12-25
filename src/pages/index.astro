@@ -22,11 +22,11 @@ import { swordImageAsset } from "../lib/sword-images";
 // 導入部に写真を出す刀。写真（image）が登録されていなければ、写真なしで組む
 const heroSword = (await getEntry("swords", HERO_SWORD_ID))?.data;
 
+const smiths = (await getCollection("smiths")).map((e) => e.data);
 // 刀剣の目録と同じ並び（五十音順）にしておく。同じ日に終わる刀の順が、「すべて見る」の先の目録とそろう
 const swords = (await getCollection("swords"))
   .map((e) => e.data)
-  .sort((a, b) => compareSwordsForIndex(a, b, (s) => catalogSwordName(s).heading));
-const smiths = (await getCollection("smiths")).map((e) => e.data);
+  .sort((a, b) => compareSwordsForIndex(a, b, (s) => catalogSwordName(s, smiths).heading));
 const venues = (await getCollection("venues")).map((e) => e.data);
 const buildToday = todayJst();
 
@@ -46,7 +46,7 @@ const nowSwords: NowSword[] = sortByFame(
   famous.sword_ids,
 ).map((s) => {
   // 号がない刀は、見出しを「種別＋銘の先頭の部分」にする（銘の全文は刀剣詳細で出す）
-  const name = catalogSwordName(s);
+  const name = catalogSwordName(s, smiths);
   return {
     id: s.id,
     heading: name.heading,
@@ -80,7 +80,7 @@ const photos: PhotoSword[] = await Promise.all(
     .filter((s) => s.id !== HERO_SWORD_ID && (exhibitedSwordIds.has(s.id) || photoRest.includes(s)))
     .map(async (s) => {
       const image = await getImage({ src: swordImageAsset(s.image!), format: "webp", widths: [640, 1100] });
-      const name = catalogSwordName(s);
+      const name = catalogSwordName(s, smiths);
       return {
         id: s.id,
         heading: name.heading,
@@ -107,10 +107,10 @@ const photos: PhotoSword[] = await Promise.all(
       heroSword?.image && (
         <BladePhoto
           image={heroSword.image}
-          alt={`${catalogSwordName(heroSword).heading}の刀身の全体`}
+          alt={`${catalogSwordName(heroSword, smiths).heading}の刀身の全体`}
           sizes="(min-width: 1400px) 1500px, (min-width: 768px) 108vw, 230vw"
           eager
-          label={`${catalogSwordName(heroSword).heading}（${heroSword.holder_text}蔵）　`}
+          label={`${catalogSwordName(heroSword, smiths).heading}（${heroSword.holder_text}蔵）　`}
         />
       )
     }
