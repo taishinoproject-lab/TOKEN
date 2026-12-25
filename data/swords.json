@@ -8002,6 +8002,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、ふくやま美術館の春季所蔵品展で展示されました。",
+      "source_urls": [
+        "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/149891",
     "sources": [
       {
@@ -8025,6 +8031,11 @@
         "url": "https://nact.jp/artcommons/user/detail/72879",
         "title": "国立新美術館「アートコモンズ」特別展「名刀 江雪左文字」（2023年、ふくやま美術館）の概要（徳川頼宣の初陣の話）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html",
+        "title": "ふくやま美術館「小松安弘コレクション展示情報」（春季所蔵品展「ベストセレクション」2025年4月3日〜6月29日に「国宝「太刀 銘筑州住左（号江雪左文字）」」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -8076,6 +8087,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、大阪市立美術館の「日本国宝展」に出品されました。",
+      "source_urls": [
+        "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/203679",
     "sources": [
       {
@@ -8103,6 +8120,11 @@
       {
         "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
         "title": "ふくやま美術館「小松安弘コレクション」（国宝 短刀 銘左／筑州住（号 じゅらく（太閤左文字）））（号の由来、豊臣秀吉から井上家までの伝来、姿の特徴）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf",
+        "title": "大阪市立美術館「日本国宝展」出品作品リスト（2025年4月26日〜6月15日。「短刀 銘左／筑州住（号じゅらく（太閤左文字））」広島・ふくやま美術館（小松安弘コレクション）。全会期の展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -8154,6 +8176,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、ふくやま美術館の春季所蔵品展で展示されました。",
+      "source_urls": [
+        "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/148378",
     "sources": [
       {
@@ -8178,6 +8206,11 @@
         "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html",
         "title": "福山市「小松安弘コレクションについて」（会津新藤五の伝来。徳川綱吉への献上と、宝永4年の贈り物）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/201121.html",
+        "title": "ふくやま美術館「小松安弘コレクション展示情報」（春季所蔵品展「ベストセレクション」2025年4月3日〜6月29日に「国宝「短刀 銘国光（名物会津新藤五）」」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -10908,6 +10941,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "徳川ミュージアムの2025年と2026年の展覧会で、主な展示品に挙げられていました。",
+      "source_urls": [
+        "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
+        "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/"
+      ]
+    },
     "sources": [
       {
         "url": "https://online.bunka.go.jp/heritages/detail/238448",
@@ -10919,6 +10959,16 @@
         "url": "https://www.tokugawa.gr.jp/study/research/token/",
         "title": "徳川ミュージアム「刀剣プロジェクト」（関東大震災での被災、2018年に写しが完成したこと）",
         "retrieved_at": "2026-12-23"
+      },
+      {
+        "url": "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
+        "title": "徳川ミュージアム「2025年展覧会のご案内「水戸徳川家名宝展-學び-」」（2025年1月4日〜12月7日。第三室に「刀 燭台切 光忠作」と、宮入法廣による再現作）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/",
+        "title": "徳川ミュージアム「2026企画展 水戸徳川家名宝展ー伝えるー」（主な展示品に「刀 銘 燭台切光忠」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -13640,6 +13690,13 @@
     "designation": "不明",
     "holder_text": "徳川ミュージアム",
     "story": "この刀で斬られた人が、八丁（約900メートル）も歩き、そこでやっと倒れたという伝説がある。名前は、ここから付いたとされる。",
+    "access_note": {
+      "text": "徳川ミュージアムの2025年と2026年の展覧会で、主な展示品に挙げられていました。",
+      "source_urls": [
+        "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
+        "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/"
+      ]
+    },
     "sources": [
       {
         "url": "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
@@ -13650,6 +13707,11 @@
         "url": "https://www.city.mito.lg.jp/site/kankouinfo/116275.html",
         "title": "水戸市「【徳川ミュージアム】2026企画展「水戸徳川家名宝展―伝える―」開催のお知らせ」（号の読み「はっちょうねんぶつ」、号の由来の伝説、「古備前の名刀」）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/",
+        "title": "徳川ミュージアム「2026企画展 水戸徳川家名宝展ー伝えるー」（主な展示品に「太刀 銘 八丁念仏」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
