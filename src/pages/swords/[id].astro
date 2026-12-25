@@ -71,7 +71,7 @@ const holderTag = holderLine(sword.holder_text);
 // 共有の本文に使う項目。長い銘は目録と同じ短い見出しにし、未確認の所蔵先は出さない
 const share: SwordShareInput = {
   swordId: sword.id,
-  name: catalogSwordName(sword).heading,
+  name: catalogSwordName(sword, smiths).heading,
   holder: sword.confidence === "unverified" ? null : holderTag,
   exhibitions: exhibitionViews.map(({ id, title, start_date, end_date, status, periods, exhibits, venue, confidence }) => ({
     id, title, start_date, end_date, status, periods, exhibits, confidence, venueName: venue?.name ?? "",
@@ -134,7 +134,7 @@ const ld = site
       smiths,
       events: exhibitions
         .filter((ex) => ["ongoing", "upcoming"].includes(exhibitionStatus(ex, today)))
-        .map((ex) => exhibitionLd({ ...ex, exhibits: ex.exhibits.filter((e) => e.sword_id === sword.id) }, venues.find((v) => v.id === ex.venue_id), [sword], site))
+        .map((ex) => exhibitionLd({ ...ex, exhibits: ex.exhibits.filter((e) => e.sword_id === sword.id) }, venues.find((v) => v.id === ex.venue_id), [sword], smiths, site))
         .filter((e) => e !== null),
       photo: ldPhoto
         ? { url: new URL(ldPhoto.src, site).href, width: Number(ldPhoto.attributes.width), height: Number(ldPhoto.attributes.height) }
@@ -175,7 +175,7 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
       </nav>
       <div class="head">
         {/* 号のない刀は、見出しが長い銘になるので、小さめに組む */}
-        <h1 data-long={[...name.heading].length > 10 ? "" : undefined}>{name.heading}</h1>
+        <h1 data-long={[...name.heading].length > 10 ? "" : undefined} data-words={name.heading.includes(" 無銘") ? "" : undefined}>{name.heading}</h1>
         {go && sword.go_reading && <p class="yomi">{sword.go_reading}</p>}
         {name.subtitle && <p class="sub">{name.subtitle}</p>}
         <ul class="tags">

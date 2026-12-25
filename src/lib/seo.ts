@@ -183,7 +183,7 @@ export function venueLd(venue: Venue, site: URL): JsonLd {
 const EVENT_STATUS = { cancelled: "EventCancelled", postponed: "EventPostponed" } as const;
 
 /** 展覧会。未確認のもの、始まりの日を持たない常設展示、館の登録がないものは null */
-export function exhibitionLd(ex: Exhibition, venue: Venue | undefined, swords: readonly Sword[], site: URL): JsonLd | null {
+export function exhibitionLd(ex: Exhibition, venue: Venue | undefined, swords: readonly Sword[], smiths: readonly Smith[], site: URL): JsonLd | null {
   if (ex.confidence === "unverified" || ex.permanent || !venue) return null;
   const url = abs(`/exhibitions/${ex.id}`, site);
   const works = [...new Set(ex.exhibits.map((e) => e.sword_id))]
@@ -206,7 +206,7 @@ export function exhibitionLd(ex: Exhibition, venue: Venue | undefined, swords: r
       workFeatured: works.map((s) => ({
         "@type": "VisualArtwork",
         "@id": `${abs(`/swords/${s.id}`, site)}#sword`,
-        name: s.go?.trim() || bladeAndMei(s),
+        name: swordDisplayName(s, smiths).heading,
         url: abs(`/swords/${s.id}`, site),
       })),
     }),
@@ -225,7 +225,7 @@ export function swordLd(opts: {
   const url = abs(`/swords/${sword.id}`, site);
   const name = swordDisplayName(sword, smiths);
   const confirmed = sword.confidence === "confirmed";
-  const alternate = [...new Set([sword.go ? bladeAndMei(sword) : null, sword.go_reading, ...sword.aliases])].filter((n): n is string => Boolean(n) && n !== name.heading);
+  const alternate = [...new Set([sword.go || sword.formal_name ? bladeAndMei(sword) : null, sword.go_reading, ...sword.aliases])].filter((n): n is string => Boolean(n) && n !== name.heading);
   // 作者として書くのは、銘のある刀匠だけ。極め・伝は、作者と言い切れない
   const makers = sword.attributions
     .filter((a) => a.basis === "在銘")

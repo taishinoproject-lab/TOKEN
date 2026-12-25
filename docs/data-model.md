@@ -151,13 +151,14 @@ interface Sword {
   id: string;                   // 例: "hocho-masamune"。号があれば号のローマ字、なければ "刀匠-特徴-連番"
   go: string | null;            // 号: "庖丁正宗"。号がなければ null
   go_reading: string | null;    // "ほうちょうまさむね"。画面に出すので、公的なページなど sources で確かめたものだけ
+  formal_name?: string;         // 号ではないが、国の指定や所蔵館が使う名称: "沃懸地獅子文毛抜形太刀"。号がなく、無銘か銘の分からない刀だけに入れ、見出しに使う（D-063）
   aliases: string[];            // 号以外の呼び名: 髭切 → ["鬼切丸", "友切", "獅子ノ子"]
   search_readings?: {           // 検索でだけ使う、号・別名などの読み（D-055）。画面には出さない
     reading: string;            //   ひらがな: "ひげきり"
     source_url: string;         //   読みを確かめたページ。画面に出る sources には混ぜない
     source_text: string;        //   そのページでの読みの表記: "髭切（ひげきり）"、"Sōza Samonji"
     retrieved_at: string;       //   確かめた日
-    identified_by?: { text: string; source_url: string };  // 呼び名（go・aliases・search_terms）のない刀では必須。この1口を指すと分かる根拠と、公的なページ
+    identified_by?: { text: string; source_url: string };  // 呼び名（go・formal_name・aliases・search_terms）のない刀では必須。この1口を指すと分かる根拠と、公的なページ
   }[];
   search_terms?: string[];      // 検索でだけ使う呼び名（D-035）。画面には出さない。name_note が必要
   name_note?: string;           // 呼び名についての短い説明（根拠は sources に入れる）
@@ -198,10 +199,12 @@ interface Sword {
 
 ### 6.1 表示名は組み立てて作る
 
-表示名は `blade_type`、`mei_kind`、`mei`、`go` から組み立てる。データとして別に持たない。
+表示名は `go`、`formal_name`、`blade_type`、`mei_kind`、`mei`、`attributions` から組み立てる（`src/lib/display-name.ts`、D-063）。組み立てた結果はデータに持たない。
 
 - 号がある刀: **見出しは号**（例：「三日月宗近」）。副題に「太刀 銘 三条」。
-- 号がない刀: **見出しは「種別＋銘」**（例：「太刀 銘 信房作」）。副題に刀匠名。
+- 号はないが、国の指定や所蔵館の名称（`formal_name`）がある刀: **見出しはその名称**（例：「沃懸地獅子文毛抜形太刀」）。副題に「太刀 無銘」（銘が分からなければ「太刀」）。無銘か、銘の分からない刀だけに付ける。
+- どちらもない刀: **見出しは「種別＋銘」**（例：「太刀 銘 信房作」）。副題に刀匠名。
+- どちらもない無銘の刀: **見出しに刀匠を添える**。言い伝え（`伝`）なら「刀 無銘 伝正宗」、鑑定（`極め`）なら「刀 無銘 正宗」とし、副題に「正宗（極め）」。刀匠が分からなければ「刀 無銘」。
 
 ### 6.2 現行データからの移行で判明した注意点
 
@@ -309,7 +312,7 @@ interface Exhibit {
 
 | 対象 | 項目 |
 |---|---|
-| 刀剣 | `go`、`go_reading`、`aliases`、`search_readings` の読み、`search_terms`、`mei`、組み立てた表示名 |
+| 刀剣 | `go`、`go_reading`、`formal_name`、`aliases`、`search_readings` の読み、`search_terms`、`mei`、組み立てた表示名 |
 | 刀匠 | `name`、`reading`、`aliases`、`school`（流派単位の登録も、刀匠として検索される） |
 
 ### 10.2 表記ゆれの吸収（正規化）
@@ -415,7 +418,8 @@ interface Exhibit {
 - 館に `lat` / `lng` がない。展覧会に `official_url` がない
 - `confidence: "confirmed"` なのに `sources` が空になっている
 - 公開についての案内（`access_note`）が60字を超えている、`source_urls` が空、または同じ刀の `sources` にない URL がある（D-056）
-- 呼び名（`go`・`aliases`・`search_terms`）のない刀の検索用の読み（`search_readings`）に、その刀を指すと分かる根拠（`identified_by`）がない。読みに、ひらがな以外の文字が入っている。根拠（`source_url` など）がない。`go_reading` やほかの読みと重なっている（D-055）
+- `formal_name` が、号のある刀か、銘のある刀に付いている。`aliases` にも同じ名称がある（D-063）
+- 呼び名（`go`・`formal_name`・`aliases`・`search_terms`）のない刀の検索用の読み（`search_readings`）に、その刀を指すと分かる根拠（`identified_by`）がない。読みに、ひらがな以外の文字が入っている。根拠（`source_url` など）がない。`go_reading` やほかの読みと重なっている（D-055）
 
 警告（ビルドは通すが一覧で表示する）:
 

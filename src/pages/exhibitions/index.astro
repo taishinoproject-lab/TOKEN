@@ -26,12 +26,13 @@ const ENDED_LIMIT = 6;
 
 const venues = (await getCollection("venues")).map((e) => e.data);
 const venueById = new Map(venues.map((v) => [v.id, v]));
+const smiths = (await getCollection("smiths")).map((e) => e.data);
 const swordById = new Map((await getCollection("swords")).map((e) => [e.id, e.data]));
 const exhibitions: IndexExhibition[] = (await getCollection("exhibitions"))
   .map((e) => e.data)
   .map((ex) => {
     const venue = venueById.get(ex.venue_id);
-    const shown = famousExhibits(ex, swordById, famous.sword_ids);
+    const shown = famousExhibits(ex, swordById, smiths, famous.sword_ids);
     return {
       id: ex.id,
       title: ex.title,

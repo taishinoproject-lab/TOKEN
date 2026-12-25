@@ -111,11 +111,11 @@ describe("toNewsExhibitions", () => {
   };
   const venue = { id: "v", name: "A館", prefecture: "東京都", city: "台東区" } as Venue;
   const swords = [
-    { id: "s1", go: "甲丸", blade_type: "太刀", mei: "甲" },
-    { id: "s2", go: null, blade_type: "刀", mei: "無銘" },
-    { id: "s3", go: "丙丸", blade_type: "刀", mei: "丙" },
-  ] as Sword[];
-  const run = (over: Partial<Exhibition> = {}) => toNewsExhibitions([{ ...exhibition, ...over }], [venue], swords, ["s1", "s2"], TODAY);
+    { id: "s1", go: "甲丸", blade_type: "太刀", mei: "甲", attributions: [] },
+    { id: "s2", go: null, blade_type: "刀", mei: "無銘", attributions: [] },
+    { id: "s3", go: "丙丸", blade_type: "刀", mei: "丙", attributions: [] },
+  ] as unknown as Sword[];
+  const run = (over: Partial<Exhibition> = {}) => toNewsExhibitions([{ ...exhibition, ...over }], [venue], swords, [], ["s1", "s2"], TODAY);
 
   it("有名な刀だけを、有名な刀の並びの順で持つ", () => {
     expect(run()).toEqual([

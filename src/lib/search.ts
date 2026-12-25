@@ -98,7 +98,7 @@ const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[
 ];
 
 type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
-type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"> &
+type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "formal_name" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"> &
   Partial<Pick<Sword, "sources">>;
 
 /**
@@ -140,7 +140,7 @@ export function buildSearchIndex(
   const smithNameById = new Map(smiths.map((s) => [s.id, smithDisplayName(s)]));
   // 号がない刀は、目録と同じく銘の先頭だけを見出しにする（銘の全文は照合にだけ使う）
   const looks = swords.map((sw) => {
-    const name = catalogSwordName(sw);
+    const name = catalogSwordName(sw, smiths);
     // 刀匠は名前で比べる（同じ名前の別の刀匠〔古備前と古青江の正恒など〕は、画面では見分けられないため）
     const by = sw.attributions.map((a) => [smithNameById.get(a.smith_id), a.basis]);
     return { ...name, key: JSON.stringify([name.heading, name.subtitle, by]) };
@@ -175,7 +175,7 @@ export function buildSearchIndex(
           smith_name: smithNameById.get(a.smith_id) ?? null,
           basis: a.basis,
         })),
-        goKeys: uniqueNonEmpty([sw.go, sw.go_reading, ...sw.aliases, ...(sw.search_readings ?? []).map((r) => r.reading)]),
+        goKeys: uniqueNonEmpty([sw.go, sw.go_reading, sw.formal_name, ...sw.aliases, ...(sw.search_readings ?? []).map((r) => r.reading)]),
         ...(aliasNames ? { aliasNames } : {}),
         ...(sw.search_terms ? { termKeys: uniqueNonEmpty(sw.search_terms) } : {}),
         ...(sw.name_note ? { nameNote: sw.name_note } : {}),

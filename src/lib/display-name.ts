@@ -2,13 +2,13 @@
 import type { AttributionBasis, Smith, Sword } from "./schema";
 
 export interface SwordDisplayName {
-  /** 見出し。号があれば号、なければ「種別＋銘」 */
+  /** 見出し。号、国の指定などの名称（formal_name）、「種別＋銘」の順に選ぶ。無銘なら、鑑定や言い伝えの刀匠を添える（D-063） */
   heading: string;
-  /** 副題。号があれば「種別＋銘」、なければ刀匠名 */
+  /** 副題。号か名称があれば「種別＋銘」、なければ刀匠名 */
   subtitle: string;
 }
 
-type SwordNameFields = Pick<Sword, "go" | "blade_type" | "mei" | "mei_kind" | "attributions">;
+type SwordNameFields = Pick<Sword, "go" | "formal_name" | "blade_type" | "mei" | "mei_kind" | "attributions">;
 type SmithNameFields = Pick<Smith, "id" | "name" | "kind">;
 
 /** 刀匠の表示名。流派単位の登録（kind: "school"、D-012）は「福岡一文字派（流派）」のように示す。 */
@@ -57,13 +57,32 @@ export function smithNames(sword: Pick<Sword, "attributions">, smiths: readonly 
     .join("・");
 }
 
+const isUnsigned = (sword: Pick<Sword, "mei" | "mei_kind">) => sword.mei.trim() === "無銘" || sword.mei_kind === "無銘";
+
+/** 号か、号ではないが広く使われる名称（国の指定の名称など） */
+const properName = (sword: Pick<Sword, "go" | "formal_name">) => sword.go?.trim() || sword.formal_name?.trim() || null;
+
+/**
+ * 号のない刀の「種別＋銘」。無銘の刀は、「刀 無銘」だけでは見分けられないので、
+ * 文化庁や館の書き方にならい、鑑定なら「刀 無銘 正宗」、言い伝えなら「刀 無銘 伝正宗」のように刀匠を添える（D-063）。
+ */
+function bladeMeiAndMaker(sword: SwordNameFields, smiths: readonly SmithNameFields[]): string {
+  const base = bladeAndMei(sword);
+  if (!isUnsigned(sword)) return base;
+  const makers = sword.attributions.flatMap((a) => {
+    const smith = smiths.find((s) => s.id === a.smith_id);
+    return smith ? [a.basis === "伝" ? `伝${smith.name}` : smith.name] : [];
+  });
+  return makers.length > 0 ? `${base} ${makers.join("・")}` : base;
+}
+
 export function swordDisplayName(sword: SwordNameFields, smiths: readonly SmithNameFields[]): SwordDisplayName {
-  const bladeMei = bladeAndMei(sword);
-  const go = sword.go?.trim();
-  if (go) {
-    return { heading: go, subtitle: bladeMei };
-  }
-  return { heading: bladeMei, subtitle: smithNames(sword, smiths) };
+  const proper = properName(sword);
+  if (proper) return { heading: proper, subtitle: bladeAndMei(sword) };
+  const heading = bladeMeiAndMaker(sword, smiths);
+  // 「伝正宗」まで見出しに出した刀は、副題で同じことをくり返さない。鑑定の刀匠は、「（極め）」と添えるために残す
+  const repeated = isUnsigned(sword) && sword.attributions.every((a) => a.basis === "伝");
+  return { heading, subtitle: repeated ? "" : smithNames(sword, smiths) };
 }
 
 /** 目録の見出しに出す銘の最大の文字数（省略記号を含む） */
@@ -84,12 +103,12 @@ export function meiHead(mei: string): string {
 }
 
 /**
- * 目録（一覧）での刀の名前。号があれば号と「種別＋銘」（銘は全文）。
- * 号がなければ「種別＋銘の先頭の部分」（meiHead）だけにして、見出しが何行にもならないようにする。
+ * 目録（一覧）での刀の名前。号か名称があれば、それと「種別＋銘」（銘は全文）。
+ * なければ「種別＋銘の先頭の部分」（meiHead）だけにして、見出しが何行にもならないようにする。無銘の刀は、詳細と同じ見出しにする。
  * 刀匠は目録の刀匠の列に出すので、号がない刀の副題は空にする。
  */
-export function catalogSwordName(sword: Pick<Sword, "go" | "blade_type" | "mei" | "mei_kind">): SwordDisplayName {
-  const go = sword.go?.trim();
-  if (go) return { heading: go, subtitle: bladeAndMei(sword) };
-  return { heading: bladeAndMei({ ...sword, mei: meiHead(sword.mei) }), subtitle: "" };
+export function catalogSwordName(sword: SwordNameFields, smiths: readonly SmithNameFields[]): SwordDisplayName {
+  const proper = properName(sword);
+  if (proper) return { heading: proper, subtitle: bladeAndMei(sword) };
+  return { heading: bladeMeiAndMaker({ ...sword, mei: meiHead(sword.mei) }, smiths), subtitle: "" };
 }

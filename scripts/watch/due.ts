@@ -25,7 +25,7 @@ if (!Number.isInteger(within) || within < 0) throw new Error("--within には 0 
 
 const readJson = (...path: string[]): unknown => JSON.parse(readFileSync(resolve(root, ...path), "utf-8"));
 const { items } = watchFileSchema.parse(readJson("crawl", "watch.json"));
-const swords = readJson("data", "swords.json") as { id: string; go: string | null; mei: string }[];
+const swords = readJson("data", "swords.json") as { id: string; go: string | null; formal_name?: string; mei: string }[];
 const exhibitions = readJson("data", "exhibitions.json") as ExhibitionForStatus[];
 const famous = readJson("data", "famous-swords.json") as { sword_ids: string[] };
 
@@ -35,7 +35,7 @@ const markdown = buildDueMarkdown({
   today,
   items: due,
   uncovered,
-  swordNames: new Map(swords.map((s) => [s.id, s.go ?? `銘 ${s.mei}`])),
+  swordNames: new Map(swords.map((s) => [s.id, s.go ?? s.formal_name ?? `銘 ${s.mei}`])),
 });
 
 console.log(markdown || `${today} に見るものはありません。`);

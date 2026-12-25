@@ -70,7 +70,7 @@ const rows: CatalogRow[] = exhibits.map((exhibit, i) => {
     const smith = smithById.get(a.smith_id);
     return smith ? [{ name: smithDisplayName(smith), href: `/smiths/${smith.id}`, basis: a.basis }] : [];
   });
-  const name = sword ? catalogSwordName(sword) : null;
+  const name = sword ? catalogSwordName(sword, smiths) : null;
   return {
     key: `${i}-${exhibit.label}`,
     heading: name ? name.heading : exhibit.label,
@@ -125,7 +125,7 @@ const hostOf = (url: string) => new URL(url).hostname;
   width="full"
   current="exhibitions"
   description={exhibitionDescription(ex, venue, swords)}
-  jsonLd={[Astro.site ? exhibitionLd(ex, venue, swords, Astro.site) : null]}
+  jsonLd={[Astro.site ? exhibitionLd(ex, venue, swords, smiths, Astro.site) : null]}
   modified={ex.verified_at}
 >
   <div class="wrap">

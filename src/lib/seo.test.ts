@@ -70,7 +70,7 @@ describe("distinctTitles", () => {
 
 describe("exhibitionLd", () => {
   it("会期、会場、出品を入れる", () => {
-    expect(exhibitionLd(ex, venue, [sword], site)).toMatchObject({
+    expect(exhibitionLd(ex, venue, [sword], [], site)).toMatchObject({
       "@type": "ExhibitionEvent",
       startDate: "2026-12-01",
       endDate: "2027-01-10",
@@ -80,12 +80,12 @@ describe("exhibitionLd", () => {
     });
   });
   it("終了日が未定なら endDate を書かない。中止は中止と書く", () => {
-    expect(exhibitionLd({ ...ex, end_date: null }, venue, [], site)).not.toHaveProperty("endDate");
-    expect(exhibitionLd({ ...ex, status: "cancelled" }, venue, [], site)?.eventStatus).toBe("https://schema.org/EventCancelled");
+    expect(exhibitionLd({ ...ex, end_date: null }, venue, [], [], site)).not.toHaveProperty("endDate");
+    expect(exhibitionLd({ ...ex, status: "cancelled" }, venue, [], [], site)?.eventStatus).toBe("https://schema.org/EventCancelled");
   });
   it("未確認の展覧会と常設展示は入れない", () => {
-    expect(exhibitionLd({ ...ex, confidence: "unverified" }, venue, [], site)).toBeNull();
-    expect(exhibitionLd({ ...ex, permanent: true, end_date: null }, venue, [], site)).toBeNull();
+    expect(exhibitionLd({ ...ex, confidence: "unverified" }, venue, [], [], site)).toBeNull();
+    expect(exhibitionLd({ ...ex, permanent: true, end_date: null }, venue, [], [], site)).toBeNull();
   });
 });
 

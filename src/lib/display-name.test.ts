@@ -33,12 +33,28 @@ describe("swordDisplayName（data-model.md §6.1）", () => {
     expect(name).toEqual({ heading: "太刀 銘 信房作", subtitle: "信房" });
   });
 
-  it("無銘の刀は「種別 無銘」とし、刀匠名に帰属の根拠を添える", () => {
+  it("無銘の刀は、言い伝えの刀匠を「伝」と添えて見出しに出す（D-063）", () => {
     const name = swordDisplayName(
       { ...base, blade_type: "刀", mei: "無銘", mei_kind: "無銘", attributions: [{ smith_id: "masamune", basis: "伝" }] },
       smiths,
     );
-    expect(name).toEqual({ heading: "刀 無銘", subtitle: "伝 正宗" });
+    expect(name).toEqual({ heading: "刀 無銘 伝正宗", subtitle: "" });
+  });
+
+  it("鑑定で極められた無銘の刀は、見出しに刀匠を添え、副題で極めと分かるようにする", () => {
+    const unsigned = { ...base, blade_type: "刀" as const, mei: "無銘", mei_kind: "無銘" };
+    expect(swordDisplayName({ ...unsigned, attributions: [{ smith_id: "masamune", basis: "極め" }] }, smiths)).toEqual({
+      heading: "刀 無銘 正宗",
+      subtitle: "正宗（極め）",
+    });
+    // 刀匠が分からない無銘の刀は、これまでどおり
+    expect(swordDisplayName({ ...unsigned, attributions: [] }, smiths)).toEqual({ heading: "刀 無銘", subtitle: "" });
+  });
+
+  it("号がなくても名称（formal_name）があれば、それを見出しにする", () => {
+    const sword = { ...base, formal_name: "架空文毛抜形太刀", mei: "無銘", mei_kind: "無銘", attributions: [] };
+    expect(swordDisplayName(sword, smiths)).toEqual({ heading: "架空文毛抜形太刀", subtitle: "太刀 無銘" });
+    expect(catalogSwordName(sword, smiths)).toEqual({ heading: "架空文毛抜形太刀", subtitle: "太刀 無銘" });
   });
 
   it("極めの刀匠には（極め）を付け、複数の帰属は「・」でつなぐ", () => {
@@ -119,16 +135,16 @@ describe("meiHead（目録の見出しの銘）", () => {
 describe("catalogSwordName（目録の名前）", () => {
   it("号がない刀は、種別＋銘の先頭の部分だけを見出しにし、副題は空", () => {
     expect(
-      catalogSwordName({ go: null, blade_type: "太刀", mei: "来孫太郎作／（花押）正応五□辰八月十三日以下不明", mei_kind: "銘" }),
+      catalogSwordName({ go: null, blade_type: "太刀", mei: "来孫太郎作／（花押）正応五□辰八月十三日以下不明", mei_kind: "銘", attributions: [] }, smiths),
     ).toEqual({ heading: "太刀 銘 来孫太郎作…", subtitle: "" });
-    expect(catalogSwordName({ go: null, blade_type: "刀", mei: "無銘", mei_kind: "無銘" })).toEqual({
+    expect(catalogSwordName({ go: null, blade_type: "刀", mei: "無銘", mei_kind: "無銘", attributions: [] }, smiths)).toEqual({
       heading: "刀 無銘",
       subtitle: "",
     });
   });
 
   it("号がある刀は、見出しが号、副題が種別＋銘（全文）", () => {
-    expect(catalogSwordName({ go: "三日月宗近", blade_type: "太刀", mei: "三条", mei_kind: "銘" })).toEqual({
+    expect(catalogSwordName({ go: "三日月宗近", blade_type: "太刀", mei: "三条", mei_kind: "銘", attributions: [] }, smiths)).toEqual({
       heading: "三日月宗近",
       subtitle: "太刀 銘 三条",
     });

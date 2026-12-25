@@ -8,7 +8,7 @@ import PageHeader from "../components/ui/PageHeader.astro";
 import ExhibitionTabs from "../components/ui/ExhibitionTabs.astro";
 import VisitNotebook from "../components/visits/VisitNotebook.tsx";
 import type { VisitExhibitionOption } from "../lib/visits";
-import { bladeAndMei, catalogSwordName, smithNames } from "../lib/display-name";
+import { catalogSwordName, swordDisplayName } from "../lib/display-name";
 import { todayJst } from "../lib/date";
 
 const venues = (await getCollection("venues")).map((e) => e.data);
@@ -22,7 +22,7 @@ const visitSwords = (exhibits: (typeof exhibitions)[number]["exhibits"]): VisitE
     const sword = id ? swords.get(id) : undefined;
     if (!sword) return [];
     const isGo = Boolean(sword.go?.trim());
-    return [{ id: sword.id, heading: catalogSwordName(sword).heading, isGo, sub: isGo ? bladeAndMei(sword) : smithNames(sword, smiths) }];
+    return [{ id: sword.id, heading: catalogSwordName(sword, smiths).heading, isGo, sub: swordDisplayName(sword, smiths).subtitle }];
   });
 // 訪剣帖で選べる展覧会（終了したものも含む）。表示と検索に必要な項目だけを埋め込む
 const visitOptions: VisitExhibitionOption[] = exhibitions.flatMap((ex) => {
