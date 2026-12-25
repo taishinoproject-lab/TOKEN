@@ -7,7 +7,7 @@ import ExhibitionStatusLabel from "./ExhibitionStatusLabel";
 import { NOW_LIMIT, NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
-import { PrefectureSection, SwordItem, VenueLinks, VenueSection } from "./Search";
+import { NotFound, PrefectureSection, SwordItem, VenueLinks, VenueSection } from "./Search";
 import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
 import { SwordLeadView } from "./SwordLead";
@@ -714,6 +714,23 @@ describe("館の名前で探した結果（D-068）", () => {
     expect(text(out)).toContain("館（12件）");
     expect(out.match(/<a /g)).toHaveLength(10);
     expect(text(out)).toContain("ほか 2 件");
+  });
+});
+
+describe("検索で何も見つからなかったとき（D-068）", () => {
+  const render = (suggestions: string[]) => renderToStaticMarkup(<NotFound query="架空切" suggestions={suggestions} onChoose={() => {}} />);
+  const text = (html: string) => html.replace(/<!-- -->|<[^>]*>/g, "");
+
+  it("近い名前の候補、情報提供のフォーム、目録の順に出す", () => {
+    const out = render(["架空丸", "架空国"]);
+    expect(text(out)).toBe("「架空切」は見つかりませんでした。もしかして：架空丸架空国載っていない刀もあります。情報を送る ↗刀剣の目録を見る");
+    expect(out.match(/<button/g)).toHaveLength(2);
+    expect(out).toMatch(/href="https:\/\/docs\.google\.com\/forms\//);
+    expect(out).toContain('href="/swords"');
+  });
+
+  it("候補がなければ、「もしかして」を出さない", () => {
+    expect(text(render([]))).not.toContain("もしかして");
   });
 });
 

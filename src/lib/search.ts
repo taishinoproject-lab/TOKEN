@@ -330,6 +330,89 @@ export function matchVenues(venues: readonly SearchVenue[], rawQuery: string): V
   return partial.length === 1 ? { venue: partial[0], others: [], exact: false } : { venue: null, others: partial, exact: false };
 }
 
+/** 近い名前の候補を出す数 */
+export const MAX_SUGGESTIONS = 3;
+
+/** 同じ音の書き分け（ず・づ、じ・ぢ、お・を、とう・とお）をそろえる。打ちまちがいが多いため */
+const foldKana = (text: string): string =>
+  text
+    .replace(/づ/g, "ず")
+    .replace(/ぢ/g, "じ")
+    .replace(/を/g, "お")
+    .replace(/([おこそとのほもよろごぞどぼぽょ])お/g, "$1う");
+
+/**
+ * 近いとみなす、ちがいの字数。短い語は、1字ちがうと別の名前になるので出さない。
+ * 2字のちがいは10字から。8字で認めると「ひらのとうしろう」に、別の刀の信濃藤四郎を出してしまう。
+ */
+function allowedDistance(length: number): number {
+  if (length < 4) return 0;
+  return length < 10 ? 1 : 2;
+}
+
+/**
+ * 検索語と名前の、ちがいの字数（入れ替え・抜け・余り・隣どうしの逆転を、それぞれ1字と数える）。
+ * whole は名前の全体と、head は名前の先頭の部分（「みかずき」と「三日月宗近」の読みのはじめ）と比べたもの。
+ */
+function nameDistance(a: string, b: string): { whole: number; head: number } {
+  let before: number[] = [];
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= b.length; j++) {
+      const same = a[i - 1] === b[j - 1];
+      row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (same ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) row[j] = Math.min(row[j], before[j - 2] + 1);
+    }
+    [before, prev] = [prev, row];
+  }
+  return { whole: prev[b.length], head: Math.min(...prev) };
+}
+
+/** 候補に出す名前と、その照合用。name は、そのまま検索語にすると見つかるもの。owner は、どの刀・刀匠・館の名前か */
+function* suggestibleNames(index: SearchIndex): Generator<{ owner: object; name: string; key: string }> {
+  for (const sword of index.swords) {
+    const aliasKeys = new Set<string>();
+    for (const alias of sword.aliasNames ?? []) {
+      for (const key of alias.keys) {
+        aliasKeys.add(key);
+        yield { owner: sword, name: alias.name, key };
+      }
+    }
+    // 号のない刀は、見出しが「種別＋銘」なので、照合に使った呼び名をそのまま出す
+    for (const key of sword.goKeys) if (!aliasKeys.has(key)) yield { owner: sword, name: sword.subtitle ? sword.heading : key, key };
+    for (const key of sword.termKeys ?? []) yield { owner: sword, name: key, key };
+  }
+  for (const smith of index.smiths) {
+    const names = new Set([smith.name, smith.reading].map(normalizeForSearch));
+    for (const key of smith.keys) yield { owner: smith, name: names.has(key) ? smith.name : key, key };
+  }
+  for (const venue of index.display.venues) yield { owner: venue, name: venue.name, key: normalizeForSearch(venue.name) };
+}
+
+/**
+ * 何も見つからなかったときの、近い名前の候補（data-model.md §10.7）。近い順に3件まで。遠いものは出さない。
+ * 長い名前の途中まで（「みかずき」）でも近ければ出す。
+ */
+export function suggestNames(index: SearchIndex, rawQuery: string): string[] {
+  const query = foldKana(normalizeForSearch(rawQuery));
+  if (query.length < 2) return [];
+  const limit = allowedDistance(query.length);
+  // 1つの刀・刀匠・館からは、いちばん近い名前だけを出す
+  const best = new Map<object, { name: string; score: number }>();
+  for (const { owner, name, key: rawKey } of suggestibleNames(index)) {
+    const key = foldKana(rawKey);
+    if (key.length < query.length - limit) continue;
+    const { whole, head } = nameDistance(query, key);
+    if (Math.min(whole, head) > limit) continue;
+    // 同じ字数のちがいなら、名前の全体が近いものを先にする
+    const score = Math.min(whole, head + 0.5);
+    if (score < (best.get(owner)?.score ?? Number.POSITIVE_INFINITY)) best.set(owner, { name, score });
+  }
+  const sorted = [...best.values()].sort((a, b) => a.score - b.score || a.name.length - b.name.length || compareStrings(a.name, b.name));
+  return [...new Set(sorted.map((c) => c.name))].slice(0, MAX_SUGGESTIONS);
+}
+
 /** 刀剣の結果に添える、帰属の区別付きの刀匠名（例：「正宗（在銘）」「正宗（極め）」「安綱（伝）」）。 */
 export function attributionLabels(sword: SwordIndexEntry): string[] {
   return sword.attributions.map((a) => `${a.smith_name ?? a.smith_id}（${a.basis}）`);

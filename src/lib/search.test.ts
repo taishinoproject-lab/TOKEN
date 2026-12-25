@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import smithsData from "../../data/smiths.json";
 import swordsData from "../../data/swords.json";
 import type { Smith, Sword } from "./schema";
-import { MatchLevel, attributionLabels, buildSearchIndex, matchVenues, searchIndex } from "./search";
+import { MatchLevel, attributionLabels, buildSearchIndex, matchVenues, searchIndex, suggestNames } from "./search";
 
 type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "search_readings" | "generation" | "school">;
 type SwordFixture = Pick<
@@ -292,6 +292,65 @@ describe("matchVenues（館の名前で探す。D-068）", () => {
 
   it("1文字・名前の途中の2文字・空・館の名前ではない語では、何も出さない", () => {
     for (const query of ["東", "分館", "", "　", "正宗", "東博で"]) expect(run(query), query).toBeNull();
+  });
+});
+
+describe("suggestNames（近い名前の候補。D-068）", () => {
+  const names: [go: string, reading: string][] = [
+    ["架空三日月", "かくうみかづき"],
+    ["雪月花丸", "せつげっかまる"],
+    ["東藤四郎", "ひがしとうしろう"],
+    ["西藤四郎", "にしのとうしろう"],
+    ["長々名乗国広", "ながながなのりくにひろ"],
+  ];
+  const venue = { id: "v", name: "架空市立博物館", prefecture: "福岡県" };
+  const built = buildSearchIndex(
+    [...swords, ...names.map(([go, go_reading], i) => sword(`near-${i}`, { go, go_reading }))],
+    [...smiths, smith("fx-kiyo", "清架", "きよか", { aliases: ["架州清架"], search_readings: [{ reading: "かしゅうきよか", source_url: "https://example.com/", source_text: "架州清架", retrieved_at: "2026-12-25" }] })],
+    { exhibitions: [], venues: [venue] },
+  );
+  const suggest = (query: string) => {
+    const r = searchIndex(built, query);
+    expect([r.featured, ...r.smiths, ...r.swords].filter(Boolean), `${query} は0件のはず`).toEqual([]);
+    return suggestNames(built, query);
+  };
+
+  it.each([
+    ["かくうみかずき", "同じ音の書き分け（ず・づ）"],
+    ["かくうみかつき", "濁点の抜け"],
+    ["かくみかづき", "1字の抜け"],
+    ["かくうみかづきい", "1字の余り"],
+    ["かくうかみづき", "隣どうしの逆転"],
+    ["かくうみかず", "途中まで"],
+  ])("「%s」（%s）で、名前を漢字で出す", (query) => {
+    expect(suggest(query)).toEqual(["架空三日月"]);
+  });
+
+  it("漢字の1字ちがい、別名、館の名前でも出す", () => {
+    expect(suggest("雪月火丸")).toEqual(["雪月花丸"]);
+    expect(suggest("ひげきい")).toEqual(["髭切"]);
+    expect(suggest("架空私立博物館")).toEqual(["架空市立博物館"]);
+  });
+
+  it("刀匠は、検索し直して見つかる呼び名で出す", () => {
+    expect(suggest("かしゅうきよが")).toEqual(["かしゅうきよか"]);
+    expect(searchIndex(built, "かしゅうきよか").smiths.map((h) => h.smith.id)).toEqual(["fx-kiyo"]);
+    expect(suggest("のぶふき")).toEqual(["信房"]);
+  });
+
+  it("遠い名前は出さない：3字以下の1字ちがい、9字以下の2字ちがい、10字以上の3字ちがい", () => {
+    expect(suggest("髭丸")).toEqual([]);
+    expect(suggest("北東藤四朗")).toEqual([]);
+    // 「〜とうしろう」のように後ろが同じでも、前がちがえば別の刀
+    expect(suggest("みなみとうしろう")).toEqual([]);
+    expect(suggest("きたのとうしろう")).toEqual([]);
+    expect(suggest("ながなかなのりくにひら")).toEqual(["長々名乗国広"]);
+    expect(suggest("なかなかなのりくにひら")).toEqual([]);
+  });
+
+  it("3件まで。1つの刀からは1つだけ", () => {
+    const many = Array.from({ length: 5 }, (_, i) => sword(`m${i}`, { go: `架空丸${"一二三四五"[i]}号`, go_reading: `かくうまる${"あいうえお"[i]}`, aliases: [`架空丸${"一二三四五"[i]}合`] }));
+    expect(suggestNames(buildSearchIndex(many, []), "架空丸六号")).toEqual(["架空丸一号", "架空丸三号", "架空丸二号"]);
   });
 });
 

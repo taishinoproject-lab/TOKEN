@@ -9,6 +9,7 @@ import {
   SEARCH_INDEX_VERSION,
   matchVenues,
   searchIndex,
+  suggestNames,
   type SearchIndex,
   type SmithHit,
   type SwordHit,
@@ -24,6 +25,7 @@ import {
   type SearchVenue,
   type SwordDisplayLine,
 } from "../lib/search-display";
+import { footerLinks } from "../lib/site-links";
 import { venueWithPrefecture } from "../lib/ui-format";
 import AttributionMark from "./ui/AttributionMark";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
@@ -34,6 +36,9 @@ const MAX_VENUES = 10;
 
 /** 検索窓の下に出す入力例。押すと検索語に入る */
 const EXAMPLES = ["三日月宗近", "正宗", "國廣", "髭切", "京都"];
+
+/** 情報提供のフォーム。フッターにあるものと同じ */
+const REPORT_URL = footerLinks.find((link) => link.label.startsWith("展示情報の提供"))?.url;
 
 type LoadState = { kind: "idle" } | { kind: "loading" } | { kind: "ready"; index: SearchIndex } | { kind: "error" };
 
@@ -234,6 +239,42 @@ export function VenueLinks({ venues }: { venues: SearchVenue[] }) {
   );
 }
 
+interface NotFoundProps {
+  query: string;
+  /** 近い名前の候補。押すと検索語に入る */
+  suggestions: string[];
+  onChoose: (name: string, e: MouseEvent<HTMLButtonElement>) => void;
+}
+
+/** 何も見つからなかったとき。近い名前と、次にできることだけを出す（載っていない理由は推測で書かない。D-068） */
+export function NotFound({ query, suggestions, onChoose }: NotFoundProps) {
+  return (
+    <>
+      <p className="search-note">「{query}」は見つかりませんでした。</p>
+      {suggestions.length > 0 && (
+        <p className="search-hint">
+          もしかして：
+          {suggestions.map((name) => (
+            <button key={name} type="button" onClick={(e) => onChoose(name, e)}>
+              {name}
+            </button>
+          ))}
+        </p>
+      )}
+      <p className="search-venues">
+        載っていない刀もあります。
+        <br />
+        {REPORT_URL && (
+          <a href={REPORT_URL} target="_blank" rel="noopener noreferrer">
+            情報を送る ↗
+          </a>
+        )}
+        <a href="/swords">刀剣の目録を見る</a>
+      </p>
+    </>
+  );
+}
+
 function SmithItem({ hit }: { hit: SmithHit }) {
   const { smith } = hit;
   // 流派単位の登録では、流派名は名前と重なるので出さない
@@ -297,9 +338,9 @@ export default function Search() {
     input?.blur();
   };
 
-  // 押した入力例は消えるので、キーボードで押したとき（detail が 0）は入力欄に移す。指やマウスでは移さない（スマホのキーボードが開くため）
-  const chooseExample = (example: string, e: MouseEvent<HTMLButtonElement>) => {
-    setQuery(example);
+  // 押した入力例や候補は消えるので、キーボードで押したとき（detail が 0）は入力欄に移す。指やマウスでは移さない（スマホのキーボードが開くため）
+  const choose = (name: string, e: MouseEvent<HTMLButtonElement>) => {
+    setQuery(name);
     if (e.detail === 0) document.getElementById(inputId)?.focus();
   };
 
@@ -349,7 +390,7 @@ export default function Search() {
         <p className="search-hint">
           例：
           {EXAMPLES.map((ex) => (
-            <button key={ex} type="button" onClick={(e) => chooseExample(ex, e)}>
+            <button key={ex} type="button" onClick={(e) => choose(ex, e)}>
               {ex}
             </button>
           ))}
@@ -364,7 +405,7 @@ export default function Search() {
         )}
         {prefecture && prefectureResult && <PrefectureSection name={prefecture.name} result={prefectureResult} />}
         {index && venue && <VenueSection venue={venue} swords={swordsAtVenues([venue], index.swords, index.display, today)} />}
-        {result && !found && <p className="search-note">「{query.trim()}」に一致する刀・刀匠・館は見つかりませんでした。</p>}
+        {index && result && !found && <NotFound query={deferredQuery.trim()} suggestions={suggestNames(index, deferredQuery)} onChoose={choose} />}
         {result?.featured && (
           <ul className="search-list">
             <SwordItem hit={result.featured} line={lineOf(result.featured)} featured />
