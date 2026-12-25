@@ -29,6 +29,7 @@ data/
   swords.json        刀剣（実物1振り＝1件）
   exhibitions.json   展覧会（出品リストと展示期間を内包）
   famous-swords.json 目録の「有名な刀から」の並び（刀の ID の順。D-031）
+  lost-swords.json   失われた刀・所在の分からない刀などの、検索の答え（D-069。刀としては登録しない）
 ```
 
 - 各ファイルは、オブジェクトの配列とする。`famous-swords.json` だけは `{ "$comment": "…", "sword_ids": [ … ] }` の形にする。
@@ -316,6 +317,7 @@ interface Exhibit {
 | 刀剣 | `go`、`go_reading`、`formal_name`、`aliases`、`search_readings` の読み、`search_terms`、`mei`、組み立てた表示名 |
 | 刀匠 | `name`、`reading`、`aliases`、`search_readings` の読み（D-070）、`school`（流派単位の登録も、刀匠として検索される） |
 | 館 | `name`、`short_name`（§10.6） |
+| 失われた刀など | `name`、`reading`、`aliases`（§10.8） |
 
 ### 10.2 表記ゆれの吸収（正規化）
 
@@ -379,6 +381,12 @@ interface Exhibit {
 - 近い名前の候補を3件まで出す（4〜9字で1字ちがい、10字以上で2字ちがいまで。3字以下は、同じ音の書き分けだけ）。押すと検索し直す。
 - 続けて「載っていない刀もあります」と、情報提供のフォーム・刀剣の目録へのリンクを出す。載っていない理由は書かない。
 
+### 10.8 失われた刀・所在の分からない刀（D-069）
+
+- `lost-swords.json` の1件は、`id`・`name`・`reading`（分からなければ null）・`aliases`・`state`（失われた／所在が分からない／言い伝え・物語の中の刀）・`text`（60字まで）・`copies`（写し。任意）・`sources`（1件以上）。
+- 登録済みの刀・刀匠より上の順位で一致したときだけ、状態・名前・読み・説明・写し・出典・確認日を先頭に出す。同じ順位なら、名前だけを最後に添え、押すと答えを出す。
+- 出典は発行元だけを出す（`title` の最初の括弧より前）。`title` は「文化庁「…」」のように発行元から書き始める。
+
 ---
 
 ## 11. 画面とURL
@@ -430,12 +438,14 @@ interface Exhibit {
 - 館に `lat` / `lng` がない。展覧会に `official_url` がない
 - `confidence: "confirmed"` なのに `sources` が空になっている
 - 刀匠の検索用の読み（`search_readings`）に、ひらがな以外の字がある、根拠がない、または `reading` やほかの読みと重なる（D-070）
+- `lost-swords.json` の説明が60字を超えている、出典がない、写しの文に「写し」がない、館のIDがない、IDが重複している（D-069）
 - 公開についての案内（`access_note`）が60字を超えている、`source_urls` が空、または同じ刀の `sources` にない URL がある（D-056）
 - `formal_name` が、号のある刀か、銘のある刀に付いている。`aliases` にも同じ名称がある（D-063）
 - 呼び名（`go`・`formal_name`・`aliases`・`search_terms`）のない刀の検索用の読み（`search_readings`）に、その刀を指すと分かる根拠（`identified_by`）がない。読みに、ひらがな以外の文字が入っている。根拠（`source_url` など）がない。`go_reading` やほかの読みと重なっている（D-055）
 
 警告（ビルドは通すが一覧で表示する）:
 
+- `lost-swords.json` の名前か別名が、登録済みの刀の号か別名と同じ（D-069）
 - 開催中・開催予定の展覧会で、`verified_at` が14日より古い（終了日が未定の展覧会も、開始日以降は開催中として対象になる）
 - 開催中・開催予定の展覧会に `added_at` がない（D-039。新着に出ない）
 - 会期の終了日が未定（`end_date: null`）の展覧会（常設展示を除く）
