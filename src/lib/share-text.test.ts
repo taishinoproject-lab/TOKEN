@@ -40,6 +40,14 @@ describe("swordShareText", () => {
     );
   });
 
+  it("別名を添えた名前（D-065）では、所蔵のかっこを続けない", () => {
+    const input = { swordId: "onikirimaru", name: "鬼切丸（髭切）", holder: "北野天満宮 蔵" };
+    expect(swordShareText({ ...input, exhibitions: [ex()] }, "2027-01-08")).toBe("鬼切丸（髭切）は、北野天満宮で3月18日まで展示。");
+    expect(swordShareText({ ...input, exhibitions: [] }, "2026-12-25")).toBe(
+      "鬼切丸（髭切）。北野天満宮 蔵。展示の予定は載っていません（2026年12月25日の時点）。",
+    );
+  });
+
   it("開催前は「から展示予定」", () => {
     expect(text([ex()], "2026-12-22")).toBe("鬼切丸は、北野天満宮で2027年1月8日から展示予定。");
   });

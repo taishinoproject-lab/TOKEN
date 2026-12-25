@@ -10,6 +10,7 @@ import SwordExhibit, { type SwordExhibitionView } from "../../components/SwordEx
 import BladePhoto from "../../components/ui/BladePhoto.astro";
 import SwordSpec from "../../components/SwordSpec.tsx";
 import { SwordShare } from "../../components/share/PageShare.tsx";
+import KnownAs from "../../components/ui/KnownAs.tsx";
 import UnverifiedBadge from "../../components/ui/UnverifiedBadge.tsx";
 import SourceList from "../../components/ui/SourceList.tsx";
 import { getImage } from "astro:assets";
@@ -18,10 +19,12 @@ import { exhibitionStatus } from "../../lib/status";
 import { breadcrumbLd, exhibitionLd, swordDescription, swordLd, swordTitles } from "../../lib/seo";
 import { swordImageAsset } from "../../lib/sword-images";
 import { holderLine } from "../../lib/og/card";
-import { catalogSwordName, swordDisplayName } from "../../lib/display-name";
+import { catalogSwordName, swordDisplayName, withKnownAs } from "../../lib/display-name";
 import { todayJst } from "../../lib/date";
 import type { SwordShareInput } from "../../lib/share-text";
 import { swordCalendarEvents } from "../../lib/ics";
+import { sameSmithRows } from "../../lib/same-smith";
+import type { SameSmithData } from "../../components/SameSmith.tsx";
 import { hasDesignationMark, latestRetrievedAt, sourceNumbers } from "../../lib/ui-format";
 
 export const getStaticPaths = (async () => {
@@ -32,9 +35,9 @@ export const getStaticPaths = (async () => {
 const { sword } = Astro.props;
 const smiths = (await getCollection("smiths")).map((e) => e.data);
 const venues = (await getCollection("venues")).map((e) => e.data);
-const exhibitions = (await getCollection("exhibitions"))
-  .map((e) => e.data)
-  .filter((ex) => ex.exhibits.some((exhibit) => exhibit.sword_id === sword.id));
+const allExhibitions = (await getCollection("exhibitions")).map((e) => e.data);
+const exhibitions = allExhibitions.filter((ex) => ex.exhibits.some((exhibit) => exhibit.sword_id === sword.id));
+const allSwords = (await getCollection("swords")).map((e) => e.data);
 
 // ブラウザでの再判定と表示に使う項目だけを渡す
 const exhibitionViews: SwordExhibitionView[] = exhibitions.map((ex) => {
@@ -71,7 +74,7 @@ const holderTag = holderLine(sword.holder_text);
 // 共有の本文に使う項目。長い銘は目録と同じ短い見出しにし、未確認の所蔵先は出さない
 const share: SwordShareInput = {
   swordId: sword.id,
-  name: catalogSwordName(sword, smiths).heading,
+  name: withKnownAs(catalogSwordName(sword, smiths).heading, sword.known_as),
   holder: sword.confidence === "unverified" ? null : holderTag,
   exhibitions: exhibitionViews.map(({ id, title, start_date, end_date, status, periods, exhibits, venue, confidence }) => ({
     id, title, start_date, end_date, status, periods, exhibits, confidence, venueName: venue?.name ?? "",
@@ -99,6 +102,28 @@ const accessNote = sword.access_note && {
 };
 const firstSmith = sword.attributions.map((a) => smiths.find((s) => s.id === a.smith_id)).find((s) => s !== undefined);
 
+// 同じ刀匠の別の作に会える展覧会（D-067）。ビルドの時点で終わっているものは、あとで開催中に戻らないので渡さない
+const today = todayJst();
+const sameSmithExhibitions = sameSmithRows(
+  sword,
+  allSwords,
+  smiths,
+  allExhibitions.filter((ex) => ["ongoing", "upcoming"].includes(exhibitionStatus(ex, today))),
+).flatMap((ex) => {
+  const venue = venues.find((v) => v.id === allExhibitions.find((e) => e.id === ex.id)?.venue_id);
+  return venue ? [{ ...ex, venueName: venue.name, prefecture: venue.prefecture }] : [];
+});
+const sameSmith: SameSmithData | undefined =
+  sameSmithExhibitions.length > 0
+    ? {
+        smiths: sword.attributions.flatMap((a) => {
+          const smith = smiths.find((s) => s.id === a.smith_id);
+          return smith && smith.kind !== "school" ? [{ id: smith.id, name: smith.name, basis: a.basis }] : [];
+        }),
+        exhibitions: sameSmithExhibitions,
+      }
+    : undefined;
+
 const tags = [
   hasDesignationMark(sword.designation) ? { text: sword.designation, kind: sword.designation } : null,
   sword.nbthk_rank ? { text: sword.nbthk_rank, kind: "sub", title: "日本美術刀剣保存協会の認定" } : null,
@@ -118,7 +143,7 @@ const exhibitionSourceGroups = exhibitions.map((ex) => ({
 const lastChecked = latestRetrievedAt(sword.sources);
 
 // 検索エンジン向けの情報（D-050）
-const seoTitle = `${swordTitles((await getCollection("swords")).map((e) => e.data), smiths).get(sword.id) ?? name.heading}の展示情報`;
+const seoTitle = `${swordTitles(allSwords, smiths).get(sword.id) ?? withKnownAs(name.heading, sword.known_as)}の展示情報`;
 const trail = [
   { label: "トップ", href: "/" },
   { label: "刀剣", href: "/swords" },
@@ -127,7 +152,6 @@ const trail = [
 ];
 const site = Astro.site;
 const ldPhoto = sword.image ? await getImage({ src: swordImageAsset(sword.image), width: 1920, format: "webp" }) : null;
-const today = todayJst();
 const ld = site
   ? swordLd({
       sword,
@@ -146,7 +170,7 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
 ---
 
 <BaseLayout
-  title={name.heading}
+  title={withKnownAs(name.heading, sword.known_as)}
   seoTitle={seoTitle}
   pageType="ItemPage"
   jsonLd={[ld]}
@@ -175,7 +199,7 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
       </nav>
       <div class="head">
         {/* 号のない刀は、見出しが長い銘になるので、小さめに組む */}
-        <h1 data-long={[...name.heading].length > 10 ? "" : undefined} data-words={name.heading.includes(" 無銘") ? "" : undefined}>{name.heading}</h1>
+        <h1 data-long={[...name.heading].length > 10 ? "" : undefined} data-words={name.heading.includes(" 無銘") ? "" : undefined}>{name.heading}<KnownAs name={sword.known_as} /></h1>
         {go && sword.go_reading && <p class="yomi">{sword.go_reading}</p>}
         {name.subtitle && <p class="sub">{name.subtitle}</p>}
         <ul class="tags">
@@ -216,7 +240,7 @@ const modified = [lastChecked, ...exhibitions.map((ex) => ex.verified_at)].filte
         <div class="stack">
           <section aria-labelledby="h-exhibit">
             <h2 id="h-exhibit" class="cap">展示</h2>
-            <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} accessNote={accessNote} exhibitions={exhibitionViews} buildToday={todayJst()} />
+            <SwordExhibit client:load swordId={sword.id} holder={holder} holderNotices={holderVenue?.notices && { venue: { name: holderVenue.name, href: `/venues/${holderVenue.id}` }, notices: holderVenue.notices }} accessNote={accessNote} sameSmith={sameSmith} exhibitions={exhibitionViews} buildToday={todayJst()} />
           </section>
 
           <CalendarLinks swordId={sword.id} events={calendarEvents} />

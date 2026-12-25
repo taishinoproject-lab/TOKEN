@@ -21,7 +21,7 @@ import UnverifiedBadge from "./ui/UnverifiedBadge";
 
 export interface IndexSword extends NowSword {
   holderText: string;
-  /** よく知られた別名（「別名 髭切」） */
+  /** 副題に続ける別名（「別名 鬼切」）。見出しの横に出す knownAs は含めない */
   alias?: string;
   /** 写真（D-047）があるか */
   hasPhoto?: boolean;
@@ -129,6 +129,7 @@ export function SwordIndexView({
     key: sword.id,
     rest: cut && i >= FIRST_ROWS,
     heading: sword.heading,
+    knownAs: sword.knownAs,
     subtitle: sword.subtitle,
     alias: sword.alias,
     href: `/swords/${sword.id}`,

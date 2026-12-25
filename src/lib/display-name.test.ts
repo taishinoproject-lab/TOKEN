@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { bladeAndMei, catalogSwordName, meiHead, smithDisplayName, swordDisplayName } from "./display-name";
+import { bladeAndMei, catalogSwordName, meiHead, smithDisplayName, swordDisplayName, withKnownAs } from "./display-name";
+import { buildSearchIndex } from "./search";
 import type { Sword } from "./schema";
 
 const smiths = [
@@ -148,5 +149,20 @@ describe("catalogSwordName（目録の名前）", () => {
       heading: "三日月宗近",
       subtitle: "太刀 銘 三条",
     });
+  });
+});
+
+describe("withKnownAs（見出しの横の別名。D-065）", () => {
+  it("選んだ別名だけを、かっこで添える", () => {
+    expect(withKnownAs("鬼切丸", "髭切")).toBe("鬼切丸（髭切）");
+    expect(withKnownAs("鬼切丸")).toBe("鬼切丸");
+  });
+
+  it("並び順と検索に使う表示名・検索用のデータは変わらない", () => {
+    const sword = { ...base, id: "onikirimaru", go: "鬼切丸", go_reading: "おにきりまる", mei: "不明", aliases: ["髭切", "鬼切"], holder_text: "北野天満宮" };
+    const known = { ...sword, known_as: "髭切" };
+    expect(swordDisplayName(known, smiths)).toEqual(swordDisplayName(sword, smiths));
+    expect(catalogSwordName(known, smiths)).toEqual(catalogSwordName(sword, smiths));
+    expect(buildSearchIndex([known], [])).toEqual(buildSearchIndex([sword], []));
   });
 });

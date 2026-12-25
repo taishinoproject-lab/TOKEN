@@ -14,6 +14,8 @@ export const NOW_LIMIT = 5;
 export interface NowSword {
   id: string;
   heading: string;
+  /** 見出しの横に添える、よく知られた別名（D-065） */
+  knownAs?: string;
   subtitle: string;
   designation: Designation;
   nbthkRank?: NbthkRank;

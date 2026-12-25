@@ -1,6 +1,6 @@
 // 検索エンジンと AI の検索に渡す情報（D-050）。構造化データ（JSON-LD、schema.org）と、ページの題名・説明文を組み立てる。
 // 画面に出していないこと、登録のないことは書かない。未確認（confidence: "unverified"）の事実は、但し書きを付けられないので構造化データに入れない。
-import { bladeAndMei, smithDisplayName, swordDisplayName } from "./display-name";
+import { bladeAndMei, smithDisplayName, swordDisplayName, withKnownAs } from "./display-name";
 import type { IsoDate } from "./date";
 import { exhibitionCard, holderLine } from "./og/card";
 import type { Exhibition, Smith, Source, Sword, Venue } from "./schema";
@@ -51,7 +51,7 @@ export function swordTitles(swords: readonly Sword[], smiths: readonly Smith[]):
   return distinctTitles(
     swords.map((s) => ({
       id: s.id,
-      name: swordDisplayName(s, smiths).heading,
+      name: withKnownAs(swordDisplayName(s, smiths).heading, s.known_as),
       details: [
         holderLine(s.holder_text),
         hasDesignationMark(s.designation) ? s.designation : null,
