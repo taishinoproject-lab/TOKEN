@@ -1236,7 +1236,7 @@
     ],
     "designation": "国宝",
     "era": "平安時代後期",
-    "blade_length_cm": 65.1,
+    "blade_length_cm": 66.0,
     "sori_cm": 2.7,
     "holder_text": "公益財団法人前田育徳会",
     "story": "筑後国三池の刀工・光世は「典太（伝太）」と呼ばれたという。前田家には光世の刀が二口あり、長い方を「大典太」と呼び分けたとみられる。前田利家の娘・豪が病気になったとき、枕元に置くと治ったので、豊臣秀吉から利家に与えられたという話が『享保名物帳』にある。",
@@ -1282,7 +1282,7 @@
     "sources": [
       {
         "url": "https://intojapanwaraku.com/rock/art-rock/41608/",
-        "title": "和樂web 大典太光世の記事（刃長65.1cm、反り2.7cm）",
+        "title": "和樂web 大典太光世の記事（反り2.7cm。刃長は65.1cmと書かれ、文化庁の66.0cmと違う）",
         "retrieved_at": "2026-10-07"
       },
       {
@@ -1298,7 +1298,7 @@
       },
       {
         "url": "https://online.bunka.go.jp/heritages/detail/189036",
-        "title": "文化遺産オンライン「太刀〈銘光世作（名物大典太）〉」（国指定文化財等データベース。指定・寸法・所蔵など。刃長は「66.0」と記載）",
+        "title": "文化遺産オンライン「太刀〈銘光世作（名物大典太）〉」（国指定文化財等データベース。指定・寸法・所蔵など。刃長66.0cm、反り2.7cm）",
         "retrieved_at": "2026-12-24",
         "quote": "身長66.0 反2,7 （㎝） 1口 東京都目黒区駒場4-3-55 重文指定年月日:19560628 国宝指定年月日:19570219 登録年月日: 公益財団法人前田育徳会"
       },
@@ -1458,12 +1458,12 @@
     "confidence": "unverified"
   },
   {
-    "id": "osafune-morimitsu-tachi-1",
+    "id": "osafune-morimitsu-tachi-2",
     "go": null,
     "go_reading": null,
     "aliases": [],
     "blade_type": "太刀",
-    "mei": "備州長船盛光 応永十二年八月日",
+    "mei": "備州長船盛光／応永廿三年八月日",
     "mei_kind": "銘",
     "attributions": [
       {
@@ -1472,18 +1472,142 @@
       }
     ],
     "designation": "未指定",
-    "nbthk_rank": "特別重要刀剣",
-    "era": "室町時代初期（応永12年）",
-    "blade_length_cm": 71.8,
-    "holder_text": "不明",
-    "sources": [
+    "era": "室町時代・応永23年（1416）",
+    "blade_length_cm": 68.0,
+    "holder_venue_id": "tnm",
+    "holder_text": "東京国立博物館",
+    "highlights": [
       {
-        "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L425",
-        "title": "旧データ（legacy/src/data/swords.ts の sword_22）で designation が「特別重要刀剣」。nbthk_rank はこの値から移した。日本美術刀剣保存協会の資料による裏付けはない。刃長71.8cmも、この旧データだけが根拠",
-        "retrieved_at": "2026-10-07"
+        "part": "刃文",
+        "text": "丸い山と丁子の実のような形が、くり返し並ぶ。盛光がよく焼いた刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/553886"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "太刀にしてはやや短い。室町時代の中ごろから増える「打刀」に近い長さ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/553886"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木の板のような模様の地鉄に、白い影のような「映り」が立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/553886"
+        ]
       }
     ],
-    "confidence": "unverified"
+    "episodes": [
+      {
+        "text": "盛光は、同じ時代の康光と並ぶ、室町時代の初めを代表する刀工。2人の作は、当時の年号をとって「応永備前」と呼ばれる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/553886"
+        ]
+      }
+    ],
+    "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19973?locale=ja",
+    "image": {
+      "file": "osafune-morimitsu-tachi-2.jpg",
+      "source_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19973?locale=ja",
+      "credit": "出典：ColBase（https://colbase.nich.go.jp/）",
+      "license": "ColBase 利用規約（政府標準利用規約 第2.0版に準拠、CC BY 4.0 と互換）",
+      "license_url": "https://colbase.nich.go.jp/pages/term?locale=ja",
+      "edited": "周囲の余白を切り抜いた",
+      "retrieved_at": "2026-12-24"
+    },
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/553886",
+        "title": "文化遺産オンライン「太刀」（銘、時代、盛光の説明、長さの特徴、地鉄と刃文）",
+        "retrieved_at": "2026-12-24",
+        "quote": "太刀 たち その他 / 室町 長船盛光 室町時代・応永23年(1416) 1口 銘文：銘 備州長船盛光／応永廿三年八月日"
+      },
+      {
+        "url": "https://colbase.nich.go.jp/collection_items/tnm/F-19973?locale=ja",
+        "title": "ColBase「太刀 銘 備州長船盛光／応永廿三年八月日」（東京国立博物館、F-19973。所蔵と番号。写真）",
+        "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://webarchives.tnm.jp/imgsearch/show/C0090729",
+        "title": "東京国立博物館 画像検索「太刀」（F-19973、刃長68.0、銘 備州長船盛光／応永廿三年八月日）",
+        "retrieved_at": "2026-12-24"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-morimitsu-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備州長船盛光／応永廿三年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-morimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要文化財",
+    "era": "室町時代・応永23年（1416）",
+    "blade_length_cm": 74.4,
+    "sori_cm": 2.0,
+    "holder_text": "忌宮神社（山口県下関市）",
+    "provenance": "毛利元徳（萩藩最後の藩主）…忌宮神社（寄進）",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "ほぼ真ん中で反るが、先のほうにも、やや反りがある。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "刀身に溝（樋）を彫る。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70068&pid=bl"
+        ]
+      },
+      {
+        "part": "作者",
+        "text": "室町時代の長船で、指折りの名工とされた盛光。父の名も盛光で、これは2代目の作と説明されている。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl",
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70068&pid=bl"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "萩藩の最後の藩主となった毛利元徳が、神社に納めた。",
+        "source_urls": [
+          "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl"
+        ]
+      }
+    ],
+    "official_image_url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl",
+    "sources": [
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/detail.asp?mid=70068&pid=bl",
+        "title": "山口県の文化財「太刀 銘備州長船盛光」（長さ74.4cm・反り2.0cm、応永23年の作、作者の説明、毛利元徳の寄進）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://bunkazai.pref.yamaguchi.lg.jp/bunkazai/summary.asp?mid=70068&pid=bl",
+        "title": "山口県の文化財「太刀 銘備州長船盛光」文化財要録（銘の全文、指定、所有者、寸法、樋があること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6363",
+        "title": "国指定文化財等データベース「太刀〈銘備州長船盛光／応永廿三年八月日〉」（指定番号01499、所有者 忌宮神社）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   },
   {
     "id": "ryosai-tanto-1",
@@ -1537,35 +1661,6 @@
       {
         "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L463",
         "title": "旧データ（legacy/src/data/swords.ts の sword_24）で designation が「特別重要刀剣」。nbthk_rank はこの値から移した。日本美術刀剣保存協会の資料による裏付けはない",
-        "retrieved_at": "2026-10-07"
-      }
-    ],
-    "confidence": "unverified"
-  },
-  {
-    "id": "rai-kunitoshi-tanto-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "短刀",
-    "mei": "来国俊 元応元年閏七月日",
-    "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "rai-kunitoshi",
-        "basis": "在銘"
-      }
-    ],
-    "designation": "未指定",
-    "nbthk_rank": "特別重要刀剣",
-    "era": "鎌倉時代後期（元応元年）",
-    "blade_length_cm": 24.5,
-    "holder_venue_id": "kurokawa-institute",
-    "holder_text": "公益財団法人黒川古文化研究所",
-    "sources": [
-      {
-        "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L482",
-        "title": "旧データ（legacy/src/data/swords.ts の sword_25）で designation が「特別重要刀剣」。nbthk_rank はこの値から移した。日本美術刀剣保存協会の資料による裏付けはない",
         "retrieved_at": "2026-10-07"
       }
     ],
