@@ -5,6 +5,7 @@ import type { Confidence, Designation, NbthkRank } from "../lib/schema";
 import type { ExhibitionForStatus } from "../lib/status";
 import { nowOnDisplay, nowPicks, remainingText } from "../lib/top-page";
 import Catalog, { type CatalogRow, type CatalogSmith } from "./ui/Catalog";
+import ClosedDayNote from "./ClosedDayNote";
 import { displayRow } from "./display-row";
 
 /** 「いま会える刀」の最大件数（D-062）。超える分は、刀剣の目録で見せる */
@@ -73,7 +74,10 @@ export function NowOnDisplayView({ swords, famousIds, exhibitions, today }: Prop
       {items.length === 0 ? (
         <p className="empty">今日、展示されている刀は登録されていません。</p>
       ) : (
-        <Catalog rows={rows} caption="いま会える刀の目録" layout="tiles" />
+        <>
+          <ClosedDayNote today={today} />
+          <Catalog rows={rows} caption="いま会える刀の目録" layout="tiles" />
+        </>
       )}
       {limited && (
         <p className="more">
