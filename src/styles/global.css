@@ -1099,6 +1099,16 @@
     line-height: 1.75;
     color: var(--color-ink-2);
   }
+  /* 休館日の注意（ClosedDayNote.tsx）。文ごとにまとめて折り返す */
+  .closed-day {
+    margin: 0;
+    font-size: var(--text-footnote);
+    line-height: 1.75;
+    color: var(--color-ink-2);
+  }
+  .closed-day span {
+    display: inline-block;
+  }
   .empty {
     padding: 14px 0;
     font-size: var(--text-callout);
@@ -1340,6 +1350,9 @@
   }
   .sword-lead .where {
     font-size: var(--text-callout);
+  }
+  .sword-lead .closed-day {
+    margin-top: 8px;
   }
   .sword-lead .session {
     display: block;

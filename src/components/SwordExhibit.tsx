@@ -166,7 +166,8 @@ export function SwordExhibitView({ swordId, holder, holderNotices, accessNote, e
   return (
     <div data-status={status.kind}>
       {rows.length > 0 && <ExhibitTable rows={rows} caption="この刀の展示情報" />}
-      {exhibition?.venue?.guide_url && <HoursLink href={exhibition.venue.guide_url} />}
+      {/* 展示中は、休館日の注意と利用案内へのリンクが先頭にある（ClosedDayNote.tsx）ので、くり返さない */}
+      {!onDisplay && exhibition?.venue?.guide_url && <HoursLink href={exhibition.venue.guide_url} />}
       {status.kind === "none" && holder.infoUrl && (
         <div className="actions">
           <a className="btn" href={holder.infoUrl} rel="noopener noreferrer" target="_blank">
@@ -180,12 +181,23 @@ export function SwordExhibitView({ swordId, holder, holderNotices, accessNote, e
       {exhibition &&
         (exhibition.confidence === "unverified" ? (
           <Warn>
-            この展示情報は、公式サイトでの確認がまだ済んでいません。お出かけ前に
+            この展示情報は、公式サイトでの確認がまだ済んでいません。{!onDisplay && "お出かけ前に"}
             <a href={exhibition.official_url} rel="noopener noreferrer" target="_blank">
               展覧会の公式ページ
             </a>
             をご確認ください。（最終確認日：{formatFullDate(exhibition.verified_at)}）
           </Warn>
+        ) : onDisplay ? (
+          <p className="note-line">
+            展示情報の最終確認日：{formatFullDate(exhibition.verified_at)}
+            <span className="inline-block">
+              （
+              <a href={exhibition.official_url} rel="noopener noreferrer" target="_blank">
+                展覧会の公式ページ
+              </a>
+              ）
+            </span>
+          </p>
         ) : (
           <p className="note-line">
             展示情報の最終確認日：{formatFullDate(exhibition.verified_at)}。お出かけ前に
