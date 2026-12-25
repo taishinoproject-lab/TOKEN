@@ -1,6 +1,6 @@
 // 状態の表示（札の文言と色の種類）。判定そのものは status.ts で行い、ここでは画面に出す形にするだけ。
 // 状態は色だけで示さず、必ず文字でも示す（docs/design/system.md §1）。
-import { formatFullDate, formatMonthDayJa, formatMonthDayWeek, OPEN_END_LABEL, PERMANENT_SESSION_LABEL, weekdayJa, type IsoDate } from "./date";
+import { formatFullDate, formatMonthDayJa, formatMonthDayWeek, isYearEndSeason, OPEN_END_LABEL, PERMANENT_SESSION_LABEL, weekdayJa, type IsoDate } from "./date";
 import type { Exhibit, Exhibition } from "./schema";
 import { exhibitionStatusLabel, type ExhibitionStatus } from "./status";
 
@@ -52,3 +52,10 @@ export function formatSession(start: IsoDate, end: IsoDate | null, permanent?: b
   const endText = start.slice(0, 4) === end.slice(0, 4) ? formatMonthDayWeek(end) : `${end.slice(0, 4)}年${formatMonthDayWeek(end)}`;
   return `${startText}〜${endText}`;
 }
+
+/**
+ * 休館日の注意の1文目（D-066）。休館日の日付は持たない（D-036・D-040）ので、その館が今日休みかどうかは言わない。
+ * 休館日のない館もあるため、「休館日があります」と言い切らない。
+ */
+export const closedDayText = (today: IsoDate): string =>
+  isYearEndSeason(today) ? "年末年始は休む館があります。" : "休館日のある館があります。";
