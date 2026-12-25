@@ -458,12 +458,23 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2026年11月3日の「虫干会 大宝物展」で、本興寺の宝物殿に公開されました。",
+      "source_urls": [
+        "https://honkoji.jp/info-067/"
+      ]
+    },
     "official_image_url": "https://www.city.amagasaki.hyogo.jp/manabu/bunkazai_0/1028308/1028310/1028861.html",
     "sources": [
       {
         "url": "https://www.city.amagasaki.hyogo.jp/manabu/bunkazai_0/1028308/1028310/1028861.html",
         "title": "尼崎市「本興寺 太刀銘恒次」（尼崎の指定文化財）（「本興寺 太刀銘恒次(ほんこうじ たちめいつねつぐ)」「指定 国指定重要文化財」「種別 工芸」。所在不明になったあとの再発見の経緯）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://honkoji.jp/info-067/",
+        "title": "本興寺「11月3日「虫干会 大宝物展」を開催いたします。」（2026年9月30日掲載。宝物殿で公開するものに「日蓮大聖人御所持太刀「数珠丸」」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -1075,6 +1086,13 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年8〜10月と2026年7〜8月に、致道博物館の展覧会で展示されました。",
+      "source_urls": [
+        "https://www.chido.jp/sakaike-meihin2/",
+        "https://www.chido.jp/touken-kachu/"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/22914",
     "sources": [
       {
@@ -1088,6 +1106,16 @@
         "title": "文化遺産オンライン（致道博物館の登録）「短刀 銘 吉光 名物信濃藤四郎吉光 黒漆塗合口拵え」（寸法）",
         "retrieved_at": "2026-12-20",
         "quote": "長8寸2分5厘（25.0cm）"
+      },
+      {
+        "url": "https://www.chido.jp/sakaike-meihin2/",
+        "title": "致道博物館「出羽庄内藩主酒井家 受け継がれし名品」（2025年8月22日〜10月20日。主な出品に「短刀 銘 吉光 名物 信濃藤四郎」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.chido.jp/touken-kachu/",
+        "title": "致道博物館「武装美伝 ―刀剣と甲冑―」（2026年7月2日〜8月31日。主な出品に「短刀銘吉光（名物信濃藤四郎）」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -10236,6 +10264,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、大阪市立美術館の「日本国宝展」に出品されました。",
+      "source_urls": [
+        "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/125737",
     "sources": [
       {
@@ -10243,6 +10277,11 @@
         "title": "文化遺産オンライン「丙子椒林剣」（古くは「丙毛槐林」と読み、蘇我馬子と大臣の意とされたこと）",
         "retrieved_at": "2026-12-20",
         "quote": "刃長65.8 元幅2.5 先幅1.7 鋒長1.6 （㎝） 1口 重文指定年月日:19120903 国宝指定年月日:19520329 登録年月日: 四天王寺"
+      },
+      {
+        "url": "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf",
+        "title": "大阪市立美術館「日本国宝展」出品作品リスト（2025年4月26日〜6月15日。「丙子椒林剣」大阪・四天王寺。全会期の展示）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -10277,6 +10316,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2025年4〜6月に、大阪市立美術館の「日本国宝展」に出品されました。",
+      "source_urls": [
+        "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf"
+      ]
+    },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/148428",
     "sources": [
       {
@@ -10289,6 +10334,11 @@
         "url": "https://www.museum.or.jp/report/104870",
         "title": "インターネットミュージアム 展覧会レポート（四天王寺の七星剣の刀身に、雲や北斗七星などが金で表されているとの記載）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.osaka-art-museum.jp/wordpress/wp-content/uploads/2024/10/list2025.4.25.pdf",
+        "title": "大阪市立美術館「日本国宝展」出品作品リスト（2025年4月26日〜6月15日。「七星剣」大阪・四天王寺。全会期の展示）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12214,6 +12264,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2026年5〜6月に、米沢市上杉博物館の特別展「上杉謙信と川中島合戦」で展示されました。",
+      "source_urls": [
+        "https://www.denkoku-no-mori.yonezawa.yamagata.jp/145kawanakajima.html"
+      ]
+    },
     "official_image_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/101meitou.htm",
     "sources": [
       {
@@ -12240,6 +12296,11 @@
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo31.pdf",
         "title": "米沢市上杉博物館 年報 VOL.31（平成30年度）（上杉謙信が正親町天皇から拝領した五虎退の短刀）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/145kawanakajima.html",
+        "title": "米沢市上杉博物館 特別展「上杉謙信と川中島合戦」（後期は2026年5月23日〜6月21日。後期の展示に「短刀 銘 吉光（号 五虎退）（個人蔵）」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -13158,6 +13219,12 @@
         ]
       }
     ],
+    "access_note": {
+      "text": "2023年4〜5月に、米沢市上杉博物館の特別展「上杉景勝と関ヶ原合戦」で展示されました。",
+      "source_urls": [
+        "https://www.denkoku-no-mori.yonezawa.yamagata.jp/130sekigahara.html"
+      ]
+    },
     "official_image_url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/togodb/capt.php?ID=17039&lib_flg=0",
     "sources": [
       {
@@ -13174,6 +13241,11 @@
         "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/pdf/nenpo/nenpo24.pdf",
         "title": "米沢市上杉博物館 年報 VOL.24（平成23年度）（「重文 太刀 銘一（号姫鶴一文字）」、館の所蔵、長71.5cm・反り2.0cm）",
         "retrieved_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/130sekigahara.html",
+        "title": "米沢市上杉博物館 特別展「上杉景勝と関ヶ原合戦」（前期は2023年4月22日〜5月21日。「太刀 銘一 号姫鶴一文字（当館蔵）【前期】」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
