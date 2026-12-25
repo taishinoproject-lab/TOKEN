@@ -10,6 +10,7 @@ export function displayRow(sword: NowSword, ex: NowExhibition, date: ReactNode):
   return {
     key: sword.id,
     heading: sword.heading,
+    knownAs: sword.knownAs,
     subtitle: sword.subtitle,
     href: `/swords/${sword.id}`,
     designation: sword.designation,

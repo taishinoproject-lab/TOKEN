@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Exhibition, Smith, Sword, Venue } from "./schema";
 import { lastmodOf } from "./lastmod.mjs";
-import { breadcrumbLd, distinctTitles, exhibitionLd, pageGraph, serializeJsonLd, smithLd, swordLd } from "./seo";
+import { breadcrumbLd, distinctTitles, exhibitionLd, pageGraph, serializeJsonLd, smithLd, swordLd, swordTitles } from "./seo";
 
 const site = new URL("https://token.example.jp");
 const smiths: Smith[] = [
@@ -65,6 +65,13 @@ describe("distinctTitles", () => {
       { id: "3", name: "乙", details: ["文化庁", "重要文化財"] },
     ]);
     expect([...t.values()]).toEqual(["甲", "乙（文化庁・国宝）", "乙（文化庁・重要文化財）"]);
+  });
+});
+
+describe("swordTitles", () => {
+  it("よく知られた別名（known_as、D-065）があれば添える。ほかの別名は添えない", () => {
+    const known = { ...sword, id: "x", go: "鬼切丸", aliases: ["髭切", "鬼切"], known_as: "髭切" };
+    expect([...swordTitles([sword, known], smiths).values()]).toEqual(["三日月宗近", "鬼切丸（髭切）"]);
   });
 });
 

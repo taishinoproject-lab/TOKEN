@@ -18,9 +18,9 @@ const swords = (await getCollection("swords")).map((e) => e.data);
 const smiths = (await getCollection("smiths")).map((e) => e.data);
 const smithById = new Map(smiths.map((s) => [s.id, s]));
 
-// よく知られた別名（髭切など）を、目録でも分かるようにする。号と表記が違うだけの別名（小竜景光など）は省く
+// 別名（薄緑など）を、目録でも分かるようにする。号と表記が違うだけの別名（小竜景光など）と、見出しの横に出す別名（D-065）は省く
 const aliasNote = (sword: (typeof swords)[number]) => {
-  const shown = new Set([normalizeForSearch(sword.go ?? sword.formal_name ?? "")]);
+  const shown = new Set([normalizeForSearch(sword.go ?? sword.formal_name ?? ""), normalizeForSearch(sword.known_as ?? "")]);
   const names = sword.aliases.filter((a) => {
     const key = normalizeForSearch(a);
     if (shown.has(key) || !/\p{Script=Han}/u.test(a)) return false;
@@ -44,6 +44,7 @@ const rows: IndexSword[] = [...swords]
     return {
       id: sword.id,
       heading: name.heading,
+      knownAs: sword.known_as,
       subtitle: name.subtitle,
       alias: aliasNote(sword),
       designation: sword.designation,

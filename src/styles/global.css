@@ -1099,6 +1099,10 @@
     line-height: 1.75;
     color: var(--color-ink-2);
   }
+  /* 見出しの横の別名（KnownAs.tsx）。入りきらないときは、名前との間で折り返す */
+  .known-as {
+    white-space: nowrap;
+  }
   /* 休館日の注意（ClosedDayNote.tsx）。文ごとにまとめて折り返す */
   .closed-day {
     margin: 0;
@@ -1321,6 +1325,13 @@
   .sword-stage h1[data-words] {
     word-break: keep-all;
     overflow-wrap: anywhere;
+  }
+  /* 見出しの行の長さをそろえる指定（text-wrap: balance）では、「義元左文／字（宗三左文字）」と名前の途中で折れる */
+  .sword-stage h1:has(.known-as) {
+    text-wrap: wrap;
+  }
+  .sword-stage h1 .known-as {
+    font-size: var(--text-title-1);
   }
   .sword-stage .yomi {
     margin-top: 14px;

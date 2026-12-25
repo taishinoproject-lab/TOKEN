@@ -176,6 +176,8 @@ export const swordSchema = z.strictObject({
   // 号ではないが、国の指定や所蔵館が使っている名称（例: 沃懸地獅子文毛抜形太刀）。号がない刀の見出しに使う（D-063）
   formal_name: z.string().min(1).optional(),
   aliases: z.array(z.string()),
+  // aliases のうち、見出しの横に「鬼切丸（髭切）」と添える1つ（D-065）。号より知られていて、読む人の助けになるものだけ
+  known_as: z.string().min(1).optional(),
   // 検索でだけ使う、号・別名などの読み（D-055）。画面に出す号の読みは go_reading に入れる
   search_readings: z.array(searchReadingSchema).min(1).optional(),
   // 検索でだけ使う呼び名（D-035）。号・別名としては画面に出さない。name_note が必要

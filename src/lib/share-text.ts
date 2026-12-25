@@ -25,7 +25,7 @@ export interface SwordShareExhibition extends ExhibitionForStatus {
 
 export interface SwordShareInput {
   swordId: string;
-  /** 刀の見出し（号。号がなければ種別＋銘） */
+  /** 刀の見出し（号。号がなければ種別＋銘）。よく知られた別名があれば「鬼切丸（髭切）」（D-065） */
   name: string;
   /** 所蔵の文言（例：「北野天満宮 蔵」）。不明・未確認なら null（本文に出さない） */
   holder: string | null;
@@ -37,7 +37,9 @@ export function swordShareText({ swordId, name, holder, exhibitions }: SwordShar
   const status = swordStatus(swordId, exhibitions, today);
   const ex = status.kind === "none" ? undefined : exhibitions.find((e) => e.id === status.exhibitionId);
   if (status.kind === "none" || !ex) {
-    return `${name}${holder ? `（${holder}）` : ""}。展示の予定は載っていません（${formatFullDate(today)}の時点）。`;
+    // 「義元左文字（宗三左文字）（建勲神社 蔵）」のように、かっこを続けない
+    const owned = holder ? (name.endsWith("）") ? `。${holder}` : `（${holder}）`) : "";
+    return `${name}${owned}。展示の予定は載っていません（${formatFullDate(today)}の時点）。`;
   }
   switch (status.kind) {
     case "on_display":
