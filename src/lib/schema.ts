@@ -214,7 +214,7 @@ export const swordSchema = z.strictObject({
   holder_text: z.string().min(1),
   story: z.string().optional(),
   provenance: z.string().optional(),
-  highlights: z.array(highlightSchema).min(1).max(3).optional(),
+  highlights: z.array(highlightSchema).min(1).max(5).optional(),
   episodes: z.array(episodeSchema).min(1).max(2).optional(),
   reputation: reputationSchema.optional(),
   access_note: accessNoteSchema.optional(),

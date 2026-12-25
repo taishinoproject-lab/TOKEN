@@ -46,6 +46,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125494"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）が細かくつまり、大きな模様の肌も交じる。その上に、光る粒（地沸）が厚くつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125494"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）が、二重になっている。刀身の三日月を見たあとは、切先まで目を移したい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125494"
+        ]
       }
     ],
     "episodes": [
@@ -157,6 +171,20 @@
       {
         "part": "外装",
         "text": "桐の紋をつけた金具に、茶色の糸を巻いた太刀拵が付く。葵の紋を蒔絵で描いた太刀箱もそろい、江戸時代の初めごろの作とみられる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125697"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目に、光る粒（地沸）が厚くつく。乱れた形の白い影（映り）と、黒く光る線（地景）も見どころ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125697"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "乱れた刃文は、切先の中（帽子）まで続く。先のほうには、ほうきで掃いたような筋が強くかかる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125697"
         ]
@@ -375,6 +403,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192523",
           "https://online.bunka.go.jp/heritages/detail/524275"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がつまった肌。白い影のような模様（映り）が乱れた形で立ち、黒く光る線（地景）も交じる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192523"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）にも注目したい。乱れたまま入って浅く折り返し、二重になっている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192523"
         ]
       }
     ],
@@ -747,6 +789,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/184252"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目がはっきり見える、ざっくりした肌。板目に丸い杢目が交じり、全体に流れるような気味がある。黒く光る線（地景）も入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/184252"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）まで乱れが続く。表にも裏にも、離れ島のような焼き（飛焼）。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/184252"
+        ]
       }
     ],
     "episodes": [
@@ -848,6 +904,20 @@
       {
         "part": "姿",
         "text": "手元で深く反り、切先は短くつまる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192513"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "つまった肌に、細かく光る粒（地沸）がつく。白い影のような模様（映り）は、乱れた形で浮かぶ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192513"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表にも裏にも、まっすぐな溝（棒樋）が1本。溝の端は、丸く止めてある。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192513"
         ]
@@ -1142,6 +1212,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/22914"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目の細かい肌（板目）がよくつまり、光る粒（地沸）がつく。吉光の短刀のなかでも、とくに状態がよいとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/22914"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "吉光の短刀としては、やや大きめ。厚みもややあり、背の側ではなく、刃の側へ反っている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/22914"
+        ]
       }
     ],
     "access_note": {
@@ -1336,6 +1420,13 @@
       {
         "part": "刃文",
         "text": "まっすぐに近い、細い刃文。先のほうでは、二重になったように見えるところがある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/189036"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）に、まっすぐな木目（柾目）に近いところがある。模様はやや浮き立って見え、どこか白みも帯びる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/189036"
         ]
@@ -1694,6 +1785,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192553"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目に、丸い木目（杢目）が交じる。白い影のような模様（映り）も、乱れた形で立つ。",
+        "source_urls": [
+          "https://www.pref.yamagata.jp/cgi-bin/yamagata-takara/?m=detail&id=1002"
+        ]
       }
     ],
     "sources": [
@@ -1757,6 +1855,27 @@
         "text": "丁子に、小さな丸い山（互の目）が交じる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/94760"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "つまった板目の肌に、細かく光る粒（地沸）がつく。黒く光る線（地景）も探したい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192603"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "乱れた刃文が切先の中（帽子）へ続き、先は尖り気味に折り返す。表の側には、光る筋（金筋）がかかる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192603"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏の両方に、太い溝（棒樋）が通る。溝は茎のほうまで続く。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192603"
         ]
       }
     ],
@@ -1853,6 +1972,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125634"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目のつまった肌に、白い影のような模様（映り）が乱れて立つ。同じ古備前の友成の作よりも、きれいにつまっているとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125634"
+        ]
       }
     ]
   },
@@ -1936,6 +2062,13 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/368"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "詰まった板目の肌に、白い影のような模様（映り）が乱れて立つ。大ぶりな丁子とあわせて見たい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192593"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/192593"
@@ -1976,6 +2109,20 @@
         "text": "幅の広い、堂々とした形。",
         "source_urls": [
           "https://www.tokugawa-art-museum.jp/collections/tsuda/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまり、白い影のような模様（映り）が乱れた形で立つ。傷みの少なさでは「大般若長光」に勝るとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/188976"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、乱れたまま入っていく。先は、表も裏もとがる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/188976"
         ]
       }
     ],
@@ -2154,6 +2301,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/150021"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目の細かい肌（板目）がよくつまり、光る粒（地沸）がつく。白い影（映り）のような気配もある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/150021"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刀身の中ほどを中心に、弧を描いて高く反る。根元は、しっかりと幅が広がる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/150021"
+        ]
       }
     ]
   },
@@ -2271,6 +2432,13 @@
           "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%8d%e5%8b%95%e6%ad%a3%e5%ae%97/",
           "https://online.bunka.go.jp/heritages/detail/131847"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "地鉄は明るく輝き、表情が豊かとされる。激しく変わる刃文と、あわせて見たい。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e7%9f%ad%e5%88%80%e3%80%80%e9%8a%98-%e6%ad%a3%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e4%b8%8d%e5%8b%95%e6%ad%a3%e5%ae%97/"
+        ]
       }
     ],
     "episodes": [
@@ -2345,6 +2513,21 @@
         "text": "ゆるやかな波に、丸い山（互の目）が交じる。刃文から離れて、島のように焼きが入ったところもある。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/209769"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "澄んだ地鉄。よく詰まった細かい板目に、光る粒（地沸）が厚くつき、黒く光る線（地景）が入る。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e8%84%87%e6%8c%87%e3%80%80%e7%84%a1%e9%8a%98-%e8%b2%9e%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e7%89%a9%e5%90%89%e8%b2%9e%e5%ae%97/",
+          "https://online.bunka.go.jp/heritages/detail/209769"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "長さは33cm。幅が広く、反りもついた、堂々とした姿。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e8%84%87%e6%8c%87%e3%80%80%e7%84%a1%e9%8a%98-%e8%b2%9e%e5%ae%97%e3%80%80%e5%90%8d%e7%89%a9-%e7%89%a9%e5%90%89%e8%b2%9e%e5%ae%97/"
         ]
       }
     ],
@@ -2485,6 +2668,20 @@
       {
         "part": "切先",
         "text": "切先の刃文は、炎が立つような形に乱れる。「火焔」と呼ばれ、この短刀の見せ場の一つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197480"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目の肌がよくつまり、細かく光る粒（地沸）がつく。白い影（映り）を思わせる、細かなまだら模様も入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197480"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "短刀としてはやや大ぶりで、吉光の作のなかでも大きいほう。ふつうの刀とは逆に、刃の側へ反っている。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/197480"
         ]
@@ -3178,6 +3375,13 @@
         "source_urls": [
           "https://museum.city.fukuoka.jp/archives/collection/katana/katana02.html"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目が詰まった肌。その上に、白い影のような模様（映り）が、乱れた形で立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/188866"
+        ]
       }
     ],
     "episodes": [
@@ -3672,6 +3876,13 @@
       {
         "part": "茎",
         "text": "茎の先に、大きな穴が一つあいている。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）が、細かく、はっきりと見える。流れるような肌も交じる。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100472&content_part_id=0&content_pict_id=0&langId=ja"
         ]
@@ -4435,6 +4646,20 @@
           "https://online.bunka.go.jp/heritages/detail/507507",
           "https://emuseum.nich.go.jp/detail?langId=&content_base_id=100511&content_part_id=001&content_pict_id=001"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌の模様が、浮き立って見える。細かく光る粒（地沸）が厚くつき、黒く光る線（地景）もしきりに入る。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=&content_base_id=100511&content_part_id=001&content_pict_id=001"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "近づいて刃文を見る前に、まず反りの曲線に目を向けたい。つり合いのよさが、この刀の美しさに挙げられている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/507507"
+        ]
       }
     ],
     "episodes": [
@@ -4647,6 +4872,27 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/545506"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌に、黒く光る線（地景）が交じる。細かく光る粒（地沸）は、とても厚くつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125504"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅は広くなく、切先も長く伸びない。厚みは薄い。慶長14年（1609）に、埋忠寿斎が短く仕立て直したという。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125504"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "表側の切先を見たい。なかの刃文（帽子）に、光る筋（金筋）が大きく走っている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125504"
+        ]
       }
     ],
     "episodes": [
@@ -4833,6 +5079,14 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/85743"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "茎を切りつめて短くした太刀だが、銘は茎の先に残った。姿がよく、作りは雄大と評される。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%85%89%e5%bf%a0-2/",
+          "https://online.bunka.go.jp/heritages/detail/85743"
+        ]
       }
     ],
     "episodes": [
@@ -4937,6 +5191,14 @@
           "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e9%8a%98-%e6%9c%ac%e4%bd%9c%e9%95%b7%e7%be%a9%e5%a4%a9%e6%ad%a3%e5%8d%81%e5%85%ab%e5%b9%b4%e5%ba%9a%e5%88%81%e4%ba%94%e6%9c%88%e4%b8%89%e6%97%a5%e3%83%8b%e4%b9%9d%e5%b7%9e%e6%97%a5/",
           "https://www.tokugawa-art-museum.jp/touken2025/"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "きめが細かく、むらなくそろった肌。この刀を手本にしたとされる国広の刀には、大きな模様が交じるので、違いが面白い。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/touken2025/",
+          "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e9%8a%98-%e6%9c%ac%e4%bd%9c%e9%95%b7%e7%be%a9%e5%a4%a9%e6%ad%a3%e5%8d%81%e5%85%ab%e5%b9%b4%e5%ba%9a%e5%88%81%e4%ba%94%e6%9c%88%e4%b8%89%e6%97%a5%e3%83%8b%e4%b9%9d%e5%b7%9e%e6%97%a5/"
+        ]
       }
     ],
     "episodes": [
@@ -5036,6 +5298,20 @@
       {
         "part": "姿",
         "text": "長さは約24cmなのに、幅は3.5cmもある。厚みは薄い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192663"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "ゆるい波（のたれ）が、切先に近いあたりでは表も裏も大きく乱れる。光る筋（金筋）や、離れ島のような焼き（飛焼）もある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192663"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまり、光る粒（地沸）が厚くつく。白い影のような模様（映り）も立つ。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192663"
         ]
@@ -5308,6 +5584,21 @@
       {
         "part": "姿",
         "text": "もとの長い刀を、大きく短くした姿。作者の銘は残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/195026"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目のつまった肌に、白い影のような模様（映り）が乱れた形ではっきり浮かぶ。この映りは、備前の刀の特色とされる。",
+        "source_urls": [
+          "https://www.tokugawa-art-museum.jp/collections/%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98-%e4%b8%80%e6%96%87%e5%ad%97%e3%80%80%e5%90%8d%e7%89%a9-%e5%8d%97%e6%b3%89%e4%b8%80%e6%96%87%e5%ad%97/",
+          "https://online.bunka.go.jp/heritages/detail/195026"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先のなかの刃文（帽子）は、表と裏で形が違う。裏は小さく丸く折り返し、表はほとんど折り返さない。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/195026"
         ]
@@ -5621,6 +5912,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/bsys/maindetails/201/6641"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目に、黒く光る線（地景）がしきりに入る。厚くついた光る粒（地沸）や冴えた鉄の色とともに、正宗の特色とされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/bsys/maindetails/201/6641"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "刃文の乱れは、切先の中（帽子）にも入り、先がとがる。稲妻のような光る筋が、ここにもかかる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/bsys/maindetails/201/6641"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/132007",
@@ -5686,6 +5991,27 @@
       {
         "part": "銘",
         "text": "茎に朱の文字が入る。裏に「義弘」、表に鑑定した本阿弥家の名がある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165425"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目が細かく、とてもよく詰まった肌（板目）。明るく冴えた、きれいな地鉄に、作者とされる義弘の特色が見られる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165425"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "もとは、もっと長かった刀。刀身は薄めで、反りは浅い。切先は中くらいの大きさ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165425"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、表も裏も、切先全体に焼きが入った「一枚」の形。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/165425"
         ]
@@ -6597,6 +6923,22 @@
     "sori_cm": 1.4,
     "holder_venue_id": "shusui-museum-of-art",
     "holder_text": "秋水美術館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "明るく冴えた、乱れた刃文。沸の粒が目立ち、刃の中には光る筋（金筋）が交じって、変化に富む。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "地鉄には、黒く光る線（地景）がしきりに入る。刃の中の光る筋と見比べたい。",
+        "source_urls": [
+          "https://www.shusui-museum.jp/collection/%e8%84%87%e6%8c%87%e3%80%80%e7%84%a1%e9%8a%98-%e6%ad%a3%e5%ae%97/"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://www.shusui-museum.jp/cms/wp-content/uploads/2026/10/%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E7%9B%AE%E9%8C%B2.pdf",
@@ -6845,6 +7187,20 @@
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100193&content_part_id=0&content_pict_id=0&langId=ja&webView="
         ]
+      },
+      {
+        "part": "刃文",
+        "text": "小さくゆるい波（のたれ）を基調にして乱れる。師の正宗の作と見まちがうほどの作風とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/502786"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "もとは鎌倉時代の形をした太刀。それを短く仕立て直して、いまの刀になった。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/502786"
+        ]
       }
     ],
     "episodes": [
@@ -6964,6 +7320,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/bsys/maindetails/201/511"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の模様がやや浮き立つ肌。光る粒（地沸）が厚くつき、黒く光る線（地景）が入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/189046"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "大きく切り詰めて、今の長さになった刀。幅は広めで、反りは浅い。切先は中くらいで、やや長め。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/189046"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/189046",
@@ -7019,6 +7389,20 @@
       {
         "part": "刃文",
         "text": "浅い波に、丸い山（互の目）が交じる。稲妻のような明るい筋が、しきりに入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197410"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまった肌。光る粒（地沸）が厚くつき、黒く光る線（地景）もよく入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197410"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、浅く、わずかに波打って入り、先がとがる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/197410"
         ]
@@ -7080,6 +7464,13 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/295",
           "https://www.kyohaku.go.jp/jp/torarin/blog/2021/09/210903.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かくつまった板目に、光る粒（地沸）が深くつき、白い影（映り）が立つ。久国と、その一門の持ち味とされる肌。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/149881"
         ]
       }
     ],
@@ -7146,6 +7537,13 @@
       {
         "part": "姿",
         "text": "切先は小さく、反りはやや浅め。根元がしっかり張り、茎も作られたときのまま残る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203649"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "つまった板目の肌に、粒の細かい輝き（地沸）がつく。白い影のような模様（映り）も、乱れた形で立つ。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/203649"
         ]
@@ -7254,6 +7652,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/468166"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がやや浮き立ち、潤いのある肌とされる。黒く光る線（地景）や、白い影のような模様（映り）も見える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148418"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表の手元に、剣の彫り物（素剣）が浮き彫りで入る。この位置の彫り物は珍しいという。両面に溝（棒樋）も通る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148418"
+        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-20188?locale=ja",
@@ -7320,6 +7732,21 @@
       {
         "part": "作者",
         "text": "助真は備前の一文字派の刀工。のちに鎌倉へ移ったと伝わる。この太刀は、日光助真に次ぐ優れた作とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197450"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅が広く、力強い。切先は短くつまる。短く仕立て直されたが、手元で反る太刀の形がまだ残っている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/490315",
+          "https://online.bunka.go.jp/heritages/detail/197450"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目に、細かく光る粒（地沸）がよくつく。白い影（映り）のような気配もある。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/197450"
         ]
@@ -7586,6 +8013,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159215"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまった肌に、白い影のような模様（映り）が立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159215"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で高く反る。切先は、「かます鋒」と呼ばれる形。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159215"
+        ]
       }
     ],
     "access_note": {
@@ -7707,6 +8148,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125484"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまり、細かな光る粒（地沸）がつく。定利の作のなかでも、明るく冴えた肌とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125484"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "刃文の乱れは、切先の中（帽子）にも入り込む。掃いたような筋と、光る筋（金筋）がかかる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125484"
+        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-9?locale=ja",
@@ -7772,6 +8227,28 @@
       {
         "part": "刃文",
         "text": "幅の広い、まっすぐに近い刃文。筋のような明るい光が、ところどころに見える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125847"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "年輪を思わせる、形の定まらない大きな模様（板目）が広がる。細かく光る粒（地沸）が厚くつき、黒く光る線（地景）も入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/582993",
+          "https://online.bunka.go.jp/heritages/detail/125847"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "反りがほとんどない、すっきりした形。鎌倉時代の短刀らしい姿とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/582993"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先のなかの刃文（帽子）にも、光る筋（金筋）がかかる。折り返しは、やや長め。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125847"
         ]
@@ -7920,6 +8397,21 @@
           "https://online.bunka.go.jp/heritages/detail/538118",
           "https://emuseum.nich.go.jp/detail?langId=ja&webView=&content_base_id=100021"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよく詰まった、精美な肌とされる。細かく光る粒（地沸）が厚くつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148538",
+          "https://emuseum.nich.go.jp/detail?langId=ja&webView=&content_base_id=100021"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏の両方に、溝（棒樋）が通る。溝の端は、丸くとめてある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148538"
+        ]
       }
     ],
     "episodes": [
@@ -8014,6 +8506,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/582833"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "丸い木目（杢目）に板目が交じり、模様が浮き立つ。背に近い面のあたりには、白い影（映り）が淡く見える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/582833"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "もとの長い刀を大きく短くしたもので、いまは中ほどで反る。中くらいの切先は、やや寸がつまる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/582833"
+        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F57?locale=ja",
@@ -8067,6 +8573,21 @@
       {
         "part": "作者",
         "text": "則国の銘が入った確かな作は、ごくわずかしか残っていない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178072"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目が、このうえなくつまった緻密な肌。冴えた刃文とともに、日本刀全体を代表する出来と評される。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/574106",
+          "https://online.bunka.go.jp/heritages/detail/178072"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "切先は小さい。茎の側を切り詰めてあるが、手元で反る形は残り、今も姿のよい太刀とされる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/178072"
         ]
@@ -8146,6 +8667,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/150011"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌の模様が浮き立ち、全体に黒みがかる。古備前の刀に似ながらも、この点が安家の特色とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/509677"
+        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2208?locale=ja",
@@ -8216,6 +8744,27 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/149891",
           "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/149761.pdf"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目に、光る粒（地沸）が厚くつき、黒く光る線（地景）が入る。刃文から離れた島のような焼き（飛焼）も所々にある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/149891"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "幅があり、切先はやや長め。茎は、もとの長さから切り詰められている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/149891"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、乱れたまま先へ突き上げ、やや深く折り返す。表の側は、先が尖り気味。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/149891"
         ]
       }
     ],
@@ -8311,6 +8860,13 @@
         "source_urls": [
           "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目が、このうえなくつまる。明るく冴えた鉄のなかに、黒く光る線（地景）が細かく現れる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/203679"
+        ]
       }
     ],
     "access_note": {
@@ -8391,6 +8947,21 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/549208",
           "https://online.bunka.go.jp/heritages/detail/148378"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "黒く光る太く長い線（地景）が、縦にも横にも走る。細かく光る粒（地沸）も厚くつき、いかにも強い鉄に見えるという。",
+        "source_urls": [
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃のほうへ反る形（内反り）。国光の短刀のなかでは、やや大ぶり。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148378",
+          "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
         ]
       }
     ],
@@ -8484,6 +9055,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/148468"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目の細かな、詰まった肌（板目）。華やかな丁子の上に、白い影のような模様（映り）が乱れた形で立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148468"
+        ]
       }
     ],
     "episodes": [
@@ -8550,6 +9128,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/197500"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "白い影のような模様（映り）が、くっきりと立つ。少し浮き立った細かい板目とともに、福岡一文字派によく見られる肌。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197500"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "溝（棒樋）が表と裏に通り、表だけ、手元にもう1本の溝が添う。作者の名は、その2本の溝の間に小さく刻まれている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197500"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/197500",
@@ -8602,6 +9194,20 @@
         "text": "幅が広く、切先も少し長めの、力強い姿。もとは今より6cmほど長かった。",
         "source_urls": [
           "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまる。華やかな刃文の上には、乱れた形の白い影（映り）が立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/188946"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "乱れは切先の中（帽子）まで入り込み、先は尖り気味に折り返す。掃いたような筋も、わずかにかかる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/188946"
         ]
       }
     ],
@@ -8677,6 +9283,13 @@
         "source_urls": [
           "https://www.city.fukuyama.hiroshima.jp/site/fukuyama-museum/194068.html"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目の肌がつまり、細かく光る粒（地沸）がつく。地には、白い影のような模様（映り）も立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159255"
+        ]
       }
     ],
     "reputation": {
@@ -8744,6 +9357,14 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/52445",
           "https://online.bunka.go.jp/heritages/detail/178062"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "詰まった細かい板目に、乱れた形の白い影（映り）が立つ。刃文だけでなく、地鉄も出来のよさを認められている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178062",
+          "https://www.tokugawa-art-museum.jp/collections/%e5%a4%aa%e5%88%80%e3%80%80%e9%8a%98-%e5%9b%bd%e5%ae%97/"
         ]
       }
     ],
@@ -8831,6 +9452,13 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/bsys/maindetails/201/442"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "流れるような板目に、まっすぐな木目（柾目）が交じる。細かくつまった肌は、国行の特色とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125837"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/125837",
@@ -8894,6 +9522,14 @@
       {
         "part": "姿",
         "text": "根元がどっしりと張り、切先は短くつまる。来派らしい作りのなかに、ひときわ高い品のよさがあるとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192613",
+          "https://www.touken.or.jp/museum/about/collection.html?itemid=18&dispmid=650"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目の肌に、細かく光る粒（地沸）がつく。潤いを感じさせる地鉄は、来派の典型とされる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/192613",
           "https://www.touken.or.jp/museum/about/collection.html?itemid=18&dispmid=650"
@@ -8978,6 +9614,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159305"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目のような肌（板目）が細かくつまり、光る粒（地沸）がつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159305"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、表と裏で形が違う。表は先が小さく丸まり、裏は折り返さずに終わる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159305"
+        ]
       }
     ],
     "episodes": [
@@ -9036,6 +9686,27 @@
       {
         "part": "茎",
         "text": "短くされているが、やすりの跡が鷹の羽のような模様に残る。「包永」の2文字は、茎の先の近くにある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159285"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌が流れるようにあらわれ、まっすぐな木目（柾目）も交じる。細かく光る粒（地沸）がよくつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159285"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃と峰のあいだを通る稜線（鎬）が高く、そこから峰までの幅も広い。切先は中くらいの大きさ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159285"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "先のほうで二重になった刃文は、切先のなか（帽子）でも、表と裏の両方で二重になる。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159285"
         ]
@@ -9099,6 +9770,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/197550"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "よく詰まった細かい板目の肌。乱れた形の白い影（映り）が立ち、黒く光る線（地景）も入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197550"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "薙刀だが、先のほうは張り出さない。反りも浅い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197550"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/197550",
@@ -9157,6 +9842,13 @@
       {
         "part": "姿",
         "text": "幅が広く、切先は短くつまる。反りは浅い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/150041"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "鉄の色が冴える。細かい板目がよくつまった肌に、白い影のような模様（映り）が、乱れた形でよく立つ。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/150041"
         ]
@@ -9292,6 +9984,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/149941"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまり、冴えて見える。光る粒（地沸）が厚くつき、黒く光る線（地景）がしきりに入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/149941"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、先で折り返して、やや長くのびる。刃の中には、玉のような形の焼きがある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/149941"
+        ]
       }
     ],
     "episodes": [
@@ -9366,6 +10072,27 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/177982"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）がつまり、黒く光る線（地景）が交じる。表面には、細かく光る粒（地沸）もつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/177982"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "短刀としては長めで、幅が広く、反りもつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/177982"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、乱れながら入り込み、先が尖って折り返す。掃いたような筋もかかる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/177982"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/177982",
@@ -9437,6 +10164,20 @@
         "text": "刃文のふちや内側に、沸という細かな粒がつく。立つ位置を少しずつ変えて、光り方の違いを見たい。",
         "source_urls": [
           "https://www.okayama-kanko.jp/okatabi/detail_1723.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "刃文の上の黒い地には、白い影のような模様（映り）が、乱れた形で淡く浮かぶ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125727"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "刃文の乱れは、切先の中（帽子）にも入り込む。表と裏で様子が違い、表のほうは大きく乱れて折り返す。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125727"
         ]
       }
     ],
@@ -9526,6 +10267,20 @@
       {
         "part": "刃文",
         "text": "まっすぐな線が土台で、そこに丸い山（互の目）が交じる。鎌倉時代の終わりごろの、長船の刀らしい刃文。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/154821"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目の肌がつまっている。白い影のような模様（映り）は、まっすぐではなく、乱れた形で立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/154821"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃だけで82cmを超える長い太刀。手元寄りで反るが、その反りは浅い。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/154821"
         ]
@@ -9687,6 +10442,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/148588"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌に、木目がやや流れたようなところが交じる。細かく光る粒（地沸）もつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148588"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、突き上げるように伸びてとがる。裏は、先がわずかにうつむきかげん。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148588"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/148588",
@@ -9755,6 +10524,20 @@
         "text": "革を着せて黒い漆を塗った太刀拵が付く。刀身と同じころの外装で、これが残ることも、国宝に選ばれた理由の一つ。",
         "source_urls": [
           "https://iwakuni-bunkazai.jp/bunkazai/%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E7%82%BA%E6%AC%A1%EF%BC%88%E7%8B%90%E3%83%B6%E5%B4%8E%EF%BC%89%E4%BB%98%E3%80%80%E9%BB%92%E6%BC%86%E5%A4%AA%E5%88%80%E6%8B%B5/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がやや浮き立ち、ちりめんの布のように見える肌（縮緬肌）。白い影のような模様（映り）も、乱れた形で立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/177952"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、沸の粒で形が崩れている。小乱れの線が、ここでどう変わるかを見たい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/177952"
         ]
       }
     ],
@@ -9856,6 +10639,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125827"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がつまった肌に、光る粒（地沸）が細かくつく。刃文とともに、出来も保存のよさも高く評価されている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125827"
+        ]
       }
     ],
     "episodes": [
@@ -9929,6 +10719,21 @@
         "text": "家康が差すために付けた打刀拵は、黒ずくめで簡素。藍色の革を巻いた柄に、四つ葉の形を透かした鉄の鐔が付く。",
         "source_urls": [
           "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%8A%A9%E7%9C%9F%E3%80%80%E9%99%84%E3%80%80%E6%89%93%E5%88%80%E6%8B%B5%E3%80%91/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "つまった板目の模様が、やや浮き立って見える肌。光る粒（地沸）がつき、白い影のような模様（映り）が乱れた形で立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/188826"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "少し短く直されたあとも、幅が広く、手元の反りも豊か。切先は短くつまる。豪壮な太刀姿とされる。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%8A%A9%E7%9C%9F%E3%80%80%E9%99%84%E3%80%80%E6%89%93%E5%88%80%E6%8B%B5%E3%80%91/",
+          "https://online.bunka.go.jp/heritages/detail/188826"
         ]
       }
     ],
@@ -10038,6 +10843,20 @@
         "source_urls": [
           "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E5%9B%BD%E5%AE%97%E3%80%80%E9%99%84%E3%80%80%E7%B5%B2%E5%B7%BB%E5%A4%AA%E5%88%80%E6%8B%B5%E3%80%91/"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌に、光る粒（地沸）がつく。その中に、乱れた形の白い影（映り）が浮かび上がる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125524"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "幅の広い刀身の両面に、太い溝（棒樋）が通る。溝は、茎のほうまで続いている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125524"
+        ]
       }
     ],
     "episodes": [
@@ -10110,6 +10929,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/379"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目のつまった肌に、黒く光る線（地景）が入り、白い影のような模様（映り）も立つ。大作のなかでは鍛えがよいとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125574"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "反りが高く、切先に近いほうでも反る気味がある。南北朝時代に流行した大太刀の形を、いまに伝える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125574"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/125574",
@@ -10171,6 +11004,13 @@
       {
         "part": "外装",
         "text": "革をらせんに巻き、漆をかけた鞘。刀身と同じころの作とみられる。朱色で書かれた、寄進の文字も残る。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%B0%8F%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%9D%A5%E5%9B%BD%E4%BF%8A%E3%80%80%E3%80%80%E9%BB%92%E6%BC%86%E8%9B%AD%E5%B7%BB%E5%A4%AA%E5%88%80%E6%8B%B5%E3%80%91/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "模様がないように見えるほど、板目が細かく詰まった肌。近くで、細かく光る粒（地沸）も探したい。",
         "source_urls": [
           "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E5%B0%8F%E5%A4%AA%E5%88%80%E3%80%80%E9%8A%98%E3%80%80%E6%9D%A5%E5%9B%BD%E4%BF%8A%E3%80%80%E3%80%80%E9%BB%92%E6%BC%86%E8%9B%AD%E5%B7%BB%E5%A4%AA%E5%88%80%E6%8B%B5%E3%80%91/"
         ]
@@ -10307,6 +11147,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159235"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "手元で高く反り、根元は力強く張る。幅の広い刀身に対して、切先は短くつまる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159235"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目が、よくつまる。そこに、光る粒（地沸）が細かくつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159235"
+        ]
       }
     ],
     "episodes": [
@@ -10376,6 +11230,20 @@
           "https://online.bunka.go.jp/heritages/detail/125857",
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index3.html"
         ]
+      },
+      {
+        "part": "刃文",
+        "text": "幅の広い直刃が、ゆるく浅く波打つ。沸の細かな粒がよくつき、来国俊らしさがよく表れているとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125857"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目の細かい肌（板目）がよくつまる。そこに、細かな光る粒（地沸）がつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125857"
+        ]
       }
     ],
     "episodes": [
@@ -10436,6 +11304,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/159325"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌に、丸い渦のような木目（杢目）が交じる。黒く光る線（地景）もしきりに入る。古い剣のなかでも、姿と鍛えが最も秀でるとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159325"
+        ]
       }
     ],
     "episodes": [
@@ -10488,7 +11363,14 @@
       },
       {
         "part": "刃文",
-        "text": "細くまっすぐな刃文（直刃）が、ところどころでゆるく波打つ。",
+        "text": "細くまっすぐな刃文（直刃）に、浅く波打つような気味がある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125737"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまり、まっすぐな木目（柾目）の気味も交じる。細かく光る粒（地沸）がよくつく。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125737"
         ]
@@ -10549,6 +11431,20 @@
       {
         "part": "姿",
         "text": "わずかに刃の側へ反った、まっすぐな刀。飛鳥時代のもの。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148428"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）で、ふちは少しほつれたように見える。切先の中には、刃文がない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148428"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）に、まっすぐ流れる肌（柾目）の調子が加わる。その模様は、浮き立って見える。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/148428"
         ]
@@ -10620,6 +11516,20 @@
       {
         "part": "彫刻",
         "text": "溝（棒樋）が、表と裏の両方に通る。溝の先端は切先からかなり下がり、肩が張って力強い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148388"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目のような肌（板目）が細かくよくつまる。その上に、細かな光る粒（地沸）が厚くつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148388"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中（帽子）は、ほとんど全体に焼きが入る。先へ向かって深くなる刃文の行き着く先として見たい。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/148388"
         ]
@@ -10758,6 +11668,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125897"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "よく詰まった板目の肌に、黒く光る線（地景）がしきりにあらわれる。細かく光る粒（地沸）も厚い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125897"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）も乱れている。折り返したあと、乱れたまま長く下へ続く。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125897"
+        ]
       }
     ]
   },
@@ -10883,6 +11807,20 @@
       {
         "part": "彫刻",
         "text": "表に龍（倶利迦羅）と梵字、裏に剣と、細い線で彫った不動明王。のちの時代に足されたものとみられている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/459"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目に、丸い木目（杢目）が交じる。ところどころに、黒っぽく見える肌（墨肌）や、まだらな部分もあらわれる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/459"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、乱れた形。裏では、ここも二重のように見える。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/459"
         ]
@@ -11018,6 +11956,15 @@
     "holder_text": "皇居三の丸尚蔵館",
     "story": "はじめの持ち主とされる木下勝俊が、「若狭少将」と呼ばれたことにちなむ。勝俊は若狭国（福井県）の小浜の領主で、のちに長嘯子の名で歌人としても知られた。",
     "provenance": "木下勝俊→徳川家康→池田輝政→池田光政→徳川家綱→徳川将軍家→明治天皇（明治20年に徳川家達が献上）→皇居三の丸尚蔵館",
+    "highlights": [
+      {
+        "part": "刃文",
+        "text": "ゆったりと波打つような曲線の刃文。その中に、沸の細かな粒が入る。正宗の特徴とされる形が表れている。",
+        "source_urls": [
+          "https://shozokan.nich.go.jp/wp-content/uploads/2026/11/2027swords-press-release.pdf"
+        ]
+      }
+    ],
     "sources": [
       {
         "url": "https://shozokan.nich.go.jp/exhibitions/2027swords",
@@ -11037,6 +11984,11 @@
       {
         "url": "https://dl.ndl.go.jp/pid/951683/1/34",
         "title": "国立国会図書館デジタルコレクション『詳註刀剣名物帳』（大正2年。34・35コマの「若狭正宗」。若狭少将勝俊〔長嘯〕の所持、徳川家康、池田家、寛文12年に徳川家綱へ献上したこと。長さ2尺2寸6分＝約68.5cm。編者の注は、関ヶ原で家康に献上したという点を疑っている）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://shozokan.nich.go.jp/wp-content/uploads/2026/11/2027swords-press-release.pdf",
+        "title": "皇居三の丸尚蔵館 特別展「皇室と刀剣」報道発表資料（2026年11月。若狭正宗の刃文は、相州正宗の特徴とされる、ゆったりした波のような曲線で、沸の細かい粒子が入るとの記載）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -11642,6 +12594,13 @@
         "source_urls": [
           "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かな木目のような肌（板目）が、よくつまっている。そこに淡く立つ、白い影のような模様（映り）を探したい。",
+        "source_urls": [
+          "https://www.daikakuji.or.jp/usumidori-hizamaru-official/"
+        ]
       }
     ],
     "episodes": [
@@ -11754,6 +12713,20 @@
           "https://online.bunka.go.jp/heritages/detail/165145",
           "https://www.city.toyoake.lg.jp/2001.htm"
         ]
+      },
+      {
+        "part": "姿",
+        "text": "作られたときより短い。今川義元の戦死で織田信長の手に渡り、そのときに切りつめられたとされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165145"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先のなかの刃文（帽子）は、先がとがり気味になって折り返す。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165145"
+        ]
       }
     ],
     "access_note": {
@@ -11834,6 +12807,20 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/154498"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい木目の肌（板目）に、細かく光る粒（地沸）がつく。地鉄も刃文も、すぐれた出来とされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6442"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃の長さは24.5cm。筑前国の左文字の短刀としては、やや大ぶり。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6442"
+        ]
       }
     ],
     "sources": [
@@ -11909,6 +12896,13 @@
         "text": "もとはもっと長い太刀。鑑定家の本阿弥光徳が、義弘の作とみたうえで短く仕立て直し、そのことを茎に記した。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=101106&content_part_id=000&content_pict_id=0&langId=ja"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目のつまった肌に、まっすぐな木目（柾目）が交じる。黒く光る線（地景）も見え、背の側（棟）にも焼きが入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165055"
         ]
       }
     ],
@@ -11995,9 +12989,9 @@
       },
       {
         "part": "刃文",
-        "text": "もとの刃文は、釧路の大火の熱で消えてしまったという。",
+        "text": "釧路の大火の熱で消えたとされる。それでも角度によっては、こぶしのような形の丁子が、黒い影のようにかすかに見えるという。",
         "source_urls": [
-          "https://www.kyohaku.go.jp/jp/torarin/blog/2016/11/161118.html"
+          "https://www.kyohaku.go.jp/jp/torarin/blog/2025/02/250205.html"
         ]
       }
     ],
@@ -12203,6 +13197,27 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/149921"
         ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文（直刃）に、刃先へ向かう短い線（足）がよく入る。ふちはほつれるようで、二重に見えかかるところもある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/335"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "ごく細かくつまり、梨の実の切り口を思わせる肌（梨子地肌）に見える。黒く光る線（地景）も交じる。",
+        "source_urls": [
+          "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/kougeihin/1.html"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、先が尖り気味。掃いたような筋がかかり、沸の粒もつく。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/335"
+        ]
       }
     ],
     "access_note": {
@@ -12279,6 +13294,20 @@
       {
         "part": "茎",
         "text": "茎は「振袖形」。着物の振袖のような形で、作られたときのまま残る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6107"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "梨の実の切り口のように細かな肌（梨子地肌）。ところどころに丸い木目（杢目）が交じり、黒く光る線（地景）も入る。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6107"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "表と裏で、切先の中の刃文（帽子）を見比べたい。裏は、どこか炎を思わせる形になる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6107"
         ]
@@ -12367,6 +13396,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6399"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がつまった肌に、やや大きな板目が交じるところがある。棒のようにのびる白い影（映り）も、かすかに見える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165295"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "反りはほとんどなく、まっすぐに近い短刀。先のほうで、わずかに下を向く。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/165295"
+        ]
       }
     ],
     "access_note": {
@@ -12434,6 +13477,13 @@
       {
         "part": "彫刻",
         "text": "護摩箸と呼ばれる、2本の細い溝が彫られている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/542352"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目の細かな肌（板目）で、美しい地鉄とされる。細い刃文とあわせて見たい。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/542352"
         ]
@@ -12516,6 +13566,13 @@
       {
         "part": "刃文",
         "text": "まっすぐな刃文（直刃）が基本。根元のすぐ上に、小さな丸い山（互の目）がいくつか並ぶ。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "長い年月に研がれて減り、木目がやや目立つ肌になった。それでも、細かく光る粒（地沸）の輝きは衰えていない。",
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=101361&content_part_id=0&content_pict_id=0"
         ]
@@ -12756,6 +13813,13 @@
       {
         "part": "姿",
         "text": "幅が広く、浅く反る。この形の短刀としては古く、「国俊」と2文字の銘を切る作者の短刀は、ほかに見られないとされる。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6109"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "梨の実の切り口にたとえられる、とくに細かい肌（梨子地肌）。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/6109"
         ]
@@ -13165,6 +14229,20 @@
         "source_urls": [
           "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100467&content_part_id=2"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）に、白っぽい影に似た模様（映り）がはっきり立つ。棟に近い面では、まっすぐな木目（柾目）が強い。",
+        "source_urls": [
+          "https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100467&content_part_id=2"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）もまっすぐ。線が二重になったところがある。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/6676"
+        ]
       }
     ],
     "episodes": [
@@ -13268,6 +14346,13 @@
         "text": "黒い漆塗りの太刀拵が付く。金具には、島津家の古い「十」の字の紋が入る。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/132047",
+          "https://online.bunka.go.jp/heritages/detail/587609"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の模様が、まっすぐな木目（柾目）に近い形であらわれる。細かく光る粒（地沸）もつき、大和の刀に通じる肌。",
+        "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/587609"
         ]
       }
@@ -13626,6 +14711,13 @@
         "source_urls": [
           "https://www.denkoku-no-mori.yonezawa.yamagata.jp/togodb/capt.php?ID=17039&lib_flg=0"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "刃文だけでなく、地の鉄にも模様が見える。白い影のような「映り」で、まっすぐではなく、乱れた形で立つ。",
+        "source_urls": [
+          "https://www.denkoku-no-mori.yonezawa.yamagata.jp/togodb/capt.php?ID=17039&lib_flg=0"
+        ]
       }
     ],
     "episodes": [
@@ -13790,6 +14882,13 @@
         "source_urls": [
           "https://collection.shozokan.nich.go.jp/object/SZK002451"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "地肌に、細かく光る粒（地沸）と、黒く光る線（地景）がよく見える。正宗の作風を示すところとされる。",
+        "source_urls": [
+          "https://collection.shozokan.nich.go.jp/object/SZK002451"
+        ]
       }
     ],
     "access_note": {
@@ -13853,6 +14952,13 @@
       {
         "part": "外装",
         "text": "朱塗りの鞘に、真鍮の金具。実戦用ではなく、祭りの行列で見せるために、江戸時代に作られたとみられる。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏に通る太い溝（棒樋）の中は、朱で塗られている。昔は、槍や薙刀などでよく見られた仕立て。",
         "source_urls": [
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
         ]
@@ -13954,6 +15060,13 @@
         "source_urls": [
           "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
         ]
+      },
+      {
+        "part": "彫刻",
+        "text": "刀身に彫られた溝に、朱が施されている。太郎太刀の溝も同じ。かつては槍や薙刀で、よく見られたものという。",
+        "source_urls": [
+          "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/syaho/index4.html"
+        ]
       }
     ],
     "episodes": [
@@ -14041,6 +15154,20 @@
       {
         "part": "刃文",
         "text": "細かく乱れた「小乱れ」。刃文から離れたところにも、淡い焼きが飛ぶ。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "大きな板目の肌が流れるようにあらわれ、模様が浮き立つ。細かく光る粒（地沸）もよくつく。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃だけで2mを超えるが、反りは普通くらいで、切先も中くらい。峰側の厚みを落とした作り（冠落造）になっている。",
         "source_urls": [
           "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%b1%b1%e9%87%91%e9%80%a0%e6%b3%a2%e6%96%87%e8%9b%ad%e5%b7%bb%e3%80%80%e5%a4%a7%e5%a4%aa%e5%88%80%e4%b8%ad%e8%ba%ab%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e3%80%80%e7%a5%a2%e3%80%85%e5%88%87/"
         ]
@@ -14190,6 +15317,20 @@
       {
         "part": "外装",
         "text": "黒い漆を塗った革に、金色の帯をらせんに巻く。腰に下げるための銀の鎖が付く。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e7%80%ac%e7%99%bb%e5%a4%aa%e5%88%80%ef%bc%89%e3%80%80%e9%99%84%e3%80%80%e9%87%91%e9%8a%85%e8%9b%ad%e5%b7%bb%e5%85%b5/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな線をもとに、丸い山（互の目）が交じる。刃の中には、砂を掃いたような筋（砂流し）がかかり、短い線や点（足・葉）も多い。",
+        "source_urls": [
+          "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e7%80%ac%e7%99%bb%e5%a4%aa%e5%88%80%ef%bc%89%e3%80%80%e9%99%84%e3%80%80%e9%87%91%e9%8a%85%e8%9b%ad%e5%b7%bb%e5%85%b5/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "やや流れるような板目の肌で、木目が浮き立って見える。白い影のような模様（映り）に、まだらなところも交じる。",
         "source_urls": [
           "https://bunkazai.pref.tochigi.lg.jp/cultural/%e3%80%90%e5%a4%a7%e5%a4%aa%e5%88%80%e3%80%80%e7%84%a1%e9%8a%98%ef%bc%88%e5%8f%b7%e7%80%ac%e7%99%bb%e5%a4%aa%e5%88%80%ef%bc%89%e3%80%80%e9%99%84%e3%80%80%e9%87%91%e9%8a%85%e8%9b%ad%e5%b7%bb%e5%85%b5/"
         ]
@@ -14534,6 +15675,20 @@
       {
         "part": "外装",
         "text": "黒い漆塗りの太刀の外装も、刀身と一緒に重要文化財に指定されている。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5969"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木の年輪のような、丸みのある模様の肌（杢目）。",
+        "source_urls": [
+          "https://kunishitei.bunka.go.jp/heritage/detail/201/5969"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "92cmを超える長い刀身の、表と裏の両方に溝（棒樋）が彫られている。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/5969"
         ]
@@ -15592,6 +16747,13 @@
         "source_urls": [
           "https://jmapps.ne.jp/cityfukui/det.html?data_id=14522"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目の細かい、よく詰まった肌（板目）。細かく光る粒（地沸）がつく。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14522"
+        ]
       }
     ],
     "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14522",
@@ -15704,6 +16866,20 @@
         "source_urls": [
           "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "「南蛮鉄」で作ったと銘にある刀の肌。木目のような模様（板目）が、細かくよくつまっている。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "側面に山の線（鎬）がない、平らな作り。先のほうに、わずかな反りがつく。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527"
+        ]
       }
     ],
     "official_image_url": "https://jmapps.ne.jp/cityfukui/det.html?data_id=14527",
@@ -15753,6 +16929,13 @@
       {
         "part": "刃文",
         "text": "大小の丸い山が並ぶ。刃だけでなく、峰にも焼きの入ったところがある。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=15850"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌に、丸い渦のような木目（杢目）が交じる。",
         "source_urls": [
           "https://jmapps.ne.jp/cityfukui/det.html?data_id=15850"
         ]
@@ -15812,6 +16995,13 @@
         "source_urls": [
           "https://jmapps.ne.jp/cityfukui/det.html?data_id=15851",
           "https://oki-park.jp/shurijo/3499/3814"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "よく詰まった細かい板目に、丸い木目（杢目）が交じる。",
+        "source_urls": [
+          "https://jmapps.ne.jp/cityfukui/det.html?data_id=15851"
         ]
       }
     ],
@@ -16118,6 +17308,27 @@
       {
         "part": "刃文",
         "text": "丸い山が乱れて並ぶ刃文。粒の粗い沸が一面につき、金筋という光る線もまじる。",
+        "source_urls": [
+          "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000930.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "大きな板目の模様が、浮き立って見える。刃に近い側は、まっすぐな木目（柾目）の気味がある。",
+        "source_urls": [
+          "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000930.html"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、お地蔵さまの姿にたとえられる形。折り返しが深い。",
+        "source_urls": [
+          "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000930.html"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "まっすぐな溝（棒樋）は、手元の金具（鎺）の上で終わる。端は丸い。",
         "source_urls": [
           "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000930.html"
         ]
@@ -16941,6 +18152,20 @@
           "https://www.nangu-san.com/about/swords.html",
           "https://www.pref.gifu.lg.jp/page/363103.html"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目の肌がつまり、細かく光る粒（地沸）が一面につく。白い影のような模様（映り）も立つ。",
+        "source_urls": [
+          "https://www.pref.gifu.lg.jp/page/363103.html"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏に溝（棒樋）が通る。手元の側では、端を区切らずに流すように彫り終える。",
+        "source_urls": [
+          "https://www.pref.gifu.lg.jp/page/363103.html"
+        ]
       }
     ],
     "episodes": [
@@ -17095,6 +18320,13 @@
         "source_urls": [
           "http://bunkazai-nagano.jp/modules/dbsearch/page1413.html",
           "http://bunkazai-nagano.jp/modules/dbsearch/page1098.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）が流れ、細かく光る粒（地沸）がつく。",
+        "source_urls": [
+          "http://bunkazai-nagano.jp/modules/dbsearch/page1413.html"
         ]
       }
     ],
@@ -18632,6 +19864,13 @@
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/429772"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目の細かな肌（板目）。まっすぐな刃文とともに、南北朝時代の青江派の典型とされる。",
+        "source_urls": [
+          "https://www.city.tsuchiura.lg.jp/tsuchiurashiritsuhakubutsukan/sogotenjijoho/page021060.html"
+        ]
       }
     ],
     "sources": [
@@ -18943,6 +20182,13 @@
           "https://online.bunka.go.jp/heritages/detail/125687",
           "https://www.hiejinja.net/gallery/treasure/"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "白い影のような模様（映り）が、鮮やかに現れる。この太刀の特色の一つ。地の肌は、つまった細かい板目。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125687"
+        ]
       }
     ],
     "episodes": [
@@ -19030,6 +20276,20 @@
           "https://kunishitei.bunka.go.jp/heritage/detail/201/310",
           "https://online.bunka.go.jp/heritages/detail/188846"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かくつまった板目に、乱れた形の白い影（映り）が華やかに立つ。刃文と影の、両方のにぎやかさを見たい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/188846"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏に、太い溝（棒樋）が通る。溝は茎の端まで抜けている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/188846"
+        ]
       }
     ],
     "episodes": [
@@ -19107,6 +20367,13 @@
           "https://kunishitei.bunka.go.jp/heritage/detail/201/355",
           "https://online.bunka.go.jp/heritages/detail/197400"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "白い影のような模様（映り）が、乱れた形であざやかに立つ。もとになる肌は、よくつまった細かい板目。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197400"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/197400",
@@ -19172,6 +20439,13 @@
         "text": "「来國俊」の三文字。字のくせから、正応・永仁のころ（1288〜1299年）の作と推測されている。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/359",
+          "https://online.bunka.go.jp/heritages/detail/125554"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよく詰まり、沸の粒による白い影のような模様（映り）が立つ。精美な肌が、刃文を引き立てる。",
+        "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125554"
         ]
       }
@@ -19242,6 +20516,20 @@
         "text": "稲妻のように折れ曲がる光の筋が、いくつも走る。三口の「包丁正宗」のなかで、いちばん激しい。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/361",
+          "https://online.bunka.go.jp/heritages/detail/188896"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目のなかに、黒く光る線（地景）がしきりに交じる。その激しさも、三口の「包丁正宗」のなかで一番とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/188896"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、表と裏で形が違う。表は先がとがりぎみで、裏は丸く返る。",
+        "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/188896"
         ]
       }
@@ -19332,6 +20620,13 @@
           "https://online.bunka.go.jp/heritages/detail/149961",
           "https://www.pref.hiroshima.lg.jp/uploaded/attachment/592206.pdf"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまり、光る粒（地沸）も細かい。乱れた形の白い影（映り）が、かすかに立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/149961"
+        ]
       }
     ],
     "episodes": [
@@ -19402,6 +20697,13 @@
         "text": "刃だけで81cmを超える長い太刀。切り詰められず、作られたころの堂々とした姿を残している。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/386",
+          "https://online.bunka.go.jp/heritages/detail/149971"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）に、白い影のような模様（映り）が立つ。華やかな刃文と同じく、映りの形も乱れている。",
+        "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/149971"
         ]
       }
@@ -19478,6 +20780,20 @@
           "https://kunishitei.bunka.go.jp/heritage/detail/201/433",
           "https://online.bunka.go.jp/heritages/detail/148518"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "よく詰まった細かい板目に、黒く光る線（地景）がしきりに入る。光る粒（地沸）も厚くつく。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148518"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "まっすぐな刃文が、切先で小さく丸く折り返す（帽子）。ここにも光る筋（金筋）がかかる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148518"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/148518",
@@ -19542,6 +20858,13 @@
         "text": "高く反り、根元が力強く広がる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/393"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目がつまった肌。ただし表の手元から中ほどまでは、模様がやや大きくなって流れる。白い影のような「映り」も立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148478"
         ]
       }
     ],
@@ -19617,6 +20940,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/407"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がよくつまった肌に、乱れた形の白い影（映り）が立つ。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178032"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "薙刀に彫られる独特の溝（薙刀樋）に、細い溝が寄り添う。表も裏も同じ組み合わせで、溝の端は角ばっている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178032"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/178032",
@@ -19683,6 +21020,21 @@
         "text": "腰に下げたとき、体の側になる面に、年と作者名を1行で刻む。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/403",
+          "https://www.pref.ehime.jp/ehimenotakara/166.html"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "乱れた刃文のなかに、刃先へ向かう短い線（足）がしきりに入る。刃のふちには、砂を掃いたような筋（砂流し）もかかる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148488",
+          "https://www.pref.ehime.jp/ehimenotakara/166.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌。手元のあたりには、白い影のような模様（映り）が、棒のような形で二重に通る。",
+        "source_urls": [
           "https://www.pref.ehime.jp/ehimenotakara/166.html"
         ]
       }
@@ -19763,6 +21115,20 @@
         "text": "ゆるやかな波に互の目が交じる。刃と地の境が明るく冴え、光る筋も走る。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/413"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目が、きわめてよく詰まった肌。光る粒（地沸）も細かく、白い影のような模様（映り）が冴える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148498"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃の長さは22.7cm。小ぶりで、反りはほとんどない。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/148498"
         ]
       }
     ],
@@ -19888,6 +21254,20 @@
           "https://kunishitei.bunka.go.jp/heritage/detail/201/415",
           "https://online.bunka.go.jp/heritages/detail/197460"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目がよくつまり、わずかに流れる気味がある。光る粒（地沸）が厚くつき、黒く光る線（地景）も入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197460"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、突き上げるように入って先がとがる。折り返しは強く、裏のほうがやや長い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197460"
+        ]
       }
     ],
     "episodes": [
@@ -19963,6 +21343,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/418"
         ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かな乱れに、小さな丁子が交じる。刃の中には、短い線や葉のような点（足・葉）がしきりに入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192643"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、大きく波打って入る。表はほとんど折り返さず、裏はわずかに小さく丸まる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192643"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/192643",
@@ -20026,6 +21420,13 @@
         "text": "正恒を名のる刀工は、一人ではなかったとされる。この太刀は、遅くとも平安時代の終わりごろまでの作とみられる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/424",
+          "https://online.bunka.go.jp/heritages/detail/203739"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目の肌がよくつまる。細かく光る粒（地沸）がつき、まだらに見えるところも交じる。",
+        "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/203739"
         ]
       }
@@ -20093,6 +21494,22 @@
         "text": "葵の紋を散らした、金の粉の拵が付く。紋の大きさや葉のかき方を、一つずつ変えてある。",
         "source_urls": [
           "https://www.kurokawa-institute.or.jp/pages/55/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "まっすぐな刃文が、明るく冴える。刃先へ向かう短い線（足）が入り、切先に近いあたりには、光る筋（金筋）もかかる。",
+        "source_urls": [
+          "https://www.kurokawa-institute.or.jp/pages/55/",
+          "https://online.bunka.go.jp/heritages/detail/197470"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "きめの細かい、よく詰まった板目の肌。わずかに、まっすぐな木目（柾目）を帯びる。",
+        "source_urls": [
+          "https://www.kurokawa-institute.or.jp/pages/55/",
+          "https://online.bunka.go.jp/heritages/detail/197470"
         ]
       }
     ],
@@ -20178,6 +21595,22 @@
           "https://online.bunka.go.jp/heritages/detail/197490",
           "https://www.kurokawa-institute.or.jp/pages/52/"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "黒く光る線（地景）がしきりに入る板目。切先のあたりではまっすぐ流れ、所蔵館は、たなびく雲にたとえている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197490",
+          "https://www.kurokawa-institute.or.jp/pages/52/"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "刃の長さは30cmほど。やや幅が広く、わずかに反る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/197490",
+          "https://www.kurokawa-institute.or.jp/pages/52/"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/197490",
@@ -20249,6 +21682,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/458"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目がつまり、冴えた地鉄とされる。光る粒（地沸）がつき、黒く光る線（地景）も入る。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192683"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中の刃文（帽子）は、ゆるく波打って入る。先は尖り気味で、折り返しはわずか。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/192683"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/192683",
@@ -20313,9 +21760,23 @@
       },
       {
         "part": "彫刻",
-        "text": "表と裏に、背に寄せて剣を深く彫る。",
+        "text": "表に、背の側へ寄せて、剣（素剣）を深く彫る。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/460"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "細かい板目の肌がつまり、細かく光る粒（地沸）がつく。激しい刃文とともに、地鉄の強さも持ち味とされる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159385"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先のなかの刃文（帽子）は乱れて、やや崩れ気味になる。表と裏で形が違うので、両面を見比べたい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159385"
         ]
       }
     ],
@@ -20463,6 +21924,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/467",
           "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-56/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "手元から上は焼きの幅が狭く、浅く乱れて、小さく波打つようにも見える。砂を掃いたような筋（砂流し）もかかる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178092"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "木目が細かく詰まったところと、大きな木目が流れて、やや浮き立つところ。違う表情の肌が、一つの刀身に交じる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/178092"
         ]
       }
     ],
@@ -20725,6 +22200,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/500"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目がよくつまり、光る粒（地沸）は細かい。黒く光る線（地景）がしきりに入り、やや粗い刃の沸との違いも見たい。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159425"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "切先の中（帽子）にも、表裏とも乱れた刃文が続く。沸の粒がつき、光る筋（金筋）もかかる。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/159425"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/159425",
@@ -20905,6 +22394,20 @@
         "source_urls": [
           "https://www.pref.ehime.jp/ehimenotakara/169.html"
         ]
+      },
+      {
+        "part": "刃文",
+        "text": "細かな乱れが続くなかに、丸い山が並ぶような調子（互の目）がある。",
+        "source_urls": [
+          "https://www.pref.ehime.jp/ehimenotakara/169.html"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "長い刀身に、大きな木目のような肌（板目）が、流れるようにあらわれる。",
+        "source_urls": [
+          "https://www.pref.ehime.jp/ehimenotakara/169.html"
+        ]
       }
     ],
     "episodes": [
@@ -20977,6 +22480,13 @@
         "text": "錆びて形が崩れていたものを、研ぎ直した。まっすぐに近い形で、木目のような肌と、素朴な刃文が見える。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/519",
+          "https://online.bunka.go.jp/heritages/detail/125714"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌だが、木目はほとんどまっすぐに通る（柾目）。まだらなところもあり、全体にやや白みを帯びる。",
+        "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/125714"
         ]
       }
@@ -21087,6 +22597,20 @@
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/531"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "このうえなくつまった肌に、光る粒（地沸）が細かくつく。鉄の色が冴える。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/189066"
+        ]
+      },
+      {
+        "part": "姿",
+        "text": "手元のほうで反り、根元がしっかり張る。茎も、作られたときの形のまま残っている。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/189066"
+        ]
       }
     ],
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/189066",
@@ -21151,6 +22675,13 @@
         "text": "国宗の国宝の太刀は、日光東照宮にもある。この太刀は、それと肩を並べる最高の出来とされる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/541",
+          "https://online.bunka.go.jp/heritages/detail/189076"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の模様が、やや浮き立って見える。白い影（映り）は、乱れた形で全体に広がり、黒く光る線（地景）も交じる。",
+        "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/189076"
         ]
       }
@@ -21231,6 +22762,20 @@
         "text": "幅の広い直刃。ところどころで沸が荒くなり、砂を掃いたような筋がしきりにかかる。",
         "source_urls": [
           "https://kunishitei.bunka.go.jp/heritage/detail/201/348"
+        ]
+      },
+      {
+        "part": "帽子",
+        "text": "まっすぐだった刃文が、切先のなか（帽子）では乱れる。先はとがり気味で、折り返しが深い。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125544"
+        ]
+      },
+      {
+        "part": "彫刻",
+        "text": "表と裏に、薙刀に見られる形の溝と、それに添う溝をやや深く彫る。手元側の端は、四角く止めてある。",
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/125544"
         ]
       }
     ],
@@ -23549,6 +25094,13 @@
         "text": "反りは、それほど強くない。鎌倉時代の薙刀の特徴で、この時代の作は今に残る数が少ない。",
         "source_urls": [
           "https://online.bunka.go.jp/heritages/detail/472603",
+          "https://emuseum.nich.go.jp/detail?content_base_id=100469"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "よくつまった板目の肌。白い影のような模様（映り）が、乱れた形でよく立っている。",
+        "source_urls": [
           "https://emuseum.nich.go.jp/detail?content_base_id=100469"
         ]
       }
@@ -38773,6 +40325,13 @@
         "source_urls": [
           "https://collection.kyuhaku.jp/gallery/41840.html"
         ]
+      },
+      {
+        "part": "地鉄",
+        "text": "よくつまった細かい板目の肌に、まっすぐな木目（柾目）が交じる。",
+        "source_urls": [
+          "https://collection.kyuhaku.jp/gallery/41840.html"
+        ]
       }
     ],
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F77?locale=ja",
@@ -47082,6 +48641,13 @@
       {
         "part": "彫物",
         "text": "裏の手元に梵字の「ウン」がある。彫られた位置を手がかりに、長い太刀を大きく切り詰めたものと考えられている。",
+        "source_urls": [
+          "https://www.kurokawa-institute.or.jp/pages/241/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板の木目のような肌（板目）が、やや浮き立って見える。それでいてよくつまり、細かく光る粒（地沸）がつく。",
         "source_urls": [
           "https://www.kurokawa-institute.or.jp/pages/241/"
         ]

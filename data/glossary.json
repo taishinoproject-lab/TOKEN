@@ -243,8 +243,11 @@
       "lead": "近くで見ると、刃文の線のほかにも、細かな模様があります。刀のページでは「刃の中の光る筋」のように書くこともあります。",
       "sources": [
         "toukenCharm",
+        "kyohakuGuide",
         "kanumaTerms",
+        "gifuTerms",
         "meihakuHamon",
+        "meihakuJigane",
         "emuseumMitsutada"
       ],
       "terms": [
@@ -315,6 +318,15 @@
           ]
         },
         {
+          "id": "boshi",
+          "name": "帽子",
+          "reading": "ぼうし",
+          "text": "切先の中に入る刃文。まっすぐ入るもの、乱れて入るもの、棟の側へ折り返すものなどがある。",
+          "match": [
+            "帽子"
+          ]
+        },
+        {
           "id": "utsuri",
           "name": "映り",
           "reading": "うつり",
@@ -330,6 +342,15 @@
           "text": "地鉄の中に入る、光る線。刃の中に出れば金筋と呼ばれるものが、地に出たもの。",
           "match": [
             "地景"
+          ]
+        },
+        {
+          "id": "jinie",
+          "name": "地沸",
+          "reading": "じにえ",
+          "text": "地鉄に現れる、細かな光る粒。刃文に出る沸と同じもの。",
+          "match": [
+            "地沸"
           ]
         }
       ]
