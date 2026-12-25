@@ -6400,5 +6400,403 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira",
+    "name": "宮入行平",
+    "reading": "みやいりゆきひら",
+    "aliases": [
+      "宮入昭平",
+      "昭平",
+      "行平"
+    ],
+    "province": "信濃国",
+    "era": "昭和時代（1913〜1977）",
+    "description": "長野県坂城町出身の刀匠（1913〜1977）。はじめ昭平（あきひら）と名乗り、1973年に行平と改めた。昭和38年（1963）に重要無形文化財保持者（人間国宝）となり、その門下からは多くの刀匠が出ている。",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/tosho/miyairi-yukihira/",
+        "title": "坂城町 鉄の展示館「宮入行平」（生没年、出身地、受賞歴、昭和38年の人間国宝認定）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/about/",
+        "title": "坂城町 鉄の展示館「当館について」（「宮入行平（昭平）」と併記し、同一人物と分かる。一門の育成）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://japaneseswordindex.com/miyairi.htm",
+        "title": "The Miyairi School（英語。Akihira から1973年に Yukihira へ改名、名の読み）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira",
+    "name": "宮入清平",
+    "reading": "みやいりきよひら",
+    "aliases": [
+      "宮入清宗",
+      "清平",
+      "清宗",
+      "源清平",
+      "源清宗"
+    ],
+    "province": "信濃国",
+    "era": "昭和〜平成（1924〜2003）",
+    "description": "宮入行平の弟で、兄に刀作りを学んだ長野県の刀匠（1924〜2003）。1989年に清平から清宗（きよむね）へ名を改めた。相州伝の作風を中心に手がけ、伊勢神宮に納める刀も作った。",
+    "teacher_ids": [
+      "miyairi-yukihira"
+    ],
+    "sources": [
+      {
+        "url": "https://japaneseswordindex.com/miyairi.htm",
+        "title": "The Miyairi School（英語。Kiyohira から1989年2月に Kiyomune へ改名、師、伊勢神宮の刀、作風）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.samuraisword.com/gallery/swords/miyairi-kiyohira-n-79-cm/",
+        "title": "SamuraiSword.com（英語。清平と清宗が同一人物であること、漢字表記、生没年）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9b%bd%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e5%9b%9b%e5%8d%81%e4%b9%9d%e5%b9%b4%e4%ba%8c%e6%9c%88%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 所蔵品「信濃国住宮入清平作昭和四十九年二月吉日」（刀工名・銘・時代区分）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9c%8b%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%ae%97%e4%bd%9c%e5%b9%b3%e6%88%90%e4%ba%94%e5%b9%b4%e5%85%ab%e6%9c%88%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 所蔵品「信濃國住宮入清宗作平成五年八月吉日」（刀工名・銘・時代区分）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kozaemon-yukihira",
+    "name": "宮入小左衛門行平",
+    "reading": "みやいりこざえもんゆきひら",
+    "aliases": [
+      "宮入恵",
+      "恵",
+      "小左衛門行平"
+    ],
+    "province": "信濃国",
+    "era": "昭和〜現代（1957〜）",
+    "description": "長野県坂城町出身の刀匠。昭和52年（1977）に宮入行平に入門し、昭和57年（1982）に文化庁から作刀の承認を受けた。「恵」の名でも作品を残しており、師である人間国宝の宮入行平とは別人。",
+    "teacher_ids": [
+      "miyairi-yukihira"
+    ],
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/tosho/",
+        "title": "坂城町 鉄の展示館「坂城町の刀匠」（「宮入小左衛門行平（恵）」と併記し、同一人物と分かる。生年、入門、作刀承認）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%81%b5%e4%bd%9c%e4%b9%8b%e5%b9%b3%e6%88%90%e5%a3%ac%e7%94%b3%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 所蔵品「信濃住宮入恵作之平成壬申年八月日」（刀工名・銘・時代区分）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%b0%8f%e5%b7%a6%e8%a1%9b%e9%96%80%e8%a1%8c%e5%b9%b3%e5%b9%b3%e6%88%90%e7%8e%96%e4%bb%b2%e7%a7%8b/",
+        "title": "坂城町 鉄の展示館 所蔵品「小左衛門行平平成玖仲秋」（刀工名・銘・時代区分）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takahashi-tsuguhira",
+    "name": "高橋次平",
+    "reading": "たかはしつぐひら",
+    "aliases": [
+      "次平"
+    ],
+    "province": "信濃国",
+    "era": "昭和〜平成",
+    "description": "長野県の刀匠。1947年に宮入行平（当時は昭平）の門に入り、1959年に作刀の承認を受けた。1989年に無鑑査となり、1991年には長野県から文化財としての指定を受けている。",
+    "teacher_ids": [
+      "miyairi-yukihira"
+    ],
+    "sources": [
+      {
+        "url": "https://japaneseswordindex.com/miyairi.htm",
+        "title": "The Miyairi School（英語。Tsuguhira Takahashi の入門、作刀承認、無鑑査、長野県の指定、銘の例）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e9%ab%98%e6%a9%8b%e6%ac%a1%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%97%e4%ba%94%e5%b9%b4%e4%b8%89%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 所蔵品「高橋次平作昭和丗五年三月日」（刀工名・銘・時代区分）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fujiyasu-masahira",
+    "name": "藤安将平",
+    "reading": "ふじやすまさひら",
+    "aliases": [
+      "将平"
+    ],
+    "era": "昭和〜現代",
+    "description": "福島市に鍛刀場を構える刀匠。宮入行平の著書を読んで刀作りを志し、1966年にその門に入った。1975年に独立し、南北朝時代の相州伝の再現に取り組んできた。",
+    "teacher_ids": [
+      "miyairi-yukihira"
+    ],
+    "sources": [
+      {
+        "url": "https://suigenkyo.store/blogs/craftsman-interviews/swordsmithinterview-with-masahira-fujiyasu",
+        "title": "Suigenkyo 藤安将平インタビュー（英語。福島市の鍛刀場、宮入行平への入門の経緯、名の読み）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://japaneseswordindex.com/miyairi.htm",
+        "title": "The Miyairi School（英語。Masahira Fujiyasu の入門・独立の年、作風）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e8%97%a4%e5%ae%89%e5%b0%86%e5%b9%b3%e4%bd%9c%e5%b9%b3%e6%88%90%e4%b8%83%e5%b9%b4%e6%98%a5%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 所蔵品「藤安将平作平成七年春吉日」（刀工名・銘・時代区分）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamaura-saneo",
+    "name": "真雄",
+    "reading": "さねお",
+    "aliases": [
+      "山浦真雄",
+      "信濃国真雄"
+    ],
+    "province": "信濃国",
+    "era": "江戸時代後期",
+    "description": "江戸時代の終わりごろの、信濃国（長野県）の刀工。名工・清麿の兄で、弟と同じ河村寿隆のもとで刀作りを学んだ（刀剣博物館、nihonto.comによる）。名は「まさお」と読まれることもある。",
+    "sources": [
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/english/Caption/%E6%B1%9F%E6%88%B8%E4%B8%89%E4%BD%9C%E5%B1%95/%E6%B8%85%E9%BA%BF_%E5%89%8D%E6%9C%9F.pdf",
+        "title": "刀剣博物館 江戸三作展の解説PDF（清麿の兄で、同じ師に入門したこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://nihonto.com/?p=411",
+        "title": "nihonto.com KIYOMARO 清麿（清麿の兄、河村寿隆に学んだこと、読み）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%b1%b1%e6%b5%a6%e7%9c%9f%e9%9b%84-%e5%ae%89%e6%94%bf%e4%ba%94%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館「山浦真雄 安政五年八月日」（銘と年紀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamaura-kanetora",
+    "name": "兼虎",
+    "reading": "かねとら",
+    "aliases": [
+      "山浦兼虎",
+      "松代士兼虎"
+    ],
+    "province": "信濃国",
+    "era": "江戸時代後期",
+    "description": "山浦真雄の子で、清麿の一門に数えられる刀工（nihonto.comによる）。坂城町の鉄の展示館に、「松代士」と名のり、慶応4年（1868）の年を切った脇差がある。",
+    "sources": [
+      {
+        "url": "https://nihonto.com/?p=411",
+        "title": "nihonto.com KIYOMARO 清麿（山浦真雄の子で、清麿の一門であること、読み）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%9d%be%e4%bb%a3%e5%a3%ab%e5%85%bc%e8%99%8e%e6%85%b6%e6%87%89%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館「松代士兼虎慶應四年八月日」（「松代士」の銘と年紀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mutsunokami-kaneyasu",
+    "name": "包保",
+    "reading": "かねやす",
+    "aliases": [
+      "陸奥守包保",
+      "左陸奥"
+    ],
+    "generation": "初代",
+    "province": "摂津国",
+    "era": "江戸時代前期",
+    "description": "大和国の手掻派の流れを学び、のちに大坂へ移った刀工。左利きで、銘の文字を左右逆に切ったことから「左陸奥」と呼ばれる。寛永6年（1629）から承応2年（1653）までの、年の入った作が知られる（Unique Japanによる）。",
+    "sources": [
+      {
+        "url": "https://uniquejapan.com/?p=3860",
+        "title": "Unique Japan 陸奥守包保の脇差の解説（初代の経歴、左右逆の銘、活動した時期、読み）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e9%99%b8%e5%a5%a5%e5%ae%88%e5%8c%85%e4%bf%9d/",
+        "title": "坂城町 鉄の展示館「陸奥守包保」（銘。写真の銘の文字が左右逆であること）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yokoyama-sukenaga",
+    "name": "祐永",
+    "reading": "すけなが",
+    "aliases": [
+      "横山祐永",
+      "横山加賀介祐永",
+      "横山加賀介藤原祐永"
+    ],
+    "school": "横山派",
+    "province": "備前国",
+    "era": "江戸時代後期",
+    "description": "備前国長船の横山派の刀工で、祐平の子。江戸時代の終わりに近い天保から嘉永にかけて活動し、「横山加賀介藤原祐永」などと銘を切った（Nihonto Clubによる）。",
+    "sources": [
+      {
+        "url": "https://nihontoclub.com/smiths/SUK756",
+        "title": "Nihonto Club Sukenaga（国、流派、父、活動した時期、銘の例、読み）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%a8%aa%e5%b1%b1%e5%8a%a0%e8%b3%80%e4%bb%8b%e8%97%a4%e5%8e%9f%e7%a5%90%e6%b0%b8%e5%a4%a9%e4%bf%9d%e5%8d%81%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e5%82%99%e9%99%bd%e9%95%b7%e8%88%b9%e4%bd%8f/",
+        "title": "坂城町 鉄の展示館「横山加賀介藤原祐永天保十四年八月日備陽長船住」（銘と年紀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sakura-tadayoshi",
+    "name": "忠義",
+    "reading": "ただよし",
+    "aliases": [
+      "細川忠義",
+      "細川源忠義"
+    ],
+    "province": "下総国",
+    "era": "江戸時代後期",
+    "description": "江戸時代の終わりごろの、下総国佐倉（千葉県佐倉市）の刀工。坂城町の鉄の展示館に、「総州佐倉士細川忠義」などと名のり、万延元年（1860）から慶応2年（1866）までの年を切った3口がある。",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e7%b7%8f%e5%b7%9e%e4%bd%90%e5%80%89%e5%a3%ab%e7%b4%b0%e5%b7%9d%e5%bf%a0%e7%be%a9%e4%bd%9c%e4%b9%8b%e8%94%93%e5%bb%b6%e5%85%83%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館「総州佐倉士細川忠義作之蔓延元年八月日」（銘と年紀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e7%b7%8f%e5%b7%9e%e4%bd%90%e5%80%89%e5%a3%ab%e7%b4%b0%e5%b7%9d%e5%bf%a0%e7%be%a9%e9%80%a0%e6%96%87%e4%b9%85%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館「総州佐倉士細川忠義造文久二年二月日」（銘と年紀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e7%b7%8f%e5%b7%9e%e4%bd%90%e5%80%89%e8%87%a3%e7%b4%b0%e5%b7%9d%e6%ba%90%e5%bf%a0%e7%be%a9%e9%80%a0%e6%85%b6%e5%bf%9c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館「総州佐倉臣細川源忠義造慶応二年二月日」（銘と年紀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "osafune-nagamori",
+    "name": "長守",
+    "reading": "ながもり",
+    "aliases": [
+      "長船長守",
+      "備州長船住長守"
+    ],
+    "school": "長船派",
+    "province": "備前国",
+    "era": "南北朝時代",
+    "description": "南北朝時代の、備前国長船の刀工。延文（1356〜61）ごろの人で、長義の弟子だったと考えられている。残っている作は少ない（nihonto.comによる）。",
+    "sources": [
+      {
+        "url": "https://nihonto.com/bizen-nagamori/",
+        "title": "nihonto.com 長義系と備前長守（時代、長義との関係、銘の例、読み）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikuzennokami-nobuhide",
+    "name": "信秀",
+    "reading": "のぶひで",
+    "aliases": [
+      "栗原信秀",
+      "栗原筑前守信秀",
+      "筑前守信秀"
+    ],
+    "era": "江戸時代後期",
+    "description": "栗原信秀。清麿の弟子で、「筑前守信秀」と銘を切った江戸時代の終わりごろの刀工（nihonto.com、全日本刀匠会による）。坂城町の鉄の展示館に、慶応4年（1868）の短刀がある。",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e7%ad%91%e5%89%8d%e5%ae%88%e4%bf%a1%e7%a7%80%e6%85%b6%e6%87%89%e5%9b%9b%e5%b9%b4%e5%85%ad%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館「筑前守信秀慶應四年六月日」（銘と年紀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://nihonto.com/?p=411",
+        "title": "nihonto.com KIYOMARO 清麿（清麿の弟子に栗原信秀がいること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tousyoukai.jp/20150901-2/",
+        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」（寄贈刀の一覧「短刀 栗原筑前守信秀 幕末」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kazusa-masanao",
+    "name": "正直",
+    "reading": "まさなお",
+    "aliases": [
+      "上総国正直"
+    ],
+    "province": "上総国",
+    "era": "江戸時代後期",
+    "description": "江戸時代の終わりごろの刀工。坂城町の鉄の展示館に、「上総國正直」と名のり、嘉永7年（1854）に江戸で作ったと銘に記した刀がある。",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%b8%8a%e7%b7%8f%e5%9c%8b%e6%ad%a3%e7%9b%b4%e5%98%89%e6%b0%b8%e4%b8%83%e5%b9%b4%e7%94%b2%e5%af%85%e4%ba%8c%e6%9c%88%e5%90%89%e8%be%b0%e3%80%80%e6%96%bc%e6%b1%9f%e5%ba%9c%e4%bd%9c%e4%b9%8b/",
+        "title": "坂城町 鉄の展示館「上総國正直 嘉永七年甲寅二月吉辰 於江府作之」（銘、年紀、作った場所）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "hizen-masahiro",
+    "name": "正広",
+    "reading": "まさひろ",
+    "aliases": [
+      "正廣",
+      "肥前正広",
+      "肥前佐賀住正廣"
+    ],
+    "province": "肥前国",
+    "era": "江戸時代",
+    "description": "肥前国（佐賀県など）の刀工。東京国立博物館に、2代目の作とされる「肥前国河内守藤氏正広」の刀がある。同じ名の刀工が何代いるかは確かめておらず、代は区別していない。",
+    "sources": [
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/543059",
+        "title": "文化遺産オンライン（東京国立博物館）「刀 銘 肥前国河内守藤氏正広」（二代正広の作とされること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e8%82%a5%e5%89%8d%e4%bd%90%e8%b3%80%e4%bd%8f%e6%ad%a3%e5%bb%a3/",
+        "title": "坂城町 鉄の展示館「肥前佐賀住 正廣」（銘と、新刀という時代区分）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
   }
 ]

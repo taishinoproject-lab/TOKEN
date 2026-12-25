@@ -610,7 +610,12 @@
     "blade_type": "脇指",
     "mei": "國廣",
     "mei_kind": "銘",
-    "attributions": [],
+    "attributions": [
+      {
+        "smith_id": "horikawa-kunihiro",
+        "basis": "在銘"
+      }
+    ],
     "designation": "不明",
     "holder_venue_id": "sakaki-tetsu-no-tenjikan",
     "holder_text": "坂城町 鉄の展示館",
@@ -619,12 +624,32 @@
         "url": "https://www.tetsu-museum.info/token/%e5%9c%8b%e5%bb%a3/",
         "title": "坂城町 鉄の展示館 展示品／所蔵品「國廣」（「國廣」「刀工」「國廣」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」（寄贈の経緯、「安土桃山時代の名工堀川国広作の脇差」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tousyoukai.jp/20150901-2/",
+        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
+        "retrieved_at": "2026-12-25"
       }
     ],
-    "confidence": "unverified",
+    "confidence": "confirmed",
     "blade_length_cm": 39.1,
     "sori_cm": 0.45,
-    "official_image_url": "https://www.tetsu-museum.info/token/%e5%9c%8b%e5%bb%a3/"
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%9c%8b%e5%bb%a3/",
+    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。",
+    "episodes": [
+      {
+        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
+        "source_urls": [
+          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+          "https://www.tousyoukai.jp/20150901-2/"
+        ]
+      }
+    ]
   },
   {
     "id": "yamanbagiri-kunihiro",
@@ -45920,6 +45945,2076 @@
       {
         "url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2423?locale=ja",
         "title": "ColBase「太刀 銘 立命館義一作／乙酉年二月日」（京都国立博物館、E甲423。所蔵と番号、銘、時代、英語の名称で「乙酉年」を1945年とすること、立命館大学の日本刀鍛錬所、作者と寄贈者の説明。写真）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "昭平作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代（戦前）",
+    "blade_length_cm": 22.7,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%98%ad%e5%b9%b3%e4%bd%9c/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%98%ad%e5%b9%b3%e4%bd%9c/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「昭平作」（短刀、刃長22.7cm、反り0.0cm、現代刀、戦前）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "信濃住昭平造 皇紀二千六百年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和15年（1940）",
+    "blade_length_cm": 20.5,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e4%bd%8f%e6%98%ad%e5%b9%b3%e9%80%a0-%e7%9a%87%e7%b4%80%e4%ba%8c%e5%8d%83%e5%85%ad%e7%99%be%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e4%bd%8f%e6%98%ad%e5%b9%b3%e9%80%a0-%e7%9a%87%e7%b4%80%e4%ba%8c%e5%8d%83%e5%85%ad%e7%99%be%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信濃住昭平造 皇紀二千六百年二月日」（短刀、刃長20.5cm、反り0.0cm、現代刀、戦前）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-tanto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "昭平作",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代（戦前）",
+    "blade_length_cm": 22.1,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%98%ad%e5%b9%b3%e4%bd%9c-2/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%98%ad%e5%b9%b3%e4%bd%9c-2/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「昭平作」（短刀、刃長22.1cm、反り0.0cm、現代刀、戦前）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "宮入昭平作昭和二十九年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和29年（1954）",
+    "blade_length_cm": 70.3,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%8c%e5%8d%81%e4%b9%9d%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%8c%e5%8d%81%e4%b9%9d%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「宮入昭平作昭和二十九年八月日」（刀、刃長70.3cm、現代刀、1954）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "宮入昭平作昭和丗二年八月日 為栗林悦氏",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和32年（1957）",
+    "blade_length_cm": 69.6,
+    "sori_cm": 2,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%97%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5-%e7%82%ba%e6%a0%97%e6%9e%97%e6%82%a6%e6%b0%8f/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%97%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5-%e7%82%ba%e6%a0%97%e6%9e%97%e6%82%a6%e6%b0%8f/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「宮入昭平作昭和丗二年八月日 為栗林悦氏」（刀、刃長69.6cm、反り02.0cm、現代刀、1957）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "宮入昭平作昭和丗二年八月日 為栗林悦氏",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和32年（1957）",
+    "blade_length_cm": 49,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%97%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5-%e7%82%ba%e6%a0%97%e6%9e%97%e6%82%a6%e6%b0%8f-2/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%97%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5-%e7%82%ba%e6%a0%97%e6%9e%97%e6%82%a6%e6%b0%8f-2/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「宮入昭平作昭和丗二年八月日 為栗林悦氏」（脇差、刃長49.0cm、反り0.0cm、現代刀、1957）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-katana-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "宮入昭平作昭和丗六年八月吉日 堀内家重代",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和36年（1961）",
+    "blade_length_cm": 71.9,
+    "sori_cm": 2,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%97%e5%85%ad%e5%b9%b4%e5%85%ab%e6%9c%88%e5%90%89%e6%97%a5%e3%80%80%e5%a0%80%e5%86%85%e5%ae%b6%e9%87%8d%e4%bb%a3/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%97%e5%85%ad%e5%b9%b4%e5%85%ab%e6%9c%88%e5%90%89%e6%97%a5%e3%80%80%e5%a0%80%e5%86%85%e5%ae%b6%e9%87%8d%e4%bb%a3/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「宮入昭平作昭和丗六年八月吉日 堀内家重代」（刀、刃長71.9cm、反り2.0cm、現代刀、1961）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-tanto-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "宮入昭平作昭和丁未春吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和42年（1967）",
+    "blade_length_cm": 30.3,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%81%e6%9c%aa%e6%98%a5%e5%90%89%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%81%e6%9c%aa%e6%98%a5%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「宮入昭平作昭和丁未春吉日」（短刀、刃長30.3cm、反り0.0cm、現代刀、1967）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "宮入昭平作昭和丁未春吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和42年（1967）",
+    "blade_length_cm": 74.8,
+    "sori_cm": 2.1,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%81%e6%9c%aa%e6%98%a5%e5%90%89%e6%97%a5-2/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%81%e6%9c%aa%e6%98%a5%e5%90%89%e6%97%a5-2/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「宮入昭平作昭和丁未春吉日」（太刀、刃長74.8cm、反り2.1cm、現代刀、1967）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "宮入昭平作昭和二二十二二己酉年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和44年（1969）",
+    "blade_length_cm": 73.3,
+    "sori_cm": 2.1,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "highlights": [
+      {
+        "part": "姿",
+        "text": "鎬造りの太刀で、反りが深く、切先は中くらいの大きさ。表と裏の両方に棒樋を彫る。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%8d%81%e4%ba%8c%e4%ba%8c%e5%b7%b1%e9%85%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/"
+        ]
+      },
+      {
+        "part": "地鉄",
+        "text": "板目の肌が流れ、全体がほぼ柾目に見える。ところどころに小さな杢目が混じる。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%8d%81%e4%ba%8c%e4%ba%8c%e5%b7%b1%e9%85%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "沸の細かい互の目乱れ。刃の中に足が多く、金筋も少し見られる。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%8d%81%e4%ba%8c%e4%ba%8c%e5%b7%b1%e9%85%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%8d%81%e4%ba%8c%e4%ba%8c%e5%b7%b1%e9%85%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e6%98%ad%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%8c%e4%ba%8c%e5%8d%81%e4%ba%8c%e4%ba%8c%e5%b7%b1%e9%85%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「宮入昭平作昭和二二十二二己酉年八月日」（太刀、刃長73.3cm、反り2.1cm、現代刀、1969）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kazuhira-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "和平作 昭和四十二年二月日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "昭和時代・昭和42年（1967）",
+    "blade_length_cm": 24.8,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%92%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e5%9b%9b%e5%8d%81%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%92%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e5%9b%9b%e5%8d%81%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「和平作 昭和四十二年二月日」（短刀、刃長24.8cm、反り0.0cm、現代刀、1967）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamaura-kanetora-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "松代士兼虎慶應四年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yamaura-kanetora",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・慶応4年（1868）",
+    "blade_length_cm": 51.9,
+    "sori_cm": 1.1,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%9d%be%e4%bb%a3%e5%a3%ab%e5%85%bc%e8%99%8e%e6%85%b6%e6%87%89%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%9d%be%e4%bb%a3%e5%a3%ab%e5%85%bc%e8%99%8e%e6%85%b6%e6%87%89%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「松代士兼虎慶應四年八月日」（脇差、刃長51.9cm、反り1.1cm、新々刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mutsunokami-kaneyasu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "陸奥守包保",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "mutsunokami-kaneyasu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代（新刀）",
+    "blade_length_cm": 67.7,
+    "sori_cm": 1.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「陸奥守包保」の文字を、左右を逆にして切っている。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e9%99%b8%e5%a5%a5%e5%ae%88%e5%8c%85%e4%bf%9d/",
+          "https://uniquejapan.com/?p=3860"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e9%99%b8%e5%a5%a5%e5%ae%88%e5%8c%85%e4%bf%9d/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e9%99%b8%e5%a5%a5%e5%ae%88%e5%8c%85%e4%bf%9d/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「陸奥守包保」（刀、刃長67.7cm、反り1.9cm、新刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://uniquejapan.com/?p=3860",
+        "title": "Unique Japan 陸奥守包保の脇差の解説（初代は銘の文字を左右逆に切ること）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "信濃国住清平作昭和四十年二月吉日為笠井甲子郎君",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kiyohira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和40年（1965）",
+    "blade_length_cm": 66.5,
+    "sori_cm": 1.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9b%bd%e4%bd%8f%e6%b8%85%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e5%9b%9b%e5%8d%81%e5%b9%b4%e4%ba%8c%e6%9c%88%e5%90%89%e6%97%a5%e7%82%ba%e7%ac%a0%e4%ba%95%e7%94%b2%e5%ad%90%e9%83%8e/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9b%bd%e4%bd%8f%e6%b8%85%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e5%9b%9b%e5%8d%81%e5%b9%b4%e4%ba%8c%e6%9c%88%e5%90%89%e6%97%a5%e7%82%ba%e7%ac%a0%e4%ba%95%e7%94%b2%e5%ad%90%e9%83%8e/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信濃国住清平作昭和四十年二月吉日為笠井甲子郎君」（刀、刃長66.5cm、反り1.9cm、現代刀、1965）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "信濃国住宮入清平作昭和丙午二月吉日為笠井甲子郎君",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kiyohira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和41年（1966）",
+    "blade_length_cm": 85,
+    "sori_cm": 2.3,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9b%bd%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%99%e5%8d%88%e4%ba%8c%e6%9c%88%e5%90%89%e6%97%a5%e7%82%ba%e7%ac%a0%e4%ba%95%e7%94%b2%e5%ad%90/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9b%bd%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%99%e5%8d%88%e4%ba%8c%e6%9c%88%e5%90%89%e6%97%a5%e7%82%ba%e7%ac%a0%e4%ba%95%e7%94%b2%e5%ad%90/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信濃国住宮入清平作昭和丙午二月吉日為笠井甲子郎君」（刀、刃長85.0cm、反り2.3cm、現代刀、1966）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "信濃国住宮入清平作昭和四十九年二月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kiyohira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和49年（1974）",
+    "blade_length_cm": 73,
+    "sori_cm": 1.8,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9b%bd%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e5%9b%9b%e5%8d%81%e4%b9%9d%e5%b9%b4%e4%ba%8c%e6%9c%88%e5%90%89%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9b%bd%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e5%9b%9b%e5%8d%81%e4%b9%9d%e5%b9%b4%e4%ba%8c%e6%9c%88%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信濃国住宮入清平作昭和四十九年二月吉日」（太刀、刃長73.0cm、反り1.8cm、現代刀、1974）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira-tachi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "信濃国住宮入清平作昭和甲子年八月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kiyohira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和59年（1984）",
+    "blade_length_cm": 77.3,
+    "sori_cm": 1.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9b%bd%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e7%94%b2%e5%ad%90%e5%b9%b4%e5%85%ab%e6%9c%88%e5%90%89%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9b%bd%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e7%94%b2%e5%ad%90%e5%b9%b4%e5%85%ab%e6%9c%88%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信濃国住宮入清平作昭和甲子年八月吉日」（太刀、刃長77.3cm、反り1.9cm、現代刀、1984）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "源清平昭和甲子年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kiyohira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和59年（1984）",
+    "blade_length_cm": 27.4,
+    "sori_cm": 0.2,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%ba%90%e6%b8%85%e5%b9%b3%e6%98%ad%e5%92%8c%e7%94%b2%e5%ad%90%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%ba%90%e6%b8%85%e5%b9%b3%e6%98%ad%e5%92%8c%e7%94%b2%e5%ad%90%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「源清平昭和甲子年八月日」（短刀、刃長27.4cm、反り0.2cm、現代刀、1984）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "源清宗平成二二年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kiyohira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平成時代・平成4年（1992）",
+    "blade_length_cm": 29.4,
+    "sori_cm": 0.4,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%ba%90%e6%b8%85%e5%ae%97%e5%b9%b3%e6%88%90%e4%ba%8c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%ba%90%e6%b8%85%e5%ae%97%e5%b9%b3%e6%88%90%e4%ba%8c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「源清宗平成二二年二月日」（短刀、刃長29.4cm、反り0.4cm、現代刀、1992）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "信濃國住宮入清宗作平成五年八月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kiyohira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平成時代・平成5年（1993）",
+    "blade_length_cm": 84.4,
+    "sori_cm": 2.4,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9c%8b%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%ae%97%e4%bd%9c%e5%b9%b3%e6%88%90%e4%ba%94%e5%b9%b4%e5%85%ab%e6%9c%88%e5%90%89%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9c%8b%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%b8%85%e5%ae%97%e4%bd%9c%e5%b9%b3%e6%88%90%e4%ba%94%e5%b9%b4%e5%85%ab%e6%9c%88%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信濃國住宮入清宗作平成五年八月吉日」（太刀、刃長84.4cm、反り2.4cm、現代刀、1993）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "源清宗平成十一年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kiyohira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平成時代・平成11年（1999）",
+    "blade_length_cm": 59.6,
+    "sori_cm": 1.4,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%ba%90%e6%b8%85%e5%ae%97%e5%b9%b3%e6%88%90%e5%8d%81%e4%b8%80%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%ba%90%e6%b8%85%e5%ae%97%e5%b9%b3%e6%88%90%e5%8d%81%e4%b8%80%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「源清宗平成十一年八月日」（脇差、刃長59.6cm、反り1.4cm、現代刀、1999）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kiyohira-tanto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "源清宗平成十五年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kiyohira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平成時代・平成15年（2003）",
+    "blade_length_cm": 36.6,
+    "sori_cm": 0.6,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%ba%90%e6%b8%85%e5%ae%97%e5%b9%b3%e6%88%90%e5%8d%81%e4%ba%94%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%ba%90%e6%b8%85%e5%ae%97%e5%b9%b3%e6%88%90%e5%8d%81%e4%ba%94%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「源清宗平成十五年二月日」（短刀、刃長36.6cm、反り0.6cm、現代刀、2003）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "iganokami-kinmichi-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "伊賀守藤原金道日本鍛冶宗匠",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代（新刀）",
+    "blade_length_cm": 48.6,
+    "sori_cm": 0.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の倉庫に置かれていた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年以降、各地の公立博物館などへ譲られた。",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bc%8a%e8%b3%80%e5%ae%88%e8%97%a4%e5%8e%9f%e9%87%91%e9%81%93%e6%97%a5%e6%9c%ac%e9%8d%9b%e5%86%b6%e5%ae%97%e5%8c%a0/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bc%8a%e8%b3%80%e5%ae%88%e8%97%a4%e5%8e%9f%e9%87%91%e9%81%93%e6%97%a5%e6%9c%ac%e9%8d%9b%e5%86%b6%e5%ae%97%e5%8c%a0/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「伊賀守藤原金道日本鍛冶宗匠」（脇差、刃長48.6cm、反り0.9cm、新刀、赤羽刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/event/3000719/3000763.html",
+        "title": "板橋区立郷土資料館「赤羽刀の公開」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "izuminokami-kunisada-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "和泉守藤原國貞",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代（新刀）",
+    "blade_length_cm": 50.6,
+    "sori_cm": 1.6,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の倉庫に置かれていた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年以降、各地の公立博物館などへ譲られた。",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%92%8c%e6%b3%89%e5%ae%88%e8%97%a4%e5%8e%9f%e5%9c%8b%e8%b2%9e/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%92%8c%e6%b3%89%e5%ae%88%e8%97%a4%e5%8e%9f%e5%9c%8b%e8%b2%9e/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「和泉守藤原國貞」（脇差、刃長50.6cm、反り1.6cm、新刀、赤羽刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/event/3000719/3000763.html",
+        "title": "板橋区立郷土資料館「赤羽刀の公開」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kozaemon-yukihira-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "信濃住宮入恵作之平成壬申年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kozaemon-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平成時代・平成4年（1992）",
+    "blade_length_cm": 57,
+    "sori_cm": 1.4,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%81%b5%e4%bd%9c%e4%b9%8b%e5%b9%b3%e6%88%90%e5%a3%ac%e7%94%b3%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%81%b5%e4%bd%9c%e4%b9%8b%e5%b9%b3%e6%88%90%e5%a3%ac%e7%94%b3%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信濃住宮入恵作之平成壬申年八月日」（脇差、刃長57.0cm、反り1.4cm、現代刀、1992）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kozaemon-yukihira-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "小左衛門行平平成玖仲秋",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kozaemon-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平成時代・平成9年（1997）",
+    "blade_length_cm": 16,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%b0%8f%e5%b7%a6%e8%a1%9b%e9%96%80%e8%a1%8c%e5%b9%b3%e5%b9%b3%e6%88%90%e7%8e%96%e4%bb%b2%e7%a7%8b/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%b0%8f%e5%b7%a6%e8%a1%9b%e9%96%80%e8%a1%8c%e5%b9%b3%e5%b9%b3%e6%88%90%e7%8e%96%e4%bb%b2%e7%a7%8b/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「小左衛門行平平成玖仲秋」（短刀、刃長16.0cm、反り0.0cm、現代刀、1997）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kozaemon-yukihira-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "平成十年仲夏 小左衛門行平高倉健紫綬褒章受賞之時",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-kozaemon-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平成時代・平成10年（1998）",
+    "blade_length_cm": 24,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「平成十年仲夏」の年紀とともに、「高倉健紫綬褒章受賞之時」とある。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e5%b9%b3%e6%88%90%e5%8d%81%e5%b9%b4%e4%bb%b2%e5%a4%8f-%e5%b0%8f%e5%b7%a6%e8%a1%9b%e9%96%80%e8%a1%8c%e5%b9%b3%e9%ab%98%e5%80%89%e5%81%a5%e7%b4%ab%e7%b6%ac%e8%a4%92%e7%ab%a0%e5%8f%97%e8%b3%9e%e4%b9%8b/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%b9%b3%e6%88%90%e5%8d%81%e5%b9%b4%e4%bb%b2%e5%a4%8f-%e5%b0%8f%e5%b7%a6%e8%a1%9b%e9%96%80%e8%a1%8c%e5%b9%b3%e9%ab%98%e5%80%89%e5%81%a5%e7%b4%ab%e7%b6%ac%e8%a4%92%e7%ab%a0%e5%8f%97%e8%b3%9e%e4%b9%8b/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%b9%b3%e6%88%90%e5%8d%81%e5%b9%b4%e4%bb%b2%e5%a4%8f-%e5%b0%8f%e5%b7%a6%e8%a1%9b%e9%96%80%e8%a1%8c%e5%b9%b3%e9%ab%98%e5%80%89%e5%81%a5%e7%b4%ab%e7%b6%ac%e8%a4%92%e7%ab%a0%e5%8f%97%e8%b3%9e%e4%b9%8b/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「平成十年仲夏 小左衛門行平高倉健紫綬褒章受賞之時」（短刀、刃長24.0cm、反り0.0cm、現代刀、1998）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamato-daijo-sadayuki-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "大和大掾藤原貞行",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代（新刀）",
+    "blade_length_cm": 43.1,
+    "sori_cm": 1.1,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。",
+    "episodes": [
+      {
+        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
+        "source_urls": [
+          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+          "https://www.tousyoukai.jp/20150901-2/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%a4%a7%e5%92%8c%e5%a4%a7%e6%8e%be%e8%97%a4%e5%8e%9f%e8%b2%9e%e8%a1%8c/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%a4%a7%e5%92%8c%e5%a4%a7%e6%8e%be%e8%97%a4%e5%8e%9f%e8%b2%9e%e8%a1%8c/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「大和大掾藤原貞行」（脇差、刃長43.1cm、反り1.1cm、新刀、高倉健）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tousyoukai.jp/20150901-2/",
+        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osumi-toshihira-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "大隅俊平作昭和己酉年二月日 為喜翁栗林悦氏",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osumi-toshihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和44年（1969）",
+    "blade_length_cm": 77,
+    "sori_cm": 2.8,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%a4%a7%e9%9a%85%e4%bf%8a%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e5%b7%b1%e9%85%89%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5%e3%80%80%e7%82%ba%e5%96%9c%e7%bf%81%e6%a0%97%e6%9e%97%e6%82%a6%e6%b0%8f/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%a4%a7%e9%9a%85%e4%bf%8a%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e5%b7%b1%e9%85%89%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5%e3%80%80%e7%82%ba%e5%96%9c%e7%bf%81%e6%a0%97%e6%9e%97%e6%82%a6%e6%b0%8f/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「大隅俊平作昭和己酉年二月日 為喜翁栗林悦氏」（太刀、刃長77.0cm、反り2.8cm、現代刀、1969）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bishu-osafune-sukesada-genki-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "備州長船祐定元亀三年八月日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "室町時代・元亀3年（1572）",
+    "blade_length_cm": 72.9,
+    "sori_cm": 2,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%82%99%e5%b7%9e%e9%95%b7%e8%88%b9%e7%a5%90%e5%ae%9a%e5%85%83%e4%ba%80%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%82%99%e5%b7%9e%e9%95%b7%e8%88%b9%e7%a5%90%e5%ae%9a%e5%85%83%e4%ba%80%e4%b8%89%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「備州長船祐定元亀三年八月日」（刀、刃長72.9cm、反り2.0cm、古刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yokoyama-sukenaga-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "横山加賀介藤原祐永天保十四年八月日備陽長船住",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yokoyama-sukenaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・天保14年（1843）",
+    "blade_length_cm": 66.5,
+    "sori_cm": 1.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。「脇差（大・小）」と記された2口の一方。",
+    "episodes": [
+      {
+        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
+        "source_urls": [
+          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+          "https://www.tousyoukai.jp/20150901-2/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%a8%aa%e5%b1%b1%e5%8a%a0%e8%b3%80%e4%bb%8b%e8%97%a4%e5%8e%9f%e7%a5%90%e6%b0%b8%e5%a4%a9%e4%bf%9d%e5%8d%81%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e5%82%99%e9%99%bd%e9%95%b7%e8%88%b9%e4%bd%8f/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%a8%aa%e5%b1%b1%e5%8a%a0%e8%b3%80%e4%bb%8b%e8%97%a4%e5%8e%9f%e7%a5%90%e6%b0%b8%e5%a4%a9%e4%bf%9d%e5%8d%81%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e5%82%99%e9%99%bd%e9%95%b7%e8%88%b9%e4%bd%8f/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「横山加賀介藤原祐永天保十四年八月日備陽長船住」（脇差、刃長66.5cm、反り1.9cm、新々刀、高倉健）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tousyoukai.jp/20150901-2/",
+        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yokoyama-sukenaga-wakizashi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "横山加賀介藤原祐永天保十四年八月日備陽長船住",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yokoyama-sukenaga",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・天保14年（1843）",
+    "blade_length_cm": 31.1,
+    "sori_cm": 0.8,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。「脇差（大・小）」と記された2口の一方。",
+    "episodes": [
+      {
+        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
+        "source_urls": [
+          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+          "https://www.tousyoukai.jp/20150901-2/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%a8%aa%e5%b1%b1%e5%8a%a0%e8%b3%80%e4%bb%8b%e8%97%a4%e5%8e%9f%e7%a5%90%e6%b0%b8%e5%a4%a9%e4%bf%9d%e5%8d%81%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e5%82%99%e9%99%bd%e9%95%b7%e8%88%b9%e4%bd%8f-2/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%a8%aa%e5%b1%b1%e5%8a%a0%e8%b3%80%e4%bb%8b%e8%97%a4%e5%8e%9f%e7%a5%90%e6%b0%b8%e5%a4%a9%e4%bf%9d%e5%8d%81%e5%9b%9b%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5%e5%82%99%e9%99%bd%e9%95%b7%e8%88%b9%e4%bd%8f-2/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「横山加賀介藤原祐永天保十四年八月日備陽長船住」（脇差、刃長31.1cm、反り0.8cm、新々刀、高倉健）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tousyoukai.jp/20150901-2/",
+        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "omi-daijo-tadahiro-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "近江大掾藤原忠広",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "omi-daijo-tadahiro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代（新刀）",
+    "blade_length_cm": 53.2,
+    "sori_cm": 1.1,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の倉庫に置かれていた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年以降、各地の公立博物館などへ譲られた。",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e8%bf%91%e6%b1%9f%e5%a4%a7%e6%8e%be%e8%97%a4%e5%8e%9f%e5%bf%a0%e5%ba%83/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e8%bf%91%e6%b1%9f%e5%a4%a7%e6%8e%be%e8%97%a4%e5%8e%9f%e5%bf%a0%e5%ba%83/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「近江大掾藤原忠広」（脇差、刃長53.2cm、反り1.1cm、新刀、赤羽刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/event/3000719/3000763.html",
+        "title": "板橋区立郷土資料館「赤羽刀の公開」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sakura-tadayoshi-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "総州佐倉士細川忠義作之万延元年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sakura-tadayoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・万延元年（1860）",
+    "blade_length_cm": 68.6,
+    "sori_cm": 1.4,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e7%b7%8f%e5%b7%9e%e4%bd%90%e5%80%89%e5%a3%ab%e7%b4%b0%e5%b7%9d%e5%bf%a0%e7%be%a9%e4%bd%9c%e4%b9%8b%e8%94%93%e5%bb%b6%e5%85%83%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e7%b7%8f%e5%b7%9e%e4%bd%90%e5%80%89%e5%a3%ab%e7%b4%b0%e5%b7%9d%e5%bf%a0%e7%be%a9%e4%bd%9c%e4%b9%8b%e8%94%93%e5%bb%b6%e5%85%83%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「総州佐倉士細川忠義作之蔓延元年八月日」（刀、刃長68.6cm、反り1.4cm、新々刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "sakura-tadayoshi-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "総州佐倉士細川忠義造文久二年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sakura-tadayoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・文久2年（1862）",
+    "blade_length_cm": 66.5,
+    "sori_cm": 1.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e7%b7%8f%e5%b7%9e%e4%bd%90%e5%80%89%e5%a3%ab%e7%b4%b0%e5%b7%9d%e5%bf%a0%e7%be%a9%e9%80%a0%e6%96%87%e4%b9%85%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e7%b7%8f%e5%b7%9e%e4%bd%90%e5%80%89%e5%a3%ab%e7%b4%b0%e5%b7%9d%e5%bf%a0%e7%be%a9%e9%80%a0%e6%96%87%e4%b9%85%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「総州佐倉士細川忠義造文久二年二月日」（脇差、刃長66.5cm、反り1.9cm、新々刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "sakura-tadayoshi-wakizashi-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "総州佐倉臣細川源忠義造慶応二年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sakura-tadayoshi",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・慶応2年（1866）",
+    "blade_length_cm": 39.3,
+    "sori_cm": 0.5,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e7%b7%8f%e5%b7%9e%e4%bd%90%e5%80%89%e8%87%a3%e7%b4%b0%e5%b7%9d%e6%ba%90%e5%bf%a0%e7%be%a9%e9%80%a0%e6%85%b6%e5%bf%9c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e7%b7%8f%e5%b7%9e%e4%bd%90%e5%80%89%e8%87%a3%e7%b4%b0%e5%b7%9d%e6%ba%90%e5%bf%a0%e7%be%a9%e9%80%a0%e6%85%b6%e5%bf%9c%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「総州佐倉臣細川源忠義造慶応二年二月日」（脇差、刃長39.3cm、反り0.5cm、新々刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takahashi-tsuguhira-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "高橋次平作昭和丗五年三月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "takahashi-tsuguhira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和35年（1960）",
+    "blade_length_cm": 70,
+    "sori_cm": 2.7,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e9%ab%98%e6%a9%8b%e6%ac%a1%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%97%e4%ba%94%e5%b9%b4%e4%b8%89%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e9%ab%98%e6%a9%8b%e6%ac%a1%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%b8%97%e4%ba%94%e5%b9%b4%e4%b8%89%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「高橋次平作昭和丗五年三月日」（太刀、刃長70.0cm、反り2.7cm、現代刀、1960）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takahashi-tsuguhira-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "信濃國次平作為有賀君 昭和壬子年十二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "takahashi-tsuguhira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和47年（1972）",
+    "blade_length_cm": 24.1,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9c%8b%e6%ac%a1%e5%b9%b3%e4%bd%9c%e7%82%ba%e6%9c%89%e8%b3%80%e5%90%9b-%e6%98%ad%e5%92%8c%e5%a3%ac%e5%ad%90%e5%b9%b4%e5%8d%81%e4%ba%8c%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9c%8b%e6%ac%a1%e5%b9%b3%e4%bd%9c%e7%82%ba%e6%9c%89%e8%b3%80%e5%90%9b-%e6%98%ad%e5%92%8c%e5%a3%ac%e5%ad%90%e5%b9%b4%e5%8d%81%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信濃國次平作為有賀君 昭和壬子年十二月日」（短刀、刃長24.1cm、反り0.0cm、現代刀、1972）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takahashi-tsuguhira-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "於千曲川辺信濃国次平作 為山浦氏昭和五十九年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "takahashi-tsuguhira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和59年（1984）",
+    "blade_length_cm": 76.2,
+    "sori_cm": 2,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%96%bc%e5%8d%83%e6%9b%b2%e5%b7%9d%e8%be%ba%e4%bf%a1%e6%bf%83%e5%9b%bd%e6%ac%a1%e5%b9%b3%e4%bd%9c%e3%80%80%e7%82%ba%e5%b1%b1%e6%b5%a6%e6%b0%8f%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%b9%9d%e5%b9%b4/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%96%bc%e5%8d%83%e6%9b%b2%e5%b7%9d%e8%be%ba%e4%bf%a1%e6%bf%83%e5%9b%bd%e6%ac%a1%e5%b9%b3%e4%bd%9c%e3%80%80%e7%82%ba%e5%b1%b1%e6%b5%a6%e6%b0%8f%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%b9%9d%e5%b9%b4/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「於千曲川辺信濃国次平作 為山浦氏昭和五十九年二月日」（刀、刃長76.2cm、反り2.0cm、現代刀、1984）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "takahashi-tsuguhira-tanto-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "次平作破邪守護小山修市 昭和六十年八月吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "takahashi-tsuguhira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和60年（1985）",
+    "blade_length_cm": 28.2,
+    "sori_cm": 0.4,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%ac%a1%e5%b9%b3%e4%bd%9c%e7%a0%b4%e9%82%aa%e5%ae%88%e8%ad%b7%e5%b0%8f%e5%b1%b1%e4%bf%ae%e5%b8%82%e3%80%80%e6%98%ad%e5%92%8c%e5%85%ad%e5%8d%81%e5%b9%b4%e5%85%ab%e6%9c%88%e5%90%89%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%ac%a1%e5%b9%b3%e4%bd%9c%e7%a0%b4%e9%82%aa%e5%ae%88%e8%ad%b7%e5%b0%8f%e5%b1%b1%e4%bf%ae%e5%b8%82%e3%80%80%e6%98%ad%e5%92%8c%e5%85%ad%e5%8d%81%e5%b9%b4%e5%85%ab%e6%9c%88%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「次平作破邪守護小山修市 昭和六十年八月吉日」（短刀、刃長28.2cm、反り0.4cm、現代刀、1990）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "takahashi-tsuguhira-tanto-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "以真鍛 信州住次平神佛御加護願主小山家修市",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "takahashi-tsuguhira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "現代",
+    "blade_length_cm": 28.2,
+    "sori_cm": 0.4,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bb%a5%e7%9c%9f%e9%8d%9b-%e4%bf%a1%e5%b7%9e%e4%bd%8f%e6%ac%a1%e5%b9%b3%e7%a5%9e%e4%bd%9b%e5%be%a1%e5%8a%a0%e8%ad%b7%e9%a1%98%e4%b8%bb%e5%b0%8f%e5%b1%b1%e5%ae%b6%e4%bf%ae%e5%b8%82/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bb%a5%e7%9c%9f%e9%8d%9b-%e4%bf%a1%e5%b7%9e%e4%bd%8f%e6%ac%a1%e5%b9%b3%e7%a5%9e%e4%bd%9b%e5%be%a1%e5%8a%a0%e8%ad%b7%e9%a1%98%e4%b8%bb%e5%b0%8f%e5%b1%b1%e5%ae%b6%e4%bf%ae%e5%b8%82/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「以真鍛 信州住次平神佛御加護願主小山家修市」（短刀、刃長28.2cm、反り0.4cm、現代刀、1990）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "takahashi-tsuguhira-tanto-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "信州住次平次泰銘之 平成九年春吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "takahashi-tsuguhira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平成時代・平成9年（1997）",
+    "blade_length_cm": 27.4,
+    "sori_cm": 0.1,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e5%b7%9e%e4%bd%8f%e6%ac%a1%e5%b9%b3%e6%ac%a1%e6%b3%b0%e9%8a%98%e4%b9%8b-%e5%b9%b3%e6%88%90%e4%b9%9d%e5%b9%b4%e6%98%a5%e5%90%89%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e5%b7%9e%e4%bd%8f%e6%ac%a1%e5%b9%b3%e6%ac%a1%e6%b3%b0%e9%8a%98%e4%b9%8b-%e5%b9%b3%e6%88%90%e4%b9%9d%e5%b9%b4%e6%98%a5%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信州住次平次泰銘之 平成九年春吉日」（短刀、刃長27.4cm、反り0.1cm、現代刀、1997）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "teruhide-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "講和記念武蔵國源輝秀鍛之昭和二十七年八月日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "昭和時代・昭和27年（1952）",
+    "blade_length_cm": 69.4,
+    "sori_cm": 2.4,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「講和記念」の文字とともに、昭和27年8月の年を切る。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e8%ac%9b%e5%92%8c%e8%a8%98%e5%bf%b5%e6%ad%a6%e8%94%b5%e5%9c%8b%e6%ba%90%e8%bc%9d%e7%a7%80%e9%8d%9b%e4%b9%8b%e6%98%ad%e5%92%8c%e4%ba%8c%e5%8d%81%e4%b8%83%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e8%ac%9b%e5%92%8c%e8%a8%98%e5%bf%b5%e6%ad%a6%e8%94%b5%e5%9c%8b%e6%ba%90%e8%bc%9d%e7%a7%80%e9%8d%9b%e4%b9%8b%e6%98%ad%e5%92%8c%e4%ba%8c%e5%8d%81%e4%b8%83%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e8%ac%9b%e5%92%8c%e8%a8%98%e5%bf%b5%e6%ad%a6%e8%94%b5%e5%9c%8b%e6%ba%90%e8%bc%9d%e7%a7%80%e9%8d%9b%e4%b9%8b%e6%98%ad%e5%92%8c%e4%ba%8c%e5%8d%81%e4%b8%83%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「講和記念武蔵國源輝秀鍛之昭和二十七年八月日」（刀、刃長69.4cm、反り2.4cm、現代刀、1952）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "teruyoshi-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "祈世界平和武蔵國鎮龍子源輝吉鍛之講和記念昭和二十七年八月日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "昭和時代・昭和27年（1952）",
+    "blade_length_cm": 69.4,
+    "sori_cm": 2.4,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「祈世界平和」「講和記念」の文字とともに、昭和27年8月の年を切る。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e7%a5%88%e4%b8%96%e7%95%8c%e5%b9%b3%e5%92%8c%e6%ad%a6%e8%94%b5%e5%9c%8b%e9%8e%ae%e9%be%8d%e5%ad%90%e6%ba%90%e8%bc%9d%e5%90%89%e9%8d%9b%e4%b9%8b%e8%ac%9b%e5%92%8c%e8%a8%98%e5%bf%b5%e6%98%ad%e5%92%8c/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e7%a5%88%e4%b8%96%e7%95%8c%e5%b9%b3%e5%92%8c%e6%ad%a6%e8%94%b5%e5%9c%8b%e9%8e%ae%e9%be%8d%e5%ad%90%e6%ba%90%e8%bc%9d%e5%90%89%e9%8d%9b%e4%b9%8b%e8%ac%9b%e5%92%8c%e8%a8%98%e5%bf%b5%e6%98%ad%e5%92%8c/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e7%a5%88%e4%b8%96%e7%95%8c%e5%b9%b3%e5%92%8c%e6%ad%a6%e8%94%b5%e5%9c%8b%e9%8e%ae%e9%be%8d%e5%ad%90%e6%ba%90%e8%bc%9d%e5%90%89%e9%8d%9b%e4%b9%8b%e8%ac%9b%e5%92%8c%e8%a8%98%e5%bf%b5%e6%98%ad%e5%92%8c/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「祈世界平和武蔵國鎮龍子源輝吉鍛之講和記念昭和二十七年八月日」（刀、刃長69.4cm、反り2.4cm、現代刀、1952）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "sakaki-nagamitsu-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "長光",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "古刀期",
+    "blade_length_cm": 75.5,
+    "sori_cm": 1.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e9%95%b7%e5%85%89/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e9%95%b7%e5%85%89/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「長光」（太刀、刃長75.5cm、反り1.9cm、古刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-nagamori-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-nagamori",
+        "basis": "伝"
+      }
+    ],
+    "designation": "不明",
+    "era": "古刀期",
+    "blade_length_cm": 65.6,
+    "sori_cm": 1.7,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%ef%bc%88%e7%84%a1%e9%8a%98%e3%80%80%e9%95%b7%e8%88%b9%e4%bc%9d%e9%95%b7%e5%ae%88%ef%bc%89/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%ef%bc%88%e7%84%a1%e9%8a%98%e3%80%80%e9%95%b7%e8%88%b9%e4%bc%9d%e9%95%b7%e5%ae%88%ef%bc%89/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「（無銘 長船伝長守）」（刀、刃長65.6cm、反り1.7cm、古刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "chikuzennokami-nobuhide-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "筑前守信秀慶應四年六月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "chikuzennokami-nobuhide",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・慶応4年（1868）",
+    "blade_length_cm": 18.5,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "俳優・高倉健の旧蔵品。高倉の没後、遺族が2015年に坂城町鉄の展示館へ寄贈した刀剣類8点のうちの1点。",
+    "episodes": [
+      {
+        "text": "高倉健は、坂城町の刀匠・宮入小左衛門行平と長く親しく付き合っていた。刀を受け継いだ遺族は二人の間柄を知っており、この刀匠を信頼して託すことに決め、鉄の展示館への寄贈につながったという。",
+        "source_urls": [
+          "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+          "https://www.tousyoukai.jp/20150901-2/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e7%ad%91%e5%89%8d%e5%ae%88%e4%bf%a1%e7%a7%80%e6%85%b6%e6%87%89%e5%9b%9b%e5%b9%b4%e5%85%ad%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e7%ad%91%e5%89%8d%e5%ae%88%e4%bf%a1%e7%a7%80%e6%85%b6%e6%87%89%e5%9b%9b%e5%b9%b4%e5%85%ad%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「筑前守信秀慶應四年六月日」（短刀、刃長18.5cm、反り0.0cm、新々刀、高倉健）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.town.sakaki.nagano.jp/www/contents/1442396497179/index.html",
+        "title": "坂城町「高倉健さん所蔵の刀剣類をご寄贈いただきました」",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tousyoukai.jp/20150901-2/",
+        "title": "全日本刀匠会「緊急特別展示『高倉健さんからの贈りもの』」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobuhira-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "於伯州延平作之 昭和酉庚秋吉日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "昭和時代・昭和44年（1969）",
+    "blade_length_cm": 82.6,
+    "sori_cm": 3,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%96%bc%e4%bc%af%e5%b7%9e%e5%bb%b6%e5%b9%b3%e4%bd%9c%e4%b9%8b%e6%98%ad%e5%92%8c%e9%85%89%e5%ba%9a%e7%a7%8b%e5%90%89%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%96%bc%e4%bc%af%e5%b7%9e%e5%bb%b6%e5%b9%b3%e4%bd%9c%e4%b9%8b%e6%98%ad%e5%92%8c%e9%85%89%e5%ba%9a%e7%a7%8b%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「於伯州延平作之 昭和酉庚秋吉日」（太刀、刃長82.6cm、反り3.0cm、現代刀、1969）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "nobuhira-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "延平 昭和四十五年春",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "昭和時代・昭和45年（1970）",
+    "blade_length_cm": 22.4,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%bb%b6%e5%b9%b3%e6%98%ad%e5%92%8c%e5%9b%9b%e5%8d%81%e4%ba%94%e5%b9%b4%e6%98%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%bb%b6%e5%b9%b3%e6%98%ad%e5%92%8c%e5%9b%9b%e5%8d%81%e4%ba%94%e5%b9%b4%e6%98%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「延平 昭和四十五年春」（短刀、刃長22.4cm、反り0.0cm、現代刀、1970）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "norihiro-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "降魔利剣 秋水 法廣作（花押）開運厄除 御守太刀 丙寅弥生吉日 小山修市所持伝長子孫不許他譲",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "昭和時代・昭和61年（1986）",
+    "blade_length_cm": 77.2,
+    "sori_cm": 3.1,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e9%99%8d%e9%ad%94%e5%88%a9%e5%89%a3%e3%80%80%e7%a7%8b%e6%b0%b4-%e6%b3%95%e5%bb%a3%e4%bd%9c%ef%bc%88%e8%8a%b1%e6%8a%bc%ef%bc%89%e9%96%8b%e9%81%8b%e5%8e%84%e9%99%a4%e3%80%80%e5%be%a1%e5%ae%88%e5%a4%aa/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e9%99%8d%e9%ad%94%e5%88%a9%e5%89%a3%e3%80%80%e7%a7%8b%e6%b0%b4-%e6%b3%95%e5%bb%a3%e4%bd%9c%ef%bc%88%e8%8a%b1%e6%8a%bc%ef%bc%89%e9%96%8b%e9%81%8b%e5%8e%84%e9%99%a4%e3%80%80%e5%be%a1%e5%ae%88%e5%a4%aa/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「降魔利剣 秋水 法廣作（花押）開運厄除 御守太刀 丙寅弥生吉日 小山修市所持伝長子孫不許他譲」（太刀、刃長77.2cm、反り3.1cm、現代刀、1986）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hikosaburo-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "下野國閑馬住彦三郎之作 大正二年八月日",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "大正時代・大正2年（1913）",
+    "blade_length_cm": 65.3,
+    "sori_cm": 2,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%b8%8b%e9%87%8e%e5%9c%8b%e9%96%91%e9%a6%ac%e4%bd%8f%e5%bd%a6%e4%b8%89%e9%83%8e%e4%b9%8b%e4%bd%9c%e5%a4%a7%e6%ad%a3%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%b8%8b%e9%87%8e%e5%9c%8b%e9%96%91%e9%a6%ac%e4%bd%8f%e5%bd%a6%e4%b8%89%e9%83%8e%e4%b9%8b%e4%bd%9c%e5%a4%a7%e6%ad%a3%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「下野國閑馬住彦三郎之作 大正二年八月日」（刀、刃長65.3cm、反り2.0cm、現代刀、1913）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamaura-saneo-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "山浦真雄 安政五年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yamaura-saneo",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・安政5年（1858）",
+    "blade_length_cm": 44.5,
+    "sori_cm": 0.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%b1%b1%e6%b5%a6%e7%9c%9f%e9%9b%84-%e5%ae%89%e6%94%bf%e4%ba%94%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%b1%b1%e6%b5%a6%e7%9c%9f%e9%9b%84-%e5%ae%89%e6%94%bf%e4%ba%94%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「山浦真雄 安政五年八月日」（脇差、刃長44.5cm、反り0.9cm、新々刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamaura-saneo-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "信濃國真雄",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "yamaura-saneo",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代後期（新々刀）",
+    "blade_length_cm": 71.2,
+    "sori_cm": 1.5,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9c%8b%e7%9c%9f%e9%9b%84/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e5%9c%8b%e7%9c%9f%e9%9b%84/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「信濃國真雄」（刀、刃長71.2cm、反り1.5cm、新々刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kazusa-masanao-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "上総國正直 嘉永七年甲寅二月吉辰 於江府作之",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "kazusa-masanao",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・嘉永7年（1854）",
+    "blade_length_cm": 72.4,
+    "sori_cm": 1.6,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%b8%8a%e7%b7%8f%e5%9c%8b%e6%ad%a3%e7%9b%b4%e5%98%89%e6%b0%b8%e4%b8%83%e5%b9%b4%e7%94%b2%e5%af%85%e4%ba%8c%e6%9c%88%e5%90%89%e8%be%b0%e3%80%80%e6%96%bc%e6%b1%9f%e5%ba%9c%e4%bd%9c%e4%b9%8b/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%b8%8a%e7%b7%8f%e5%9c%8b%e6%ad%a3%e7%9b%b4%e5%98%89%e6%b0%b8%e4%b8%83%e5%b9%b4%e7%94%b2%e5%af%85%e4%ba%8c%e6%9c%88%e5%90%89%e8%be%b0%e3%80%80%e6%96%bc%e6%b1%9f%e5%ba%9c%e4%bd%9c%e4%b9%8b/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「上総國正直 嘉永七年甲寅二月吉辰 於江府作之」（刀、刃長72.4cm、反り1.6cm、新々刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "suishinshi-masahide-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "水心子正秀寛政四年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "suishinshi-masahide",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代・寛政4年（1792）",
+    "blade_length_cm": 54.6,
+    "sori_cm": 1.3,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の倉庫に置かれていた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年以降、各地の公立博物館などへ譲られた。",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%b0%b4%e5%bf%83%e5%ad%90%e6%ad%a3%e7%a7%80%e5%af%9b%e6%94%bf%e5%9b%9b%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%b0%b4%e5%bf%83%e5%ad%90%e6%ad%a3%e7%a7%80%e5%af%9b%e6%94%bf%e5%9b%9b%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「水心子正秀寛政四年二月日」（脇差、刃長54.6cm、反り1.3cm、新々刀、赤羽刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/event/3000719/3000763.html",
+        "title": "板橋区立郷土資料館「赤羽刀の公開」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "fujiyasu-masahira-tanto-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "藤安将平作平成七年春吉日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "fujiyasu-masahira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "平成時代・平成7年（1995）",
+    "blade_length_cm": 24.3,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e8%97%a4%e5%ae%89%e5%b0%86%e5%b9%b3%e4%bd%9c%e5%b9%b3%e6%88%90%e4%b8%83%e5%b9%b4%e6%98%a5%e5%90%89%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e8%97%a4%e5%ae%89%e5%b0%86%e5%b9%b3%e4%bd%9c%e5%b9%b3%e6%88%90%e4%b8%83%e5%b9%b4%e6%98%a5%e5%90%89%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「藤安将平作平成七年春吉日」（短刀、刃長24.3cm、反り0.0cm、現代刀、1995）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hizen-masahiro-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "肥前佐賀住 正廣",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hizen-masahiro",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "江戸時代（新刀）",
+    "blade_length_cm": 67.1,
+    "sori_cm": 1.7,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e8%82%a5%e5%89%8d%e4%bd%90%e8%b3%80%e4%bd%8f%e6%ad%a3%e5%bb%a3/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e8%82%a5%e5%89%8d%e4%bd%90%e8%b3%80%e4%bd%8f%e6%ad%a3%e5%bb%a3/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「肥前佐賀住 正廣」（刀、刃長67.1cm、反り1.7cm、新刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "sakaki-masahiro-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "正廣",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "古刀期",
+    "blade_length_cm": 34.6,
+    "sori_cm": 0.6,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e6%ad%a3%e5%bb%a3/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e6%ad%a3%e5%bb%a3/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「正廣」（脇差、刃長34.6cm、反り0.6cm、古刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-morimitsu-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "修理亮盛光 應永丗二年二月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-morimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "室町時代・応永32年（1425）",
+    "blade_length_cm": 38.5,
+    "sori_cm": 0.5,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bf%ae%e7%90%86%e4%ba%ae%e7%9b%9b%e5%85%89%e6%87%89%e6%b0%b8%e4%b8%97%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%ae%e7%90%86%e4%ba%ae%e7%9b%9b%e5%85%89%e6%87%89%e6%b0%b8%e4%b8%97%e4%ba%8c%e5%b9%b4%e4%ba%8c%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「修理亮盛光 應永丗二年二月日」（脇差、刃長38.5cm、反り0.5cm、古刀）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "echizen-saku-yasutsugu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "康継於越前作之",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代（新刀）",
+    "blade_length_cm": 75.8,
+    "sori_cm": 1.2,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の倉庫に置かれていた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年以降、各地の公立博物館などへ譲られた。",
+    "official_image_url": "https://www.tetsu-museum.info/token/%ef%bc%88%e8%8f%8a%e7%b4%8b%ef%bc%89%e5%ba%b7%e7%b6%99%e6%96%bc%e8%b6%8a%e5%89%8d%e4%bd%9c%e4%b9%8b/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%ef%bc%88%e8%8f%8a%e7%b4%8b%ef%bc%89%e5%ba%b7%e7%b6%99%e6%96%bc%e8%b6%8a%e5%89%8d%e4%bd%9c%e4%b9%8b/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「（菊紋）康継於越前作之」（刀、刃長75.8cm、反り1.2cm、新刀、赤羽刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/event/3000719/3000763.html",
+        "title": "板橋区立郷土資料館「赤羽刀の公開」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "id": "miyairi-yukihira-tachi-3",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "以真鍛宮入行平作 昭和五十二年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和52年（1977）",
+    "blade_length_cm": 74,
+    "sori_cm": 1.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "昭和52年8月の作。人間国宝の宮入行平は、この年の11月に亡くなった。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e4%bb%a5%e7%9c%9f%e9%8d%9b%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+          "https://www.tetsu-museum.info/tosho/miyairi-yukihira/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%bb%a5%e7%9c%9f%e9%8d%9b%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bb%a5%e7%9c%9f%e9%8d%9b%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「以真鍛宮入行平作 昭和五十二年八月日」（太刀、刃長74.0cm、反り1.9cm、現代刀、1977）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/tosho/miyairi-yukihira/",
+        "title": "坂城町 鉄の展示館「宮入行平」（昭和52年11月24日没、人間国宝の認定）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-tanto-5",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "短刀",
+    "mei": "宮入行平作 昭和五十二年八月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和52年（1977）",
+    "blade_length_cm": 26,
+    "sori_cm": 0,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "昭和52年8月の作。人間国宝の宮入行平は、この年の11月に亡くなった。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+          "https://www.tetsu-museum.info/tosho/miyairi-yukihira/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%ba%8c%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「宮入行平作 昭和五十二年八月日」（短刀、刃長26.0cm、反り0.0cm、現代刀、1977）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/tosho/miyairi-yukihira/",
+        "title": "坂城町 鉄の展示館「宮入行平」（昭和52年11月24日没、人間国宝の認定）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira-tachi-4",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "宮入行平作 昭和五十三年秋日次平銘之",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "miyairi-yukihira",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "不明",
+    "era": "昭和時代・昭和53年（1978）の年紀",
+    "blade_length_cm": 73.4,
+    "sori_cm": 1.9,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "「昭和五十三年秋日 次平銘之」とある。宮入行平が亡くなったのは、その前の年の11月。",
+        "source_urls": [
+          "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%b8%89%e5%b9%b4%e7%a7%8b%e6%97%a5%e6%ac%a1%e5%b9%b3%e9%8a%98%e4%b9%8b/",
+          "https://www.tetsu-museum.info/tosho/miyairi-yukihira/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%b8%89%e5%b9%b4%e7%a7%8b%e6%97%a5%e6%ac%a1%e5%b9%b3%e9%8a%98%e4%b9%8b/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%ae%ae%e5%85%a5%e8%a1%8c%e5%b9%b3%e4%bd%9c%e6%98%ad%e5%92%8c%e4%ba%94%e5%8d%81%e4%b8%89%e5%b9%b4%e7%a7%8b%e6%97%a5%e6%ac%a1%e5%b9%b3%e9%8a%98%e4%b9%8b/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「宮入行平作 昭和五十三年秋日次平銘之」（太刀、刃長73.4cm、反り1.9cm、現代刀、1977）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/tosho/miyairi-yukihira/",
+        "title": "坂城町 鉄の展示館「宮入行平」（昭和52年11月24日没、人間国宝の認定）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "tanbanokami-yoshimichi-wakizashi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "脇指",
+    "mei": "丹波守吉道",
+    "mei_kind": "銘",
+    "attributions": [],
+    "designation": "不明",
+    "era": "江戸時代（新刀）",
+    "blade_length_cm": 51.1,
+    "sori_cm": 1.2,
+    "holder_venue_id": "sakaki-tetsu-no-tenjikan",
+    "holder_text": "坂城町 鉄の展示館",
+    "provenance": "館が「赤羽刀」と記す1口。赤羽刀は、戦後に連合国軍が接収し、東京・赤羽の倉庫に置かれていた刀剣のこと。持ち主に返せなかったものは国の所有となり、1999年以降、各地の公立博物館などへ譲られた。",
+    "official_image_url": "https://www.tetsu-museum.info/token/%e4%b8%b9%e6%b3%a2%e5%ae%88%e5%90%89%e9%81%93/",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%b8%b9%e6%b3%a2%e5%ae%88%e5%90%89%e9%81%93/",
+        "title": "坂城町 鉄の展示館 展示品／所蔵品「丹波守吉道」（脇差、刃長51.1cm、反り1.2cm、新刀、赤羽刀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/event/3000719/3000763.html",
+        "title": "板橋区立郷土資料館「赤羽刀の公開」",
         "retrieved_at": "2026-12-25"
       }
     ],

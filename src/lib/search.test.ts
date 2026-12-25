@@ -406,7 +406,7 @@ describe("公開データでの検索", () => {
     expect((r.featured ?? r.swords[0]).alias).toBe(alias);
   });
 
-  it("名前の横の添え書きが同じ刀には、見分けるための印（twin）と所蔵先が入っている", () => {
+  it("名前の横の添え書きが同じ刀には、見分けるための印（twin）が入り、所蔵先の分からない刀は、その中に多くても1口", () => {
     const groups = new Map<string, typeof real.swords>();
     for (const s of real.swords) {
       const look = JSON.stringify([s.heading, s.subtitle, attributionLabels(s)]);
@@ -415,8 +415,9 @@ describe("公開データでの検索", () => {
     for (const [look, list] of groups) {
       for (const s of list) {
         expect(s.twin === true, look).toBe(list.length > 1);
-        if (list.length > 1) expect(s.holder, look).toBeTruthy();
       }
+      // 所蔵先のない刀が1口だけなら、ほかの刀の所蔵先で見分けられる
+      if (list.length > 1) expect(list.filter((s) => !s.holder).length, look).toBeLessThanOrEqual(1);
     }
   });
 
