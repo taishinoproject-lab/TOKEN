@@ -363,7 +363,7 @@ describe("失われた刀など（D-069）", () => {
     lost("lost-yakumo", "八雲藤四郎", "やくもとうしろう", {
       aliases: ["八雲"],
       copies: [{ text: "架空博物館に写しがある。", venue_id: "v", sources: [source(2, "架空博物館", "2026-12-20"), source(1)] }],
-      sources: [source(1, "架空の目録（焼失の部。「八雲藤四郎」）")],
+      sources: [source(1, "架空文庫「架空の目録（焼失の部）」")],
     }),
     lost("lost-maboroshi", "幻正宗", "まぼろしまさむね", { state: "所在が分からない" }),
   ];
@@ -394,7 +394,7 @@ describe("失われた刀など（D-069）", () => {
   it("刀剣の件数には入れない。出典は短い題名にして、写しの出典とまとめる。確かめた日は、いちばん古い日にする", () => {
     expect(built.swords.some((s) => s.id.startsWith("lost-"))).toBe(false);
     expect(built.lost[0]).toMatchObject({
-      sources: [{ url: "https://example.com/lost-1", title: "架空の目録" }, { url: "https://example.com/lost-2", title: "架空博物館" }],
+      sources: [{ url: "https://example.com/lost-1", title: "架空文庫" }, { url: "https://example.com/lost-2", title: "架空博物館" }],
       copies: [{ text: "架空博物館に写しがある。", venue_id: "v" }],
       checked: "2026-12-20",
     });

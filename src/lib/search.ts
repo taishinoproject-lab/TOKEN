@@ -55,7 +55,7 @@ export interface LostIndexEntry {
   state: LostSwordState;
   text: string;
   copies?: { text: string; venue_id?: string }[];
-  /** 出典（写しの情報の出典も含む）。title は、題名の先頭の、補足の括弧より前だけ */
+  /** 出典（写しの情報の出典も含む）。title は、題名の括弧（（・「・『）より前だけ（「文化庁」「和樂web」など） */
   sources: { url: string; title: string }[];
   /** 出典を最後に確かめた日 */
   checked: string;
@@ -158,11 +158,11 @@ function aliasNamesOf(sword: SwordForIndex, names: readonly string[]): SwordInde
   return list.length > 0 ? list : undefined;
 }
 
-/** 検索結果に出す、短い出典。同じページは1つにまとめる */
+/** 検索結果に出す、短い出典。長い題名は、だれのページかが分かる先頭だけにする。同じページは1つにまとめる */
 function shortSources(sources: readonly Source[]): LostIndexEntry["sources"] {
   const byUrl = new Map<string, string>();
   for (const { url, title } of sources) {
-    if (!byUrl.has(url)) byUrl.set(url, title?.split("（")[0].trim() || new URL(url).hostname);
+    if (!byUrl.has(url)) byUrl.set(url, title?.split(/[（「『]/)[0].trim() || new URL(url).hostname);
   }
   return [...byUrl].map(([url, title]) => ({ url, title }));
 }
