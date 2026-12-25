@@ -472,6 +472,31 @@ describe("検索でだけ使う読み（D-055）", () => {
   });
 });
 
+describe("見出しの横に添える別名（D-065）", () => {
+  const run = (fields: Record<string, unknown>) => {
+    const data = validData();
+    Object.assign(data.swords[0], { go: "架空切", aliases: ["空切", "架空丸"], ...fields });
+    return validateData(data as RawData, today).errors.map((e) => e.message).join("\n");
+  };
+
+  it("その刀の aliases にある値だけを付けられる", () => {
+    expect(run({ known_as: "空切" })).toBe("");
+    expect(run({ known_as: "別の名" })).toContain("aliases にありません");
+    expect(run({ known_as: "" })).not.toBe("");
+  });
+
+  it("検索でだけ使う呼び名（所蔵館が認めていない呼び名など）と、号と同じものは付けられない", () => {
+    const search = { search_terms: ["通称切"], name_note: "所蔵館の呼び名は「架空切」です。" };
+    expect(run({ ...search, known_as: "通称切" })).toContain("aliases にありません");
+    expect(run({ ...search, aliases: ["通称切"], known_as: "通称切" })).toContain("search_terms");
+    expect(run({ aliases: ["架空切"], known_as: "架空切" })).toContain("号と同じ");
+  });
+
+  it("見出しが銘になる刀には付けられない", () => {
+    expect(run({ go: null, go_reading: null, known_as: "空切" })).toContain("formal_name");
+  });
+});
+
 describe("検索でだけ使う呼び名（D-035）", () => {
   it("search_terms には name_note が必要", () => {
     const run = (extra: Record<string, unknown>) => {

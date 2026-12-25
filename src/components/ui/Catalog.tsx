@@ -8,6 +8,7 @@ import type { AttributionBasis, Designation, NbthkRank } from "../../lib/schema"
 import { catalogNumber } from "../../lib/ui-format";
 import AttributionMark from "./AttributionMark";
 import DesignationMark from "./DesignationMark";
+import KnownAs from "./KnownAs";
 
 export interface CatalogSmith {
   name: string;
@@ -19,6 +20,8 @@ export interface CatalogRow {
   key: string;
   /** 名称の大きな文字（号、号がなければ種別＋銘） */
   heading: string;
+  /** 名称の横に添える、よく知られた別名（D-065） */
+  knownAs?: string;
   /** 名称の下の小さな文字（種別と銘など） */
   subtitle?: string;
   /** subtitle に続ける別名。index のスマホでは、長い銘のほうを省いて、別名を残す */
@@ -112,6 +115,7 @@ export default function Catalog({ rows, columns, caption, layout = "table" }: Pr
               {row.href ? (
                 <a className="name" href={row.href}>
                   {row.heading}
+                  <KnownAs name={row.knownAs} />
                 </a>
               ) : (
                 <span className="name">{row.heading}</span>

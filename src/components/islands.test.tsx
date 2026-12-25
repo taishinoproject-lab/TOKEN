@@ -796,6 +796,43 @@ describe("館のお知らせ（D-033）", () => {
   });
 });
 
+describe("見出しの横の別名（D-065）", () => {
+  const known: NowSword = { id: "s", heading: "鬼切丸", knownAs: "髭切", subtitle: "太刀", designation: "重要文化財", smiths: [] };
+  const plain: NowSword = { id: "t", heading: "膝丸", subtitle: "太刀", designation: "重要文化財", smiths: [] };
+  const ex: NowExhibition = {
+    id: "x", title: "展", venueName: "館A", start_date: "2027-01-08", end_date: "2027-03-18", periods: [], confidence: "confirmed",
+    exhibits: [{ sword_id: "s" }, { sword_id: "t" }],
+  };
+  const name = '鬼切丸<span class="known-as">（髭切）</span></a>';
+
+  it("トップ：これから会える刀・いま会える刀の名前に添える。別名を選んでいない刀には何も足さない", () => {
+    const props = { swords: [known, plain], famousIds: [], exhibitions: [ex] };
+    for (const html of [
+      renderToStaticMarkup(<ComingSwordsView {...props} today="2026-12-25" />),
+      renderToStaticMarkup(<NowOnDisplayView {...props} today="2027-01-08" />),
+    ]) {
+      expect(html.replace(/<!-- -->/g, "")).toContain(name);
+      expect(html.match(/known-as/g)).toHaveLength(1);
+    }
+  });
+
+  it("目録：名前に添える", () => {
+    const html = renderToStaticMarkup(
+      <SwordIndexView
+        swords={[{ ...known, holderText: "北野天満宮", alias: "別名 鬼切" }]}
+        exhibitions={[]}
+        today="2026-12-25"
+        famousIds={[]}
+        orderNote=""
+        filter={{ display: false, designated: false, photo: false }}
+        sort="famous"
+      />,
+    );
+    expect(html.replace(/<!-- -->/g, "")).toContain(name);
+    expect(html).toContain("別名 鬼切");
+  });
+});
+
 describe("休館日の注意（D-066）", () => {
   const usual = "休館日のある館があります。";
   const yearEnd = "年末年始は休む館があります。";
