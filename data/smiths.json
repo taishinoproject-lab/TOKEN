@@ -6400,5 +6400,123 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-yukihira",
+    "name": "宮入行平",
+    "reading": "みやいりゆきひら",
+    "aliases": [
+      "宮入昭平",
+      "昭平",
+      "行平"
+    ],
+    "province": "信濃国",
+    "era": "昭和時代（1913〜1977）",
+    "description": "長野県坂城町出身の刀匠（1913〜1977）。はじめは昭平（あきひら）の名で作り、のちに行平と改めた。昭和38年（1963）に重要無形文化財の保持者（人間国宝）となり、弟子も多く育てた。「行平」の読みは出典になく、一般的な読みを入れた。",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/tosho/miyairi-yukihira/",
+        "title": "坂城町 鉄の展示館「宮入行平」（生没年、出身地、受賞歴、昭和38年の人間国宝認定）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/about/",
+        "title": "坂城町 鉄の展示館「当館について」（「宮入行平（昭平）」と併記し、同一人物と分かる。一門の育成）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tobunken.go.jp/materials/bukko/9529.html",
+        "title": "東京文化財研究所 物故者記事「宮入行平」（1977年11月24日没、本名、昭和38年3月の重要無形文化財の指定）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://id.ndl.go.jp/auth/ndlna/00044762",
+        "title": "国立国会図書館典拠データ「宮入, 昭平, 1913-1977」（読み「ミヤイリ, アキヒラ」、のちの名「宮入, 行平」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "miyairi-kozaemon-yukihira",
+    "name": "宮入小左衛門行平",
+    "reading": "みやいりこざえもんゆきひら",
+    "aliases": [
+      "宮入恵",
+      "恵",
+      "小左衛門行平"
+    ],
+    "province": "信濃国",
+    "era": "昭和〜現代（1957〜）",
+    "description": "長野県坂城町出身の刀匠。昭和52年（1977）に宮入行平に入門し、昭和57年（1982）に文化庁から作刀の承認を受けた。「恵」の名で作った刀もある。師の宮入行平（人間国宝）とは別の人。読みは出典になく、一般的な読みを入れた。",
+    "teacher_ids": [
+      "miyairi-yukihira"
+    ],
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/tosho/",
+        "title": "坂城町 鉄の展示館「坂城町の刀匠」（「宮入小左衛門行平（恵）」と併記し、同一人物と分かる。生年、入門、作刀承認）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e4%bf%a1%e6%bf%83%e4%bd%8f%e5%ae%ae%e5%85%a5%e6%81%b5%e4%bd%9c%e4%b9%8b%e5%b9%b3%e6%88%90%e5%a3%ac%e7%94%b3%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館 所蔵品「信濃住宮入恵作之平成壬申年八月日」（刀工名・銘・時代区分）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%b0%8f%e5%b7%a6%e8%a1%9b%e9%96%80%e8%a1%8c%e5%b9%b3%e5%b9%b3%e6%88%90%e7%8e%96%e4%bb%b2%e7%a7%8b/",
+        "title": "坂城町 鉄の展示館 所蔵品「小左衛門行平平成玖仲秋」（刀工名・銘・時代区分）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "yamaura-masao",
+    "name": "真雄",
+    "reading": "まさお",
+    "aliases": [
+      "山浦真雄",
+      "信濃国真雄"
+    ],
+    "province": "信濃国",
+    "era": "江戸時代後期",
+    "description": "江戸時代の終わりごろの、信濃国（長野県）の刀工。清麿の兄で、弟とともに、上田藩に仕えた河村寿隆に刀作りを学んだ。",
+    "sources": [
+      {
+        "url": "https://www.touken.or.jp/Portals/0/pdf/english/Caption/%E6%B1%9F%E6%88%B8%E4%B8%89%E4%BD%9C%E5%B1%95/%E6%B8%85%E9%BA%BF_%E5%89%8D%E6%9C%9F.pdf",
+        "title": "刀剣博物館 江戸三作展の英語の解説PDF（清麿の兄「Masao」、兄弟で河村寿隆に学んだこと、兄弟の合作）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tetsu-museum.info/token/%e5%b1%b1%e6%b5%a6%e7%9c%9f%e9%9b%84-%e5%ae%89%e6%94%bf%e4%ba%94%e5%b9%b4%e5%85%ab%e6%9c%88%e6%97%a5/",
+        "title": "坂城町 鉄の展示館「山浦真雄 安政五年八月日」（銘と年紀）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.museum.or.jp/modules/topics/?action=view&id=430",
+        "title": "インターネットミュージアム「清麿展」（根津美術館）のレポート（「兄の真雄（まさお）」と、読みの記載）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "mutsunokami-kaneyasu",
+    "name": "包保",
+    "reading": "かねやす",
+    "aliases": [
+      "陸奥守包保"
+    ],
+    "era": "江戸時代",
+    "description": "「陸奥守包保」と銘を切る、江戸時代の刀工。坂城町の鉄の展示館に、銘の文字を左右逆に切った刀がある。くわしい経歴と、同じ名の刀工が何人いたかは、確かめていない。読みは出典になく、一般的な読みを入れた。",
+    "sources": [
+      {
+        "url": "https://www.tetsu-museum.info/token/%e9%99%b8%e5%a5%a5%e5%ae%88%e5%8c%85%e4%bf%9d/",
+        "title": "坂城町 鉄の展示館「陸奥守包保」（銘。写真の銘の文字が左右逆であること）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
