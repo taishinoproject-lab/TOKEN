@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import smithsData from "../../data/smiths.json";
 import swordsData from "../../data/swords.json";
 import type { Smith, Sword } from "./schema";
-import { MatchLevel, attributionLabels, buildSearchIndex, searchIndex } from "./search";
+import { MatchLevel, attributionLabels, buildSearchIndex, matchVenues, searchIndex } from "./search";
 
 type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "search_readings" | "generation" | "school">;
 type SwordFixture = Pick<
@@ -261,6 +261,37 @@ describe("刀匠の検索用の読み（D-070）", () => {
     expect(r.featured).toBeNull();
     expect(r.smithsFirst).toBe(true);
     expect(ids(r.swords)).toEqual(["fx-named", "fx-kunihiro-1"]);
+  });
+});
+
+describe("matchVenues（館の名前で探す。D-068）", () => {
+  const venue = (id: string, name: string, short_name?: string) => ({ id, name, ...(short_name ? { short_name } : {}), prefecture: "福岡県" });
+  const list = [
+    venue("nat-a", "東架空国立博物館", "東博"),
+    venue("nat-b", "西架空国立博物館", "西博"),
+    venue("city", "架空市博物館"),
+    venue("branch", "架空市博物館 分館"),
+    venue("shrine", "架空神社 宝物館", "架空神社"),
+  ];
+  const run = (query: string) => {
+    const r = matchVenues(list, query);
+    return r && { venue: r.venue?.id ?? null, others: r.others.map((v) => v.id), exact: r.exact };
+  };
+
+  it("名前・短い名前の完全一致で、その1館にする（空白・表記ゆれは無視する）", () => {
+    for (const [query, id] of [["東架空国立博物館", "nat-a"], ["東博", "nat-a"], ["架空市博物館", "city"], ["架空神社　宝物館", "shrine"], ["架空神社", "shrine"]]) {
+      expect(run(query), query).toEqual({ venue: id, others: [], exact: true });
+    }
+  });
+
+  it("一部の一致は、1館ならその館、2館以上なら名前を並べる", () => {
+    expect(run("東架")).toEqual({ venue: "nat-a", others: [], exact: false });
+    expect(run("館分館")).toEqual({ venue: "branch", others: [], exact: false });
+    expect(run("国立博物館")).toEqual({ venue: null, others: ["nat-a", "nat-b"], exact: false });
+  });
+
+  it("1文字・名前の途中の2文字・空・館の名前ではない語では、何も出さない", () => {
+    for (const query of ["東", "分館", "", "　", "正宗", "東博で"]) expect(run(query), query).toBeNull();
   });
 });
 

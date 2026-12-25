@@ -4,9 +4,9 @@
 import { MEI_UNKNOWN, bladeAndMei, catalogSwordName, smithDisplayName, swordDisplayName } from "./display-name";
 import { normalizeForSearch } from "./normalize";
 import type { AttributionBasis, Smith, Sword } from "./schema";
-import { NO_DISPLAY_DATA, type SearchDisplayData } from "./search-display";
+import { NO_DISPLAY_DATA, type SearchDisplayData, type SearchVenue } from "./search-display";
 
-export const SEARCH_INDEX_VERSION = 7;
+export const SEARCH_INDEX_VERSION = 8;
 
 export interface SmithIndexEntry {
   id: string;
@@ -296,6 +296,38 @@ export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult 
   const bestSword = Math.min(featured?.level ?? Number.POSITIVE_INFINITY, swordHits[0]?.level ?? Number.POSITIVE_INFINITY);
 
   return { query, featured, smiths: smithHits, swords: swordHits, smithsFirst: bestSmith <= bestSword };
+}
+
+export interface VenueMatch {
+  /** 名前（短い名前を含む）が完全一致した館。なければ、1館だけに一部一致した館。会える刀も出す */
+  venue: SearchVenue | null;
+  /** 一部一致した館が2館以上あるとき（「国立博物館」など）。名前だけを並べる */
+  others: SearchVenue[];
+  exact: boolean;
+}
+
+/**
+ * 館の名前の一部だけで当てるときに要る、検索語の長さ。
+ * 短い語は、関係のない館に当たってしまうため（「山城」で「福山城博物館」、「せん」で「センター」）。
+ */
+const VENUE_PREFIX_MIN_LENGTH = 2;
+const VENUE_PARTIAL_MIN_LENGTH = 3;
+
+/** 館の名前で探す（data-model.md §10.6）。どの館にも当たらなければ null */
+export function matchVenues(venues: readonly SearchVenue[], rawQuery: string): VenueMatch | null {
+  const query = normalizeForSearch(rawQuery);
+  if (query.length === 0) return null;
+  const hits = venues
+    .map((venue) => ({ venue, level: matchLevel(uniqueNonEmpty([venue.name, venue.short_name]), query) }))
+    .filter((h): h is { venue: SearchVenue; level: MatchLevel } => h.level !== null)
+    .sort((a, b) => a.level - b.level);
+  const exact = hits.filter((h) => h.level === MatchLevel.Exact);
+  if (exact.length === 1) return { venue: exact[0].venue, others: [], exact: true };
+  const partial = hits
+    .filter((h) => query.length >= (h.level === MatchLevel.Partial ? VENUE_PARTIAL_MIN_LENGTH : VENUE_PREFIX_MIN_LENGTH))
+    .map((h) => h.venue);
+  if (partial.length === 0) return null;
+  return partial.length === 1 ? { venue: partial[0], others: [], exact: false } : { venue: null, others: partial, exact: false };
 }
 
 /** 刀剣の結果に添える、帰属の区別付きの刀匠名（例：「正宗（在銘）」「正宗（極め）」「安綱（伝）」）。 */

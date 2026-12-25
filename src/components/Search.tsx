@@ -1,5 +1,5 @@
 // 検索窓（data-model.md §10）。ビルド時に生成した /search-index.json を読み込み、ブラウザ側で検索する。
-// 都道府県名を入れたときは、その県で会える刀と館を先に出す（§10.5）。
+// 都道府県名を入れたときは、その県で会える刀と館を先に出す（§10.5）。館の名前を入れたときは、その館で会える刀と館のページを出す（§10.6）。
 // 見た目は案A（墨の枠の検索窓）。号・別名の完全一致で1振りに決まる刀は、最上位に強調表示する（D-013）。
 import { useDeferredValue, useEffect, useId, useState, type MouseEvent, type SubmitEvent } from "react";
 import { todayJst } from "../lib/date";
@@ -7,18 +7,30 @@ import { smithDisplayName } from "../lib/display-name";
 import { matchPrefecture } from "../lib/regions";
 import {
   SEARCH_INDEX_VERSION,
+  matchVenues,
   searchIndex,
   type SearchIndex,
   type SmithHit,
   type SwordHit,
   type SwordIndexEntry,
 } from "../lib/search";
-import { NO_DISPLAY_DATA, searchPrefecture, swordDisplayLine, type PrefectureResult, type SwordDisplayLine } from "../lib/search-display";
+import {
+  NO_DISPLAY_DATA,
+  searchPrefecture,
+  swordDisplayLine,
+  swordsAtVenues,
+  type DisplayedSword,
+  type PrefectureResult,
+  type SearchVenue,
+  type SwordDisplayLine,
+} from "../lib/search-display";
 import { venueWithPrefecture } from "../lib/ui-format";
 import AttributionMark from "./ui/AttributionMark";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
 
 const MAX_RESULTS = 30;
+/** 名前の一部が一致した館を並べる数 */
+const MAX_VENUES = 10;
 
 /** 検索窓の下に出す入力例。押すと検索語に入る */
 const EXAMPLES = ["三日月宗近", "正宗", "國廣", "髭切", "京都"];
@@ -66,16 +78,19 @@ function HolderLine({ sword, line }: { sword: SwordIndexEntry; line: SwordDispla
   return <span className="search-meta">所蔵：{sword.holder}</span>;
 }
 
-/** いま会えるか、いつ会えるか。色だけに頼らず、必ず言葉でも書く。inPrefecture は、見出しに都道府県名があるとき */
-function DisplayLine({ line, inPrefecture = false }: { line: SwordDisplayLine; inPrefecture?: boolean }) {
+/** 見出しに書いてある場所。都道府県名か館名が見出しにあれば、刀の行では繰り返さない */
+type HeadingPlace = "prefecture" | "venue";
+
+/** いま会えるか、いつ会えるか。色だけに頼らず、必ず言葉でも書く */
+function DisplayLine({ line, place }: { line: SwordDisplayLine; place?: HeadingPlace }) {
   const { kind, lead, venue, tail, unverified } = line;
   return (
     <span className="search-display" data-kind={kind}>
       <span className="search-lead">{lead}</span>
-      {venue && (
+      {venue && place !== "venue" && (
         <>
           {" "}
-          <span>{inPrefecture ? venue.name : venueWithPrefecture(venue.name, venue.prefecture)}</span>
+          <span>{place === "prefecture" ? venue.name : venueWithPrefecture(venue.name, venue.prefecture)}</span>
         </>
       )}
       {tail && (
@@ -103,11 +118,11 @@ interface SwordItemProps {
   hit: SwordHit;
   line: SwordDisplayLine;
   featured?: boolean;
-  inPrefecture?: boolean;
+  place?: HeadingPlace;
 }
 
 /** 検索結果の刀。どの刀も、名前と添え書き、会えるかどうか（予定がなければ所蔵先も）の順にそろえる。刀匠などは刀のページにある */
-export function SwordItem({ hit, line, featured = false, inPrefecture = false }: SwordItemProps) {
+export function SwordItem({ hit, line, featured = false, place }: SwordItemProps) {
   const { sword, alias, viaTerm } = hit;
   if (featured) {
     const label = viaTerm ? "この呼び名で探されることのある刀" : alias ? `別名 ${alias}` : "名前が一致した刀";
@@ -133,11 +148,32 @@ export function SwordItem({ hit, line, featured = false, inPrefecture = false }:
         </a>
         <SwordSub sword={sword} alias={alias} />
       </div>
-      <DisplayLine line={line} inPrefecture={inPrefecture} />
+      <DisplayLine line={line} place={place} />
       <HolderLine sword={sword} line={line} />
       <SmithLine hit={hit} />
       <NameNote hit={hit} />
     </li>
+  );
+}
+
+/** 「○○で会える刀」の見出しと一覧。○○は、都道府県名か館名 */
+function DisplayedSwords({ name, swords, place }: { name: string; swords: DisplayedSword<SwordIndexEntry>[]; place: HeadingPlace }) {
+  return (
+    <>
+      <h3>
+        {name}で会える刀{swords.length > 0 && `（${swords.length}件）`}
+      </h3>
+      {swords.length > 0 ? (
+        <ul>
+          {swords.slice(0, MAX_RESULTS).map(({ sword, line }) => (
+            <SwordItem key={sword.id} hit={{ sword, level: 0, viaSmith: false, viaTerm: false }} line={line} place={place} />
+          ))}
+        </ul>
+      ) : (
+        <p className="search-note">{name}で会える刀は、いまのところ見つかっていません。</p>
+      )}
+      {swords.length > MAX_RESULTS && <p className="search-note">ほか {swords.length - MAX_RESULTS} 件</p>}
+    </>
   );
 }
 
@@ -146,19 +182,7 @@ export function PrefectureSection({ name, result }: { name: string; result: Pref
   const { swords, venues } = result;
   return (
     <section className="search-group">
-      <h3>
-        {name}で会える刀{swords.length > 0 && `（${swords.length}件）`}
-      </h3>
-      {swords.length > 0 ? (
-        <ul>
-          {swords.slice(0, MAX_RESULTS).map(({ sword, line }) => (
-            <SwordItem key={sword.id} hit={{ sword, level: 0, viaSmith: false, viaTerm: false }} line={line} inPrefecture />
-          ))}
-        </ul>
-      ) : (
-        <p className="search-note">{name}で会える刀は、いまのところ見つかっていません。</p>
-      )}
-      {swords.length > MAX_RESULTS && <p className="search-note">ほか {swords.length - MAX_RESULTS} 件</p>}
+      <DisplayedSwords name={name} swords={swords} place="prefecture" />
       <p className="search-venues">
         {venues.length > 0 ? `${name}の館：` : `${name}の館は、まだ登録がありません。`}
         {venues.map((v) => (
@@ -166,6 +190,45 @@ export function PrefectureSection({ name, result }: { name: string; result: Pref
             {v.name}
           </a>
         ))}
+      </p>
+    </section>
+  );
+}
+
+/** 館の名前で探したときの結果。館のページへのリンクと、その館で会える刀（多い館があるので、リンクを先に置く） */
+export function VenueSection({ venue, swords }: { venue: SearchVenue; swords: DisplayedSword<SwordIndexEntry>[] }) {
+  return (
+    <>
+      <section className="search-group">
+        <h3>館（1件）</h3>
+        <ul>
+          <li>
+            <a href={`/venues/${venue.id}`} className="search-name">
+              {venue.name}
+            </a>
+            <span className="search-sub">{venue.prefecture}</span>
+          </li>
+        </ul>
+      </section>
+      <section className="search-group">
+        <DisplayedSwords name={venue.name} swords={swords} place="venue" />
+      </section>
+    </>
+  );
+}
+
+/** 名前の一部が一致した館。館のページへのリンクだけを並べる */
+export function VenueLinks({ venues }: { venues: SearchVenue[] }) {
+  return (
+    <section className="search-group">
+      <h3>館（{venues.length}件）</h3>
+      <p className="search-venues">
+        {venues.slice(0, MAX_VENUES).map((v) => (
+          <a key={v.id} href={`/venues/${v.id}`}>
+            {v.name}
+          </a>
+        ))}
+        {venues.length > MAX_VENUES && `ほか ${venues.length - MAX_VENUES} 件`}
       </p>
     </section>
   );
@@ -220,6 +283,13 @@ export default function Search() {
   const prefecture = index ? matchPrefecture(deferredQuery) : undefined;
   const prefectureResult = index && prefecture ? searchPrefecture(prefecture.name, index.swords, index.display, today) : null;
 
+  // 館の名前。都道府県名のときは、その県の館をすでに並べているので、完全一致のときだけにする
+  const venueMatch = index ? matchVenues(index.display.venues, deferredQuery) : null;
+  // 会える刀まで出すのは、館の名前だと決められるときだけ。刀や刀匠も見つかったら、館はリンクだけを後ろに置く
+  const venue = venueMatch && (venueMatch.exact || (total === 0 && !prefectureResult)) ? venueMatch.venue : null;
+  const venueLinks = !venueMatch || venue || prefectureResult ? [] : venueMatch.venue ? [venueMatch.venue] : venueMatch.others;
+  const found = total > 0 || prefectureResult !== null || venueMatch !== null;
+
   // 結果はその場で出るので、送信ではページを移動しない（スマホのキーボードを閉じるだけ）
   const onSubmit = (e: SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -261,7 +331,7 @@ export default function Search() {
     <div>
       <form className="search-box" role="search" onSubmit={onSubmit}>
         <label htmlFor={inputId} className="sr-only">
-          刀の号・銘・刀匠名か、都道府県名で探す
+          刀の号・銘・刀匠名か、館名・都道府県名で探す
         </label>
         <input
           id={inputId}
@@ -283,23 +353,25 @@ export default function Search() {
               {ex}
             </button>
           ))}
-          <span>旧字体・かな・県名でも探せます</span>
+          <span>かな・旧字体・館名・県名でも探せます</span>
         </p>
       )}
 
-      <div aria-live="polite" className={prefectureResult || total > 0 ? "search-results" : undefined}>
+      <div aria-live="polite" className={found ? "search-results" : undefined}>
         {state.kind === "loading" && <p className="search-note">読み込み中…</p>}
         {state.kind === "error" && (
           <p className="search-note text-alert">検索の準備に失敗しました。ページを再読み込みしてください。</p>
         )}
         {prefecture && prefectureResult && <PrefectureSection name={prefecture.name} result={prefectureResult} />}
-        {result && total === 0 && !prefectureResult && <p className="search-note">「{query.trim()}」に一致する刀・刀匠は見つかりませんでした。</p>}
+        {index && venue && <VenueSection venue={venue} swords={swordsAtVenues([venue], index.swords, index.display, today)} />}
+        {result && !found && <p className="search-note">「{query.trim()}」に一致する刀・刀匠・館は見つかりませんでした。</p>}
         {result?.featured && (
           <ul className="search-list">
             <SwordItem hit={result.featured} line={lineOf(result.featured)} featured />
           </ul>
         )}
         {result && (result.smithsFirst ? [smithSection, swordSection] : [swordSection, smithSection])}
+        {venueLinks.length > 0 && <VenueLinks venues={venueLinks} />}
       </div>
     </div>
   );

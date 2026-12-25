@@ -7,7 +7,7 @@ import ExhibitionStatusLabel from "./ExhibitionStatusLabel";
 import { NOW_LIMIT, NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
-import { PrefectureSection, SwordItem } from "./Search";
+import { PrefectureSection, SwordItem, VenueLinks, VenueSection } from "./Search";
 import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
 import { SwordLeadView } from "./SwordLead";
@@ -686,6 +686,34 @@ describe("PrefectureSection（都道府県名で探した結果）", () => {
     const text = (html: string) => html.replace(/<[^>]*>/g, "");
     expect(text(render({ swords: [], venues: [venue] }))).toContain("福岡県で会える刀は、いまのところ見つかっていません。福岡県の館：架空博物館");
     expect(text(render({ swords: [], venues: [] }))).toContain("福岡県の館は、まだ登録がありません。");
+  });
+});
+
+describe("館の名前で探した結果（D-068）", () => {
+  const venue = { id: "a", name: "架空博物館", prefecture: "福岡県" };
+  const text = (html: string) => html.replace(/<!-- -->|<[^>]*>/g, "");
+
+  it("会える刀と、館のページへのリンクを出す。館名は見出しにあるので、刀の行では繰り返さない", () => {
+    const sword = { id: "s", heading: "架空丸", subtitle: "太刀", attributions: [], goKeys: [], keys: [], sortKey: "" };
+    const line = { kind: "on_display" as const, lead: "いま会えます", venue, tail: "12月27日（日）まで", unverified: false };
+    const out = renderToStaticMarkup(<VenueSection venue={venue} swords={[{ sword, line }]} />);
+    expect(text(out)).toBe("館（1件）架空博物館福岡県架空博物館で会える刀（1件）架空丸太刀いま会えます 12月27日（日）まで");
+    expect(out).toContain('href="/swords/s"');
+    expect(out).toContain('href="/venues/a"');
+  });
+
+  it("会える刀がなくても、館のページへのリンクは出す", () => {
+    const out = renderToStaticMarkup(<VenueSection venue={venue} swords={[]} />);
+    expect(out).toContain('href="/venues/a"');
+    expect(text(out)).toContain("架空博物館で会える刀は、いまのところ見つかっていません。");
+  });
+
+  it("名前の一部が一致した館は、リンクだけを10館まで並べる", () => {
+    const venues = Array.from({ length: 12 }, (_, i) => ({ ...venue, id: `v${i}`, name: `架空館${i}` }));
+    const out = renderToStaticMarkup(<VenueLinks venues={venues} />);
+    expect(text(out)).toContain("館（12件）");
+    expect(out.match(/<a /g)).toHaveLength(10);
+    expect(text(out)).toContain("ほか 2 件");
   });
 });
 
