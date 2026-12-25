@@ -26,7 +26,7 @@ const options = {
 };
 
 const files: Record<string, unknown> = {};
-for (const file of ["venues.json", "smiths.json", "swords.json", "exhibitions.json"]) {
+for (const file of ["venues.json", "smiths.json", "swords.json", "exhibitions.json", "lost-swords.json"]) {
   files[file] = JSON.parse(readFileSync(resolve(root, "data", file), "utf-8"));
 }
 const links = collectLinks(files);

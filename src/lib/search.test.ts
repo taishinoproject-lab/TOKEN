@@ -3,7 +3,7 @@
 import { describe, expect, it } from "vitest";
 import smithsData from "../../data/smiths.json";
 import swordsData from "../../data/swords.json";
-import type { Smith, Sword } from "./schema";
+import type { LostSword, Smith, Sword } from "./schema";
 import { MatchLevel, attributionLabels, buildSearchIndex, matchVenues, searchIndex, suggestNames } from "./search";
 
 type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "search_readings" | "generation" | "school">;
@@ -351,6 +351,58 @@ describe("suggestNames（近い名前の候補。D-068）", () => {
   it("3件まで。1つの刀からは1つだけ", () => {
     const many = Array.from({ length: 5 }, (_, i) => sword(`m${i}`, { go: `架空丸${"一二三四五"[i]}号`, go_reading: `かくうまる${"あいうえお"[i]}`, aliases: [`架空丸${"一二三四五"[i]}合`] }));
     expect(suggestNames(buildSearchIndex(many, []), "架空丸六号")).toEqual(["架空丸一号", "架空丸三号", "架空丸二号"]);
+  });
+});
+
+describe("失われた刀など（D-069）", () => {
+  const source = (n: number, title?: string, retrieved_at = "2026-12-25") => ({ url: `https://example.com/lost-${n}`, ...(title ? { title } : {}), retrieved_at });
+  const lost = (id: string, name: string, reading: string | null, extra: Partial<LostSword> = {}): LostSword => ({
+    id, name, reading, aliases: [], state: "失われた", text: "架空の城で焼けたと伝わる。", sources: [source(1)], ...extra,
+  });
+  const lostSwords = [
+    lost("lost-yakumo", "八雲藤四郎", "やくもとうしろう", {
+      aliases: ["八雲"],
+      copies: [{ text: "架空博物館に写しがある。", venue_id: "v", sources: [source(2, "架空博物館", "2026-12-20"), source(1)] }],
+      sources: [source(1, "架空文庫「架空の目録（焼失の部）」")],
+    }),
+    lost("lost-maboroshi", "幻正宗", "まぼろしまさむね", { state: "所在が分からない" }),
+  ];
+  const go = (id: string, name: string, reading: string) => sword(id, { go: name, go_reading: reading });
+  const built = buildSearchIndex([...swords, go("fx-toshiro", "架空藤四郎", "かくうとうしろう")], smiths, undefined, lostSwords);
+  const lostIds = (query: string) => {
+    const r = searchIndex(built, query);
+    return { answers: r.lostAnswers.map((h) => h.lost.id), others: r.lostOthers.map((h) => h.lost.id) };
+  };
+
+  it("名前・読み・別名・途中までで、答えとして先頭に出す", () => {
+    for (const query of ["八雲藤四郎", "やくもとうしろう", "ヤクモ", "八雲", "やくもとう"]) {
+      expect(lostIds(query), query).toEqual({ answers: ["lost-yakumo"], others: [] });
+    }
+  });
+
+  it("登録済みの刀・刀匠も同じくらい当たるときは、答えにせず、最後に添える分に回す", () => {
+    expect(lostIds("藤四郎")).toEqual({ answers: [], others: ["lost-yakumo"] });
+    expect(ids(searchIndex(built, "藤四郎").swords)).toEqual(["fx-toshiro"]);
+    expect(lostIds("正宗")).toEqual({ answers: [], others: ["lost-maboroshi"] });
+    expect(searchIndex(built, "正宗").smithsFirst).toBe(true);
+  });
+
+  it("関係のない検索語と、空の検索語では出さない", () => {
+    for (const query of ["鬼切丸", ""]) expect(lostIds(query), query).toEqual({ answers: [], others: [] });
+  });
+
+  it("刀剣の件数には入れない。出典は短い題名にして、写しの出典とまとめる。確かめた日は、いちばん古い日にする", () => {
+    expect(built.swords.some((s) => s.id.startsWith("lost-"))).toBe(false);
+    expect(built.lost[0]).toMatchObject({
+      sources: [{ url: "https://example.com/lost-1", title: "架空文庫" }, { url: "https://example.com/lost-2", title: "架空博物館" }],
+      copies: [{ text: "架空博物館に写しがある。", venue_id: "v" }],
+      checked: "2026-12-20",
+    });
+    expect(built.lost[1].sources).toEqual([{ url: "https://example.com/lost-1", title: "example.com" }]);
+  });
+
+  it("近い名前の候補にも入る", () => {
+    expect(suggestNames(built, "やぐもとうしろう")).toEqual(["八雲藤四郎"]);
   });
 });
 

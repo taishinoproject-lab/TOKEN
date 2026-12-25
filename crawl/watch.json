@@ -997,6 +997,34 @@
       "basis": "推定",
       "last_checked": "2026-12-25",
       "last_result": "前回は京都文化博物館「寛永」（2026-10-02まで）"
+    },
+    {
+      "id": "wait-honnoji-utsushi",
+      "kind": "発表待ち",
+      "place": "本能寺の復元した写し（薬研藤四郎・実休光忠）",
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=7559",
+      "sword_ids": [],
+      "next_check": "2027-03-29",
+      "interval_months": null,
+      "todo": "特別拝観が終わったか、続くか。終わっていたら、data/lost-swords.json の2件の写しの文を直すか消す",
+      "why": "特別拝観は2027年3月まで",
+      "basis": "公式",
+      "last_checked": "2026-12-25",
+      "last_result": "2026年11月〜2027年3月の限定日。事前予約制"
+    },
+    {
+      "id": "rare-missing-swords",
+      "kind": "当分見ない",
+      "place": "文化庁の所在不明文化財の一覧（蛍丸・豊前江・高麗鶴・池田貞宗）",
+      "url": "https://www.bunka.go.jp/seisaku/bunkazai/torimodosou/kunishitei/",
+      "sword_ids": [],
+      "next_check": "2027-12-13",
+      "interval_months": 12,
+      "todo": "「発見されました」の印が付いていないか。付いていたら data/lost-swords.json から外し、刀としての登録を考える",
+      "why": "見つかれば一覧に印が付く",
+      "basis": "公式",
+      "last_checked": "2026-12-25",
+      "last_result": "4件とも一覧にある"
     }
   ]
 }

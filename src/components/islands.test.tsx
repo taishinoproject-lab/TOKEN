@@ -7,7 +7,7 @@ import ExhibitionStatusLabel from "./ExhibitionStatusLabel";
 import { NOW_LIMIT, NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
-import { NotFound, PrefectureSection, SwordItem, VenueLinks, VenueSection } from "./Search";
+import { LostAnswer, LostNames, NotFound, PrefectureSection, SwordItem, VenueLinks, VenueSection } from "./Search";
 import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
 import { SwordLeadView } from "./SwordLead";
@@ -733,6 +733,41 @@ describe("検索で何も見つからなかったとき（D-068）", () => {
 
   it("候補がなければ、「もしかして」を出さない", () => {
     expect(text(render([]))).not.toContain("もしかして");
+  });
+});
+
+describe("失われた刀などの答え（D-069）", () => {
+  const text = (html: string) => html.replace(/<!-- -->|<[^>]*>/g, "");
+  const lost = {
+    id: "lost-a",
+    name: "八雲藤四郎",
+    reading: "やくもとうしろう",
+    state: "失われた" as const,
+    text: "架空の城で焼けたと伝わる。",
+    copies: [{ text: "写しがある。", venue_id: "a" }],
+    sources: [{ url: "https://example.com/1", title: "架空の目録" }, { url: "https://example.com/2", title: "架空博物館" }],
+    checked: "2026-12-25",
+    keys: [],
+  };
+  const venues = [{ id: "a", name: "架空博物館", prefecture: "福岡県" }];
+
+  it("状態・名前・説明・写し・出典の順に出す。刀のページへのリンクは付けない", () => {
+    const out = renderToStaticMarkup(<LostAnswer lost={lost} venues={venues} />);
+    expect(text(out)).toBe(
+      "失われた刀八雲藤四郎やくもとうしろう架空の城で焼けたと伝わる。写しがある。 架空博物館（福岡県）出典（2026年12月25日確認）：架空の目録 ↗、架空博物館 ↗",
+    );
+    expect(out).toContain('href="/venues/a"');
+    expect(out).not.toContain("/swords/");
+  });
+
+  it("言い伝えの刀は、状態の言葉をそのまま出す", () => {
+    const out = renderToStaticMarkup(<LostAnswer lost={{ ...lost, state: "言い伝え・物語の中の刀", copies: undefined }} venues={[]} />);
+    expect(text(out)).toMatch(/^言い伝え・物語の中の刀八雲/);
+  });
+
+  it("ほかの刀も見つかったときは、名前だけを並べる", () => {
+    const out = renderToStaticMarkup(<LostNames hits={[{ lost, level: 2 }]} onChoose={() => {}} />);
+    expect(text(out)).toBe("失われた刀・所在の分からない刀など（1件）八雲藤四郎");
   });
 });
 

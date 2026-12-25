@@ -2,7 +2,7 @@
 // 都道府県名を入れたときは、その県で会える刀と館を先に出す（§10.5）。館の名前を入れたときは、その館で会える刀と館のページを出す（§10.6）。
 // 見た目は案A（墨の枠の検索窓）。号・別名の完全一致で1振りに決まる刀は、最上位に強調表示する（D-013）。
 import { useDeferredValue, useEffect, useId, useState, type MouseEvent, type SubmitEvent } from "react";
-import { todayJst } from "../lib/date";
+import { formatFullDate, todayJst } from "../lib/date";
 import { smithDisplayName } from "../lib/display-name";
 import { matchPrefecture } from "../lib/regions";
 import {
@@ -10,6 +10,7 @@ import {
   matchVenues,
   searchIndex,
   suggestNames,
+  type LostHit,
   type SearchIndex,
   type SmithHit,
   type SwordHit,
@@ -33,6 +34,8 @@ import UnverifiedBadge from "./ui/UnverifiedBadge";
 const MAX_RESULTS = 30;
 /** 名前の一部が一致した館を並べる数 */
 const MAX_VENUES = 10;
+/** 失われた刀などの答えを、説明まで出す数。これより多ければ、残りは名前だけを最後に添える */
+const MAX_LOST_ANSWERS = 3;
 
 /** 検索窓の下に出す入力例。押すと検索語に入る */
 const EXAMPLES = ["三日月宗近", "正宗", "國廣", "髭切", "京都"];
@@ -239,6 +242,62 @@ export function VenueLinks({ venues }: { venues: SearchVenue[] }) {
   );
 }
 
+/**
+ * 失われた刀・所在の分からない刀・言い伝えの刀の答え（D-069）。刀のページはないので、名前はリンクにしない。
+ * 見た目は、名前が一致した刀の強調表示にそろえる。
+ */
+export function LostAnswer({ lost, venues }: { lost: LostHit["lost"]; venues: SearchVenue[] }) {
+  return (
+    <li className="search-featured">
+      <p className="search-featured-label">{lost.state.endsWith("刀") ? lost.state : `${lost.state}刀`}</p>
+      <strong className="search-featured-name">{lost.name}</strong>
+      {lost.reading && <span className="search-sub">{lost.reading}</span>}
+      <span className="search-display">{lost.text}</span>
+      {lost.copies?.map((copy) => {
+        const venue = venues.find((v) => v.id === copy.venue_id);
+        return (
+          <span key={copy.text} className="search-display">
+            {copy.text}
+            {venue && (
+              <>
+                {" "}
+                <a href={`/venues/${venue.id}`}>{venueWithPrefecture(venue.name, venue.prefecture)}</a>
+              </>
+            )}
+          </span>
+        );
+      })}
+      <span className="search-meta">
+        出典（{formatFullDate(lost.checked)}確認）：
+        {lost.sources.map(({ url, title }, i) => (
+          <span key={url}>
+            {i > 0 && "、"}
+            <a href={url} target="_blank" rel="noopener noreferrer">
+              {title} ↗
+            </a>
+          </span>
+        ))}
+      </span>
+    </li>
+  );
+}
+
+/** ほかの刀も見つかった検索語（「藤四郎」など）に当たった、失われた刀など。名前だけを最後に添え、押すと答えを出す */
+export function LostNames({ hits, onChoose }: { hits: LostHit[]; onChoose: NotFoundProps["onChoose"] }) {
+  return (
+    <section className="search-group">
+      <h3>失われた刀・所在の分からない刀など（{hits.length}件）</h3>
+      <p className="search-hint">
+        {hits.map(({ lost }) => (
+          <button key={lost.id} type="button" onClick={(e) => onChoose(lost.name, e)}>
+            {lost.name}
+          </button>
+        ))}
+      </p>
+    </section>
+  );
+}
+
 interface NotFoundProps {
   query: string;
   /** 近い名前の候補。押すと検索語に入る */
@@ -324,12 +383,16 @@ export default function Search() {
   const prefecture = index ? matchPrefecture(deferredQuery) : undefined;
   const prefectureResult = index && prefecture ? searchPrefecture(prefecture.name, index.swords, index.display, today) : null;
 
+  // 失われた刀など（D-069）
+  const lostAnswers = result?.lostAnswers.slice(0, MAX_LOST_ANSWERS) ?? [];
+  const lostNames = result ? [...result.lostAnswers.slice(MAX_LOST_ANSWERS), ...result.lostOthers] : [];
+
   // 館の名前。都道府県名のときは、その県の館をすでに並べているので、完全一致のときだけにする
   const venueMatch = index ? matchVenues(index.display.venues, deferredQuery) : null;
   // 会える刀まで出すのは、館の名前だと決められるときだけ。刀や刀匠も見つかったら、館はリンクだけを後ろに置く
-  const venue = venueMatch && (venueMatch.exact || (total === 0 && !prefectureResult)) ? venueMatch.venue : null;
+  const venue = venueMatch && (venueMatch.exact || (total === 0 && lostAnswers.length === 0 && !prefectureResult)) ? venueMatch.venue : null;
   const venueLinks = !venueMatch || venue || prefectureResult ? [] : venueMatch.venue ? [venueMatch.venue] : venueMatch.others;
-  const found = total > 0 || prefectureResult !== null || venueMatch !== null;
+  const found = total > 0 || lostAnswers.length > 0 || prefectureResult !== null || venueMatch !== null;
 
   // 結果はその場で出るので、送信ではページを移動しない（スマホのキーボードを閉じるだけ）
   const onSubmit = (e: SubmitEvent<HTMLFormElement>) => {
@@ -406,12 +469,20 @@ export default function Search() {
         {prefecture && prefectureResult && <PrefectureSection name={prefecture.name} result={prefectureResult} />}
         {index && venue && <VenueSection venue={venue} swords={swordsAtVenues([venue], index.swords, index.display, today)} />}
         {index && result && !found && <NotFound query={deferredQuery.trim()} suggestions={suggestNames(index, deferredQuery)} onChoose={choose} />}
+        {lostAnswers.length > 0 && (
+          <ul className="search-list">
+            {lostAnswers.map(({ lost }) => (
+              <LostAnswer key={lost.id} lost={lost} venues={index?.display.venues ?? []} />
+            ))}
+          </ul>
+        )}
         {result?.featured && (
           <ul className="search-list">
             <SwordItem hit={result.featured} line={lineOf(result.featured)} featured />
           </ul>
         )}
         {result && (result.smithsFirst ? [smithSection, swordSection] : [swordSection, smithSection])}
+        {lostNames.length > 0 && <LostNames hits={lostNames} onChoose={choose} />}
         {venueLinks.length > 0 && <VenueLinks venues={venueLinks} />}
       </div>
     </div>

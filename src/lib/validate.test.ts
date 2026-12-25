@@ -472,6 +472,44 @@ describe("検索でだけ使う読み（D-055）", () => {
   });
 });
 
+describe("失われた刀など（data/lost-swords.json、D-069）", () => {
+  const source = { url: "https://example.com/lost", title: "架空の目録", retrieved_at: "2026-10-01" };
+  const run = (...items: object[]) => {
+    const lostSwords = items.map((extra, i) => ({ id: `lost-${i}`, name: "架空切", reading: null, aliases: [], state: "失われた", text: "焼けたと伝わる。", sources: [source], ...extra }));
+    const result = validateData({ ...validData(), lostSwords } as RawData, today);
+    const only = (list: typeof result.errors) => list.filter((e) => e.file === "lost-swords.json").map((e) => e.message).join("\n");
+    return { errors: only(result.errors), warnings: only(result.warnings) };
+  };
+
+  it("空の配列と、正しい形は通る", () => {
+    expect(run()).toEqual({ errors: "", warnings: "" });
+    expect(run({ reading: "かくうぎり", text: "あ".repeat(60), copies: [{ text: "写しがある。", venue_id: "museum-a", sources: [source] }] })).toEqual({ errors: "", warnings: "" });
+  });
+
+  it.each([
+    ["60字を超える説明", { text: "あ".repeat(61) }, "60字まで"],
+    ["出典がない", { sources: [] }, "出典（sources）が1件以上"],
+    ["決まっていない状態", { state: "不明" }, "state"],
+    ["「写し」と書いていない写しの文", { copies: [{ text: "復元がある。", sources: [source] }] }, "必ず「写し」と"],
+    ["出典のない写し", { copies: [{ text: "写しがある。", sources: [] }] }, "写しの情報には出典"],
+    ["存在しない館", { copies: [{ text: "写しがある。", venue_id: "no", sources: [source] }] }, 'copies の館 "no" が存在しません'],
+  ])("%sはエラー", (_, extra, message) => {
+    expect(run(extra).errors).toContain(message);
+  });
+
+  it("ID の重複はエラー", () => {
+    expect(run({ id: "same" }, { id: "same" }).errors).toContain("IDが重複");
+  });
+
+  it("名前か別名が、登録済みの刀の号と重なったら警告（表記ゆれも見る）", () => {
+    for (const extra of [{ name: "見本丸" }, { aliases: ["見本 丸"] }]) {
+      const { errors, warnings } = run(extra);
+      expect(errors).toBe("");
+      expect(warnings).toContain("登録済みの刀（sword-a）");
+    }
+  });
+});
+
 describe("刀匠の、検索でだけ使う読み（D-070）", () => {
   const run = (search_readings: unknown) => {
     const data = validData();
