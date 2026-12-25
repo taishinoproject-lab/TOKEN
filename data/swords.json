@@ -13022,12 +13022,6 @@
         ]
       }
     ],
-    "access_note": {
-      "text": "2023年10月3〜9日に、鹿児島県の黎明館で期間限定で展示すると、県が発表していました。",
-      "source_urls": [
-        "https://www.pref.kagoshima.jp/chiji/ugoki/2309/23092902.html"
-      ]
-    },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2186?locale=ja",
     "image": {
       "file": "sasanuki.jpg",
@@ -13065,11 +13059,6 @@
       {
         "url": "https://www.city.kagoshima.lg.jp/kyoiku/kanri/bunkazai/documents/sisekimeguri07_taniyama.pdf",
         "title": "鹿児島市 史跡めぐりガイドブック（谷山地区、PDF。「波之平刀匠之遺跡」。波平の名の言い伝え）",
-        "retrieved_at": "2026-12-25"
-      },
-      {
-        "url": "https://www.pref.kagoshima.jp/chiji/ugoki/2309/23092902.html",
-        "title": "鹿児島県 知事の動き「黎明館開館40周年記念企画特別展「南北朝の動乱と南九州の武士たち」の開場式」（2023年10月3日更新。10月3日から9日まで「太刀：銘 波平行安 号 笹貫」（京都国立博物館蔵）を期間限定で展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
