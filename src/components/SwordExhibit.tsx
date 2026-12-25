@@ -5,9 +5,11 @@
 import { Fragment, useEffect, useState } from "react";
 import { dateWithYear, formatFullDate, todayJst, untilLabel } from "../lib/date";
 import type { Confidence } from "../lib/schema";
+import { sameSmithPicks } from "../lib/same-smith";
 import { exhibitionStatus, lastDisplay, nextDisplay, swordStatus, type ExhibitionForStatus } from "../lib/status";
 import { exhibitPeriodText, exhibitionStatusView, formatSession } from "../lib/status-view";
 import ExhibitTable, { type InfoRow } from "./ui/ExhibitTable";
+import SameSmith, { type SameSmithData } from "./SameSmith";
 import HoursLink from "./venue-guide/HoursLink";
 import StatusBadge from "./ui/StatusBadge";
 import UnverifiedBadge from "./ui/UnverifiedBadge";
@@ -32,6 +34,8 @@ interface Props {
   holderNotices?: VenueNoticeGroup;
   /** 公開についての短い案内（D-056）。展示の予定がないときに出す。refs は、出典の欄の番号 */
   accessNote?: { text: string; refs: number[] };
+  /** 同じ刀匠の別の作に会える展覧会（D-067）。展示の予定がないときに出す */
+  sameSmith?: SameSmithData;
   /** この刀が出品される展覧会（exhibits はこの刀の行だけ） */
   exhibitions: SwordExhibitionView[];
   /** ビルド時の今日の日付（日本時間） */
@@ -74,7 +78,7 @@ function AccessNote({ text, refs }: { text: string; refs: number[] }) {
   );
 }
 
-export function SwordExhibitView({ swordId, holder, holderNotices, accessNote, exhibitions, today }: Omit<Props, "buildToday"> & { today: string }) {
+export function SwordExhibitView({ swordId, holder, holderNotices, accessNote, sameSmith, exhibitions, today }: Omit<Props, "buildToday"> & { today: string }) {
   const status = swordStatus(swordId, exhibitions, today);
   const byId = (id: string) => exhibitions.find((e) => e.id === id);
   const exhibition = status.kind === "none" ? undefined : byId(status.exhibitionId);
@@ -153,6 +157,16 @@ export function SwordExhibitView({ swordId, holder, holderNotices, accessNote, e
           )}
         </>
       ),
+    });
+  }
+
+  // この刀の話（所蔵先・公開・前回の公開）のあとに、別の刀の案内を置く
+  const otherWorks = status.kind === "none" && sameSmith ? sameSmithPicks(sameSmith.exhibitions, today) : null;
+  if (sameSmith && otherWorks && otherWorks.picks.length > 0) {
+    rows.push({
+      // この刀が「伝」なら、同じ刀匠とは言い切らない
+      label: sameSmith.smiths.every((s) => s.basis === "伝") ? "伝わる刀匠" : "同じ刀匠",
+      value: <SameSmith data={sameSmith} {...otherWorks} today={today} />,
     });
   }
 

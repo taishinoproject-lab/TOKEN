@@ -11,6 +11,7 @@ import { displayRow } from "./display-row";
 import { NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
 import Catalog from "./ui/Catalog";
 import DesignationMark from "./ui/DesignationMark";
+import KnownAs from "./ui/KnownAs";
 
 /** 「これから会える刀」の最大件数（D-062） */
 const COMING_LIMIT = 3;
@@ -20,6 +21,8 @@ export const PHOTO_LIMIT = 3;
 export interface PhotoSword {
   id: string;
   heading: string;
+  /** 見出しの横に添える、よく知られた別名（D-065） */
+  knownAs?: string;
   subtitle: string;
   designation: Designation;
   holderText: string;
@@ -122,7 +125,10 @@ export function PhotoSwordsView({
                   loading="lazy"
                   decoding="async"
                 />
-                <span className="name">{photo.heading}</span>
+                <span className="name">
+                  {photo.heading}
+                  <KnownAs name={photo.knownAs} />
+                </span>
                 <span className="meta">
                   <DesignationMark designation={photo.designation} />
                   {[photo.subtitle, photo.holderText].filter(Boolean).join("　")}

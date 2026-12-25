@@ -112,3 +112,10 @@ export function catalogSwordName(sword: SwordNameFields, smiths: readonly SmithN
   if (proper) return { heading: proper, subtitle: bladeAndMei(sword) };
   return { heading: bladeMeiAndMaker({ ...sword, mei: meiHead(sword.mei) }, smiths), subtitle: "" };
 }
+
+/**
+ * 見出しの文字列に、よく知られた別名を添える:「鬼切丸（髭切）」（D-065）。題名（title）と共有の文で使う。
+ * 画面の見出しでは、別名の途中で折り返さないように KnownAs.tsx を使う。
+ * swordDisplayName・catalogSwordName には入れない（検索の結果と、目録の並び順を変えないため）。
+ */
+export const withKnownAs = (heading: string, knownAs?: string): string => (knownAs ? `${heading}（${knownAs}）` : heading);

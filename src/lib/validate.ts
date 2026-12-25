@@ -241,6 +241,14 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
       if (sword.go || !unsigned) errors.push({ ...at, message: "formal_name は、号がなく、無銘か銘の分からない刀だけに付けます（D-063）" });
       if (sword.aliases.includes(sword.formal_name)) errors.push({ ...at, message: `formal_name の「${sword.formal_name}」が aliases にもあります（D-063）` });
     }
+    // 見出しの横に添える別名（D-065）
+    if (sword.known_as !== undefined) {
+      if (!sword.aliases.includes(sword.known_as)) errors.push({ ...at, message: `known_as の「${sword.known_as}」が aliases にありません（D-065）` });
+      if (!sword.go && !sword.formal_name) errors.push({ ...at, message: "known_as は、号か名称（formal_name）が見出しになる刀だけに付けます（D-065）" });
+      if (sword.known_as === sword.go || sword.search_terms?.includes(sword.known_as)) {
+        errors.push({ ...at, message: `known_as の「${sword.known_as}」は、号と同じか、検索でだけ使う呼び名（search_terms、D-035）です（D-065）` });
+      }
+    }
     // 検索でだけ使う読み（D-055）
     const hasName = Boolean(sword.go) || Boolean(sword.formal_name) || sword.aliases.length > 0 || Boolean(sword.search_terms);
     const knownReadings = new Set([sword.go_reading]);
