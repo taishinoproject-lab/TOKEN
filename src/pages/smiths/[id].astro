@@ -38,7 +38,7 @@ const kindLabel = isSchool ? "流派" : "刀匠";
 // 帰属する刀剣の目録（在銘→極め→伝の順）
 const works = smithWorks(smith.id, swords);
 const rows: CatalogRow[] = works.map(({ sword }) => {
-  const name = catalogSwordName(sword);
+  const name = catalogSwordName(sword, smiths);
   return {
     key: sword.id,
     heading: name.heading,

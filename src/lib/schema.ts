@@ -173,6 +173,8 @@ export const swordSchema = z.strictObject({
   id: idSchema,
   go: z.string().min(1).nullable(),
   go_reading: z.string().min(1).nullable(),
+  // 号ではないが、国の指定や所蔵館が使っている名称（例: 沃懸地獅子文毛抜形太刀）。号がない刀の見出しに使う（D-063）
+  formal_name: z.string().min(1).optional(),
   aliases: z.array(z.string()),
   // 検索でだけ使う、号・別名などの読み（D-055）。画面に出す号の読みは go_reading に入れる
   search_readings: z.array(searchReadingSchema).min(1).optional(),

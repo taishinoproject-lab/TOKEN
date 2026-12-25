@@ -443,6 +443,14 @@ describe("検索でだけ使う読み（D-055）", () => {
     expect(run({ go: "架空切", go_reading: null, aliases: [], search_readings: [yomi("かくうぎり")] })).toBe("");
   });
 
+  it("号ではない名称（formal_name）は、号がなく、無銘か銘の分からない刀だけに付ける（D-063）", () => {
+    const unsigned = { go: null, go_reading: null, aliases: [], mei: "無銘", mei_kind: "無銘", formal_name: "架空文太刀" };
+    expect(run(unsigned)).toBe("");
+    expect(run({ ...unsigned, go: "架空切" })).toContain("formal_name");
+    expect(run({ ...unsigned, mei: "架空", mei_kind: "銘" })).toContain("formal_name");
+    expect(run({ ...unsigned, aliases: ["架空文太刀"] })).toContain("aliases");
+  });
+
   it("号も別名もない刀には、検索用の呼び名か、その刀を指すと分かる根拠が必要", () => {
     const nameless = { go: null, go_reading: null, aliases: [] };
     const identified_by = { text: "架空家に伝わった、架空美術館の刀。", source_url: "https://example.com/sword" };

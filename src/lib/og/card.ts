@@ -1,7 +1,7 @@
 // シェア用画像（T-208、OGP）に載せる文字の組み立て。画像の描画（render.ts）からは切り離し、ここで単体テストする。
 // 会期や「展示中」のような、時間がたつと古くなる情報は入れない（SNS などに画像が残り続けるため）。
 import type { Exhibition, Smith, Sword, Venue } from "../schema";
-import { attributedSmithName, bladeAndMei, smithDisplayName } from "../display-name";
+import { attributedSmithName, bladeAndMei, smithDisplayName, swordDisplayName } from "../display-name";
 import { hasDesignationMark } from "../ui-format";
 
 export type OgKind = "swords" | "smiths" | "exhibitions";
@@ -73,14 +73,16 @@ export function swordSmithLine(sword: Pick<Sword, "attributions" | "designation"
 }
 
 export function swordCard(sword: Sword, smiths: readonly SmithFields[]): OgCard {
-  const go = sword.go?.trim() || null;
+  const { heading } = swordDisplayName(sword, smiths);
   const bladeMei = bladeAndMei(sword);
+  // 号も名称もない刀の見出しは「種別＋銘」で始まるので、副題は付けない
+  const named = !heading.startsWith(bladeMei);
   return {
     tone: "dark",
     kicker: null,
-    // 号がない刀は、刀のページと同じく、種別＋銘を大きく出す
-    title: go ?? bladeMei,
-    sub: go ? bladeMei : null,
+    // 刀のページと同じ見出しを大きく出す
+    title: heading,
+    sub: named ? bladeMei : null,
     lines: [swordSmithLine(sword, smiths), holderLine(sword.holder_text)].filter((l): l is string => l !== null),
     photo: photoOf(sword.image),
     unverified: sword.confidence === "unverified",
@@ -107,19 +109,20 @@ export function smithCard(smith: Smith): OgCard {
 export function exhibitionCard(
   ex: Exhibition,
   venue: Pick<Venue, "name" | "prefecture" | "city"> | undefined,
-  swords: readonly Pick<Sword, "id" | "go">[],
+  swords: readonly Pick<Sword, "id" | "go" | "formal_name">[],
 ): OgCard {
-  // 出品される刀のうち、号のあるものを3振りまで挙げる（同じ刀は1回だけ）
-  const goNames = [
+  // 出品される刀のうち、号か名称のあるものを3振りまで挙げる（同じ刀は1回だけ）
+  const properNames = [
     ...new Set(
       ex.exhibits
-        .map((e) => swords.find((s) => s.id === e.sword_id)?.go?.trim())
+        .map((e) => swords.find((s) => s.id === e.sword_id))
+        .map((s) => s?.go?.trim() || s?.formal_name?.trim())
         .filter((g): g is string => Boolean(g)),
     ),
   ];
   const lines = [
     venue ? `${venue.name}（${venue.prefecture}${venue.city}）` : "",
-    goNames.length > 0 ? `出品　${goNames.slice(0, 3).join("・")}${goNames.length > 3 ? " ほか" : ""}` : "",
+    properNames.length > 0 ? `出品　${properNames.slice(0, 3).join("・")}${properNames.length > 3 ? " ほか" : ""}` : "",
   ].filter((l) => l !== "");
   return {
     tone: "light",

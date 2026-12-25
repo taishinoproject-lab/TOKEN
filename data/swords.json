@@ -17418,9 +17418,8 @@
     "id": "ikakeji-shishimon-kenukigata-tachi",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "沃懸地獅子文毛抜形太刀"
-    ],
+    "formal_name": "沃懸地獅子文毛抜形太刀",
+    "aliases": [],
     "search_readings": [
       {
         "reading": "いかけじししもんけぬきがたたち",
@@ -17489,9 +17488,8 @@
     "id": "ikakeji-katabami-hyogogusari-tachi",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "沃懸地酢漿平文兵庫鎖太刀"
-    ],
+    "formal_name": "沃懸地酢漿平文兵庫鎖太刀",
+    "aliases": [],
     "search_readings": [
       {
         "reading": "いかけじかたばみひょうもんひょうごぐさりたち",
@@ -17562,8 +17560,8 @@
     "id": "kashiwa-mimizuku-koshigatana",
     "go": null,
     "go_reading": null,
+    "formal_name": "柏木菟腰刀",
     "aliases": [
-      "柏木菟腰刀",
       "柏木兎短刀"
     ],
     "search_readings": [
@@ -17620,9 +17618,8 @@
     "id": "kinji-raden-kenukigata-tachi",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "金地螺鈿毛抜形太刀"
-    ],
+    "formal_name": "金地螺鈿毛抜形太刀",
+    "aliases": [],
     "search_readings": [
       {
         "reading": "きんじらでんけぬきがたたち",
@@ -18012,9 +18009,8 @@
     "id": "sankozuka-tomaki-ken",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "三鈷柄籐巻剣"
-    ],
+    "formal_name": "三鈷柄籐巻剣",
+    "aliases": [],
     "search_readings": [
       {
         "reading": "さんこえとうまきけん",
@@ -18143,9 +18139,8 @@
     "id": "ko-hoki-tachi-1",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "黒漆山金作太刀"
-    ],
+    "formal_name": "黒漆山金作太刀",
+    "aliases": [],
     "blade_type": "太刀",
     "mei": "無銘",
     "mei_kind": "無銘",
@@ -20533,9 +20528,8 @@
     "id": "omura-jinja-kanto-tachi",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "金銅荘環頭大刀拵"
-    ],
+    "formal_name": "金銅荘環頭大刀拵",
+    "aliases": [],
     "search_readings": [
       {
         "reading": "こんどうそうかんとうたちこしらえ",
@@ -20774,9 +20768,8 @@
     "id": "kikuzukuri-koshigatana",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "菊造腰刀"
-    ],
+    "formal_name": "菊造腰刀",
+    "aliases": [],
     "search_readings": [
       {
         "reading": "きくづくりこしがたな",
@@ -20849,9 +20842,8 @@
     "id": "ikakeji-katabamimon-hyogogusari-tachi",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "沃懸地酢漿紋兵庫鎖太刀"
-    ],
+    "formal_name": "沃懸地酢漿紋兵庫鎖太刀",
+    "aliases": [],
     "search_readings": [
       {
         "reading": "いかけじかたばみもんひょうごぐさりたち",
@@ -20923,9 +20915,8 @@
     "id": "hishizukuri-uchigatana",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "菱作打刀"
-    ],
+    "formal_name": "菱作打刀",
+    "aliases": [],
     "search_readings": [
       {
         "reading": "ひしつくりうちがたな",
@@ -37367,9 +37358,8 @@
     "id": "osafune-norimitsu-kyotoku-tachi-1",
     "go": null,
     "go_reading": null,
-    "aliases": [
-      "黒漆太刀"
-    ],
+    "formal_name": "黒漆太刀",
+    "aliases": [],
     "blade_type": "太刀",
     "mei": "不明",
     "attributions": [
