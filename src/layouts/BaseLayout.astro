@@ -67,9 +67,9 @@ const navItems = [
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content={pageDescription} />
-    <!-- アイコンは public/favicon.svg がもと。ほかの大きさは npm run icons で作る -->
+    <!-- アイコンの元画像は scripts/icons/ にある。変えたら npm run icons で作り直す（D-072） -->
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
-    <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml" />
+    <link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png" />
     <!-- ホーム画面に置けるようにする設定（D-044）。古い展示情報を見せないため、service worker でのキャッシュはしない -->
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
