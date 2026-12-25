@@ -5863,12 +5863,6 @@
         "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html"
       ]
     },
-    "access_note": {
-      "text": "静岡県の文化財の案内では、一般公開は「無」。佐野美術館に寄託されています。",
-      "source_urls": [
-        "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html"
-      ]
-    },
     "sources": [
       {
         "url": "https://sanobi.or.jp/exhibition/japaneseswords_2026/",
@@ -5898,8 +5892,8 @@
       },
       {
         "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html",
-        "title": "静岡県「しずおか文化財ナビ」槍 名物蜻蛉切（県指定の工芸品。長さ一尺四寸四分〔約43.6cm〕、藤原正真作、本多忠勝所持。佐野美術館への寄託、一般公開は「無」）",
-        "retrieved_at": "2026-12-25"
+        "title": "静岡県「しずおか文化財ナビ」槍 名物蜻蛉切（県指定の工芸品。長さ一尺四寸四分〔約43.6cm〕、藤原正真作、本多忠勝所持。佐野美術館への寄託）",
+        "retrieved_at": "2026-12-24"
       }
     ],
     "confidence": "confirmed"
