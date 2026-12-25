@@ -153,6 +153,7 @@ interface Sword {
   go_reading: string | null;    // "ほうちょうまさむね"。画面に出すので、公的なページなど sources で確かめたものだけ
   formal_name?: string;         // 号ではないが、国の指定や所蔵館が使う名称: "沃懸地獅子文毛抜形太刀"。号がなく、無銘か銘の分からない刀だけに入れ、見出しに使う（D-063）
   aliases: string[];            // 号以外の呼び名: 髭切 → ["鬼切丸", "友切", "獅子ノ子"]
+  known_as?: string;            // aliases のうち、見出しの横に「鬼切丸（髭切）」と添える1つ（D-065）。号か formal_name のある刀だけ
   search_readings?: {           // 検索でだけ使う、号・別名などの読み（D-055）。画面には出さない
     reading: string;            //   ひらがな: "ひげきり"
     source_url: string;         //   読みを確かめたページ。画面に出る sources には混ぜない
@@ -218,6 +219,7 @@ interface Sword {
 | `二字国俊`（sword_24）と `来国俊`（sword_25, 34）が、別人として扱われているか不明 | 別の刀匠として登録し、関係を説明文に書く |
 | `image_source_url` が空文字の刀が15件、`不明` の刀が8件ある | `official_image_url` に移す。値がなければ項目を省く |
 | `media_appearance`（例：「刀剣乱舞」） | 公開版では持たない（他社の作品の名称を前面に出さないため。decisions.md D-009 参照） |
+- `known_as` があれば、トップ・刀のページ・目録・題名・共有の文で、見出しの後ろに「（髭切）」と添える（`withKnownAs`、`KnownAs.tsx`、D-065）。検索と並び順に使う `swordDisplayName`・`catalogSwordName` には入れない。
 
 ---
 
@@ -419,6 +421,7 @@ interface Exhibit {
 - `confidence: "confirmed"` なのに `sources` が空になっている
 - 公開についての案内（`access_note`）が60字を超えている、`source_urls` が空、または同じ刀の `sources` にない URL がある（D-056）
 - `formal_name` が、号のある刀か、銘のある刀に付いている。`aliases` にも同じ名称がある（D-063）
+- `known_as` が `aliases` にない、号と同じ、`search_terms` と同じ、または号も `formal_name` もない刀に付いている（D-065）
 - 呼び名（`go`・`formal_name`・`aliases`・`search_terms`）のない刀の検索用の読み（`search_readings`）に、その刀を指すと分かる根拠（`identified_by`）がない。読みに、ひらがな以外の文字が入っている。根拠（`source_url` など）がない。`go_reading` やほかの読みと重なっている（D-055）
 
 警告（ビルドは通すが一覧で表示する）:
