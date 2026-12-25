@@ -459,9 +459,10 @@
       }
     ],
     "access_note": {
-      "text": "2026年11月3日の「虫干会 大宝物展」で、本興寺の宝物殿に公開されました。",
+      "text": "本興寺では11月3日に虫干会があり、2026年は宝物殿での公開が案内されていました。",
       "source_urls": [
-        "https://honkoji.jp/info-067/"
+        "https://honkoji.jp/info-067/",
+        "https://www.city.amagasaki.hyogo.jp/manabu/kanko/spots/055jisya.html"
       ]
     },
     "official_image_url": "https://www.city.amagasaki.hyogo.jp/manabu/bunkazai_0/1028308/1028310/1028861.html",
@@ -474,6 +475,11 @@
       {
         "url": "https://honkoji.jp/info-067/",
         "title": "本興寺「11月3日「虫干会 大宝物展」を開催いたします。」（2026年9月30日掲載。宝物殿で公開するものに「日蓮大聖人御所持太刀「数珠丸」」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.amagasaki.hyogo.jp/manabu/kanko/spots/055jisya.html",
+        "title": "尼崎市「寺社・史跡など」（本興寺の行事に「11月3日虫干会」）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -5858,7 +5864,7 @@
       ]
     },
     "access_note": {
-      "text": "静岡県の文化財の案内では、一般公開は「無」で、佐野美術館に寄託とされています。",
+      "text": "静岡県の文化財の案内では、一般公開は「無」。佐野美術館に寄託されています。",
       "source_urls": [
         "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020948.html"
       ]
@@ -9575,10 +9581,11 @@
       }
     ],
     "access_note": {
-      "text": "吉川史料館で、2025年は4〜5月、2026年は10〜11月に、期間を限って展示されました。",
+      "text": "吉川史料館で、毎年秋に期間を限って展示されています。2026年は10月2日〜11月29日でした。",
       "source_urls": [
-        "https://www.kikkawa7.or.jp/news/20250417/",
-        "https://www.kikkawa7.or.jp/news/20260817/"
+        "https://www.kikkawa7.or.jp/news/20251004/",
+        "https://www.kikkawa7.or.jp/news/20260817/",
+        "https://www.kikkawa7.or.jp/news/20261203/"
       ]
     },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/177952",
@@ -9606,13 +9613,18 @@
         "retrieved_at": "2026-12-25"
       },
       {
-        "url": "https://www.kikkawa7.or.jp/news/20250417/",
-        "title": "吉川史料館「【記念特別展示】国宝狐ヶ崎・近隣博物館刀剣展示のご案内」（2025年4月29日〜5月6日に特別に展示）",
+        "url": "https://www.kikkawa7.or.jp/news/20251004/",
+        "title": "吉川史料館「狐ヶ崎展示開始＆ギャラリートークのお知らせ」（2025年10月4日掲載。「毎年この時期しか見ることのできない狐ヶ崎の太刀」）",
         "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://www.kikkawa7.or.jp/news/20260817/",
         "title": "吉川史料館「国宝・狐ヶ崎の太刀展示について」（2026年は10月2日〜11月29日に展示）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kikkawa7.or.jp/news/20261203/",
+        "title": "吉川史料館「狐ヶ崎ポストカード配布につきまして」（2026年12月3日掲載。特別展示が11月29日で終わったこと）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -11032,7 +11044,7 @@
       }
     ],
     "access_note": {
-      "text": "徳川ミュージアムの2025年と2026年の展覧会で、主な展示品に挙げられていました。",
+      "text": "徳川ミュージアムの2025年と2026年の展覧会で、展示品として案内されていました。",
       "source_urls": [
         "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
         "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/"
@@ -11116,17 +11128,22 @@
       }
     ],
     "access_note": {
-      "text": "2025年に宮城県大崎市、2026年10〜11月に石川県の倶利迦羅不動寺で展示されました。",
+      "text": "2025年6月に宮城県大崎市で開かれた日本刀展示会で、展示品として案内されていました。",
       "source_urls": [
         "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
-        "https://www.kurikara.or.jp/topics/2026/13.html"
+        "https://www.city.osaki.miyagi.jp/material/files/group/10/R0702gyouseihoukoku.pdf"
       ]
     },
     "sources": [
       {
         "url": "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
-        "title": "宮城県大崎市 教育部文化財課「令和7年度 大崎市日本刀展示会の開催について」（展示内容に「重要美術品「名物 大俱利伽羅広光」〈伊達家伝来〉」）",
-        "retrieved_at": "2026-12-22"
+        "title": "宮城県大崎市 教育部文化財課「令和7年度 大崎市日本刀展示会の開催について」（2025年6月7日〜15日。展示内容に「重要美術品「名物 大俱利伽羅広光」〈伊達家伝来〉」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.osaki.miyagi.jp/material/files/group/10/R0702gyouseihoukoku.pdf",
+        "title": "大崎市 令和7年第2回市議会定例会 行政報告（2025年6月12日。「目で観る刀の教科書展」を6月7日〜15日の日程で開催中との報告）",
+        "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://www.nihontou.or.jp/yakushiji2016_7.html",
@@ -11137,11 +11154,6 @@
         "url": "https://www.nihontou.or.jp/q_a_ookurikara.html",
         "title": "日本刀剣博物技術研究財団「Ｑ＆Ａ：大倶利伽羅広光の展示について」（刃文のなかの長い金筋と「もう一匹の龍」）",
         "retrieved_at": "2026-12-24"
-      },
-      {
-        "url": "https://www.kurikara.or.jp/topics/2026/13.html",
-        "title": "倶利迦羅不動寺「「目で観る刀の教科書展」不動寺会場 開催のお知らせ」（2026年10月30日〜11月4日。展示する刀に「重要美術品 … 名物 大倶利伽羅広光〈伊達家伝来〉」）",
-        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12392,17 +12404,22 @@
       }
     ],
     "access_note": {
-      "text": "2025年に宮城県大崎市、2026年10〜11月に石川県の倶利迦羅不動寺で展示されました。",
+      "text": "2025年6月に宮城県大崎市で開かれた日本刀展示会で、展示品として案内されていました。",
       "source_urls": [
         "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
-        "https://www.kurikara.or.jp/topics/2026/13.html"
+        "https://www.city.osaki.miyagi.jp/material/files/group/10/R0702gyouseihoukoku.pdf"
       ]
     },
     "sources": [
       {
         "url": "https://www.city.osaki.miyagi.jp/material/files/group/4/0512oosakisinihonntoutennzikaikaisai.pdf",
-        "title": "大崎市 令和7年度大崎市日本刀展示会「見どころ学べる！目で観る刀の教科書展」の開催について（展示内容に「名物 乱藤四郎」。刀剣の提供は株式会社ブレストシーブ）",
-        "retrieved_at": "2026-12-22"
+        "title": "大崎市 令和7年度大崎市日本刀展示会「見どころ学べる！目で観る刀の教科書展」の開催について（2025年6月7日〜15日。展示内容に「名物 乱藤四郎」。刀剣の提供は株式会社ブレストシーブ）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.city.osaki.miyagi.jp/material/files/group/10/R0702gyouseihoukoku.pdf",
+        "title": "大崎市 令和7年第2回市議会定例会 行政報告（2025年6月12日。「目で観る刀の教科書展」を6月7日〜15日の日程で開催中との報告）",
+        "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://www.city.osaki.miyagi.jp/material/files/group/4/202505_koho0607.pdf",
@@ -12423,11 +12440,6 @@
         "url": "https://www.nihontou.or.jp/collection_3.html",
         "title": "日本刀剣博物技術研究財団「刀剣 ご紹介／特別重要刀剣・重要刀剣 他」（吉光のほとんどの作が直刃で、乱藤四郎は珍しく乱れること、保存状態）",
         "retrieved_at": "2026-12-24"
-      },
-      {
-        "url": "https://www.kurikara.or.jp/topics/2026/13.html",
-        "title": "倶利迦羅不動寺「「目で観る刀の教科書展」不動寺会場 開催のお知らせ」（2026年10月30日〜11月4日。展示する刀に「名物 乱藤四郎」）",
-        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -12636,9 +12648,10 @@
       }
     ],
     "access_note": {
-      "text": "2025年7月に、那覇市歴史博物館で、治金丸・北谷菜切と同時に展示されました。",
+      "text": "2025年7〜8月に、那覇市歴史博物館で、治金丸・北谷菜切と同時に展示されました。",
       "source_urls": [
-        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489"
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500"
       ]
     },
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109782",
@@ -12666,6 +12679,11 @@
       {
         "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
         "title": "那覇市歴史博物館 特別展「琉球国王の衣裳／王家の宝刀」（2025年7月4日〜30日。千代金丸・治金丸・北谷菜切の3口を同時に展示）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500",
+        "title": "那覇市歴史博物館 特別展「ロイヤルカラーの黄色地衣裳／王家の宝刀」（2025年8月1日〜31日。前の月に続き、千代金丸・治金丸・北谷菜切の3口を同時に展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -12721,9 +12739,10 @@
       }
     ],
     "access_note": {
-      "text": "2025年7月に、那覇市歴史博物館で、千代金丸・北谷菜切と同時に展示されました。",
+      "text": "2025年7〜8月に、那覇市歴史博物館で、千代金丸・北谷菜切と同時に展示されました。",
       "source_urls": [
-        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489"
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500"
       ]
     },
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109783",
@@ -12746,6 +12765,11 @@
       {
         "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
         "title": "那覇市歴史博物館 特別展「琉球国王の衣裳／王家の宝刀」（2025年7月4日〜30日。千代金丸・治金丸・北谷菜切の3口を同時に展示）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500",
+        "title": "那覇市歴史博物館 特別展「ロイヤルカラーの黄色地衣裳／王家の宝刀」（2025年8月1日〜31日。前の月に続き、千代金丸・治金丸・北谷菜切の3口を同時に展示）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -12800,9 +12824,10 @@
       }
     ],
     "access_note": {
-      "text": "2025年7月に、那覇市歴史博物館で、千代金丸・治金丸と同時に展示されました。",
+      "text": "2025年7〜8月に、那覇市歴史博物館で、千代金丸・治金丸と同時に展示されました。",
       "source_urls": [
-        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489"
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
+        "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500"
       ]
     },
     "official_image_url": "https://www.rekishi-archive.city.naha.okinawa.jp/digital-museum/2/109784",
@@ -12816,6 +12841,11 @@
         "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/489",
         "title": "那覇市歴史博物館 特別展「琉球国王の衣裳／王家の宝刀」（2025年7月。鞘や鍔は琉球製、刀身は日本製とされるとの記載。王府との関わりを示す印）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.rekishi-archive.city.naha.okinawa.jp/exhibit/500",
+        "title": "那覇市歴史博物館 特別展「ロイヤルカラーの黄色地衣裳／王家の宝刀」（2025年8月1日〜31日。前の月に続き、千代金丸・治金丸・北谷菜切の3口を同時に展示）",
+        "retrieved_at": "2026-12-25"
       },
       {
         "url": "https://www.rekishi-archive.city.naha.okinawa.jp/news/486",
@@ -13896,7 +13926,7 @@
     "holder_text": "徳川ミュージアム",
     "story": "この刀で斬られた人が、八丁（約900メートル）も歩き、そこでやっと倒れたという伝説がある。名前は、ここから付いたとされる。",
     "access_note": {
-      "text": "徳川ミュージアムの2025年と2026年の展覧会で、主な展示品に挙げられていました。",
+      "text": "徳川ミュージアムの2025年と2026年の展覧会で、展示品として案内されていました。",
       "source_urls": [
         "https://www.tokugawa.gr.jp/2024/12/23/2025%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%8C%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95-%E5%AD%B8%E3%81%B3-%E3%80%8D/",
         "https://www.tokugawa.gr.jp/2025/12/26/2026%E4%BC%81%E7%94%BB%E5%B1%95-%E6%B0%B4%E6%88%B8%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%90%8D%E5%AE%9D%E5%B1%95%E3%83%BC%E4%BC%9D%E3%81%88%E3%82%8B%E3%83%BC/"
