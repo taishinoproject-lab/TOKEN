@@ -1099,34 +1099,6 @@
     "confidence": "confirmed"
   },
   {
-    "id": "norishige-katana-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "刀",
-    "mei": "則重 薫山（花押）",
-    "mei_kind": "金象嵌銘",
-    "attributions": [
-      {
-        "smith_id": "norishige",
-        "basis": "極め"
-      }
-    ],
-    "designation": "未指定",
-    "nbthk_rank": "特別重要刀剣",
-    "era": "鎌倉時代",
-    "holder_venue_id": "touken-museum",
-    "holder_text": "刀剣博物館",
-    "sources": [
-      {
-        "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L273",
-        "title": "旧データ（legacy/src/data/swords.ts の sword_14）で designation が「特別重要刀剣」。nbthk_rank はこの値から移した。日本美術刀剣保存協会の資料による裏付けはない",
-        "retrieved_at": "2026-10-07"
-      }
-    ],
-    "confidence": "unverified"
-  },
-  {
     "id": "horikawa-kunihiro-tachi-1",
     "go": null,
     "go_reading": null,
@@ -1380,35 +1352,6 @@
     "confidence": "unverified"
   },
   {
-    "id": "rai-kunitsugu-tachi-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "太刀",
-    "mei": "来国次",
-    "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "rai-kunitsugu",
-        "basis": "在銘"
-      }
-    ],
-    "designation": "未指定",
-    "nbthk_rank": "特別重要刀剣",
-    "era": "南北朝時代",
-    "blade_length_cm": 71.5,
-    "sori_cm": 2.6,
-    "holder_text": "公益財団法人刀剣ワールド財団",
-    "sources": [
-      {
-        "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L368",
-        "title": "旧データ（legacy/src/data/swords.ts の sword_19）で designation が「特別重要刀剣」。nbthk_rank はこの値から移した。日本美術刀剣保存協会の資料による裏付けはない",
-        "retrieved_at": "2026-10-07"
-      }
-    ],
-    "confidence": "unverified"
-  },
-  {
     "id": "shikkake-norinaga-katana-1",
     "go": null,
     "go_reading": null,
@@ -1452,35 +1395,6 @@
       }
     ],
     "confidence": "confirmed"
-  },
-  {
-    "id": "chogi-katana-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "刀",
-    "mei": "無銘",
-    "mei_kind": "無銘",
-    "attributions": [
-      {
-        "smith_id": "chogi",
-        "basis": "極め"
-      }
-    ],
-    "designation": "未指定",
-    "nbthk_rank": "特別重要刀剣",
-    "era": "南北朝時代",
-    "blade_length_cm": 69.8,
-    "sori_cm": 1.2,
-    "holder_text": "公益財団法人刀剣ワールド財団",
-    "sources": [
-      {
-        "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L406",
-        "title": "旧データ（legacy/src/data/swords.ts の sword_21）で designation が「特別重要刀剣」。nbthk_rank はこの値から移した。日本美術刀剣保存協会の資料による裏付けはない",
-        "retrieved_at": "2026-10-07"
-      }
-    ],
-    "confidence": "unverified"
   },
   {
     "id": "osafune-morimitsu-tachi-2",
@@ -1635,63 +1549,6 @@
     "confidence": "confirmed"
   },
   {
-    "id": "ryosai-tanto-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "短刀",
-    "mei": "良西",
-    "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "ryosai",
-        "basis": "在銘"
-      }
-    ],
-    "designation": "未指定",
-    "nbthk_rank": "特別重要刀剣",
-    "era": "鎌倉時代後期",
-    "blade_length_cm": 22,
-    "holder_text": "個人蔵（刀剣博物館寄託）",
-    "sources": [
-      {
-        "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L444",
-        "title": "旧データ（legacy/src/data/swords.ts の sword_23）で designation が「特別重要刀剣」。nbthk_rank はこの値から移した。日本美術刀剣保存協会の資料による裏付けはない",
-        "retrieved_at": "2026-10-07"
-      }
-    ],
-    "confidence": "unverified"
-  },
-  {
-    "id": "niji-kunitoshi-katana-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "刀",
-    "mei": "無銘",
-    "mei_kind": "無銘",
-    "attributions": [
-      {
-        "smith_id": "niji-kunitoshi",
-        "basis": "極め"
-      }
-    ],
-    "designation": "未指定",
-    "nbthk_rank": "特別重要刀剣",
-    "era": "鎌倉時代中期",
-    "blade_length_cm": 63.8,
-    "sori_cm": 1.5,
-    "holder_text": "不明",
-    "sources": [
-      {
-        "url": "https://github.com/taishinoproject-lab/TOKEN/blob/21cd877d135aeabf686414b046a75852eacb9ee3/legacy/src/data/swords.ts#L463",
-        "title": "旧データ（legacy/src/data/swords.ts の sword_24）で designation が「特別重要刀剣」。nbthk_rank はこの値から移した。日本美術刀剣保存協会の資料による裏付けはない",
-        "retrieved_at": "2026-10-07"
-      }
-    ],
-    "confidence": "unverified"
-  },
-  {
     "id": "nobufusa-tachi-1",
     "go": null,
     "go_reading": null,
@@ -1834,48 +1691,6 @@
       }
     ],
     "confidence": "confirmed"
-  },
-  {
-    "id": "horikawa-kunihiro-wakizashi-2",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "脇指",
-    "mei": "國廣",
-    "mei_kind": "銘",
-    "attributions": [
-      {
-        "smith_id": "horikawa-kunihiro",
-        "basis": "在銘"
-      }
-    ],
-    "designation": "未指定",
-    "era": "江戸時代初期（慶長14年）",
-    "blade_length_cm": 30.65,
-    "holder_text": "不明",
-    "sources": [],
-    "confidence": "unverified"
-  },
-  {
-    "id": "suishinshi-masahide-tachi-1",
-    "go": null,
-    "go_reading": null,
-    "aliases": [],
-    "blade_type": "太刀",
-    "mei": "不明",
-    "attributions": [
-      {
-        "smith_id": "suishinshi-masahide",
-        "basis": "伝"
-      }
-    ],
-    "designation": "未指定",
-    "era": "江戸時代後期",
-    "blade_length_cm": 69.2,
-    "sori_cm": 1.8,
-    "holder_text": "不明",
-    "sources": [],
-    "confidence": "unverified"
   },
   {
     "id": "masatsune-tachi-1",
