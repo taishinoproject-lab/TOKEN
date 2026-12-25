@@ -19,7 +19,8 @@
     "links:check": "tsx scripts/links/check.ts",
     "watch:due": "tsx scripts/watch/due.ts",
     "astro": "astro",
-    "icons": "tsx scripts/icons/build.ts"
+    "icons": "tsx scripts/icons/build.ts",
+    "glossary": "tsx scripts/glossary/build.ts"
   },
   "dependencies": {
     "@astrojs/react": "^7.0.1",

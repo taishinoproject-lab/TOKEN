@@ -3,7 +3,7 @@
 import type { Sword } from "./schema";
 
 /** 出典のページを最後に確認した日 */
-export const GUIDE_CHECKED_AT = "2026-12-22";
+export const GUIDE_CHECKED_AT = "2026-12-25";
 
 export const GUIDE_SOURCES = {
   kyohakuPoints: {
@@ -66,6 +66,15 @@ export const GUIDE_SOURCES = {
     label: "鹿沼市「刀剣用語解説」",
     url: "https://www.city.kanuma.tochigi.jp/0297/info-0000001795-4.html",
   },
+  mieTerms: { label: "三重県「刀剣の用語解説」（PDF）", url: "https://www.bunka.pref.mie.lg.jp/common/content/001160796.pdf" },
+  meihakuHamon: { label: "名古屋刀剣博物館「刀剣の刃文とは」", url: "https://www.meihaku.jp/sword-basic/hamon/" },
+  meihakuJigane: { label: "名古屋刀剣博物館「刀剣の地鉄とは」", url: "https://www.meihaku.jp/sword-basic/jigane/" },
+  meihakuBonji: { label: "名古屋刀剣博物館「刀身の梵字を読む（前編）」", url: "https://www.meihaku.jp/ginga-sword/ginga-bonzi/" },
+  bunkaSukehiro: { label: "文化遺産オンライン「刀 銘 津田越前守助広」（濤瀾刃）", url: "https://online.bunka.go.jp/heritages/detail/436858" },
+  colbaseKotetsu: { label: "ColBase「刀 銘 長曽祢虎徹入道興里」（数珠刃）", url: "https://colbase.nich.go.jp/collection_items/tnm/F-304?locale=ja" },
+  bunkaMotoshige: { label: "文化遺産オンライン「刀」（元重。片落ち互の目）", url: "https://online.bunka.go.jp/heritages/detail/568422" },
+  emuseumMitsutada: { label: "e国宝「刀 無銘光忠」（蛙子丁子、足・葉、金筋、映り）", url: "https://emuseum.nich.go.jp/detail?content_base_id=100462" },
+  bunkaYoshimitsu: { label: "文化遺産オンライン「短刀 銘 吉光」（素剣、護摩箸）", url: "https://online.bunka.go.jp/heritages/detail/526294" },
   gifuTerms: { label: "岐阜県「刀剣用語」", url: "https://www.pref.gifu.lg.jp/page/4048.html" },
 } as const satisfies Record<string, { label: string; url: string }>;
 
@@ -95,9 +104,6 @@ export const GUIDE_EXAMPLES = {
   "jo-izumi-masamune": { go: "城和泉正宗", mei_kind: "金象嵌銘", basis: "極め", designation: "国宝" },
   "kii-kanemitsu": { go: "城井兼光", mei_kind: "無銘", basis: "伝" },
   "heshikiri-hasebe": { go: "圧切長谷部", blade_type: "刀" },
-  okanehira: { go: "大包平" },
-  yamatorige: { go: "山鳥毛" },
-  hizamaru: { go: "膝丸" },
   "monoyoshi-sadamune": { go: "物吉貞宗", blade_type: "脇指" },
   "atsu-toshiro": { go: "厚藤四郎", blade_type: "短刀" },
   "mumei-ken-1": { go: null, blade_type: "剣", mei_kind: "無銘", designation: "国宝" },
