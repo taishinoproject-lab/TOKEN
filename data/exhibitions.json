@@ -4858,7 +4858,7 @@
   },
   {
     "id": "futarasan-jinja-chugushi-permanent-nenekirimaru",
-    "title": "中宮祠宝物館 常設展示の祢々切丸",
+    "title": "中宮祠宝物館 常設展示の祢々切丸・柏太刀",
     "venue_id": "futarasan-jinja-chugushi",
     "start_date": "2026-12-22",
     "end_date": null,
@@ -4869,6 +4869,11 @@
       {
         "label": "山金造波文蛭巻 大太刀中身無銘（号 祢々切丸太刀）",
         "sword_id": "nenekirimaru",
+        "note": "重要文化財"
+      },
+      {
+        "label": "山金造黒漆蛭巻 大太刀中身無銘（号 柏太刀）",
+        "sword_id": "kashiwatachi",
         "note": "重要文化財"
       }
     ],
@@ -4882,9 +4887,14 @@
         "url": "http://www.futarasan.jp/",
         "title": "日光二荒山神社 公式サイト（宝物館からのお知らせ。11月〜3月も開館、休館日は毎週火曜日・水曜日）",
         "retrieved_at": "2026-12-22"
+      },
+      {
+        "url": "http://www.futarasan.jp/pdf/toukenranbu2026.pdf",
+        "title": "日光二荒山神社 刀剣展示の案内PDF（2026年。「「祢々切丸」「柏太刀」は常設展示ですので、通年に拝観頂けます」）",
+        "retrieved_at": "2026-12-25"
       }
     ],
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-25",
     "added_at": "2026-12-22",
     "confidence": "confirmed"
   },
