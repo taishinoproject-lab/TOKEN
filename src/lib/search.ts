@@ -4,9 +4,9 @@
 import { MEI_UNKNOWN, bladeAndMei, catalogSwordName, smithDisplayName, swordDisplayName } from "./display-name";
 import { normalizeForSearch } from "./normalize";
 import type { AttributionBasis, Smith, Sword } from "./schema";
-import { NO_DISPLAY_DATA, type SearchDisplayData } from "./search-display";
+import { NO_DISPLAY_DATA, type SearchDisplayData, type SearchVenue } from "./search-display";
 
-export const SEARCH_INDEX_VERSION = 7;
+export const SEARCH_INDEX_VERSION = 8;
 
 export interface SmithIndexEntry {
   id: string;
@@ -16,7 +16,7 @@ export interface SmithIndexEntry {
   reading: string;
   generation?: string;
   school?: string;
-  /** 照合用（name、reading、aliases、school を正規化したもの） */
+  /** 照合用（name、reading、aliases、search_readings の読み、school を正規化したもの） */
   keys: string[];
 }
 
@@ -97,7 +97,7 @@ const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[
   ...new Set(values.filter((v): v is string => Boolean(v)).map(normalizeForSearch).filter((v) => v.length > 0)),
 ];
 
-type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
+type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "search_readings" | "generation" | "school">;
 type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "formal_name" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"> &
   Partial<Pick<Sword, "sources">>;
 
@@ -156,7 +156,7 @@ export function buildSearchIndex(
       reading: s.reading,
       ...(s.generation ? { generation: s.generation } : {}),
       ...(s.school ? { school: s.school } : {}),
-      keys: uniqueNonEmpty([s.name, s.reading, ...s.aliases, s.school]),
+      keys: uniqueNonEmpty([s.name, s.reading, ...s.aliases, ...(s.search_readings ?? []).map((r) => r.reading), s.school]),
     })),
     swords: swords.map((sw, i) => {
       const name = swordDisplayName(sw, smiths);
@@ -223,6 +223,7 @@ const compareStrings = (a: string, b: string): number => (a < b ? -1 : a > b ? 1
  *   同じ順位の中では、一致した刀匠に帰属する刀剣を先に、在銘 ＞ 極め ＞ 伝 の順に並べる。
  * - 号または別名（それぞれの読みを含む）の完全一致で刀剣が1件だけのときは、その刀を featured にする（D-013）。
  *   検索でだけ使う呼び名（D-035）の完全一致も同じ扱いにし、viaTerm で区別する。
+ *   ただし、刀匠名にも完全一致するとき（「堀川国広」）は、どの1口を探しているか決められないので featured にせず、刀剣の先頭に置く（D-070）。
  */
 export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult {
   const query = normalizeForSearch(rawQuery);
@@ -278,13 +279,15 @@ export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult 
   ranked.sort(
     (a, b) =>
       a.level - b.level ||
+      Number(b.goExact) - Number(a.goExact) ||
       Number(b.viaSmith) - Number(a.viaSmith) ||
       a.basis - b.basis ||
       compareStrings(a.sword.sortKey, b.sword.sortKey),
   );
 
   const goExact = ranked.filter((r) => r.goExact);
-  const featuredRanked = goExact.length === 1 ? goExact[0] : null;
+  const smithExact = smithHits[0]?.level === MatchLevel.Exact;
+  const featuredRanked = goExact.length === 1 && !smithExact ? goExact[0] : null;
   const toHit = ({ sword, level, viaSmith, viaTerm, alias }: Ranked): SwordHit => ({ sword, level, viaSmith, viaTerm, ...(alias ? { alias } : {}) });
   const featured = featuredRanked ? toHit(featuredRanked) : null;
   const swordHits = ranked.filter((r) => r !== featuredRanked).map(toHit);
@@ -293,6 +296,121 @@ export function searchIndex(index: SearchIndex, rawQuery: string): SearchResult 
   const bestSword = Math.min(featured?.level ?? Number.POSITIVE_INFINITY, swordHits[0]?.level ?? Number.POSITIVE_INFINITY);
 
   return { query, featured, smiths: smithHits, swords: swordHits, smithsFirst: bestSmith <= bestSword };
+}
+
+export interface VenueMatch {
+  /** 名前（短い名前を含む）が完全一致した館。なければ、1館だけに一部一致した館。会える刀も出す */
+  venue: SearchVenue | null;
+  /** 一部一致した館が2館以上あるとき（「国立博物館」など）。名前だけを並べる */
+  others: SearchVenue[];
+  exact: boolean;
+}
+
+/**
+ * 館の名前の一部だけで当てるときに要る、検索語の長さ。
+ * 短い語は、関係のない館に当たってしまうため（「山城」で「福山城博物館」、「せん」で「センター」）。
+ */
+const VENUE_PREFIX_MIN_LENGTH = 2;
+const VENUE_PARTIAL_MIN_LENGTH = 3;
+
+/** 館の名前で探す（data-model.md §10.6）。どの館にも当たらなければ null */
+export function matchVenues(venues: readonly SearchVenue[], rawQuery: string): VenueMatch | null {
+  const query = normalizeForSearch(rawQuery);
+  if (query.length === 0) return null;
+  const hits = venues
+    .map((venue) => ({ venue, level: matchLevel(uniqueNonEmpty([venue.name, venue.short_name]), query) }))
+    .filter((h): h is { venue: SearchVenue; level: MatchLevel } => h.level !== null)
+    .sort((a, b) => a.level - b.level);
+  const exact = hits.filter((h) => h.level === MatchLevel.Exact);
+  if (exact.length === 1) return { venue: exact[0].venue, others: [], exact: true };
+  const partial = hits
+    .filter((h) => query.length >= (h.level === MatchLevel.Partial ? VENUE_PARTIAL_MIN_LENGTH : VENUE_PREFIX_MIN_LENGTH))
+    .map((h) => h.venue);
+  if (partial.length === 0) return null;
+  return partial.length === 1 ? { venue: partial[0], others: [], exact: false } : { venue: null, others: partial, exact: false };
+}
+
+/** 近い名前の候補を出す数 */
+export const MAX_SUGGESTIONS = 3;
+
+/** 同じ音の書き分け（ず・づ、じ・ぢ、お・を、とう・とお）をそろえる。打ちまちがいが多いため */
+const foldKana = (text: string): string =>
+  text
+    .replace(/づ/g, "ず")
+    .replace(/ぢ/g, "じ")
+    .replace(/を/g, "お")
+    .replace(/([おこそとのほもよろごぞどぼぽょ])お/g, "$1う");
+
+/**
+ * 近いとみなす、ちがいの字数。短い語は、1字ちがうと別の名前になるので出さない。
+ * 2字のちがいは10字から。8字で認めると「ひらのとうしろう」に、別の刀の信濃藤四郎を出してしまう。
+ */
+function allowedDistance(length: number): number {
+  if (length < 4) return 0;
+  return length < 10 ? 1 : 2;
+}
+
+/**
+ * 検索語と名前の、ちがいの字数（入れ替え・抜け・余り・隣どうしの逆転を、それぞれ1字と数える）。
+ * whole は名前の全体と、head は名前の先頭の部分（「みかずき」と「三日月宗近」の読みのはじめ）と比べたもの。
+ */
+function nameDistance(a: string, b: string): { whole: number; head: number } {
+  let before: number[] = [];
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= b.length; j++) {
+      const same = a[i - 1] === b[j - 1];
+      row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (same ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) row[j] = Math.min(row[j], before[j - 2] + 1);
+    }
+    [before, prev] = [prev, row];
+  }
+  return { whole: prev[b.length], head: Math.min(...prev) };
+}
+
+/** 候補に出す名前と、その照合用。name は、そのまま検索語にすると見つかるもの。owner は、どの刀・刀匠・館の名前か */
+function* suggestibleNames(index: SearchIndex): Generator<{ owner: object; name: string; key: string }> {
+  for (const sword of index.swords) {
+    const aliasKeys = new Set<string>();
+    for (const alias of sword.aliasNames ?? []) {
+      for (const key of alias.keys) {
+        aliasKeys.add(key);
+        yield { owner: sword, name: alias.name, key };
+      }
+    }
+    // 号のない刀は、見出しが「種別＋銘」なので、照合に使った呼び名をそのまま出す
+    for (const key of sword.goKeys) if (!aliasKeys.has(key)) yield { owner: sword, name: sword.subtitle ? sword.heading : key, key };
+    for (const key of sword.termKeys ?? []) yield { owner: sword, name: key, key };
+  }
+  for (const smith of index.smiths) {
+    const names = new Set([smith.name, smith.reading].map(normalizeForSearch));
+    for (const key of smith.keys) yield { owner: smith, name: names.has(key) ? smith.name : key, key };
+  }
+  for (const venue of index.display.venues) yield { owner: venue, name: venue.name, key: normalizeForSearch(venue.name) };
+}
+
+/**
+ * 何も見つからなかったときの、近い名前の候補（data-model.md §10.7）。近い順に3件まで。遠いものは出さない。
+ * 長い名前の途中まで（「みかずき」）でも近ければ出す。
+ */
+export function suggestNames(index: SearchIndex, rawQuery: string): string[] {
+  const query = foldKana(normalizeForSearch(rawQuery));
+  if (query.length < 2) return [];
+  const limit = allowedDistance(query.length);
+  // 1つの刀・刀匠・館からは、いちばん近い名前だけを出す
+  const best = new Map<object, { name: string; score: number }>();
+  for (const { owner, name, key: rawKey } of suggestibleNames(index)) {
+    const key = foldKana(rawKey);
+    if (key.length < query.length - limit) continue;
+    const { whole, head } = nameDistance(query, key);
+    if (Math.min(whole, head) > limit) continue;
+    // 同じ字数のちがいなら、名前の全体が近いものを先にする
+    const score = Math.min(whole, head + 0.5);
+    if (score < (best.get(owner)?.score ?? Number.POSITIVE_INFINITY)) best.set(owner, { name, score });
+  }
+  const sorted = [...best.values()].sort((a, b) => a.score - b.score || a.name.length - b.name.length || compareStrings(a.name, b.name));
+  return [...new Set(sorted.map((c) => c.name))].slice(0, MAX_SUGGESTIONS);
 }
 
 /** 刀剣の結果に添える、帰属の区別付きの刀匠名（例：「正宗（在銘）」「正宗（極め）」「安綱（伝）」）。 */

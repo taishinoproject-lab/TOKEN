@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { addDays } from "./date";
 import type { Exhibition, Sword, Venue } from "./schema";
-import { searchPrefecture, swordDisplayLine, toSearchDisplay } from "./search-display";
+import { searchPrefecture, swordDisplayLine, swordsAtVenues, toSearchDisplay } from "./search-display";
 import { swordStatus } from "./status";
 
 type Source = Parameters<typeof toSearchDisplay>[0][number];
@@ -110,6 +110,14 @@ describe("toSearchDisplay", () => {
     expect(data.venues).toEqual(venues);
   });
 
+  it("館の短い名前は、名前と違うときだけ入れる", () => {
+    const named = [
+      { id: "a", name: "架空国立博物館", short_name: "架博", prefecture: "福岡県" },
+      { id: "b", name: "架空寺", short_name: "架空寺", prefecture: "京都府" },
+    ];
+    expect(toSearchDisplay([], named, "2026-12-23").venues).toEqual([named[0], { id: "b", name: "架空寺", prefecture: "京都府" }]);
+  });
+
   it("実際のデータで、どの刀も、どの日でも、刀のページと同じ判定になる", () => {
     const read = <T,>(name: string) => JSON.parse(readFileSync(`data/${name}.json`, "utf-8")) as T[];
     const exhibitions = read<Exhibition>("exhibitions");
@@ -149,6 +157,14 @@ describe("searchPrefecture（都道府県名で探す）", () => {
   it("いま別の県で展示中の刀も、この県での予定を出す", () => {
     expect(search("福岡県").swords.find((s) => s.sword.id === "coming1")?.line.lead).toBe("1月8日（金）から");
     expect(search("京都府").swords.find((s) => s.sword.id === "coming1")?.line.lead).toBe("いま会えます");
+  });
+
+  it("館を1つに絞ると、その館で会えるものだけになる（館の名前で探したとき。§10.6）", () => {
+    const at = (id: string) =>
+      swordsAtVenues(venues.filter((v) => v.id === id), swords, toSearchDisplay(list, venues, "2026-12-23"), "2026-12-23").map((s) => s.sword.id);
+    expect(at("a")).toEqual(["soon", "late", "coming1", "coming2", "unknown"]);
+    expect(at("b")).toEqual(["coming1", "elsewhere"]);
+    expect(at("c")).toEqual([]);
   });
 
   it("今日の日付で判定し直す", () => {

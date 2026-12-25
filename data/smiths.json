@@ -126,6 +126,14 @@
       "國廣",
       "九州日向住国広"
     ],
+    "search_readings": [
+      {
+        "reading": "ほりかわくにひろ",
+        "source_url": "https://online.bunka.go.jp/heritages/detail/182640",
+        "source_text": "刀 無銘（伝堀川国広） かたな むめい（でんほりかわくにひろ）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
     "school": "堀川派",
     "province": "山城国",
     "era": "安土桃山時代〜江戸時代初期",
@@ -546,6 +554,14 @@
     "aliases": [
       "水心子正秀"
     ],
+    "search_readings": [
+      {
+        "reading": "すいしんしまさひで",
+        "source_url": "https://id.ndl.go.jp/auth/ndlna/00403450",
+        "source_text": "水心子, 正秀 スイシンシ, マサヒデ",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
     "era": "江戸時代後期",
     "description": "江戸時代後期に古刀や鍛冶技術を研究し刀鍛冶界を再興した刀工で、山形県南陽市の出身（致道博物館による）。江戸新々刀期の「江戸三作」の一人（刀剣博物館による）。「水心子正秀」を名乗る刀工は複数代いるため、代の特定は要確認。",
     "sources": [
@@ -762,6 +778,14 @@
     "aliases": [
       "加州清光"
     ],
+    "search_readings": [
+      {
+        "reading": "かしゅうきよみつ",
+        "source_url": "https://www.library.pref.ishikawa.lg.jp/shosho/furucolle/list/prsn17316",
+        "source_text": "加州清光 カシュウキヨミツ",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
     "province": "加賀国",
     "description": "加賀国金沢の清光は複数代いるため、代の特定は要確認。",
     "sources": [
@@ -780,6 +804,14 @@
     "aliases": [
       "長曽祢虎徹",
       "長曽祢興里"
+    ],
+    "search_readings": [
+      {
+        "reading": "ながそねこてつ",
+        "source_url": "https://hikone-castle-museum.jp/exhibition_old/6251.html",
+        "source_text": "長曽祢虎徹（ながそねこてつ）",
+        "retrieved_at": "2026-12-25"
+      }
     ],
     "province": "武蔵国",
     "era": "江戸時代（17世紀）",
@@ -806,6 +838,20 @@
     "reading": "きよまろ",
     "aliases": [
       "源清麿"
+    ],
+    "search_readings": [
+      {
+        "reading": "みなもときよまろ",
+        "source_url": "https://www.nezu-muse.or.jp/jp/press/pdf/press_kiyomaro_1.pdf",
+        "source_text": "源清麿（ふりがな みなもときよまろ）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "reading": "みなもとのきよまろ",
+        "source_url": "https://bunkakanko-annai.city.shinjuku.lg.jp/shosai3/?id=A122",
+        "source_text": "源清麿の墓 ふりがな みなもとのきよまろのはか",
+        "retrieved_at": "2026-12-25"
+      }
     ],
     "era": "江戸時代後期",
     "sources": [
@@ -2021,6 +2067,14 @@
     "aliases": [
       "波平行安"
     ],
+    "search_readings": [
+      {
+        "reading": "なみのひらゆきやす",
+        "source_url": "https://online.bunka.go.jp/db/heritages/detail/587609",
+        "source_text": "波平行安（なみのひらゆきやす）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
     "province": "薩摩国",
     "era": "鎌倉時代前期",
     "description": "薩摩国の波平（現在の鹿児島市南郊）に住んだ刀工。同じ名を代々名乗り、江戸時代まで続いた。ここでは「笹貫」の作者とされる初期の行安を登録する。代は出典に書かれていない。",
@@ -2125,6 +2179,14 @@
       "大慶直胤",
       "荘司直胤"
     ],
+    "search_readings": [
+      {
+        "reading": "たいけいなおたね",
+        "source_url": "https://www.touken.or.jp/Portals/0/pdf/english/Caption/%E6%B1%9F%E6%88%B8%E4%B8%89%E4%BD%9C%E5%B1%95/%E7%9B%B4%E8%83%A4_%E5%89%8D%E6%9C%9F.pdf",
+        "source_text": "Taikei Naotane",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
     "era": "江戸時代後期",
     "description": "江戸新々刀期の名工で、水心子正秀・源清麿とともに「江戸三作」と称される（刀剣博物館による）。",
     "sources": [
@@ -2151,6 +2213,14 @@
       "肥前忠広",
       "武蔵大掾忠広"
     ],
+    "search_readings": [
+      {
+        "reading": "ひぜんただひろ",
+        "source_url": "https://www.toukenranbu.jp/character/168/",
+        "source_text": "肥前忠広 ひぜんただひろ",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
     "province": "肥前国",
     "era": "江戸時代前期",
     "description": "肥前国（いまの佐賀県など）の刀工。寛永6年（1629）の刀の銘に、京都の埋忠明寿の弟子と記されている（東京国立博物館の解説による）。肥前には忠広を名乗る刀工が複数いるため、代の特定は要確認。",
@@ -2176,6 +2246,20 @@
     "aliases": [
       "南海太郎朝尊"
     ],
+    "search_readings": [
+      {
+        "reading": "なんかいたろうちょうそん",
+        "source_url": "https://www.kochi-johaku.jp/lp/nankai-taro-choson/",
+        "source_text": "南海太郎朝尊（なんかいたろう ともたか／ちょうそん）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "reading": "なんかいたろうともたか",
+        "source_url": "https://www.kochi-johaku.jp/lp/nankai-taro-choson/",
+        "source_text": "南海太郎朝尊（なんかいたろう ともたか／ちょうそん）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
     "era": "江戸時代後期",
     "description": "土佐国高岡郡（いまの高知県佐川町）に生まれ、京都に出て本拠を置いたとされる刀工。名は「ともたか」とも読まれる（高知県立高知城歴史博物館などの資料による）。",
     "sources": [
@@ -2200,6 +2284,14 @@
     "aliases": [
       "孫六兼元"
     ],
+    "search_readings": [
+      {
+        "reading": "まごろくかねもと",
+        "source_url": "https://www.kankou-gifu.jp/event/detail_9722.html",
+        "source_text": "孫六兼元と三本杉（まごろくかねもととさんぼんすぎ）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
     "school": "関鍛冶",
     "province": "美濃国",
     "era": "室町時代",
@@ -2219,6 +2311,14 @@
     "reading": "やすさだ",
     "aliases": [
       "大和守安定"
+    ],
+    "search_readings": [
+      {
+        "reading": "やまとのかみやすさだ",
+        "source_url": "https://nihonto.com/yasusada/",
+        "source_text": "Yamato-no-Kami Yasusada (大和守安定)",
+        "retrieved_at": "2026-12-25"
+      }
     ],
     "province": "武蔵国",
     "era": "江戸時代前期",

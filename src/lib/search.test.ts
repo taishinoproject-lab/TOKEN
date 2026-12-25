@@ -4,9 +4,9 @@ import { describe, expect, it } from "vitest";
 import smithsData from "../../data/smiths.json";
 import swordsData from "../../data/swords.json";
 import type { Smith, Sword } from "./schema";
-import { MatchLevel, attributionLabels, buildSearchIndex, searchIndex } from "./search";
+import { MatchLevel, attributionLabels, buildSearchIndex, matchVenues, searchIndex, suggestNames } from "./search";
 
-type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "generation" | "school">;
+type SmithFixture = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "search_readings" | "generation" | "school">;
 type SwordFixture = Pick<
   Sword,
   "id" | "go" | "go_reading" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"
@@ -228,6 +228,132 @@ describe("searchIndex（表記ゆれと順位）", () => {
   });
 });
 
+describe("刀匠の検索用の読み（D-070）", () => {
+  const evidence = { source_url: "https://example.com/smith-yomi", source_text: "架州国広（かしゅうくにひろ）", retrieved_at: "2026-12-25" };
+  const list = [
+    ...smiths.filter((s) => s.id !== "fx-kunihiro"),
+    smith("fx-kunihiro", "国広", "くにひろ", { aliases: ["架州国広"], search_readings: [{ reading: "かしゅうくにひろ", ...evidence }] }),
+    smith("fx-kunihiro-2", "国広", "くにひろ", { aliases: ["別国国広"] }),
+  ];
+  const built = buildSearchIndex(swords, list);
+
+  it("姓まで入れたかな・姓だけのかな・カタカナで、刀匠を先に、その作を続けて出す。1口を強調しない", () => {
+    for (const query of ["かしゅうくにひろ", "かしゅう", "カシュウクニヒロ"]) {
+      const r = searchIndex(built, query);
+      expect(r.smiths.map((h) => h.smith.id), query).toEqual(["fx-kunihiro"]);
+      expect(r.smithsFirst, query).toBe(true);
+      expect(r.featured, query).toBeNull();
+      expect(ids(r.swords), query).toEqual(["fx-kunihiro-1"]);
+    }
+  });
+
+  it("名だけのかなでは、同じ名前の刀匠がどちらも見つかる", () => {
+    expect(searchIndex(built, "くにひろ").smiths.map((h) => h.smith.id).sort()).toEqual(["fx-kunihiro", "fx-kunihiro-2"]);
+  });
+
+  it("読みの根拠は、検索用のデータに入れない", () => {
+    expect(JSON.stringify(built)).not.toContain("example.com/smith-yomi");
+  });
+
+  it("刀匠名と、刀1口の名前の両方に完全一致するときは、その刀を強調せず、刀剣の先頭に置く", () => {
+    const named = sword("fx-named", { go: "架州国広", attributions: [{ smith_id: "fx-kunihiro", basis: "伝" }] });
+    const r = searchIndex(buildSearchIndex([...swords, named], list), "架州国広");
+    expect(r.featured).toBeNull();
+    expect(r.smithsFirst).toBe(true);
+    expect(ids(r.swords)).toEqual(["fx-named", "fx-kunihiro-1"]);
+  });
+});
+
+describe("matchVenues（館の名前で探す。D-068）", () => {
+  const venue = (id: string, name: string, short_name?: string) => ({ id, name, ...(short_name ? { short_name } : {}), prefecture: "福岡県" });
+  const list = [
+    venue("nat-a", "東架空国立博物館", "東博"),
+    venue("nat-b", "西架空国立博物館", "西博"),
+    venue("city", "架空市博物館"),
+    venue("branch", "架空市博物館 分館"),
+    venue("shrine", "架空神社 宝物館", "架空神社"),
+  ];
+  const run = (query: string) => {
+    const r = matchVenues(list, query);
+    return r && { venue: r.venue?.id ?? null, others: r.others.map((v) => v.id), exact: r.exact };
+  };
+
+  it("名前・短い名前の完全一致で、その1館にする（空白・表記ゆれは無視する）", () => {
+    for (const [query, id] of [["東架空国立博物館", "nat-a"], ["東博", "nat-a"], ["架空市博物館", "city"], ["架空神社　宝物館", "shrine"], ["架空神社", "shrine"]]) {
+      expect(run(query), query).toEqual({ venue: id, others: [], exact: true });
+    }
+  });
+
+  it("一部の一致は、1館ならその館、2館以上なら名前を並べる", () => {
+    expect(run("東架")).toEqual({ venue: "nat-a", others: [], exact: false });
+    expect(run("館分館")).toEqual({ venue: "branch", others: [], exact: false });
+    expect(run("国立博物館")).toEqual({ venue: null, others: ["nat-a", "nat-b"], exact: false });
+  });
+
+  it("1文字・名前の途中の2文字・空・館の名前ではない語では、何も出さない", () => {
+    for (const query of ["東", "分館", "", "　", "正宗", "東博で"]) expect(run(query), query).toBeNull();
+  });
+});
+
+describe("suggestNames（近い名前の候補。D-068）", () => {
+  const names: [go: string, reading: string][] = [
+    ["架空三日月", "かくうみかづき"],
+    ["雪月花丸", "せつげっかまる"],
+    ["東藤四郎", "ひがしとうしろう"],
+    ["西藤四郎", "にしのとうしろう"],
+    ["長々名乗国広", "ながながなのりくにひろ"],
+  ];
+  const venue = { id: "v", name: "架空市立博物館", prefecture: "福岡県" };
+  const built = buildSearchIndex(
+    [...swords, ...names.map(([go, go_reading], i) => sword(`near-${i}`, { go, go_reading }))],
+    [...smiths, smith("fx-kiyo", "清架", "きよか", { aliases: ["架州清架"], search_readings: [{ reading: "かしゅうきよか", source_url: "https://example.com/", source_text: "架州清架", retrieved_at: "2026-12-25" }] })],
+    { exhibitions: [], venues: [venue] },
+  );
+  const suggest = (query: string) => {
+    const r = searchIndex(built, query);
+    expect([r.featured, ...r.smiths, ...r.swords].filter(Boolean), `${query} は0件のはず`).toEqual([]);
+    return suggestNames(built, query);
+  };
+
+  it.each([
+    ["かくうみかずき", "同じ音の書き分け（ず・づ）"],
+    ["かくうみかつき", "濁点の抜け"],
+    ["かくみかづき", "1字の抜け"],
+    ["かくうみかづきい", "1字の余り"],
+    ["かくうかみづき", "隣どうしの逆転"],
+    ["かくうみかず", "途中まで"],
+  ])("「%s」（%s）で、名前を漢字で出す", (query) => {
+    expect(suggest(query)).toEqual(["架空三日月"]);
+  });
+
+  it("漢字の1字ちがい、別名、館の名前でも出す", () => {
+    expect(suggest("雪月火丸")).toEqual(["雪月花丸"]);
+    expect(suggest("ひげきい")).toEqual(["髭切"]);
+    expect(suggest("架空私立博物館")).toEqual(["架空市立博物館"]);
+  });
+
+  it("刀匠は、検索し直して見つかる呼び名で出す", () => {
+    expect(suggest("かしゅうきよが")).toEqual(["かしゅうきよか"]);
+    expect(searchIndex(built, "かしゅうきよか").smiths.map((h) => h.smith.id)).toEqual(["fx-kiyo"]);
+    expect(suggest("のぶふき")).toEqual(["信房"]);
+  });
+
+  it("遠い名前は出さない：3字以下の1字ちがい、9字以下の2字ちがい、10字以上の3字ちがい", () => {
+    expect(suggest("髭丸")).toEqual([]);
+    expect(suggest("北東藤四朗")).toEqual([]);
+    // 「〜とうしろう」のように後ろが同じでも、前がちがえば別の刀
+    expect(suggest("みなみとうしろう")).toEqual([]);
+    expect(suggest("きたのとうしろう")).toEqual([]);
+    expect(suggest("ながなかなのりくにひら")).toEqual(["長々名乗国広"]);
+    expect(suggest("なかなかなのりくにひら")).toEqual([]);
+  });
+
+  it("3件まで。1つの刀からは1つだけ", () => {
+    const many = Array.from({ length: 5 }, (_, i) => sword(`m${i}`, { go: `架空丸${"一二三四五"[i]}号`, go_reading: `かくうまる${"あいうえお"[i]}`, aliases: [`架空丸${"一二三四五"[i]}合`] }));
+    expect(suggestNames(buildSearchIndex(many, []), "架空丸六号")).toEqual(["架空丸一号", "架空丸三号", "架空丸二号"]);
+  });
+});
+
 describe("流派単位の刀匠（D-012）", () => {
   const schoolIndex = buildSearchIndex(
     [sword("fx-ichi", { mei: "一", attributions: [{ smith_id: "fx-ichimonji", basis: "在銘" }] })],
@@ -404,6 +530,29 @@ describe("公開データでの検索", () => {
   ])("「%s」で見つかった刀に添える別名は %s", (query, alias) => {
     const r = searchIndex(real, query);
     expect((r.featured ?? r.swords[0]).alias).toBe(alias);
+  });
+
+  // 刀匠の作が何口もあり、どの1口か決まらない呼び名（D-070）。姓つきのかな・姓だけのかなで、刀匠を先に出す
+  it.each([
+    ["kashu-kiyomitsu", ["かしゅうきよみつ", "かしゅう", "加州清光"]],
+    ["yamato-no-kami-yasusada", ["やまとのかみやすさだ", "やまとのかみ", "大和守安定"]],
+    ["horikawa-kunihiro", ["ほりかわくにひろ", "ほりかわ", "堀川国広"]],
+    ["nagasone-kotetsu", ["ながそねこてつ", "ながそね", "長曽祢虎徹"]],
+    ["suishinshi-masahide", ["すいしんしまさひで", "すいしんし", "水心子正秀"]],
+    ["minamoto-kiyomaro", ["みなもときよまろ", "みなもとのきよまろ", "みなもと", "源清麿"]],
+    ["taikei-naotane", ["たいけいなおたね", "たいけい", "大慶直胤"]],
+    ["hizen-tadahiro", ["ひぜんただひろ", "ひぜん", "肥前忠広"]],
+    ["nankai-taro-choson", ["なんかいたろうちょうそん", "なんかいたろうともたか", "なんかいたろう", "南海太郎朝尊"]],
+    ["magoroku-kanemoto", ["まごろくかねもと", "まごろく", "孫六兼元"]],
+    ["naminohira-yukiyasu", ["なみのひらゆきやす", "なみのひら", "波平行安"]],
+  ])("刀匠 %s を、%j で先頭に出し、1口を強調しない", (id, queries) => {
+    for (const query of queries) {
+      const r = searchIndex(real, query);
+      expect(r.smiths[0]?.smith.id, query).toBe(id);
+      expect(r.smithsFirst, query).toBe(true);
+      expect(r.featured, query).toBeNull();
+      expect(r.swords[0].viaSmith, query).toBe(true);
+    }
   });
 
   it("名前の横の添え書きが同じ刀には、見分けるための印（twin）と所蔵先が入っている", () => {

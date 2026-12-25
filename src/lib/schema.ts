@@ -78,12 +78,24 @@ export const venueSchema = z.strictObject({
 // 刀匠の登録の単位（D-012）。個人を特定できない作の帰属先として、流派単位の登録を認める。省略時は個人。
 export const smithKindSchema = z.enum(["person", "school"]);
 
+/** 検索でだけ使う、刀匠の呼び名の読み（D-070。例:「加州清光」の「かしゅうきよみつ」）。画面には出さない。根拠の決まりは刀の読み（D-055）と同じ */
+export const smithSearchReadingSchema = z.strictObject({
+  reading: z.string().regex(/^[ぁ-ゖー]+$/, { error: "検索用の読みは、ひらがなだけで書いてください" }),
+  /** 読みを確かめたページ */
+  source_url: httpUrl,
+  /** そのページでの読みの表記（例:「加州清光 カシュウキヨミツ」） */
+  source_text: z.string().min(1),
+  retrieved_at: isoDateSchema,
+});
+
 export const smithSchema = z.strictObject({
   id: idSchema,
   kind: smithKindSchema.optional(),
   name: z.string().min(1),
   reading: z.string().min(1),
   aliases: z.array(z.string()),
+  // 検索でだけ使う、姓や受領名まで入れた呼び名の読み（D-070）。画面に出す読みは reading に入れる
+  search_readings: z.array(smithSearchReadingSchema).min(1).optional(),
   generation: z.string().optional(),
   school: z.string().optional(),
   province: z.string().optional(),

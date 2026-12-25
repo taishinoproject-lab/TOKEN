@@ -218,6 +218,14 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
     for (const teacherId of smith.teacher_ids ?? []) {
       checkRef(smithIds, teacherId, at, "teacher_ids の刀匠", errors);
     }
+    // 検索でだけ使う読み（D-070）
+    const knownReadings = new Set([smith.reading]);
+    for (const { reading } of smith.search_readings ?? []) {
+      if (knownReadings.has(reading)) {
+        errors.push({ ...at, message: `search_readings の「${reading}」が、reading かほかの読みと重なっています（D-070）` });
+      }
+      knownReadings.add(reading);
+    }
     checkConfirmedSources("smiths.json", smith, errors, warnings);
   }
 
