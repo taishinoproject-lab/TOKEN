@@ -46813,5 +46813,291 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "onimaru-kunitsuna",
+    "go": "鬼丸国綱",
+    "go_reading": null,
+    "aliases": [
+      "鬼丸"
+    ],
+    "search_readings": [
+      {
+        "reading": "おにまるくにつな",
+        "source_url": "https://intojapanwaraku.com/rock/craft-rock/118442/",
+        "source_text": "鬼丸国綱（おにまるくにつな）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "reading": "おにまる",
+        "source_url": "https://intojapanwaraku.com/rock/craft-rock/118442/",
+        "source_text": "「鬼丸（おにまる）」",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "blade_type": "太刀",
+    "mei": "国綱",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "awataguchi-kunitsuna",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "御物",
+    "era": "鎌倉時代",
+    "blade_length_cm": 78.2,
+    "holder_text": "皇室（御物）",
+    "story": "「天下五剣」の一つ。北条時頼が夜ごと夢の小鬼に苦しめられていたとき、立てかけておいたこの太刀がひとりでに倒れ、火鉢の台になっていた銀の小鬼の頭を切り落とした。すると病が治り、「鬼丸」と名付けたという。主人公を北条時政とする話もある。",
+    "provenance": "北条家→新田義貞→斯波高経→足利将軍家→豊臣秀吉→徳川家（代々、本阿弥家が預かる）→皇室",
+    "highlights": [
+      {
+        "part": "刃こぼれ",
+        "text": "刃には、新田義貞が戦ったときのものと伝わる傷が、そのまま残されているという（昭和17年の本による）。",
+        "source_urls": [
+          "https://dl.ndl.go.jp/pid/1125212/1/89"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "豊臣秀吉も徳川家康も、この太刀を手元に置かず、刀の鑑定を家業とする京都の本阿弥家に預けたままにした。後水尾天皇の皇子が生まれたとき、宮中に差し上げられたが、皇子はまもなく亡くなったという。",
+        "source_urls": [
+          "https://dl.ndl.go.jp/pid/951684/1/74"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://dl.ndl.go.jp/pid/951684/1/74",
+        "title": "国立国会図書館デジタルコレクション『詳註刀剣名物帳』（大正8年。74〜76コマの「鬼丸国綱」。在銘、長さ2尺5寸8分。北条時頼と小鬼の話、足利将軍家の重代、秀吉と家康が本阿弥家に預けたこと、宮中へ差し上げたこと、新田義貞・斯波家への伝来。11コマに「帝室御物」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://dl.ndl.go.jp/pid/1125212/1/89",
+        "title": "国立国会図書館デジタルコレクション『日本刀大観』（昭和17年。89コマ。帝室御物の鬼丸の太刀が国綱の作であること、新田義貞の奮闘の跡と伝わる刃こぼれ）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://intojapanwaraku.com/rock/craft-rock/118442/",
+        "title": "和樂web（粟田口国綱の作で天下五剣の一つ、現在は皇室の御物であること、展覧会図録による刃長2尺5寸8分〔78.2cm〕、鎌倉時代、明治14年に本阿弥家から宮内省へ返還されたこと、号の由来の諸説。読み「おにまるくにつな」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000295560",
+        "title": "レファレンス協同データベース（『日本刀大鑑 古刀篇1』に「太刀 銘 国綱（名物鬼丸国綱）」として載ること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000336423",
+        "title": "レファレンス協同データベース（東京国立博物館資料館の回答。天下五剣は三日月宗近、童子切安綱、大典太光世、数珠丸恒次、鬼丸国綱の5口）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "uguisumaru",
+    "go": "鶯丸",
+    "go_reading": "うぐいすまる",
+    "aliases": [
+      "鶯丸友成"
+    ],
+    "blade_type": "太刀",
+    "mei": "備前国友成",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "ko-bizen-tomonari",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "御物",
+    "blade_length_cm": 81.8,
+    "holder_text": "皇室（御物）",
+    "story": "室町時代から知られた名刀だが、「鶯」と呼ばれるわけは明らかでないとされる。結城合戦（1440〜41年）で手柄を立てた信濃（長野県）の小笠原政康に、将軍・足利義教がほうびとして贈った。そのときの感状には「鶯太刀 友成」と書かれている。",
+    "provenance": "足利義教→小笠原政康（小笠原家）→対馬の宗家→明治天皇→皇室",
+    "sources": [
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001278497",
+        "title": "国立国会図書館サーチ『国宝日本刀特別展目録：刀剣博物館開館記念』（1968年）の目次（「御物 太刀 銘 備前国友成(名物鶯丸) 宮内庁蔵」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.seto-reki.or.jp/assets/site/files/link/%E6%AD%B4%E5%8F%B2%E8%AC%9B%E6%BC%94%E4%BC%9A%E9%85%8D%E5%B8%83%E8%B3%87%E6%96%9920241207.pdf",
+        "title": "瀬戸内市歴史まちづくり財団 歴史講演会の配布資料（2024年12月7日。皇室に伝わる御由緒物〔御物〕の「太刀 銘 備前国友成（鶯丸）」。足利義教、小笠原政康、明治天皇への伝来。号の読み）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://dl.ndl.go.jp/pid/1143539/1/68",
+        "title": "国立国会図書館デジタルコレクション『安筑史料叢書』（昭和13年。68コマの小笠原文書。結城の戦いの手柄に、足利義教が小笠原政康へ「鶯太刀友成」を贈った5月26日付の感状）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://dl.ndl.go.jp/pid/1125212/1/181",
+        "title": "国立国会図書館デジタルコレクション『日本刀大観』（昭和17年。181コマ。対馬の宗家に伝わった鶯丸友成が、友成の作のなかでも傑出していること）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://dl.ndl.go.jp/pid/854220/1/37",
+        "title": "国立国会図書館デジタルコレクション『刀剣談』（明治43年。37コマの「友成」。銘が「備前国友成」の5字であること、小笠原家から対馬の宗家に渡り、のちに献上されたこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://dl.ndl.go.jp/pid/8799600/1/106",
+        "title": "国立国会図書館デジタルコレクション『銘刀押形 御物東博』（日本美術刀剣保存協会、1958年。106コマ、御物の太刀「名物鶯丸」。長さ2尺7寸〔約81.8cm〕）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://dl.ndl.go.jp/pid/8799582/1/189",
+        "title": "国立国会図書館デジタルコレクション『名刀集美』（日本美術刀剣保存協会、1948年。189コマ。室町時代以来の名物で、号のいわれが明らかでないこと）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hirano-toshiro",
+    "go": "平野藤四郎",
+    "go_reading": null,
+    "aliases": [],
+    "search_readings": [
+      {
+        "reading": "ひらのとうしろう",
+        "source_url": "https://intojapanwaraku.com/rock/craft-rock/124513/",
+        "source_text": "平野藤四郎（ひらのとうしろう）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "blade_type": "短刀",
+    "mei": "吉光",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "awataguchi-yoshimitsu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "御物",
+    "era": "鎌倉時代・13世紀",
+    "holder_text": "皇室（御物）",
+    "story": "摂津国平野（大阪市）の道雪という人が持っていたことから、この名がある。",
+    "provenance": "平野道雪→木村重茲→豊臣秀吉→前田利長→徳川秀忠→前田利常→加賀前田家→皇室（明治15年に献上）",
+    "highlights": [
+      {
+        "part": "彫物",
+        "text": "表と裏に溝（樋）を彫る。それに添えた溝（影樋）の跡も残ると、江戸時代の名刀の記録にある。",
+        "source_urls": [
+          "https://dl.ndl.go.jp/pid/951684/1/16"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "前田利長が徳川家に差し上げたあと、元和3年（1617）、2代将軍・徳川秀忠が前田家の屋敷を訪れ、弟の利常に与えた。いちど手を離れた短刀が、前田家に戻ったことになる。",
+        "source_urls": [
+          "https://dl.ndl.go.jp/pid/951684/1/17"
+        ]
+      }
+    ],
+    "access_note": {
+      "text": "2009年に、東京国立博物館の特別展「皇室の名宝」に出品されました。",
+      "source_urls": [
+        "https://www.tnm.jp/modules/r_free_page/index.php?id=77"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=77",
+        "title": "東京国立博物館 特別展「皇室の名宝－日本美の華」作品リスト（2009年。「92 短刀 銘 吉光（名物平野藤四郎） 粟田口吉光作 鎌倉時代・13世紀 御物」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://dl.ndl.go.jp/pid/951684/1/16",
+        "title": "国立国会図書館デジタルコレクション『詳註刀剣名物帳』（大正8年。16コマの「平野藤四郎」。在銘、長さ9寸9分。平野の道雪の所持、木村常陸介と秀吉への伝来、表と裏の樋）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://dl.ndl.go.jp/pid/951684/1/17",
+        "title": "国立国会図書館デジタルコレクション『詳註刀剣名物帳』（大正8年。17コマ。元和3年に徳川秀忠が前田利常へ与えたこと、明治15年に前田家が皇室へ献上したこと）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001278497",
+        "title": "国立国会図書館サーチ『国宝日本刀特別展目録：刀剣博物館開館記念』（1968年）の目次（「御物 短刀 銘 吉光(名物平野藤四郎) 宮内庁蔵」）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "kotegiri-go",
+    "go": "籠手切郷",
+    "go_reading": null,
+    "aliases": [
+      "籠手切江",
+      "篭手切江"
+    ],
+    "search_readings": [
+      {
+        "reading": "こてぎりごう",
+        "source_url": "https://www.tsuruginoya.net/stories/kotegirigou/",
+        "source_text": "篭手切江（こてぎりごう）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "blade_type": "脇指",
+    "mei": "コテ切義弘　本阿（花押）／稲葉丹後守所持之",
+    "mei_kind": "金象嵌銘・銀象嵌銘",
+    "attributions": [
+      {
+        "smith_id": "go-yoshihiro",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "era": "鎌倉時代・14世紀",
+    "blade_length_cm": 47.6,
+    "holder_venue_id": "kurokawa-institute",
+    "holder_text": "公益財団法人黒川古文化研究所",
+    "story": "「籠手」は、腕を守る防具。それごと断つほどの切れ味から付いた名と、所蔵館はみている。",
+    "provenance": "稲葉正勝（小田原城主）…稲葉正往→細川綱利→稲葉家→黒川古文化研究所",
+    "highlights": [
+      {
+        "part": "銘",
+        "text": "茎の金の文字は「コテ切義弘」という鑑定と、鑑定した本阿弥光温の花押。裏には、持ち主の稲葉正勝を示す銀の文字がある。",
+        "source_urls": [
+          "https://www.kurokawa-institute.or.jp/pages/241/"
+        ]
+      },
+      {
+        "part": "刃文",
+        "text": "なだらかな波の形に、丸い山（互の目）が混じる。沸の粒が集まり、砂を流した跡や光る筋のように見えるところもある。",
+        "source_urls": [
+          "https://www.kurokawa-institute.or.jp/pages/241/"
+        ]
+      },
+      {
+        "part": "彫物",
+        "text": "裏の手元に梵字の「ウン」がある。彫られた位置を手がかりに、長い太刀を大きく切り詰めたものと考えられている。",
+        "source_urls": [
+          "https://www.kurokawa-institute.or.jp/pages/241/"
+        ]
+      }
+    ],
+    "official_image_url": "https://www.kurokawa-institute.or.jp/pages/241/",
+    "sources": [
+      {
+        "url": "https://www.kurokawa-institute.or.jp/pages/241/",
+        "title": "黒川古文化研究所 収蔵品紹介「脇指 無銘（名物 籠手切郷）」（刃長47.6cm、鎌倉時代〔14世紀〕、号の由来、金と銀の象嵌の文字、本阿弥光温の鑑定、稲葉家と細川家の伝来、刃文と梵字）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kurokawa-institute.or.jp/files/libs/3924/202310281156239388.pdf",
+        "title": "黒川古文化研究所 第118回展観「名品展」出品リスト（2017年。「脇指 無銘（名物 籠手切郷） 伝 郷義弘 刃長47.6cm」。国宝などの印を付ける欄があり、この脇指には印がない）",
+        "retrieved_at": "2026-12-25"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
