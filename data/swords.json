@@ -173,7 +173,8 @@
       "text": "東京国立博物館の本館で、2024年3〜5月と2026年2〜5月に展示されました。",
       "source_urls": [
         "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7275&lang=ja",
-        "https://www.tnm.jp/data/schedule.json"
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7982&lang=ja",
+        "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8579&lang=ja"
       ]
     },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19931-1?locale=ja",
@@ -225,10 +226,14 @@
         "retrieved_at": "2026-12-25"
       },
       {
-        "url": "https://www.tnm.jp/data/schedule.json",
-        "title": "東京国立博物館 年間スケジュールのデータ（「太刀（名物 童子切安綱）」の展示期間と展示室）",
-        "retrieved_at": "2026-12-25",
-        "quote": "name: 太刀（名物 童子切安綱） info: 伯耆安綱 平安時代・10～12世紀 season_spring: 1 season_summer: 0 season_autumn: 0 season_winter: 0 date_start: 2026/02/25 date_end: 2026/05/17 room: 本館3室"
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=7982&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館13室、2025年11月26日～2026年3月1日。「太刀（名物 童子切安綱） F-19931-2」は2026年2月25日から）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8579&lang=ja",
+        "title": "東京国立博物館「刀剣」展示作品リスト（本館3室、2026年4月8日～5月17日。「太刀（名物 童子切安綱） F-19931-2」。2026年2月25日～4月5日に本館の旧13室で展示した内容と同じとの注記）",
+        "retrieved_at": "2026-12-25"
       }
     ],
     "confidence": "confirmed"
@@ -4621,7 +4626,8 @@
     "access_note": {
       "text": "2022年10〜12月に、東京国立博物館の国宝をすべて展示する特別展に出品されました。",
       "source_urls": [
-        "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html"
+        "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html",
+        "https://www.nich.go.jp/wp-content/uploads/2023/07/2022_jikohyokasyo.pdf"
       ]
     },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-19975?locale=ja",
@@ -4667,6 +4673,11 @@
       {
         "url": "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html",
         "title": "東京国立博物館 創立150年記念 特別展「国宝 東京国立博物館のすべて」（2022年10月18日～12月18日。「所蔵する国宝89件すべてを展示（会期中展示替えあり）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.nich.go.jp/wp-content/uploads/2023/07/2022_jikohyokasyo.pdf",
+        "title": "国立文化財機構「令和4年度自己評価書」（2023年6月30日。特別展「国宝 東京国立博物館のすべて」で、東京国立博物館が所蔵するすべての国宝（89件）を公開したという、会期後の報告。PDFの16ページ）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -7356,9 +7367,10 @@
       }
     ],
     "access_note": {
-      "text": "2025年7〜9月に、徳川美術館の特別展「時をかける名刀」に出品されました。",
+      "text": "2025年7〜9月に、徳川美術館の特別展「時をかける名刀」の出品作に挙げられました。",
       "source_urls": [
-        "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf"
+        "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
+        "https://www.tokugawa-art-museum.jp/touken2025/"
       ]
     },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-141-1?locale=ja",
@@ -7404,6 +7416,11 @@
       {
         "url": "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
         "title": "徳川美術館・蓬左文庫 特別展「時をかける名刀」展示リスト（2025年6月14日～9月7日。No.88「太刀 銘 吉房（号 岡田切）」東京国立博物館、後期〔7月29日～9月7日〕）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.tokugawa-art-museum.jp/touken2025/",
+        "title": "徳川美術館 特別展「時をかける名刀」特設ページの公開刀剣リスト（「太刀 銘 吉房 号 岡田切」東京国立博物館蔵、後期日程 7月29日～9月7日）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -7539,7 +7556,8 @@
     "access_note": {
       "text": "2022年10〜12月に、東京国立博物館の国宝をすべて展示する特別展に出品されました。",
       "source_urls": [
-        "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html"
+        "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html",
+        "https://www.nich.go.jp/wp-content/uploads/2023/07/2022_jikohyokasyo.pdf"
       ]
     },
     "official_image_url": "https://colbase.nich.go.jp/collection_items/tnm/F-147-1?locale=ja",
@@ -7602,6 +7620,11 @@
       {
         "url": "https://www.tnm.jp/150th/project/202210/exhibition_tokubetsuten_tnm.html",
         "title": "東京国立博物館 創立150年記念 特別展「国宝 東京国立博物館のすべて」（2022年10月18日～12月18日。「所蔵する国宝89件すべてを展示（会期中展示替えあり）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.nich.go.jp/wp-content/uploads/2023/07/2022_jikohyokasyo.pdf",
+        "title": "国立文化財機構「令和4年度自己評価書」（2023年6月30日。特別展「国宝 東京国立博物館のすべて」で、東京国立博物館が所蔵するすべての国宝（89件）を公開したという、会期後の報告。PDFの16ページ）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -11214,9 +11237,10 @@
       }
     ],
     "access_note": {
-      "text": "2026年9月19日〜10月2日に、京都文化博物館の特別展「寛永」で展示されました。",
+      "text": "2026年9月19日〜10月2日に、京都文化博物館の特別展「寛永」に出品されました。",
       "source_urls": [
-        "https://www.bunpaku.or.jp/exhi_special_post/20260919-1115/"
+        "https://www.bunpaku.or.jp/exhi_special_post/20260919-1115/",
+        "https://www.bunpaku.or.jp/wp-content/uploads/2026/03/kanei_list.pdf"
       ]
     },
     "sources": [
@@ -11248,6 +11272,11 @@
       {
         "url": "https://www.bunpaku.or.jp/exhi_special_post/20260919-1115/",
         "title": "京都文化博物館 特別展「寛永 太平がはぐくむ美」（「重要文化財《薙刀直シ刀 骨喰藤四郎》京都・豊国神社（展示期間：9月19日～10月2日）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.bunpaku.or.jp/wp-content/uploads/2026/03/kanei_list.pdf",
+        "title": "京都文化博物館 特別展「寛永 太平がはぐくむ美」出品一覧・展示替予定表（No.9「薙刀直シ刀 無銘伝粟田口吉光（名物骨喰藤四郎）」京都・豊国神社、10月2日まで）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -11307,7 +11336,7 @@
       }
     ],
     "access_note": {
-      "text": "徳川美術館で、2025年6〜9月と2026年4〜6月の特別展に出品されました。",
+      "text": "2025年6〜9月と2026年4〜6月に、徳川美術館の特別展に出品されました。",
       "source_urls": [
         "https://housa.city.nagoya.jp/exhibition/pdf/r07/20250614_2.pdf",
         "https://www.tokugawa-art-museum.jp/wp-content/uploads/2026/04/%E8%B1%8A%E8%87%A3%E5%85%84%E5%BC%9F%E5%B1%95%E7%A4%BA%E4%BD%9C%E5%93%81%E3%83%AA%E3%82%B9%E3%83%8820260408%E7%8F%BE%E5%9C%A8.pdf"
@@ -11821,9 +11850,10 @@
       }
     ],
     "access_note": {
-      "text": "2025年1〜3月に、京都国立博物館の特集展示「新時代の山城鍛冶」に出品されました。",
+      "text": "2025年1〜3月に、京都国立博物館の特集展示「新時代の山城鍛冶」で展示されました。",
       "source_urls": [
-        "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2025_yamashiro/"
+        "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2025_yamashiro/",
+        "https://www.kyohaku.go.jp/jp/torarin/blog/2025/02/250205.html"
       ]
     },
     "official_image_url": "https://online.bunka.go.jp/heritages/detail/509187",
@@ -11876,6 +11906,11 @@
       {
         "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2025_yamashiro/",
         "title": "京都国立博物館 特集展示「新時代の山城鍛冶―三品派と堀川派―」（2025年1月2日～3月23日。「刀 銘 吉行（坂本龍馬所用） 京都国立博物館（坂本彌太郎氏寄贈）」）",
+        "retrieved_at": "2026-12-25"
+      },
+      {
+        "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2025/02/250205.html",
+        "title": "京都国立博物館「虎ブログ」（2025年2月5日。特集展示「新時代の山城鍛冶」の会期中に、1階4室の「刀 銘 吉行（坂本龍馬所用）」を紹介）",
         "retrieved_at": "2026-12-25"
       }
     ],
@@ -12988,7 +13023,7 @@
       }
     ],
     "access_note": {
-      "text": "2023年10月3〜9日に、鹿児島県の黎明館の企画特別展で展示されました。",
+      "text": "2023年10月3〜9日に、鹿児島県の黎明館で期間限定で展示すると、県が発表していました。",
       "source_urls": [
         "https://www.pref.kagoshima.jp/chiji/ugoki/2309/23092902.html"
       ]
