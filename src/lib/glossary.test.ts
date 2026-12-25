@@ -1,7 +1,7 @@
 import { existsSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import swords from "../../data/swords.json";
-import { GLOSSARY, GLOSSARY_GROUPS } from "./glossary";
+import { GLOSSARY, GLOSSARY_GROUPS, glossaryHref, splitTerms } from "./glossary";
 import { GUIDE_SOURCES } from "./guide";
 
 const images = new URL("../assets/glossary/", import.meta.url);
@@ -38,5 +38,43 @@ describe("用語集（D-073）", () => {
       const sword = swords.find((s) => s.id === term.example);
       expect((sword?.highlights ?? []).map((h) => h.text).join(), term.id).toContain(term.name);
     }
+  });
+});
+
+describe("見どころの用語のリンク（D-074）", () => {
+  const terms = (text: string, linked = new Set<string>()) => splitTerms(text, linked).filter((p) => p.termId).map((p) => `${p.text}→${p.termId}`);
+
+  it("文を分けても、つなげば元の文に戻る", () => {
+    for (const sword of swords) {
+      const linked = new Set<string>();
+      for (const h of sword.highlights ?? []) expect(splitTerms(h.text, linked).map((p) => p.text).join(""), sword.id).toBe(h.text);
+    }
+  });
+
+  it("膝丸の刃文は、丁子と互の目がリンクになる", () => {
+    const text = swords.find((s) => s.id === "hizamaru")!.highlights!.find((h) => h.part === "刃文")!.text;
+    expect(terms(text)).toEqual(["丁子→choji", "互の目→gunome"]);
+  });
+
+  it("長い言葉を先に拾い、同じ用語は1回だけリンクにする", () => {
+    expect(terms("「片落ち互の目」が並ぶ。")).toEqual(["片落ち互の目→kataochi-gunome"]);
+    expect(terms("蛙子丁子や、袋のような形の丁子。丁子が続く。")).toEqual(["蛙子丁子→kawazuko-choji", "丁子→choji"]);
+    const linked = new Set<string>();
+    expect(terms("沸がつく。", linked)).toEqual(["沸→nie"]);
+    expect(terms("沸の粒。", linked)).toEqual([]);
+  });
+
+  it("足・葉は、刃文の用語として書いた所だけを拾う", () => {
+    expect(terms("線や点のような模様（足・葉）が入る。")).toEqual(["足→ashi", "葉→yo"]);
+    expect(terms("細い筋（足）が長くのびる。")).toEqual(["足→ashi"]);
+    expect(terms("のちの時代に足されたもの。三つ葉葵の透かし彫り。笹の葉のような形。")).toEqual([]);
+  });
+
+  it("蒔絵の梨子地は、地鉄の肌の説明へつながない", () => {
+    expect(terms("金粉をまいた梨子地に、桐の紋。")).toEqual([]);
+  });
+
+  it("リンク先は、用語集にある場所", () => {
+    expect(glossaryHref("choji")).toBe("/guide#word-choji");
   });
 });

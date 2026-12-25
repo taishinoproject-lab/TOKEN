@@ -40,3 +40,41 @@ export const GLOSSARY: readonly GlossaryTerm[] = GLOSSARY_GROUPS.flatMap((g) => 
 
 /** 用語の説明の場所（/guide の中の ID）。刀のページからリンクするので、変えない */
 export const glossaryAnchor = (id: string): string => `word-${id}`;
+
+export const glossaryHref = (id: string): string => `/guide#${glossaryAnchor(id)}`;
+
+/** 文を、用語とそれ以外に分けたもの。termId があれば、その用語の説明へのリンクにする */
+export interface TextPart {
+  text: string;
+  termId?: string;
+}
+
+// 「片落ち互の目」が「互の目」に分かれないように、長い言葉から先に当てる
+const MATCHES = GLOSSARY.flatMap((t) => t.match.map((word) => ({ word, id: t.id }))).sort((a, b) => b.word.length - a.word.length);
+const PATTERN = new RegExp(MATCHES.map(({ word }) => word).join("|"), "g");
+/** リンクにするのは言葉だけ。「（足・葉）」の括弧や中黒は含めない */
+const EDGE = /^[（・]+|[）・]+$/g;
+
+/**
+ * 見どころの文から、用語集の言葉を拾う（D-074）。
+ * linked には、同じページでリンク済みの用語を渡す。用語ごとに、はじめの1回だけをリンクにする。
+ */
+export function splitTerms(text: string, linked: Set<string>): TextPart[] {
+  const parts: TextPart[] = [];
+  let end = 0;
+  PATTERN.lastIndex = 0;
+  for (let m = PATTERN.exec(text); m; m = PATTERN.exec(text)) {
+    const word = m[0].replace(EDGE, "");
+    const start = m.index + m[0].indexOf(word);
+    // 「（足・葉）」のように、隣の用語が同じ記号を使えるようにする
+    PATTERN.lastIndex = start + word.length;
+    const { id } = MATCHES.find((x) => x.word === m[0])!;
+    if (linked.has(id)) continue;
+    linked.add(id);
+    if (start > end) parts.push({ text: text.slice(end, start) });
+    parts.push({ text: word, termId: id });
+    end = start + word.length;
+  }
+  if (end < text.length) parts.push({ text: text.slice(end) });
+  return parts;
+}
