@@ -18,7 +18,7 @@ describe("用語集（D-073）", () => {
   });
 
   it("画像は、写真か略図のある用語の分だけがそろっている（npm run glossary）", () => {
-    const expected = GLOSSARY.filter((t) => t.photo || t.figure).map((t) => `${t.id}.jpg`);
+    const expected = GLOSSARY.filter((t) => t.photo || t.outside || t.figure).map((t) => `${t.id}.jpg`);
     for (const file of expected) expect(existsSync(new URL(file, images)), file).toBe(true);
     expect(readdirSync(images).sort()).toEqual(expected.sort());
   });
@@ -30,6 +30,11 @@ describe("用語集（D-073）", () => {
       expect(image, term.id).toBeDefined();
       expect(image!.credit, term.id).toContain("ColBase");
     }
+  });
+
+  it("登録していない刀の写真は、公式の作品ページの URL を持つ（D-076）", () => {
+    const hosts = { colbase: "colbase.nich.go.jp", "public-domain": "www.metmuseum.org" };
+    for (const { id, outside } of GLOSSARY) if (outside) expect(new URL(outside.url).hostname, id).toBe(hosts[outside.license]);
   });
 
   it("例の刀は、見どころでその用語に触れている", () => {

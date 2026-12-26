@@ -1,0 +1,37 @@
+---
+// 姿の見比べ（D-076）。2口を、同じ縮尺で並べる。写真は npm run glossary で作る。
+import { Image } from "astro:assets";
+import { getEntry } from "astro:content";
+import type { ImageMetadata } from "astro";
+import { catalogSwordName } from "../../lib/display-name";
+import { SUGATA } from "../../lib/guide-photos";
+
+const files = import.meta.glob<{ default: ImageMetadata }>("../../assets/guide/sugata-*.jpg", { eager: true });
+const rows = await Promise.all(
+  SUGATA.map(async ({ sword: id, era, note }) => {
+    const sword = (await getEntry("swords", id))?.data;
+    const file = files[`../../assets/guide/sugata-${id}.jpg`];
+    if (!sword || !file) throw new Error(`姿の見比べの刀か写真がありません: ${id}`);
+    return { id, era, note, file: file.default, name: sword.go ?? catalogSwordName(sword, []).heading, length: sword.blade_length_cm };
+  }),
+);
+---
+
+<div class="g-sugata">
+  {
+    rows.map((r) => (
+      <figure>
+        <Image src={r.file} alt={`${r.name}の刀身の全体`} widths={[670, 1340]} sizes="(min-width: 720px) 720px, calc(100vw - 40px)" />
+        <figcaption>
+          <b>{r.era}</b>
+          {r.note}
+          <a href={`/swords/${r.id}`}>{r.name}</a>
+          <span>刃長{r.length}cm</span>
+        </figcaption>
+      </figure>
+    ))
+  }
+  <p class="small">
+    2口は同じ縮尺です。写真は、<a href="https://colbase.nich.go.jp/" rel="noopener noreferrer" target="_blank">出典：ColBase（https://colbase.nich.go.jp/）</a>を加工して作成。
+  </p>
+</div>

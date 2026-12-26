@@ -1,15 +1,26 @@
 ---
-// 刀の基礎知識（D-038、D-048）。刀の部分の名前、見どころ、札の読み方、種類と時代を、短く読めるようにする。
+// 刀の基礎知識（D-038、D-048、D-076）。部位の名前、見どころ（姿・刃文・地鉄）、彫りもの、刀装具、種類、札の読み方。
+// 長くならないように、欄ごとに畳んでおく。写真と図を主にして、文は短くする。
 // 行く前に確かめることや会場での心得は、刀そのものの説明ではないので載せない（D-048）。
 // 事実は、博物館などの公的なページで確かめたものだけを書く（出典は src/lib/guide.ts）。
 import { getEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHeader from "../components/ui/PageHeader.astro";
 import BladeFacing from "../components/guide/BladeFacing.astro";
-import BladeParts from "../components/guide/BladeParts.astro";
+import Fold from "../components/guide/Fold.astro";
 import Glossary from "../components/guide/Glossary.astro";
 import ExampleLink from "../components/guide/ExampleLink.astro";
 import GuideSources from "../components/guide/GuideSources.astro";
+import LabeledPhoto from "../components/guide/LabeledPhoto.astro";
+import Sugata from "../components/guide/Sugata.astro";
+import thumbParts from "../assets/guide/blade-tip.jpg";
+import thumbSugata from "../assets/guide/blade-whole.jpg";
+import thumbHamon from "../assets/glossary/choji.jpg";
+import thumbJihada from "../assets/glossary/ayasugi.jpg";
+import thumbHorimono from "../assets/glossary/kurikara.jpg";
+import thumbTosogu from "../assets/guide/tsuba.jpg";
+import thumbTypes from "../assets/guide/sugata-osafune-kanemitsu-otachi-1.jpg";
+import thumbLabel from "../assets/guide/blade-tang.jpg";
 import { termSetLd } from "../lib/seo";
 import { formatFullDate } from "../lib/date";
 import { GLOSSARY } from "../lib/glossary";
@@ -17,23 +28,17 @@ import { GUIDE_CHECKED_AT, GUIDE_TERMS } from "../lib/guide";
 import "../styles/doc.css";
 import "../components/guide/guide.css";
 
-const toc = [
-  { id: "parts", label: "刀の部分の名前" },
-  { id: "points", label: "見どころは3つ" },
-  { id: "label", label: "札と目録の読み方" },
-  { id: "types", label: "刀の種類と時代" },
-  { id: GUIDE_TERMS.words, label: "見どころに出てくる言葉" },
-];
-
 const parts = [
   { name: "切先", text: "刀身の先端。" },
-  { name: "棟", text: "刃と反対側の、背の部分。" },
+  { name: "横手", text: "切先との境の線。" },
+  { name: "棟", text: "刃と反対側の、背の部分。峰ともいう。" },
   { name: "鎬", text: "棟の近くを縦に走る、いちばん高い筋。" },
   { name: "刃文", text: "焼き入れで、刃に沿って現れる模様。" },
   { name: "地鉄", text: "刃文より内側の、黒く見える鉄の肌。" },
   { name: "反り", text: "刀身の曲がりの深さ。" },
-  { name: "刃長", text: "図の点線の長さ。茎は含まない。" },
+  { name: "刃長", text: "点線の長さ。茎は含まない。" },
   { name: "茎", text: "柄（つか）の中に収まる部分。" },
+  { name: "棟区・刃区", text: "刀身と茎の境の段。" },
   { name: "目釘孔", text: "柄に留める釘を通す穴。" },
   { name: "銘", text: "茎に刻まれた、作者の名前や年など。" },
 ];
@@ -45,126 +50,75 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
 
 <BaseLayout current="guide"
   title="刀の基礎知識"
-  seoTitle="刀の基礎知識（部分の名前・見どころ・札の読み方・種類）"
-  jsonLd={[Astro.site ? termSetLd("刀の用語", [...parts, ...GLOSSARY], "/guide", Astro.site) : null]}
+  seoTitle="刀の基礎知識（部位の名前・刃文・地肌・刀装具・札の読み方）"
+  jsonLd={[Astro.site ? termSetLd("刀の用語", [...parts.filter((p) => !GLOSSARY.some((t) => t.name === p.name)), ...GLOSSARY], "/guide", Astro.site) : null]}
   modified={GUIDE_CHECKED_AT}
-  description="刀の部分の名前、3つの見どころ、札の読み方、種類と時代。丁子・互の目などの刃文や、地鉄の肌、彫りものの用語を、実物の写真と図で説明します。"
+  description="刀の部位の名前、姿・刃文・地鉄の見どころ、彫りもの、刀装具、札の読み方を、実物の写真で説明します。丁子・互の目・板目などの用語も分かります。"
 >
-  <PageHeader title="刀の基礎知識" lead="部分の名前、見どころ、札の読み方、種類と時代、用語集。知っていると展示がもっと面白くなる基本を、短くまとめました。" />
+  <PageHeader title="刀の基礎知識" lead="見たいところを、押して開いてください。" />
   <article class="doc guide">
-
-    <nav class="g-toc" aria-label="このページの目次">
-      <ol>
-        {toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}
-      </ol>
-    </nav>
-
-    <section aria-labelledby="parts">
-      <h2 id="parts">刀の部分の名前</h2>
-      <div class="g-parts-wrap">
-        <BladeParts />
-        <dl class="g-dl">
-          {
-            parts.map((p) => (
-              <div>
-                <dt>{p.name}</dt>
-                <dd>{p.text}</dd>
-              </div>
-            ))
-          }
-        </dl>
+    <Fold id="parts" title="刀の部位の名前" note="切先・鎬・茎など" thumb={thumbParts}>
+      <LabeledPhoto id="blade-whole" />
+      <div class="g-photos">
+        <LabeledPhoto id="blade-tip" />
+        <LabeledPhoto id="blade-tang" />
       </div>
-      <p class="small">図は説明のための略図で、実在の刀を写したものではありません。</p>
-      <GuideSources keys={["kyohakuPoints", "osafuneParts"]} />
-    </section>
+      <p class="small">写真は<ExampleLink id="daihannya-nagamitsu" />。<a href="https://colbase.nich.go.jp/" rel="noopener noreferrer" target="_blank">出典：ColBase（https://colbase.nich.go.jp/）</a>を加工して作成。</p>
+      <dl class="g-dl g-cols">
+        {
+          parts.map((p) => (
+            <div>
+              <dt>{p.name}</dt>
+              <dd>{p.text}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <GuideSources keys={["kyohakuPoints", "osafuneParts", "meihakuParts"]} />
+    </Fold>
 
-    <section aria-labelledby="points">
-      <h2 id="points">見どころは3つ</h2>
+    <p class="g-group">見どころは、姿・刃文・地鉄の3つ</p>
 
-      <h3>1. 姿（すがた）</h3>
-      <p>
-        まず全体の形を見ます。反りの深さ、手元と先の幅の差、切先の大きさに注目を。姿は時代で変わり、平安時代の終わりから鎌倉時代のはじめの太刀は細身で切先が小さく、南北朝時代には幅の広い、とても長い太刀が作られました。
-      </p>
+    <Fold id="sugata" title="姿" note="反り・幅・切先の大きさ" thumb={thumbSugata} whole aliases={["points"]}>
+      <p>まず、全体の形から。反りの深さ、幅、切先の大きさは、時代で変わります。</p>
+      <Sugata />
+      <GuideSources keys={["toukenCharm", "toukenHistory", "kyohakuGuide"]} />
+    </Fold>
 
-      <h3>2. 刃文（はもん）</h3>
-      <p>白く見える部分と黒く見える部分の、さかい目を見ます。光が当たると輝く模様が刃文です。まっすぐなもの、波のようなもの、花のつぼみが並んだようなものなど、形はさまざま。実物の写真は、<a href="#words-hamon">刃文の種類</a>で見られます。</p>
+    <Fold id="hamon" title="刃文" note="丁子・互の目・直刃など" thumb={thumbHamon} aliases={[GUIDE_TERMS.words]}>
+      <p>白い刃と、黒い地のさかい目の模様。光を当てると浮かび上がります。</p>
+      <Glossary group="hamon" />
+      <Glossary group="hataraki" />
+    </Fold>
 
-      <h3>3. 地鉄（じがね）</h3>
-      <p>
-        黒く見える部分をのぞき込むと、木の肌のような細かい模様があります。鉄を折り返して鍛えたあとで、時代や流派で違いが出ます。3つの中では見つけにくいので、最後にゆっくりどうぞ。模様の名前は、<a href="#words-jihada">地鉄の肌</a>にまとめました。
-      </p>
-      <GuideSources keys={["toukenCharm", "toukenHistory", "kyohakuGuide", "bunkaIshida", "tetsuMuseum"]} />
-    </section>
+    <Fold id="jigane" title="地鉄（地肌）" note="板目・杢目・映りなど" thumb={thumbJihada}>
+      <p>黒く見える部分に、木目のような細かい模様があります。見つけにくいので、最後にゆっくりどうぞ。</p>
+      <Glossary group="jihada" />
+      <Glossary group="jimon" />
+    </Fold>
 
-    <section aria-labelledby="label">
-      <h2 id="label">札と目録の読み方</h2>
-      <p>作品の札（キャプション）には、短い言葉がぎゅっと並んでいます。分けて読めば難しくありません。</p>
-      <div class="g-label">
-        <p class="g-label-t">
-          {sample.designation}　{sample.blade_type}　銘 {sample.mei}<br />（名物 {sample.go}）
-        </p>
-        <dl class="g-dl">
-          <div><dt>{sample.designation}</dt><dd>国の指定。</dd></div>
-          <div><dt>{sample.blade_type}</dt><dd>刀の種類。</dd></div>
-          <div><dt>銘 {sample.mei}</dt><dd>茎に「{sample.mei}」と刻まれている。</dd></div>
-          <div><dt>{sample.go}</dt><dd>この刀の呼び名。</dd></div>
-        </dl>
+    <p class="g-group">そのほかの楽しみ</p>
+
+    <Fold id="horimono" title="彫りもの" note="倶利伽羅・梵字・樋など" thumb={thumbHorimono}>
+      <Glossary group="horimono" />
+    </Fold>
+
+    <Fold id="tosogu" title="刀装具" note="鐔・目貫・拵など" thumb={thumbTosogu}>
+      <div class="g-photos">
+        <LabeledPhoto id="koshirae-whole" />
+        <LabeledPhoto id="koshirae-hilt" />
       </div>
-      <p class="g-exs">例の刀 <ExampleLink id="mikazuki-munechika" /></p>
-      <p class="small">書き方や順番は、館によって違います。</p>
-      <GuideSources keys={["bunkaKyoKatana", "tnmHistory"]} />
-
-      <h3 id={GUIDE_TERMS.tachi}>太刀と刀</h3>
-      <p>
-        身につけたときの向きに合わせて展示されます。腰に吊るす<b>太刀</b>は刃が下、帯に差す<b>刀</b>・脇指・短刀は刃が上です。
+      <div class="g-photos g-pair">
+        <LabeledPhoto id="tsuba" />
+        <LabeledPhoto id="kozuka" />
+      </div>
+      <p class="small">
+        写真は、国宝<ExampleLink id="sukezane-tachi-1" text="太刀 銘 助真" />に添う打刀の拵（江戸時代）。<a href="https://colbase.nich.go.jp/collection_items/tnm/F-19985-2?locale=ja" rel="noopener noreferrer" target="_blank">出典：ColBase（https://colbase.nich.go.jp/）</a>を加工して作成。
       </p>
-      <BladeFacing />
-      <GuideSources keys={["kyohakuPoints", "osafuneTypes"]} />
+      <Glossary group="tosogu" list />
+    </Fold>
 
-      <h3 id={GUIDE_TERMS.mei}>銘・無銘</h3>
-      <p>
-        <b>銘</b>は、茎に刻まれた作者の名前や年など。「備前国長船住景光／元亨二年五月日」なら、土地と名前、作られた年月（1322年）です。銘がないものは<b>無銘</b>（むめい）。無銘でも高く評価されてきた刀は、数多くあります。
-      </p>
-      <p class="g-exs">例の刀 <ExampleLink id="koryu-kagemitsu" text="小龍景光（銘あり）" /><ExampleLink id="ishida-masamune" text="石田正宗（無銘）" /></p>
-      <GuideSources keys={["kyohakuPoints", "tnmHistory", "bunkaKoryu"]} />
-
-      <h3 id={GUIDE_TERMS.attribution}>在銘・極め・伝</h3>
-      <p>このサイトでは、刀匠の名前がどうやって分かったのかを、3つに分けて示しています。</p>
-      <dl class="g-dl">
-        <div><dt>在銘<small>ざいめい</small></dt><dd>本人の銘がある。</dd></div>
-        <div><dt>極め<small>きわめ</small></dt><dd>本人の銘はないが、作風などの鑑定で、その人の作とされている。</dd></div>
-        <div><dt>伝<small>でん</small></dt><dd>その人の作と伝えられている。確かさは極めより低い。</dd></div>
-      </dl>
-      <p>城和泉正宗の茎には、作者を正宗と鑑定した本阿弥光徳の署名が、金で入っています（金象嵌銘）。</p>
-      <p class="g-exs">例の刀 <ExampleLink id="jo-izumi-masamune" text="城和泉正宗（極め）" /><ExampleLink id="kii-kanemitsu" text="城井兼光（伝）" /></p>
-      <GuideSources keys={["tnmHistory", "bunkaJoIzumi", "fukuokaKanemitsu"]} />
-
-      <h3 id={GUIDE_TERMS.suriage}>磨上げ（すりあげ）</h3>
-      <p>
-        茎の側から削って、短くすること。太刀を刀に仕立て直すときなどに行われました。銘がなくなるほど短くしたものを、大磨上げ（おおすりあげ）といいます。
-      </p>
-      <GuideSources keys={["kyohakuPoints", "toukenTypes"]} />
-
-      <h3 id={GUIDE_TERMS.go}>号・名物</h3>
-      <p>
-        刀につけられた呼び名です。由来は、持ち主や見た目、逸話などさまざま。石田正宗は、石田三成の持ち物だったことから。小龍景光は、刀を短くしたために、彫られた龍が柄に隠れて小さく見えることからついた名前です。
-      </p>
-      <GuideSources keys={["kyohakuPoints", "bunkaIshida", "bunkaKoryu"]} />
-
-      <h3 id={GUIDE_TERMS.designation}>国宝・重要文化財</h3>
-      <p>
-        国が重要なものを<b>重要文化財</b>に指定し、その中でも特に価値の高いものを<b>国宝</b>に指定しています。
-      </p>
-      <dl class="g-dl">
-        <div><dt>重要美術品</dt><dd>海外への流出を防ぐための古い法律で、昭和24年まで認定されたもの。</dd></div>
-        <div><dt>御物<small>ぎょぶつ</small></dt><dd>皇室に伝えられてきた品。</dd></div>
-        <div><dt>特別重要刀剣など</dt><dd>日本美術刀剣保存協会の審査による区分。国の指定とは別。</dd></div>
-      </dl>
-      <GuideSources keys={["bunkaDesignation", "bunkaJubi", "bunkaGyobutsu", "toukenRanks"]} />
-    </section>
-
-    <section aria-labelledby="types">
-      <h2 id="types">刀の種類と時代</h2>
+    <Fold id="types" title="刀の種類と時代" note="太刀・刀・脇指・短刀など" thumb={thumbTypes} whole>
       <table class="g-types">
         <thead>
           <tr><th scope="col">種類</th><th scope="col">特徴</th><th scope="col">例</th></tr>
@@ -208,9 +162,74 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
         </tbody>
       </table>
       <GuideSources keys={["toukenTypes", "osafuneTypes", "fukuokaYari", "bunkaNaginata"]} />
-    </section>
 
-    <Glossary />
+      <h3 id={GUIDE_TERMS.tachi}>太刀と刀</h3>
+      <p>
+        身につけたときの向きに合わせて展示されます。腰に吊るす<b>太刀</b>は刃が下、帯に差す<b>刀</b>・脇指・短刀は刃が上です。
+      </p>
+      <BladeFacing />
+      <GuideSources keys={["kyohakuPoints", "osafuneTypes"]} />
+
+    </Fold>
+
+    <Fold id="label" title="札の読み方" note="銘・国宝・号・磨上げなど" thumb={thumbLabel}>
+      <p>作品の札（キャプション）は、分けて読めば難しくありません。</p>
+      <div class="g-label">
+        <p class="g-label-t">
+          {sample.designation}　{sample.blade_type}　銘 {sample.mei}<br />（名物 {sample.go}）
+        </p>
+        <dl class="g-dl">
+          <div><dt>{sample.designation}</dt><dd>国の指定。</dd></div>
+          <div><dt>{sample.blade_type}</dt><dd>刀の種類。</dd></div>
+          <div><dt>銘 {sample.mei}</dt><dd>茎に「{sample.mei}」と刻まれている。</dd></div>
+          <div><dt>{sample.go}</dt><dd>この刀の呼び名。</dd></div>
+        </dl>
+      </div>
+      <p class="g-exs">例の刀 <ExampleLink id="mikazuki-munechika" /></p>
+      <p class="small">書き方や順番は、館によって違います。</p>
+      <GuideSources keys={["bunkaKyoKatana", "tnmHistory"]} />
+
+      <h3 id={GUIDE_TERMS.mei}>銘・無銘</h3>
+      <p>
+        <b>銘</b>は、茎に刻まれた作者の名前や年など。「備前国長船住景光／元亨二年五月日」なら、土地と名前、作られた年月（1322年）です。銘がないものは<b>無銘</b>（むめい）。無銘でも高く評価されてきた刀は、数多くあります。
+      </p>
+      <p class="g-exs">例の刀 <ExampleLink id="koryu-kagemitsu" text="小龍景光（銘あり）" /><ExampleLink id="ishida-masamune" text="石田正宗（無銘）" /></p>
+      <GuideSources keys={["kyohakuPoints", "tnmHistory", "bunkaKoryu"]} />
+
+      <h3 id={GUIDE_TERMS.attribution}>在銘・極め・伝</h3>
+      <p>このサイトでは、刀匠の名前がどうやって分かったのかを、3つに分けて示しています。</p>
+      <dl class="g-dl">
+        <div><dt>在銘<small>ざいめい</small></dt><dd>本人の銘がある。</dd></div>
+        <div><dt>極め<small>きわめ</small></dt><dd>本人の銘はないが、作風などの鑑定で、その人の作とされている。</dd></div>
+        <div><dt>伝<small>でん</small></dt><dd>その人の作と伝えられている。確かさは極めより低い。</dd></div>
+      </dl>
+      <p>城和泉正宗の茎には、作者を正宗と鑑定した本阿弥光徳の署名が、金で入っています（金象嵌銘）。</p>
+      <p class="g-exs">例の刀 <ExampleLink id="jo-izumi-masamune" text="城和泉正宗（極め）" /><ExampleLink id="kii-kanemitsu" text="城井兼光（伝）" /></p>
+      <GuideSources keys={["tnmHistory", "bunkaJoIzumi", "fukuokaKanemitsu"]} />
+
+      <h3 id={GUIDE_TERMS.suriage}>磨上げ（すりあげ）</h3>
+      <p>
+        茎の側から削って、短くすること。太刀を刀に仕立て直すときなどに行われました。銘がなくなるほど短くしたものを、大磨上げ（おおすりあげ）といいます。
+      </p>
+      <GuideSources keys={["kyohakuPoints", "toukenTypes"]} />
+
+      <h3 id={GUIDE_TERMS.go}>号・名物</h3>
+      <p>
+        刀につけられた呼び名です。由来は、持ち主や見た目、逸話などさまざま。石田正宗は、石田三成の持ち物だったことから。小龍景光は、刀を短くしたために、彫られた龍が柄に隠れて小さく見えることからついた名前です。
+      </p>
+      <GuideSources keys={["kyohakuPoints", "bunkaIshida", "bunkaKoryu"]} />
+
+      <h3 id={GUIDE_TERMS.designation}>国宝・重要文化財</h3>
+      <p>
+        国が重要なものを<b>重要文化財</b>に指定し、その中でも特に価値の高いものを<b>国宝</b>に指定しています。
+      </p>
+      <dl class="g-dl">
+        <div><dt>重要美術品</dt><dd>海外への流出を防ぐための古い法律で、昭和24年まで認定されたもの。</dd></div>
+        <div><dt>御物<small>ぎょぶつ</small></dt><dd>皇室に伝えられてきた品。</dd></div>
+        <div><dt>特別重要刀剣など</dt><dd>日本美術刀剣保存協会の審査による区分。国の指定とは別。</dd></div>
+      </dl>
+      <GuideSources keys={["bunkaDesignation", "bunkaJubi", "bunkaGyobutsu", "toukenRanks"]} />
+    </Fold>
 
     <div class="actions">
       <a class="btn" data-primary href="/swords">会いたい刀を探す</a>
@@ -219,3 +238,16 @@ if (!sample) throw new Error("札の読み方の例に使う刀が、データ�
     <p class="note-line">出典の最終確認日：{formatFullDate(GUIDE_CHECKED_AT)}</p>
   </article>
 </BaseLayout>
+
+<script>
+  // 畳んである欄の中へのリンク（#word-…、#term-… など）で来たら、開いてから動かす
+  const reveal = () => {
+    const target = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    const box = target?.closest<HTMLDetailsElement>("details.g-fold");
+    if (!target || !box) return;
+    box.open = true;
+    target.scrollIntoView();
+  };
+  window.addEventListener("hashchange", reveal);
+  reveal();
+</script>

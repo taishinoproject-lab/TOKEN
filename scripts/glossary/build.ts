@@ -7,6 +7,7 @@ import { readFileSync } from "node:fs";
 import sharp from "sharp";
 import { GLOSSARY } from "../../src/lib/glossary";
 import { HADA_FIGURES, hadaPixels } from "./hada";
+import { buildPanels } from "./panels";
 
 const SWORDS = new URL("../../src/assets/swords/", import.meta.url).pathname;
 const OUT = new URL("../../src/assets/glossary/", import.meta.url).pathname;
@@ -49,4 +50,5 @@ for (const term of GLOSSARY) {
 for (const id of Object.keys(HADA_FIGURES) as (keyof typeof HADA_FIGURES)[]) {
   await sharp(hadaPixels(id, WIDTH, HEIGHT), { raw: { width: WIDTH, height: HEIGHT, channels: 1 } }).jpeg({ quality: 86, mozjpeg: true }).toFile(`${OUT}${id}.jpg`);
 }
+await buildPanels();
 console.log("用語集の画像を作りました:", OUT);

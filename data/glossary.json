@@ -1,10 +1,10 @@
 {
-  "$comment": "刀の基礎知識（/guide）の用語集（D-073）。match は、刀のページの「見どころ」の文から、この用語へのリンクを付ける言葉（D-074）。ほかの意味でも使う言葉は、紛れない形にする（梨子地は、蒔絵の技法の名前でもある）。photo は、登録済みの刀の写真から切り出す所（向きを直したあとの写真での中心 x・y、幅、傾き）で、変えたら npm run glossary で画像を作り直す。写真は、公的な解説がその用語を挙げている刀だけを使う。",
+  "$comment": "刀の基礎知識（/guide）の用語集（D-073）。match は、刀のページの「見どころ」の文から、この用語へのリンクを付ける言葉（D-074）。ほかの意味でも使う言葉は、紛れない形にする（梨子地は、蒔絵の技法の名前でもある）。photo は、登録済みの刀の写真から切り出す所（向きを直したあとの写真での中心 x・y、幅、傾き）で、変えたら npm run glossary で画像を作り直す。写真は、公的な解説がその用語を挙げている刀だけを使う。 outside は、登録していない刀の写真（公式の解説がその用語を挙げ、利用条件を確かめたもの。切り出し方は docs/decisions.md の D-076）。",
   "groups": [
     {
       "id": "hamon",
       "title": "刃文の種類",
-      "lead": "刃文は、まっすぐな直刃と、それ以外の乱刃（みだれば）に大きく分かれます。1口の中に、いくつもの形が交じることもよくあります。写真は、どれも下が刃先です。",
+      "lead": "大きく分けると、まっすぐな直刃と、それ以外の乱刃（みだれば）。1口に、いくつもの形が交じることもあります。写真は、どれも下が刃先です。",
       "sources": [
         "kyohakuGuide",
         "meihakuHamon",
@@ -225,22 +225,19 @@
           "match": [
             "皆焼"
           ],
-          "photo": {
-            "sword_id": "kanabo-masatsugu-wakizashi-1",
-            "rotate180": true,
-            "x": 1490,
-            "y": 275,
-            "width": 400,
-            "angle": 0.3,
-            "white": 200
+          "outside": {
+            "title": "脇指 相州総宗（15世紀末〜16世紀はじめ）",
+            "holder": "メトロポリタン美術館",
+            "url": "https://www.metmuseum.org/art/collection/search/27599",
+            "license": "public-domain"
           }
         }
       ]
     },
     {
       "id": "hataraki",
-      "title": "刃と地に現れる模様",
-      "lead": "近くで見ると、刃文の線のほかにも、細かな模様があります。刀のページでは「刃の中の光る筋」のように書くこともあります。",
+      "title": "刃の中と、まわりの模様",
+      "lead": "刃文の線のほかにも、細かな粒や筋が見えます。",
       "sources": [
         "toukenCharm",
         "kyohakuGuide",
@@ -324,8 +321,110 @@
           "text": "切先の中に入る刃文。まっすぐ入るもの、乱れて入るもの、棟の側へ折り返すものなどがある。",
           "match": [
             "帽子"
-          ]
+          ],
+          "outside": {
+            "title": "短刀 銘 武州住正義",
+            "holder": "九州国立博物館",
+            "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F97?locale=ja",
+            "license": "colbase"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jihada",
+      "title": "地肌の種類",
+      "lead": "鉄を折り返して鍛えたあとが、木目のような模様になって見えます。1口に、2つ以上の肌が交じることもあります。",
+      "note": "柾目と梨子地の図は、模様の違いを示すための略図です。実物は、もっと細かく、かすかです。",
+      "sources": [
+        "kyohakuGuide",
+        "toukenCharm",
+        "mieTerms",
+        "meihakuJigane",
+        "tetsuMuseum"
+      ],
+      "terms": [
+        {
+          "id": "itame",
+          "name": "板目",
+          "reading": "いため",
+          "text": "板の木目のような、不規則な山や波の模様。最も多く見られる。",
+          "match": [
+            "板目"
+          ],
+          "outside": {
+            "title": "太刀 銘 備州長船政光",
+            "holder": "九州国立博物館",
+            "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F84?locale=ja",
+            "license": "colbase"
+          }
         },
+        {
+          "id": "mokume",
+          "name": "杢目",
+          "reading": "もくめ",
+          "text": "木のこぶの断面に見られるような、丸い輪が重なる模様。板目に交じって現れることが多い。",
+          "match": [
+            "杢目"
+          ],
+          "outside": {
+            "title": "太刀 銘 備州長船政光",
+            "holder": "九州国立博物館",
+            "url": "https://colbase.nich.go.jp/collection_items/kyuhaku/F84?locale=ja",
+            "license": "colbase"
+          }
+        },
+        {
+          "id": "masame",
+          "name": "柾目",
+          "reading": "まさめ",
+          "text": "まっすぐな線が、ほぼ平行に並ぶ模様。大和（奈良県）の刀の特色とされる。",
+          "match": [
+            "柾目"
+          ],
+          "figure": true
+        },
+        {
+          "id": "ayasugi",
+          "name": "綾杉肌",
+          "reading": "あやすぎはだ",
+          "text": "波がうねるような模様。出羽（山形県・秋田県）の刀工、月山の作に多い。",
+          "match": [
+            "綾杉"
+          ],
+          "outside": {
+            "title": "刀 月山（15世紀末〜16世紀はじめ）",
+            "holder": "メトロポリタン美術館",
+            "url": "https://www.metmuseum.org/art/collection/search/27614",
+            "license": "public-domain"
+          }
+        },
+        {
+          "id": "nashiji",
+          "name": "梨子地",
+          "reading": "なしじ",
+          "text": "とくに細かく、きれいにつまった肌。梨の実の切り口に似ていることから。",
+          "match": [
+            "梨子地肌"
+          ],
+          "figure": true
+        }
+      ]
+    },
+    {
+      "id": "jimon",
+      "title": "地鉄に現れる模様",
+      "lead": "肌のほかに、光や影のような模様が見えることがあります。",
+      "sources": [
+        "toukenCharm",
+        "kyohakuGuide",
+        "kanumaTerms",
+        "gifuTerms",
+        "meihakuHamon",
+        "meihakuJigane",
+        "emuseumMitsutada"
+      ],
+      "terms": [
         {
           "id": "utsuri",
           "name": "映り",
@@ -356,73 +455,9 @@
       ]
     },
     {
-      "id": "jihada",
-      "title": "地鉄の肌",
-      "lead": "鉄を折り返して鍛えたあとが、木目のような模様になって見えます。呼び名も、木の言葉から取ったものがほとんどです。1口の中で、2つ以上の肌が交じることもあります。",
-      "note": "肌の図は、模様の違いを示すための略図で、実在の刀を写したものではありません。実物の模様は、もっと細かく、かすかです。",
-      "sources": [
-        "kyohakuGuide",
-        "toukenCharm",
-        "mieTerms",
-        "meihakuJigane"
-      ],
-      "terms": [
-        {
-          "id": "itame",
-          "name": "板目",
-          "reading": "いため",
-          "text": "板の木目のような、不規則な山や波の模様。最も多く見られる。",
-          "match": [
-            "板目"
-          ],
-          "figure": true
-        },
-        {
-          "id": "mokume",
-          "name": "杢目",
-          "reading": "もくめ",
-          "text": "木のこぶの断面に見られるような、丸い輪が重なる模様。板目に交じって現れることが多い。",
-          "match": [
-            "杢目"
-          ],
-          "figure": true
-        },
-        {
-          "id": "masame",
-          "name": "柾目",
-          "reading": "まさめ",
-          "text": "まっすぐな線が、ほぼ平行に並ぶ模様。大和（奈良県）の刀の特色とされる。",
-          "match": [
-            "柾目"
-          ],
-          "figure": true
-        },
-        {
-          "id": "ayasugi",
-          "name": "綾杉肌",
-          "reading": "あやすぎはだ",
-          "text": "波がうねるような模様。出羽（山形県・秋田県）の刀工、月山の作に多い。",
-          "match": [
-            "綾杉"
-          ],
-          "figure": true
-        },
-        {
-          "id": "nashiji",
-          "name": "梨子地",
-          "reading": "なしじ",
-          "text": "とくに細かく、きれいにつまった肌。梨の実の切り口に似ていることから。",
-          "match": [
-            "梨子地肌"
-          ],
-          "figure": true
-        }
-      ]
-    },
-    {
       "id": "horimono",
-      "title": "彫りもの",
-      "lead": "刀身の彫りものには、溝のように実用から始まったもの、仏への信仰を表すもの、飾りとしてのものがあります。信仰の彫りものでは、不動明王にまつわる図柄がよく選ばれました。",
+      "title": "彫りものの種類",
+      "lead": "溝のような実用から始まったもの、仏への信仰を表すもの、飾りのものがあります。",
       "sources": [
         "toukenCharm",
         "bunkaKoryu",
@@ -537,6 +572,116 @@
             "width": 460,
             "angle": 0
           }
+        }
+      ]
+    },
+    {
+      "id": "tosogu",
+      "title": "刀装具の種類",
+      "lead": "刀装具は、刀の外装（拵）に付く部品のこと。",
+      "sources": [
+        "fukuokaTosogu",
+        "kanumaTerms",
+        "meihakuTosogu",
+        "meihakuTosoWords",
+        "colbaseKoshirae"
+      ],
+      "terms": [
+        {
+          "id": "koshirae",
+          "name": "拵",
+          "reading": "こしらえ",
+          "text": "刀の外装の全体。",
+          "match": [
+            "拵"
+          ]
+        },
+        {
+          "id": "saya",
+          "name": "鞘",
+          "reading": "さや",
+          "text": "刀身を入れて、守るもの。",
+          "match": []
+        },
+        {
+          "id": "tsuka",
+          "name": "柄",
+          "reading": "つか",
+          "text": "手で握る所。鮫皮の上に、糸や革を巻いたものが多い。",
+          "match": []
+        },
+        {
+          "id": "tsuba",
+          "name": "鐔",
+          "reading": "つば",
+          "text": "柄と刀身の間の板。握る手を守る。「鍔」とも書く。",
+          "match": [
+            "鐔",
+            "鍔"
+          ]
+        },
+        {
+          "id": "fuchi-kashira",
+          "name": "縁頭",
+          "reading": "ふちがしら",
+          "text": "柄の両端の金具。鐔の側が縁、先が頭。",
+          "match": [
+            "縁頭"
+          ]
+        },
+        {
+          "id": "menuki",
+          "name": "目貫",
+          "reading": "めぬき",
+          "text": "柄の表と裏に付く、飾りの金具。",
+          "match": [
+            "目貫"
+          ]
+        },
+        {
+          "id": "kogai",
+          "name": "笄",
+          "reading": "こうがい",
+          "text": "髪を整える道具。鞘のみぞに差す。",
+          "match": [
+            "笄"
+          ]
+        },
+        {
+          "id": "kozuka",
+          "name": "小柄",
+          "reading": "こづか",
+          "text": "鞘に添える小刀の、柄の部分。",
+          "match": [
+            "小柄"
+          ]
+        },
+        {
+          "id": "kurigata",
+          "name": "栗形",
+          "reading": "くりがた",
+          "text": "鞘に付く、下緒を通す所。栗の形に似ることから。",
+          "match": [
+            "栗形"
+          ]
+        },
+        {
+          "id": "sageo",
+          "name": "下緒",
+          "reading": "さげお",
+          "text": "栗形に通すひも。鞘が帯から抜けないようにする。",
+          "match": [
+            "下緒"
+          ]
+        },
+        {
+          "id": "habaki",
+          "name": "鎺",
+          "reading": "はばき",
+          "text": "刀身の手元にはめる金具。鞘から抜け落ちにくくする。",
+          "match": [
+            "鎺"
+          ]
         }
       ]
     }

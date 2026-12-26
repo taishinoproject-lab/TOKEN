@@ -17,20 +17,8 @@ function noise(x: number, y: number, seed: number): number {
 }
 
 /** 起伏。値が1進むごとに、木目の線が1本入る */
-const itame: Field = (x, y) => y / 13 + 2.5 * noise(x / 190, y / 60, 7) + 1.1 * noise(x / 86, y / 32, 19) + 0.16 * noise(x / 22, y / 11, 3);
-/** 杢目の渦の中心と大きさ */
-const KNOTS = [[92, 74, 40], [262, 128, 46], [418, 62, 41], [574, 126, 47], [728, 68, 42], [858, 132, 40]] as const;
-
 export const HADA_FIGURES = {
-  itame,
-  mokume: (x, y) =>
-    itame(x, y) * 0.42 +
-    KNOTS.reduce((sum, [cx, cy, r]) => {
-      const d = Math.hypot((x - cx) / 1.55, y - cy) / r + 0.07 * noise(x / 34, y / 26, 31);
-      return sum + 4.6 * Math.exp(-d * d * 1.1);
-    }, 0),
   masame: (x, y) => y / 9.5 + 0.9 * noise(x / 330, y / 60, 5) + 0.18 * noise(x / 80, y / 12, 11),
-  ayasugi: (x, y) => (y + 19 * Math.sin(x / 42 + 0.4 * noise(x / 160, y / 90, 2))) / 12 + 0.4 * noise(x / 90, y / 26, 23),
   nashiji: () => 0,
 } satisfies Record<string, Field>;
 

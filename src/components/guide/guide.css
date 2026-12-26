@@ -1,7 +1,4 @@
 /* 刀の基礎知識（/guide、D-038）。文章の体裁は styles/doc.css。 */
-.guide {
-  --g-ji: color-mix(in srgb, var(--color-ink-2) 38%, var(--color-bg));
-}
 .guide h2,
 .guide h3 {
   scroll-margin-top: 72px;
@@ -13,128 +10,10 @@
   margin: 0;
 }
 
-/* 目次 */
-.g-toc {
-  margin-top: 40px;
-  border-top: 1px solid var(--color-ink);
-}
-.g-toc ol {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  counter-reset: toc;
-}
-.g-toc li {
-  margin: 0;
-  max-width: none;
-}
-.g-toc li {
-  border-bottom: 1px solid var(--color-line);
-}
-.guide .g-toc a {
-  display: flex;
-  align-items: center;
-  min-height: 48px;
-  font-size: var(--text-callout);
-  font-weight: 600;
-  text-decoration: none;
-  counter-increment: toc;
-}
-.guide .g-toc a:hover {
-  text-decoration: underline;
-}
-.g-toc a::before {
-  content: counter(toc);
-  width: 1.8em;
-  font-size: var(--text-footnote);
-  font-weight: 400;
-  color: var(--color-ink-2);
-}
-
-/* 略図 */
-.guide svg {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.guide svg .ji {
-  fill: var(--g-ji);
-}
-.guide svg .ha {
-  fill: var(--color-bg);
-}
-.guide svg .nakago {
-  fill: var(--color-fill);
-  stroke: var(--color-ink);
-  stroke-width: 1.2;
-}
-.guide svg .hole {
-  fill: var(--color-bg);
-  stroke: var(--color-ink);
-}
-.guide svg .line {
-  fill: none;
-  stroke: var(--color-ink);
-  stroke-width: 1;
-}
-.guide svg .thin {
-  stroke-width: 0.7;
-}
-.guide svg .edge {
-  stroke-width: 1.3;
-}
-.guide svg .chord {
-  fill: none;
-  stroke: var(--color-ink-2);
-  stroke-dasharray: 3 3;
-}
-.guide svg .lead {
-  fill: none;
-  stroke: var(--color-alert);
-  stroke-width: 0.8;
-}
-.guide svg .dot {
-  fill: var(--color-alert);
-}
-.guide svg .name {
-  font-family: var(--font-sans);
-  font-size: 16px;
-  font-weight: 700;
-  fill: var(--color-ink);
-}
-.guide svg .yomi {
-  font-family: var(--font-sans);
-  font-size: 12px;
-  fill: var(--color-ink-2);
-}
-.guide .g-parts {
-  max-width: 400px;
-  margin: 16px auto 0;
-}
-.g-parts-wrap {
-  padding: 8px 0;
-}
-@media (min-width: 720px) {
-  .g-parts-wrap {
-    display: grid;
-    grid-template-columns: 340px minmax(0, 1fr);
-    gap: 48px;
-    align-items: center;
-  }
-}
-.g-facing {
-  display: grid;
-  gap: 12px;
-  max-width: 460px;
-  margin-top: 12px;
-}
 .guide figcaption {
   margin-top: 4px;
   font-size: var(--text-footnote);
   line-height: 1.6;
-}
-.g-facing figcaption b {
-  margin-right: 0.8em;
 }
 
 /* 言葉と説明の一覧 */
@@ -293,57 +172,12 @@
   line-height: 1.5;
 }
 
-/* 見どころに出てくる言葉（用語集、D-073）。分野ごとに畳める */
-.g-words {
-  border-bottom: 1px solid var(--color-line);
-}
-.g-words[id] {
-  scroll-margin-top: 72px;
-}
-.g-words > summary {
-  display: grid;
-  grid-template-columns: 1.4em minmax(0, 1fr);
-  align-items: baseline;
-  padding: 16px 0;
-  cursor: pointer;
-  list-style: none;
-}
-.g-words > summary::-webkit-details-marker {
-  display: none;
-}
-.g-words > summary::before {
-  content: "＋";
-}
-.g-words[open] > summary::before {
-  content: "－";
-}
-.g-words > summary small {
-  grid-column: 2;
-  font-size: var(--text-footnote);
-  line-height: 1.6;
-  color: var(--color-ink-2);
-}
-.g-words[open] > summary small {
-  display: none;
-}
-.guide .g-words h3 {
-  display: inline;
-  margin: 0;
-}
-.guide .g-words h3 span {
-  margin-left: 0.6em;
-  font-size: var(--text-footnote);
-  font-weight: 400;
-  color: var(--color-ink-2);
-}
-.g-words .g-lead {
-  margin: 0 0 8px;
-}
+/* 用語集（D-073） */
 .g-terms {
   margin: 0 0 8px;
 }
 .g-terms > div {
-  padding: 16px 0;
+  padding: 12px 0 10px;
   border-top: 1px solid var(--color-line);
   scroll-margin-top: 72px;
 }
@@ -373,24 +207,186 @@
   background: #000;
 }
 .g-terms figure {
-  margin-top: 10px;
+  margin-block: 6px;
 }
-.g-terms figcaption,
 .g-terms .g-eg {
-  margin-top: 0;
   font-size: var(--text-footnote);
   color: var(--color-ink-2);
 }
-.g-terms figcaption a,
-.g-terms .g-eg a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
+.g-eg a {
+  padding-block: 6px;
 }
 @media (min-width: 720px) {
   .g-terms {
     display: grid;
     grid-template-columns: 1fr 1fr;
     column-gap: 40px;
+  }
+}
+.g-plain dt small {
+  margin-left: 0;
+}
+.g-plain > div {
+  scroll-margin-top: 72px;
+}
+.g-plain > div:target {
+  box-shadow: inset 0 -2px 0 var(--color-ink);
+}
+.g-plain .g-eg {
+  margin-left: 0.6em;
+  color: var(--color-ink-2);
+}
+
+/* 畳める欄（D-076） */
+.g-group {
+  margin: 40px 0 0;
+  font-size: var(--text-footnote);
+  color: var(--color-ink-2);
+}
+.g-fold {
+  border-bottom: 1px solid var(--color-line);
+  scroll-margin-top: 72px;
+}
+.g-fold > summary {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) 1.2em;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 0;
+  cursor: pointer;
+  list-style: none;
+}
+.g-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.g-fold > summary::after {
+  content: "＋";
+}
+.g-fold[open] > summary::after {
+  content: "－";
+}
+.g-fold > summary img {
+  display: block;
+  width: 88px;
+  height: 56px;
+  object-fit: cover;
+  background: #000;
+}
+.g-fold > summary img.whole {
+  object-fit: contain;
+}
+.guide .g-fold > summary h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+.g-fold > summary small {
+  font-size: var(--text-footnote);
+  color: var(--color-ink-2);
+}
+.g-fold-in {
+  padding: 4px 0 32px;
+}
+.g-fold-in > span[id] {
+  display: block;
+  scroll-margin-top: 160px;
+}
+
+/* 名前つきの写真（D-076） */
+.g-photo {
+  position: relative;
+  margin-top: 12px;
+}
+.g-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.g-photo svg {
+  width: 100%;
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.g-photo {
+  --g-ink: #fff;
+  --g-sub: #c4c4c4;
+}
+.g-photo.on-pale {
+  --g-ink: #101418;
+  --g-sub: #2f3a42;
+}
+.guide .g-photo .name {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  fill: var(--g-ink);
+}
+.guide .g-photo .yomi {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  fill: var(--g-sub);
+}
+.guide .g-photo .lead {
+  fill: none;
+  stroke: var(--g-ink);
+  stroke-width: 0.7;
+}
+.guide .g-photo .dot {
+  fill: var(--color-alert);
+  stroke: #fff;
+  stroke-width: 0.6;
+}
+.guide .g-photo .chord {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 0.8;
+  stroke-dasharray: 3 3;
+}
+.guide .g-photo .depth {
+  stroke: var(--color-alert);
+  stroke-width: 1.4;
+}
+.g-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 8px;
+}
+.g-sugata figure {
+  margin-top: 12px;
+}
+.g-sugata img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.g-sugata figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.8em;
+}
+.g-sugata figcaption span {
+  color: var(--color-ink-2);
+}
+@media (min-width: 720px) {
+  .g-photo,
+  .g-sugata {
+    max-width: 600px;
+  }
+  .g-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 12px;
+    align-items: start;
+  }
+  .g-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 40px;
+  }
+  .g-pair {
+    max-width: 480px;
   }
 }
