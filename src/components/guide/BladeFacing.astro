@@ -1,35 +1,35 @@
 ---
-// 太刀と刀の、展示の向きの違い（D-038）。刃が下なら太刀、上なら刀。
-import { bladeFigure } from "../../lib/blade-figure";
+// 太刀と刀の、展示の向きの違い（D-038、D-076）。刃が下なら太刀、上なら刀。登録済みの写真を、そのままの向きで使う。
+import { Image } from "astro:assets";
+import { getEntry } from "astro:content";
+import { swordImageAsset } from "../../lib/sword-images";
 
-const f = bladeFigure({ x: 34, top: 0, length: 220, sori: 12, width: 20, tang: 56 });
-const figures = [
-  { id: "tachi", name: "太刀", note: "刃が下向き", flip: true },
-  { id: "katana", name: "刀・脇指・短刀", note: "刃が上向き", flip: false },
-];
+const rows = await Promise.all(
+  [
+    { id: "daihannya-nagamitsu", kind: "太刀", note: "刃が下向き" },
+    { id: "ishida-masamune", kind: "刀・脇指・短刀", note: "刃が上向き" },
+  ].map(async (r) => {
+    const sword = (await getEntry("swords", r.id))?.data;
+    if (!sword?.image) throw new Error(`向きの例の刀に、写真がありません: ${r.id}`);
+    return { ...r, name: sword.go, image: swordImageAsset(sword.image) };
+  }),
+);
 ---
 
-<div class="g-facing">
+<div class="g-sugata">
   {
-    figures.map(({ id, name, note, flip }) => (
+    rows.map((r) => (
       <figure>
-        {/* 切先を右に向ける。太刀は上下を裏返す */}
-        <svg viewBox="0 0 300 56" role="img" aria-label={`${name}の展示の向きの略図。${note}`}>
-          <g transform={flip ? "translate(0 56) scale(1 -1)" : undefined}>
-            <g transform="translate(290 4) rotate(90)">
-              <path class="ji" d={f.blade} />
-              <path class="ha" d={f.haArea} />
-              <path class="line" d={f.hamon} />
-              <path class="line edge" d={f.blade} />
-              <path class="nakago" d={f.tang} />
-            </g>
-          </g>
-        </svg>
+        <Image src={r.image} alt={`${r.name}の刀身。${r.note}`} widths={[670, 1340]} sizes="(min-width: 720px) 600px, calc(100vw - 40px)" />
         <figcaption>
-          <b>{name}</b>
-          {note}
+          <b>{r.kind}</b>
+          {r.note}
+          <a href={`/swords/${r.id}`}>{r.name}</a>
         </figcaption>
       </figure>
     ))
   }
+  <p class="small">
+    写真は、<a href="https://colbase.nich.go.jp/" rel="noopener noreferrer" target="_blank">出典：ColBase（https://colbase.nich.go.jp/）</a>を加工して作成。
+  </p>
 </div>

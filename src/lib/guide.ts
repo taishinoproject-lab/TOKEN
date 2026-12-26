@@ -3,7 +3,7 @@
 import type { Sword } from "./schema";
 
 /** 出典のページを最後に確認した日 */
-export const GUIDE_CHECKED_AT = "2026-12-25";
+export const GUIDE_CHECKED_AT = "2026-12-26";
 
 export const GUIDE_SOURCES = {
   kyohakuPoints: {
@@ -75,6 +75,11 @@ export const GUIDE_SOURCES = {
   bunkaMotoshige: { label: "文化遺産オンライン「刀」（元重。片落ち互の目）", url: "https://online.bunka.go.jp/heritages/detail/568422" },
   emuseumMitsutada: { label: "e国宝「刀 無銘光忠」（蛙子丁子、足・葉、金筋、映り）", url: "https://emuseum.nich.go.jp/detail?content_base_id=100462" },
   bunkaYoshimitsu: { label: "文化遺産オンライン「短刀 銘 吉光」（素剣、護摩箸）", url: "https://online.bunka.go.jp/heritages/detail/526294" },
+  meihakuParts: { label: "名古屋刀剣博物館「刀剣の部位について」", url: "https://www.meihaku.jp/sword-basic/touken-parts/" },
+  fukuokaTosogu: { label: "福岡市博物館「福岡藩士伝来・刀と槍の装具展」", url: "https://museum.city.fukuoka.jp/sp/exhibition/528/" },
+  meihakuTosogu: { label: "名古屋刀剣博物館「刀装具の解説」", url: "https://www.meihaku.jp/sword-basic/tousougu/" },
+  meihakuTosoWords: { label: "名古屋刀剣博物館「刀装」の用語", url: "https://www.meihaku.jp/sword-vocabulary/equipment/" },
+  colbaseKoshirae: { label: "ColBase「沃懸地葵紋蒔絵螺鈿打刀」（太刀 銘 助真の拵）", url: "https://colbase.nich.go.jp/collection_items/tnm/F-19985-2?locale=ja" },
   gifuTerms: { label: "岐阜県「刀剣用語」", url: "https://www.pref.gifu.lg.jp/page/4048.html" },
 } as const satisfies Record<string, { label: string; url: string }>;
 
@@ -99,6 +104,8 @@ export const guideHref = (term: keyof typeof GUIDE_TERMS): string => `/guide#${G
  */
 export const GUIDE_EXAMPLES = {
   "mikazuki-munechika": { go: "三日月宗近", blade_type: "太刀", mei: "三条", mei_kind: "銘", designation: "国宝" },
+  "daihannya-nagamitsu": { go: "大般若長光", blade_type: "太刀", mei: "長光", mei_kind: "銘", designation: "国宝" },
+  "sukezane-tachi-1": { go: null, blade_type: "太刀", mei: "助真", designation: "国宝" },
   "koryu-kagemitsu": { go: "小龍景光", blade_type: "太刀", mei: "備前国長船住景光／元亨二年五月日", mei_kind: "銘" },
   "ishida-masamune": { go: "石田正宗", mei_kind: "無銘", basis: "極め" },
   "jo-izumi-masamune": { go: "城和泉正宗", mei_kind: "金象嵌銘", basis: "極め", designation: "国宝" },

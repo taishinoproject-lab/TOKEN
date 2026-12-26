@@ -13,13 +13,22 @@ const photoSchema = z.strictObject({
   /** 切り出した所で、白として扱う明るさ（0〜255）。暗い写真では小さくする */
   white: z.int().optional(),
 });
+/** 登録していない刀の写真。公式の解説がその用語を挙げ、利用条件を確かめたものだけ（D-076） */
+const outsideSchema = z.strictObject({
+  title: z.string(),
+  holder: z.string(),
+  url: z.url(),
+  license: z.enum(["colbase", "public-domain"]),
+});
 const termSchema = z.strictObject({
   id: z.string().regex(/^[a-z]+(-[a-z]+)*$/),
   name: z.string(),
   reading: z.string().regex(/^[ぁ-ん]+$/),
   text: z.string(),
-  match: z.array(z.string().min(1)).min(1),
+  /** 刀のページでリンクにする言葉。「鞘」「柄」のように、ふつうの言葉と紛れるものは空にする */
+  match: z.array(z.string().min(1)),
   photo: photoSchema.optional(),
+  outside: outsideSchema.optional(),
   /** 計算で描いた略図がある（scripts/glossary/hada.ts） */
   figure: z.literal(true).optional(),
   /** 写真の代わりに案内する、例の刀 */
@@ -36,6 +45,7 @@ const groupSchema = z.strictObject({
 
 export type GlossaryTerm = z.infer<typeof termSchema>;
 export const GLOSSARY_GROUPS = z.array(groupSchema).parse(data.groups);
+export type GlossaryGroupId = "hamon" | "hataraki" | "jihada" | "jimon" | "horimono" | "tosogu";
 export const GLOSSARY: readonly GlossaryTerm[] = GLOSSARY_GROUPS.flatMap((g) => g.terms);
 
 /** 用語の説明の場所（/guide の中の ID）。刀のページからリンクするので、変えない */

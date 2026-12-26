@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import swords from "../../data/swords.json";
-import { bladeFigure } from "./blade-figure";
+import { GUIDE_PHOTOS } from "./guide-photos";
 import { GUIDE_EXAMPLES, GUIDE_SOURCES, GUIDE_TERMS, guideHref } from "./guide";
 
 const page = readFileSync(new URL("../pages/guide.astro", import.meta.url), "utf8");
@@ -32,27 +32,21 @@ describe("刀の基礎知識（D-038）", () => {
 
   it("用語の見出しのIDは、すべて本文にある", () => {
     expect(guideHref("attribution")).toBe("/guide#term-attribution");
-    for (const key of Object.keys(GUIDE_TERMS)) expect(page + glossary, key).toContain(`id={GUIDE_TERMS.${key}}`);
+    for (const key of Object.keys(GUIDE_TERMS)) expect(page, key).toMatch(new RegExp(`(id=\\{|aliases=\\{\\[)GUIDE_TERMS\\.${key}\\b`));
+    // 前からあるリンク先（D-076 で欄の中に残した）
+    expect(page).toContain('aliases={["points"]}');
   });
 });
 
-describe("bladeFigure（刀の略図の座標）", () => {
-  const f = bladeFigure({ x: 100, top: 10, length: 400, sori: 20, width: 40, tang: 100 });
-
-  it("切先と棟区は同じ縦の線の上にあり、中ほどで反りの分だけ離れる", () => {
-    expect(f.at.mune(0)).toEqual({ x: 100, y: 10 });
-    expect(f.at.mune(1)).toEqual({ x: 100, y: 410 });
-    expect(f.at.mune(0.5).x).toBe(80);
-  });
-
-  it("刃・刃文・鎬・棟が、左からこの順に並ぶ", () => {
-    for (const t of [0.15, 0.3, 0.5, 0.75, 1]) {
-      const xs = [f.at.ha(t).x, f.at.hamon(t).x, f.at.shinogi(t).x, f.at.mune(t).x];
-      expect(xs).toEqual([...xs].sort((a, b) => a - b));
+describe("名前つきの写真（D-076）", () => {
+  it("名前と引き出し線は、図の中に収まっている", () => {
+    for (const [id, { box, units, labels }] of Object.entries(GUIDE_PHOTOS)) {
+      const [x, y, w, h] = box;
+      const height = (h * units) / w;
+      for (const { text, to, at } of labels) {
+        expect(to[0] >= x && to[0] <= x + w && to[1] >= y && to[1] <= y + h, `${id} ${text}`).toBe(true);
+        expect(at[0] >= 0 && at[0] <= units && at[1] >= 22 && at[1] <= height - 3, `${id} ${text}`).toBe(true);
+      }
     }
-  });
-
-  it("パスに数値でない値が入らない", () => {
-    for (const d of [f.blade, f.haArea, f.hamon, f.shinogi, f.yokote, f.tang, f.chord]) expect(d).not.toMatch(/NaN|undefined/);
   });
 });

@@ -1,0 +1,55 @@
+---
+// 名前つきの写真（D-076）。写真の上に、引き出し線と名前を重ねる。切り出す所と名前は src/lib/guide-photos.ts。
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import { GUIDE_PHOTOS, type GuidePhoto, type GuidePhotoId } from "../../lib/guide-photos";
+
+interface Props {
+  id: GuidePhotoId;
+}
+const { id } = Astro.props;
+const photo: GuidePhoto = GUIDE_PHOTOS[id];
+const files = import.meta.glob<{ default: ImageMetadata }>("../../assets/guide/*.jpg", { eager: true });
+const file = files[`../../assets/guide/${id}.jpg`];
+if (!file) throw new Error(`名前つきの写真がありません（npm run glossary）: ${id}`);
+
+const [bx, by, bw, bh] = photo.box;
+const k = photo.units / bw;
+const height = bh * k;
+const at = ([x, y]: readonly [number, number]) => [(x - bx) * k, (y - by) * k] as const;
+/** 引き出し線は、名前の、指す所に近い側から出す */
+const lines = photo.labels.map((l) => {
+  const [x, y] = at(l.to);
+  const [lx, ly] = l.at;
+  const from = l.anchor === "end" ? lx - 14 : l.anchor === "start" ? lx + 14 : lx;
+  return { ...l, x, y, from, fromY: y > ly ? ly + 5 : ly - 25 };
+});
+// 刃長と反りを示す線は、全体の写真にだけ引く
+const chord = id === "blade-whole" ? { a: at([503, 203]), b: at([2707, 112]), top: at([1500, 162]), mune: at([1500, 251]) } : null;
+---
+
+<div class:list={["g-photo", photo.fill === "black" ? "on-black" : "on-pale"]}>
+  <Image src={file.default} alt={photo.alt} widths={[photo.units * 2, photo.units * 4]} sizes={photo.units > 200 ? "(min-width: 720px) 420px, calc(100vw - 40px)" : "(min-width: 720px) 200px, 46vw"} />
+  <svg viewBox={`0 0 ${photo.units} ${height}`} aria-hidden="true">
+    {chord && (
+      <>
+        <path class="chord" d={`M${chord.a.join(" ")}L${chord.b.join(" ")}`} />
+        <path class="depth" d={`M${chord.top.join(" ")}L${chord.mune.join(" ")}`} />
+      </>
+    )}
+    {
+      lines.map((l) => (
+        <>
+          <path class="lead" d={`M${l.from} ${l.fromY}L${l.x} ${l.y}`} />
+          <circle class="dot" cx={l.x} cy={l.y} r="1.8" />
+          <text class="name" x={l.at[0]} y={l.at[1]} text-anchor={l.anchor ?? "middle"}>
+            {l.text}
+          </text>
+          <text class="yomi" x={l.at[0]} y={l.at[1] - 14} text-anchor={l.anchor ?? "middle"}>
+            {l.reading}
+          </text>
+        </>
+      ))
+    }
+  </svg>
+</div>
