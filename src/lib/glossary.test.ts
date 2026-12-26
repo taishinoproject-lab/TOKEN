@@ -51,9 +51,9 @@ describe("見どころの用語のリンク（D-074）", () => {
     }
   });
 
-  it("膝丸の刃文は、丁子と互の目がリンクになる", () => {
-    const text = swords.find((s) => s.id === "hizamaru")!.highlights!.find((h) => h.part === "刃文")!.text;
-    expect(terms(text)).toEqual(["丁子→choji", "互の目→gunome"]);
+  it("膝丸の見どころは、丁子・互の目・板目・映りがリンクになる", () => {
+    const text = swords.find((s) => s.id === "hizamaru")!.highlights!.map((h) => h.text).join("");
+    expect(terms(text)).toEqual(["丁子→choji", "互の目→gunome", "板目→itame", "映り→utsuri"]);
   });
 
   it("長い言葉を先に拾い、同じ用語は1回だけリンクにする", () => {

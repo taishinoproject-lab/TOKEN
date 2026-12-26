@@ -2,7 +2,6 @@
 // 刀の読み物（D-051）：評価と見どころ、または逸話（言い伝えや、持ち主との話）。文の終わりに、出典の欄の番号を付ける。
 import SourceRefs from "./SourceRefs.astro";
 import { glossaryHref, splitTerms } from "../lib/glossary";
-import { guideHref } from "../lib/guide";
 import type { Sword } from "../lib/schema";
 
 interface Props {
@@ -13,7 +12,9 @@ const { sword, part } = Astro.props;
 const { highlights = [], episodes = [], reputation } = sword;
 // 専門用語は、基礎知識の説明へのリンクにする（D-074）。同じ用語は、このページのはじめの1回だけ
 const linked = new Set<string>();
-const readings = highlights.map((h) => ({ ...h, parts: splitTerms(h.text, linked) }));
+const readings = highlights.map((h) => splitTerms(h.text, linked));
+/** 出典の番号は、文章の終わりにまとめる */
+const highlightUrls = [...new Set(highlights.flatMap((h) => h.source_urls))];
 ---
 
 {
@@ -29,18 +30,11 @@ const readings = highlights.map((h) => ({ ...h, parts: splitTerms(h.text, linked
       )}
       {highlights.length > 0 && (
         <>
-          <dl class="highlights">
-            {readings.map((h) => (
-              <div>
-                <dt>{h.part}</dt>
-                <dd>
-                  {h.parts.map((p) => (p.termId ? <a class="term" href={glossaryHref(p.termId)}>{p.text}</a> : p.text))}<SourceRefs sources={sword.sources} urls={h.source_urls} />
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <p class="highlights">
+            {readings.flat().map((p) => (p.termId ? <a class="term" href={glossaryHref(p.termId)}>{p.text}</a> : p.text))}<SourceRefs sources={sword.sources} urls={highlightUrls} />
+          </p>
           <p class="note-line">
-            {linked.size > 0 && "点線の言葉を押すと、説明を見られます。"}姿・刃文・地鉄の見方は<a href="/guide#points">刀の基礎知識</a>、ほかの用語は<a href={guideHref("words")}>見どころに出てくる言葉</a>へ。
+            {linked.size > 0 && "点線の言葉を押すと、説明を見られます。"}<a href="/guide">刀の基礎知識</a>
           </p>
         </>
       )}

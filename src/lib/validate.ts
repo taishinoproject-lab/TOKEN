@@ -295,6 +295,10 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
     for (const url of new Set(cited.flatMap((c) => c.source_urls))) {
       if (!sourceUrlSet.has(url)) errors.push({ ...at, message: `読み物の source_urls "${url}" が、sources にありません（D-051）` });
     }
+    // 見どころは、ひと続きの短い文章（D-075）。文ごとに「。」で終え、全体で180字まで
+    const lead = (sword.highlights ?? []).map((h) => h.text);
+    if (lead.some((t) => !t.endsWith("。"))) errors.push({ ...at, message: "見どころ（highlights）の文は、「。」で終えてください（D-075）" });
+    if (lead.join("").length > 180) errors.push({ ...at, message: "見どころ（highlights）は、全体で180字までにしてください（D-075）" });
     // 公開についての案内（D-056）：根拠の URL は sources にあるものだけ
     for (const url of new Set(sword.access_note?.source_urls)) {
       if (!sourceUrlSet.has(url)) errors.push({ ...at, message: `公開についての案内（access_note）の source_urls "${url}" が、sources にありません（D-056）` });

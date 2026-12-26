@@ -145,9 +145,8 @@ export type SwordImage = z.infer<typeof swordImageSchema>;
 
 // 刀の読み物（D-051）。source_urls は、同じ刀の sources にある URL で書く
 const sourceUrls = z.array(httpUrl).min(1);
-/** 会場での見どころ。part は「刃文」「姿」「彫刻」など */
+/** 会場での見どころ。順につなげると1つの短い文章になる（D-075）。出典は文ごとに持つ */
 export const highlightSchema = z.strictObject({
-  part: z.string().min(1).max(8),
   text: z.string().min(1).max(90),
   source_urls: sourceUrls,
 });
@@ -214,7 +213,7 @@ export const swordSchema = z.strictObject({
   holder_text: z.string().min(1),
   story: z.string().optional(),
   provenance: z.string().optional(),
-  highlights: z.array(highlightSchema).min(1).max(5).optional(),
+  highlights: z.array(highlightSchema).min(1).max(6).optional(),
   episodes: z.array(episodeSchema).min(1).max(2).optional(),
   reputation: reputationSchema.optional(),
   access_note: accessNoteSchema.optional(),
