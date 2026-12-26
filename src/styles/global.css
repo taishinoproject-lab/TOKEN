@@ -1938,22 +1938,9 @@
   }
   .highlights {
     margin: 0;
-  }
-  .highlights > div {
-    display: grid;
-    grid-template-columns: 5em minmax(0, 1fr);
-    gap: 0 16px;
     padding: 12px 0;
     border-bottom: 1px solid var(--color-line);
-  }
-  .highlights dt {
-    font-size: var(--text-footnote);
-    line-height: 1.96;
-    color: var(--color-ink-2);
-  }
-  .highlights dd {
-    margin: 0;
-    font-size: var(--text-callout);
+    line-height: 1.9;
   }
   /* 見どころの専門用語（D-074）。ふつうのリンクと見分けられるように、下線を点線にする */
   .highlights a.term {

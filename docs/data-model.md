@@ -181,7 +181,7 @@ interface Sword {
   holder_text: string;          // 所蔵者の表示用文字列: "東京国立博物館", "個人蔵"
   story?: string;               // 号の由来など
   provenance?: string;          // 伝来
-  highlights?: { part: string; text: string; source_urls: string[] }[];  // 見どころ（D-051）。1〜3項目、各90字まで
+  highlights?: { text: string; source_urls: string[] }[];  // 見どころ（D-051、D-075）。順につなげて1つの文章にする。全体で180字まで
   episodes?: { text: string; source_urls: string[] }[];                   // 逸話（言い伝えや、持ち主との話。D-051）。2つまで、各200字まで
   reputation?: { kind: "title" | "praise"; text: string; source_urls: string[] };  // 呼ばれ方か評価（D-051）。praise は2サイト以上の出典が必要
   access_note?: { text: string; source_urls: string[] };  // 公開についての短い案内（D-056）。60字まで。展示の予定がないときだけ出す
