@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { groupNearby, mapPins, pinsByRegion, sessionLines, toMapData, toMapVenue } from "./map-data";
+import { areaFilterSearch, groupNearby, mapPins, parseAreaFilter, pinsByPrefecture, pinsByRegion, sessionLines, toMapData, toMapVenue } from "./map-data";
 import type { Exhibition, Venue } from "./schema";
 
 const venue = (id: string, confidence: Venue["confidence"] = "confirmed"): Venue => ({
@@ -184,6 +184,30 @@ describe("pinsByRegion（館の一覧の地方ごとの欄）", () => {
   it("分けたあとも、館の数は変わらない", () => {
     const pins = mapPins(data, buildToday);
     expect(pinsByRegion(pins).flatMap((g) => g.pins)).toHaveLength(pins.length);
+  });
+
+  it("地方の中を、都道府県ごとに北から順に分ける。館のない県は出さず、館の数は変わらない", () => {
+    const chubu = [at("aichi1", "愛知県"), at("nagano", "長野県"), at("aichi2", "愛知県")];
+    const pins = mapPins(toMapData(chubu, chubu.map((v) => exhibition(`x-${v.id}`, v.id, "2026-10-01", "2026-12-31")), buildToday), buildToday);
+    const groups = pinsByPrefecture(pinsByRegion(pins)[0].pins);
+    expect(groups.map((g) => [g.prefecture.name, g.pins.map((p) => p.venue.id)])).toEqual([
+      ["長野県", ["nagano"]],
+      ["愛知県", ["aichi1", "aichi2"]],
+    ]);
+  });
+});
+
+describe("館の一覧の絞り込みと URL", () => {
+  it("県を選ぶと、地方も決まる。知らない値は無視する", () => {
+    expect(parseAreaFilter("?pref=nagano")).toEqual({ region: "chubu", prefecture: "nagano" });
+    expect(parseAreaFilter("?area=chubu")).toEqual({ region: "chubu" });
+    expect(parseAreaFilter("?area=x&pref=y")).toEqual({});
+  });
+  it("書いた URL から、同じ絞り込みに戻る。ほかの項目は残す", () => {
+    for (const filter of [{}, { region: "chubu" }, { region: "chubu", prefecture: "nagano" }]) {
+      expect(parseAreaFilter(areaFilterSearch(filter, "?area=kanto"))).toEqual(filter);
+    }
+    expect(areaFilterSearch({}, "?pref=nagano&a=1")).toBe("?a=1");
   });
 });
 

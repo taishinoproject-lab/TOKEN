@@ -1,7 +1,7 @@
 // 地図と、その下の館の一覧に渡すデータの組み立て（T-206）。
 // ビルド時に必要な項目だけに絞って埋め込み（toMapData）、ブラウザで今日の日付を使ってピンを決め直す（mapPins）。
 import { daysBetween, formatDotDate, OPEN_END_LABEL, weekdayJa, type IsoDate } from "./date";
-import { findPrefecture, prefectureOrder, REGIONS, type Region } from "./regions";
+import { findPrefecture, PREFECTURES, prefectureOrder, REGIONS, type Prefecture, type Region } from "./regions";
 import type { Exhibition, Venue } from "./schema";
 import { compareEndDates, exhibitionStatus } from "./status";
 
@@ -139,6 +139,45 @@ export function pinsByRegion(pins: readonly MapPin[]): PinRegion[] {
     region,
     pins: sorted.filter((pin) => findPrefecture(pin.venue.prefecture)?.region === region.slug),
   })).filter((g) => g.pins.length > 0);
+}
+
+export interface PinPrefecture {
+  prefecture: Prefecture;
+  pins: MapPin[];
+}
+
+/** 1つの地方の館を、都道府県ごとに分ける。北から南の順。館のない都道府県は返さない。館の順は変えない */
+export function pinsByPrefecture(pins: readonly MapPin[]): PinPrefecture[] {
+  return PREFECTURES.map((prefecture) => ({
+    prefecture,
+    pins: pins.filter((pin) => pin.venue.prefecture === prefecture.name),
+  })).filter((g) => g.pins.length > 0);
+}
+
+/** 館の一覧の絞り込み（D-077）。値は regions.ts の slug。都道府県だけを選ぶことはなく、必ず地方と組にする */
+export interface AreaFilter {
+  region?: string;
+  prefecture?: string;
+}
+
+/** URL の「?pref=nagano」「?area=chubu」を読む。知らない値は無視する */
+export function parseAreaFilter(search: string): AreaFilter {
+  const params = new URLSearchParams(search);
+  const prefecture = PREFECTURES.find((p) => p.slug === params.get("pref"));
+  if (prefecture) return { region: prefecture.region, prefecture: prefecture.slug };
+  const region = REGIONS.find((r) => r.slug === params.get("area"));
+  return region ? { region: region.slug } : {};
+}
+
+/** 絞り込みを URL に書く。都道府県が決まれば地方も決まるので、どちらか1つだけを書く。ほかの項目は変えない */
+export function areaFilterSearch(filter: AreaFilter, currentSearch: string): string {
+  const params = new URLSearchParams(currentSearch);
+  params.delete("area");
+  params.delete("pref");
+  if (filter.prefecture) params.set("pref", filter.prefecture);
+  else if (filter.region) params.set("area", filter.region);
+  const text = params.toString();
+  return text ? `?${text}` : "";
 }
 
 /**
