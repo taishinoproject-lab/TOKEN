@@ -5,6 +5,7 @@ import { ExhibitionIndexView, type IndexExhibition } from "./ExhibitionIndex";
 import { ExhibitionInfoView, type ExhibitionInfoData } from "./ExhibitionInfo";
 import ExhibitionStatusLabel from "./ExhibitionStatusLabel";
 import { NOW_LIMIT, NowOnDisplayView, type NowExhibition, type NowSword } from "./NowOnDisplay";
+import { VenueListView } from "./map/VenueList";
 import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
 import { LostAnswer, LostNames, NotFound, PrefectureSection, SwordItem, VenueLinks, VenueSection } from "./Search";
@@ -1046,5 +1047,36 @@ describe("館の実用情報（D-040）", () => {
     expect(html).toContain("最終確認日：2026年12月22日");
     expect(html).toContain("https://example.com/faq");
     expect(renderToStaticMarkup(<VenueGuide venue={{ verified_at: "2026-10-07" }} />)).toBe("");
+  });
+});
+
+describe("VenueListView（地図の下の館の一覧の絞り込み。D-077）", () => {
+  const venue = (id: string, prefecture: string) => ({ id, name: `${id}館`, prefecture, lat: 35, lng: 138, unverified: false });
+  const venues = [venue("n", "長野県"), venue("a", "愛知県"), venue("t", "東京都")];
+  const data = {
+    venues,
+    exhibitions: venues.map((v) => ({ id: `x-${v.id}`, title: `${v.id}展`, venue_id: v.id, start_date: "2026-12-01", end_date: "2027-01-31" })),
+  };
+  const render = (filter = {}) => renderToStaticMarkup(<VenueListView data={data} today="2026-12-27" filter={filter} />);
+  const names = (html: string) => [...html.matchAll(/\/venues\/(\w+)"/g)].map((m) => m[1]);
+
+  it("はじめは全館を出し、都道府県の段は出さない", () => {
+    expect(names(render())).toEqual(["t", "n", "a"]);
+    expect(render()).not.toContain("map-prefs");
+  });
+  it("地方を選ぶと、館のある県だけが下に並び、一覧もその地方だけになる", () => {
+    const html = render({ region: "chubu" });
+    expect(names(html)).toEqual(["n", "a"]);
+    expect(html).toContain('aria-label="中部地方の都道府県で絞り込む"');
+    expect(html).not.toContain("新潟県");
+  });
+  it("県を選ぶと、その県の館だけになる。見出しと重なる県名は、館名に添えない", () => {
+    const html = render({ region: "chubu", prefecture: "nagano" });
+    expect(names(html)).toEqual(["n"]);
+    expect(html).not.toContain("（長野県）");
+  });
+  it("館のない地方・県が指定されていたら、絞り込まない", () => {
+    expect(names(render({ region: "shikoku" }))).toHaveLength(3);
+    expect(names(render({ region: "chubu", prefecture: "gifu" }))).toEqual(["n", "a"]);
   });
 });
