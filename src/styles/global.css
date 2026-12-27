@@ -449,6 +449,53 @@
     text-decoration: underline;
     text-underline-offset: 0.28em;
   }
+  /* 場所の絞り込み。地方を押すと、その下に都道府県の段が出る（D-077、D-078）。選んでいる言葉は、太字に黒い線 */
+  .areas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+  }
+  .areas button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-ink);
+    font: inherit;
+    font-size: var(--text-callout);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .areas button span {
+    border-bottom: 1px solid var(--color-line);
+  }
+  .areas button:hover span {
+    border-bottom-color: var(--color-ink);
+  }
+  .areas button[aria-pressed="true"] span {
+    font-weight: 700;
+    border-bottom: 2px solid var(--color-ink);
+  }
+  .areas small {
+    font-size: var(--text-footnote);
+    font-weight: 400;
+    color: var(--color-ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+  .area-prefs {
+    margin-top: 8px;
+    padding-left: 16px;
+    border-left: 2px solid var(--color-ink);
+  }
+  /* JavaScript が動かないと押せないので、出さない。一覧はすべて読める */
+  @media (scripting: none) {
+    .areas {
+      display: none;
+    }
+  }
   /* 件数と並び順の1行。並び順は、いま選んでいる言葉だけを見せる */
   .sorts {
     display: flex;
@@ -1790,6 +1837,12 @@
   .notice + .ex-group {
     margin-top: 40px;
   }
+  .notice + .areas {
+    margin-top: 16px;
+  }
+  .areas + .ex-group {
+    margin-top: 32px;
+  }
   details.ex-ended {
     margin-top: 56px;
     border-top: 1px solid var(--color-ink);
@@ -1836,53 +1889,6 @@
   }
   .map-list {
     margin-top: 40px;
-  }
-  /* 館の一覧の絞り込み。地方を押すと、その下に都道府県の段が出る（D-077）。選んでいる言葉は、太字に黒い線 */
-  .map-areas {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 20px;
-  }
-  .map-areas button {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    min-height: 44px;
-    padding: 0;
-    border: 0;
-    background: none;
-    color: var(--color-ink);
-    font: inherit;
-    font-size: var(--text-callout);
-    white-space: nowrap;
-    cursor: pointer;
-  }
-  .map-areas button span {
-    border-bottom: 1px solid var(--color-line);
-  }
-  .map-areas button:hover span {
-    border-bottom-color: var(--color-ink);
-  }
-  .map-areas button[aria-pressed="true"] span {
-    font-weight: 700;
-    border-bottom: 2px solid var(--color-ink);
-  }
-  .map-areas small {
-    font-size: var(--text-footnote);
-    font-weight: 400;
-    color: var(--color-ink-2);
-    font-variant-numeric: tabular-nums;
-  }
-  .map-prefs {
-    margin-top: 8px;
-    padding-left: 16px;
-    border-left: 2px solid var(--color-ink);
-  }
-  /* JavaScript が動かないと押せないので、出さない。一覧はすべて読める */
-  @media (scripting: none) {
-    .map-areas {
-      display: none;
-    }
   }
   .map-list > section {
     margin-top: 32px;

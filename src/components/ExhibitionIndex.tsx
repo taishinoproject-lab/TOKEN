@@ -3,6 +3,7 @@
 // ビルド時の日付で描画したあと、ブラウザで今日の日付（日本時間）を使って分け直す。
 // 「あと○日」の表示は未決定のため出さない（system.md §5）。
 import { useEffect, useRef, useState } from "react";
+import { areaOptions, availableArea, inArea, type AreaFilter } from "../lib/area-filter";
 import { daysBetween, formatDotDate, todayJst, weekdayJa } from "../lib/date";
 import { groupExhibitions, type ExhibitionGroupKey } from "../lib/listing";
 import { meetableSwords, shortSwordNamesText, type FamousExhibits } from "../lib/news";
@@ -10,6 +11,8 @@ import type { Confidence, Exhibition } from "../lib/schema";
 import { exhibitionStatusView, formatSession } from "../lib/status-view";
 import { ENDING_SOON_EMPHASIS_DAYS } from "../lib/top-page";
 import type { ExhibitionStatus } from "../lib/status";
+import AreaFilterButtons from "./ui/AreaFilter";
+import { useAreaFilter } from "./ui/useAreaFilter";
 import ExList, { type ExListItem } from "./ui/ExList";
 import StatusBadge from "./ui/StatusBadge";
 
@@ -17,6 +20,8 @@ export interface IndexExhibition extends Pick<Exhibition, "id" | "start_date" | 
   title: string;
   /** 「刀剣博物館　東京都墨田区」のような会場の表示 */
   venueText: string;
+  /** 都道府県名。地方と都道府県での絞り込み（D-078）に使う（brief のとき） */
+  prefecture?: string;
   confidence: Confidence;
   /** 会期の下に添える行（刀匠ページでの出品物など） */
   notes?: string[];
@@ -39,6 +44,7 @@ interface Props {
    * 展覧会の一覧（/exhibitions）の短い形。1件を、題名・会場・会える有名な刀の3段までにする。
    * 日付は左の1列にまとめる（開催中は終わりの日、開催予定は始まりの日と終わりの日）。会期の行は、それと重なるので出さない。
    * 区分ごとに、はじめは5件だけ見せる。終了した展覧会は畳む（D-062）。
+   * 先頭に、地方と都道府県の絞り込みを置く（D-078）。
    */
   brief?: boolean;
 }
@@ -138,18 +144,34 @@ export function ExhibitionIndexView({
   brief = false,
   opened = [],
   onOpen,
+  area: areaProp = {},
+  onArea,
 }: Omit<Props, "buildToday"> & {
   today: string;
   /** 「すべて表示する」を押した区分（短い形のとき） */
   opened?: readonly ExhibitionGroupKey[];
   onOpen?: (key: ExhibitionGroupKey) => void;
+  /** 選んでいる地方・都道府県（短い形のとき） */
+  area?: AreaFilter;
+  onArea?: (area: AreaFilter) => void;
 }) {
-  const grouped = groupExhibitions(exhibitions, today, { endedLimit });
+  const all = groupExhibitions(exhibitions, today, { endedLimit });
+  // 件数は、終了した展覧会を除いて数える
+  const options = brief
+    ? areaOptions([...all.ongoing, ...all.permanent, ...all.upcoming].flatMap(({ exhibition }) => exhibition.prefecture ?? []))
+    : [];
+  const area = availableArea(options, areaProp);
+  const narrowed = area.region !== undefined;
+  const grouped = narrowed
+    ? groupExhibitions(exhibitions.filter((ex) => inArea(ex.prefecture, area)), today, { endedLimit })
+    : all;
   return (
     <>
+      <AreaFilterButtons options={options} filter={area} onFilter={onArea} />
       {groups.map((key) => {
         const list = grouped[key];
-        if (key === "permanent" && list.length === 0) return null;
+        // 場所で絞っているときは、当てはまるもののない区分を出さない
+        if ((key === "permanent" || narrowed) && list.length === 0) return null;
         const Heading = headingLevel === 2 ? "h2" : "h3";
         const headingId = `${idPrefix}-${key}`;
         const items = list.map(({ exhibition, status }) => toItem(exhibition, status, key, today, brief));
@@ -163,7 +185,8 @@ export function ExhibitionIndexView({
             </details>
           );
         }
-        const cut = brief && list.length >= FIRST_ITEMS + REST_MIN && !opened.includes(key);
+        // 場所で絞ったときは、もう短くなっているので区切らない
+        const cut = brief && !narrowed && list.length >= FIRST_ITEMS + REST_MIN && !opened.includes(key);
         return (
           <section key={key} className="ex-group" aria-labelledby={headingId} data-group={key}>
             <Heading id={headingId} className="cap">
@@ -195,6 +218,7 @@ const OPENED_KEY = "openExhibitionGroups";
 export default function ExhibitionIndex({ buildToday, ...rest }: Props) {
   const [today, setToday] = useState(buildToday);
   const [opened, setOpened] = useState<ExhibitionGroupKey[]>([]);
+  const [area, onArea] = useAreaFilter();
   const listRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     setToday(todayJst());
@@ -214,7 +238,7 @@ export default function ExhibitionIndex({ buildToday, ...rest }: Props) {
 
   return (
     <div ref={listRef}>
-      <ExhibitionIndexView {...rest} today={today} opened={opened} onOpen={onOpen} />
+      <ExhibitionIndexView {...rest} today={today} opened={opened} onOpen={onOpen} area={area} onArea={onArea} />
     </div>
   );
 }

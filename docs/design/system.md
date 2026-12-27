@@ -73,7 +73,7 @@
 - 専門用語のリンク（刀のページの見どころ、D-074）: 文字と同じ色に、点線の下線。押すと、基礎知識の用語集へ行く。
 - ボタン（`.btn`）: 細い線の四角。主ボタンだけ黒く塗る。押せる所の高さは 44px 以上。
 - 絞り込み: 四角い印と言葉。印が塗られていれば、選んでいる。
-- 場所の絞り込み（`.map-areas`、D-077）: 1つだけを選ぶので、四角い印は付けない。選んでいる言葉は、太字に黒い線。地方を選ぶと、下に都道府県の段が出る。
+- 場所の絞り込み（`.areas`、D-077、D-078）: 1つだけを選ぶので、四角い印は付けない。選んでいる言葉は、太字に黒い線。地方を選ぶと、下に都道府県の段が出る。
 - 切り替え（`.seg`）: 言葉を並べ、いまのページの下に線を引く。
 - 畳む欄: 「＋」と短い見出し（開くと「－」）。押せる高さは 44px。出典・カレンダー・館のお知らせ・基礎知識の出典で、同じ形にそろえる。終了した展覧会も同じ。
 - 並び順: 選んでいる言葉だけを見せる選択欄（`.sorts`）。
@@ -107,7 +107,8 @@
 | トップの刀の欄（いま会える刀〔5件まで〕 → これから会える刀〔3件まで〕 → 写真で見る刀〔3件〕 → 展覧会への入口の1行）。刀の単位でまとめ、展覧会の一覧は置かない（D-054） | `.cat` `.photo-cards` | `TopSwords.tsx` `NowOnDisplay.tsx` `display-row.tsx` |
 | 展覧会の一覧（左に日付、下の線が残りの日数） | `.ex-list` | `ui/ExList.tsx` |
 | 刀のページの先頭の結論。「状態／日付／館（県名）」の3行（D-058） | `.sword-lead` | `SwordLead.tsx` |
-| 地図と、館の一覧。地方と都道府県で絞り込める（D-059、D-077） | `.map-box` `.map-legend` `.map-areas` `.map-prefs` `.map-venues` | `map/ExhibitionMap.tsx` `map/VenueList.tsx` |
+| 地方と都道府県の絞り込み。地図と展覧会の一覧で使う（D-077、D-078） | `.areas` `.area-prefs` | `ui/AreaFilter.tsx` |
+| 地図と、館の一覧（D-059） | `.map-box` `.map-legend` `.map-venues` | `map/ExhibitionMap.tsx` `map/VenueList.tsx` |
 | 項目名と値の表 | `.exhibit` `.spec` | `ui/ExhibitTable.tsx` `ui/SpecTable.tsx` |
 | 状態 | `.status-badge` | `ui/StatusBadge.tsx` |
 | 指定の印、要確認、帰属 | `.mark` `.kakunin` `.attr-box` | `ui/` |

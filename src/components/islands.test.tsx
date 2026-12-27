@@ -409,6 +409,28 @@ describe("ExhibitionIndexView（展覧会の一覧）", () => {
       expect(out).not.toContain("会える有名な刀");
     });
 
+    it("地方・県で絞り込める。件数に終了したものは入れず、当てはまるもののない区分は出さない（D-078）", () => {
+      const at = (id: string, prefecture: string, base = list[0]) => ({ ...base, id, title: `${id}の展`, prefecture });
+      const many = Array.from({ length: 8 }, (_, i) => at(`愛知${i}`, "愛知県"));
+      const all = [...many, at("長野", "長野県", list[2]), at("東京", "東京都"), at("岐阜", "岐阜県", list[3])];
+      const render = (area = {}) =>
+        renderToStaticMarkup(<ExhibitionIndexView exhibitions={all} today="2026-10-07" brief area={area} />).replaceAll("<!-- -->", "");
+      expect(render()).toContain("<span>中部</span> <small>9</small>");
+      expect(render()).toContain("すべて表示する");
+      const chubu = render({ region: "chubu" });
+      expect(chubu).toContain("<span>長野県</span> <small>1</small>");
+      expect(chubu).not.toContain("<span>岐阜県</span>");
+      expect(chubu).toContain("岐阜の展");
+      expect(chubu).not.toContain("東京の展");
+      expect(chubu).not.toContain("data-rest");
+      const nagano = render({ region: "chubu", prefecture: "nagano" });
+      expect(nagano).toContain("長野の展");
+      expect(nagano).not.toContain('data-group="ongoing"');
+      expect(nagano).not.toContain("愛知0の展");
+      // 館や刀匠のページの形には、絞り込みを付けない
+      expect(renderToStaticMarkup(<ExhibitionIndexView exhibitions={all} today="2026-10-07" />)).not.toContain('class="areas"');
+    });
+
     it("ほかのページの形では、開催予定の左の日付は始まりの日だけ（終わりの日は会期の行にある）", () => {
       const out = renderToStaticMarkup(<ExhibitionIndexView exhibitions={[list[2]]} today="2026-10-07" />);
       expect(out).toContain("<b>10.24</b><small>（土）から</small></div>");
@@ -1062,7 +1084,7 @@ describe("VenueListView（地図の下の館の一覧の絞り込み。D-077）"
 
   it("はじめは全館を出し、都道府県の段は出さない", () => {
     expect(names(render())).toEqual(["t", "n", "a"]);
-    expect(render()).not.toContain("map-prefs");
+    expect(render()).not.toContain("area-prefs");
   });
   it("地方を選ぶと、館のある県だけが下に並び、一覧もその地方だけになる", () => {
     const html = render({ region: "chubu" });

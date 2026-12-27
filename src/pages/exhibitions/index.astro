@@ -42,6 +42,7 @@ const exhibitions: IndexExhibition[] = (await getCollection("exhibitions"))
       status: ex.status,
       // 展示室は展覧会のページにあるので、一覧では省く
       venueText: venue ? venueWithPrefecture(venue.name, venue.prefecture) : ex.venue_id,
+      prefecture: venue?.prefecture,
       confidence: ex.confidence,
       famous: shown.famousSwords.length > 0 ? { ...shown, periods: ex.periods } : undefined,
     };
@@ -61,7 +62,7 @@ const noticeGroups = venues.flatMap((v) =>
       <VenueNotices client:load groups={noticeGroups} heading="館の閉室・休館のお知らせ" compact buildToday={todayJst()} />
       <script is:inline set:html={keepOpened} />
       <ExhibitionIndex client:load exhibitions={exhibitions} buildToday={todayJst()} endedLimit={ENDED_LIMIT} idPrefix="all-ex" headingLevel={2} brief />
-      <p class="more"><a href="/map">地方ごとに、地図から探す</a></p>
+      <p class="more"><a href="/map">地図から探す</a></p>
       <CoverageNote />
     </section>
   </div>
