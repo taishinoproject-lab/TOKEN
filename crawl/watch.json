@@ -127,14 +127,14 @@
       "place": "熱田神宮（草薙館）",
       "venue_id": "atsuta-jingu",
       "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/schedule/index02.html",
-      "sword_ids": ["tarotachi", "jirotachi"],
+      "sword_ids": ["tarotachi", "jirotachi", "kumokirimaru", "azamaru"],
       "next_check": null,
       "interval_months": null,
       "todo": "人は見なくてよい。館のページが変わると、毎週月曜の巡回の PR に出る",
       "why": "館の公式ページが毎週の巡回に入っている",
       "basis": "公式",
-      "last_checked": "2026-12-22",
-      "last_result": "常設展示として登録済み。月替わりの展示の出品刀は、12月以降が未掲載"
+      "last_checked": "2026-12-28",
+      "last_result": "常設展示として登録済み。1月の「もののふ（武士）と熱田」（1/1〜1/25）に、蜘蛛切丸・あざ丸を登録。1/27からの「新刀・新々刀」は出品が未掲載"
     },
     {
       "id": "auto-kitano",

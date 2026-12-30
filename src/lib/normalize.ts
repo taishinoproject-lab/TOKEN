@@ -14,6 +14,7 @@ export function katakanaToHiragana(text: string): string {
  * 4. 旧字体・異体字 → 新字体
  * 5. 英字を小文字にそろえる
  * 6. 号の送り仮名と「斬」をそろえる（童子切り・童子斬→童子切、一期一振り→一期一振）。「庖丁」は「包丁」にそろえる
+ * 7. 「脇指」は、いま広く使われる「脇差」にそろえる（脇差し・脇指し・わきざしも同じ）
  */
 export function normalizeForSearch(text: string): string {
   const nfkc = text.normalize("NFKC").replace(/\s+/g, "");
@@ -21,5 +22,6 @@ export function normalizeForSearch(text: string): string {
     .toLowerCase()
     .replace(/[切斬]り?/g, "切")
     .replace(/振り/g, "振")
-    .replace(/庖丁/g, "包丁");
+    .replace(/庖丁/g, "包丁")
+    .replace(/脇[指差]し?|わきざし/g, "脇差");
 }

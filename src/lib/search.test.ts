@@ -102,6 +102,12 @@ const index = buildSearchIndex(swords, smiths);
 const ids = (hits: { sword: { id: string } }[]) => hits.map((h) => h.sword.id);
 
 describe("searchIndex（data-model.md §10.3 の例）", () => {
+  it("脇差：「脇指」で登録した刀が見つかる（表記ゆれ）", () => {
+    for (const word of ["脇差", "脇指", "脇差し", "わきざし"]) {
+      expect(ids(searchIndex(index, word).swords)).toEqual(["fx-kunihiro-1"]);
+    }
+  });
+
   it("庖丁正宗：号が完全一致した1振りを最上位に強調する", () => {
     const r = searchIndex(index, "庖丁正宗");
     expect(r.featured?.sword.id).toBe("fx-hocho");
