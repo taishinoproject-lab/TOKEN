@@ -2504,9 +2504,8 @@
     "sources": [
       {
         "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "10月 刀剣展「西海道と南海道」令和8年9月30日(水)～10月26日(月) ・主な展示品"
+        "title": "熱田神宮 剣の宝庫 草薙館（10月の刀剣展の会期と主な展示品）（2026-10-07 に取得。会期の終了後は記載がない）",
+        "retrieved_at": "2026-10-07"
       },
       {
         "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
@@ -2519,60 +2518,6 @@
         "title": "熱田神宮 草薙館 年間スケジュール",
         "retrieved_at": "2026-10-07",
         "quote": "令和8年9月30日～10月26日 西海道と南海道"
-      },
-      {
-        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "重要文化財 太刀 銘 元弘三年六月一日実阿作 （筑前）"
-      },
-      {
-        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "愛知県指定文化財 太刀 銘 豊後国行平作 （豊後）"
-      },
-      {
-        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "太刀 銘 友行 （豊後）"
-      },
-      {
-        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "脇指 銘 豊後州住正宗 ／ 應永二二年四月日 （豊後）"
-      },
-      {
-        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "刀 無銘 （豊後） 脇指 銘 豊州高田住平鎮豊"
-      },
-      {
-        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "脇指 銘 豊州高田住平鎮豊 （豊後）"
-      },
-      {
-        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "刀 銘 藤原統行 （豊後）"
-      },
-      {
-        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "短刀 銘 吉光 （土佐） 短刀 銘 吉光 （土佐）"
-      },
-      {
-        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
-        "title": "熱田神宮 剣の宝庫 草薙館",
-        "retrieved_at": "2026-10-07",
-        "quote": "短刀 銘 土佐国住上野大掾久国作 （土佐）"
       }
     ],
     "verified_at": "2026-10-07",
@@ -2665,15 +2610,83 @@
   },
   {
     "id": "2027-atsuta-jingu-mononofu-to-atsuta",
-    "title": "もののふ（武士）と熱田",
+    "title": "刀剣展「もののふ（武士）と熱田」",
     "venue_id": "atsuta-jingu",
     "room": "剣の宝庫 草薙館",
     "start_date": "2027-01-01",
     "end_date": "2027-01-25",
-    "official_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/schedule/index02.html",
+    "official_url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+    "admission": "大人 500円（草薙館単館券）",
     "periods": [],
-    "exhibits": [],
+    "exhibits": [
+      {
+        "label": "愛知県指定文化財 脇指 無銘（痣丸）",
+        "sword_id": "azamaru"
+      },
+      {
+        "label": "愛知県指定文化財 脇指 銘 吉光／亀王丸（号 蜘蛛切丸）（山城）",
+        "sword_id": "kumokirimaru",
+        "smith_id": "awataguchi-yoshimitsu"
+      },
+      {
+        "label": "刀 無銘（備前）"
+      },
+      {
+        "label": "太刀 銘 末□（国不明）"
+      },
+      {
+        "label": "刀 無銘（豊後）"
+      },
+      {
+        "label": "脇指 銘 尾州住藤原信屋（尾張）"
+      },
+      {
+        "label": "重要文化財 太刀 銘 備州長船兼光（備前）",
+        "sword_id": "osafune-kanemitsu-tachi-1",
+        "smith_id": "osafune-kanemitsu"
+      },
+      {
+        "label": "脇指 銘 倫光（備前）",
+        "note": "公式の一覧では「倫光トアリ」"
+      },
+      {
+        "label": "槍 銘 相模守政常入道（尾張）"
+      },
+      {
+        "label": "刀 銘 兼元（美濃）"
+      }
+    ],
     "sources": [
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館（1月の刀剣展の会期と「主な展示品」）",
+        "retrieved_at": "2026-12-28",
+        "quote": "1月 刀剣展「もののふ(武士)と熱田」令和9年1月1日(金)～1月25日(月) ・主な展示品"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館（主な展示品、痣丸）",
+        "retrieved_at": "2026-12-28",
+        "quote": "愛知県指定文化財 脇指 無銘（ 痣丸 国不明）"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館（主な展示品、蜘蛛切丸）",
+        "retrieved_at": "2026-12-28",
+        "quote": "愛知県指定文化財 脇指 銘吉光／ 亀王丸（ 号蜘蛛切丸） （山城）"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館（主な展示品、兼光）",
+        "retrieved_at": "2026-12-28",
+        "quote": "重要文化財 太刀 銘 備州長船兼光 （備前）"
+      },
+      {
+        "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/kusanagi/",
+        "title": "熱田神宮 剣の宝庫 草薙館（拝観料）",
+        "retrieved_at": "2026-12-28",
+        "quote": "・草薙館単館券 大人500円（400円） 小中生200円（100円）"
+      },
       {
         "url": "https://www.atsutajingu.or.jp/houmotukan_kusanagi/schedule/index02.html",
         "title": "熱田神宮 草薙館 年間スケジュール",
@@ -2687,7 +2700,7 @@
         "quote": "令和9年1月1日～1月25日 もののふ(武士)と熱田"
       }
     ],
-    "verified_at": "2026-12-24",
+    "verified_at": "2026-12-28",
     "added_at": "2026-10-07",
     "confidence": "confirmed"
   },
