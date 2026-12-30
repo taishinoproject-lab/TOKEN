@@ -5789,5 +5789,30 @@
     "verified_at": "2026-12-30",
     "added_at": "2026-12-30",
     "confidence": "unverified"
+  },
+  {
+    "id": "2027-geidai-art-museum-mikata",
+    "title": "藝大式 美術の“ミカタ” 継承と創造 ―平等院、刀剣からファッション、ゲームへ―",
+    "venue_id": "geidai-art-museum",
+    "start_date": "2027-07-09",
+    "end_date": "2027-09-05",
+    "official_url": "https://geidai-art-mikata.jp/",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "福士繁雄コレクションの刀剣・刀装具",
+        "note": "新収蔵品の初公開を予定。作品名は未発表"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://geidai-art-mikata.jp/",
+        "title": "「藝大式 美術の“ミカタ” 継承と創造」公式サイト（会期、「2027年7月9日（金）～9月5日（日）」、出品、「新収蔵した福士繁雄コレクションの刀剣や刀装具を初公開する展示も予定」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "verified_at": "2026-12-30",
+    "added_at": "2026-12-30",
+    "confidence": "confirmed"
   }
 ]
