@@ -6,18 +6,27 @@ import {
   famousSwordsSchema,
   lostSwordSchema,
   smithSchema,
+  swordGroupSchema,
   swordSchema,
   venueSchema,
   type Exhibition,
   type LostSword,
   type Smith,
   type Sword,
+  type SwordGroup,
   type Venue,
 } from "./schema";
 import { normalizeForSearch } from "./normalize";
 import { exhibitionStatus } from "./status";
 
-export type DataFile = "venues.json" | "smiths.json" | "swords.json" | "exhibitions.json" | "famous-swords.json" | "lost-swords.json";
+export type DataFile =
+  | "venues.json"
+  | "smiths.json"
+  | "swords.json"
+  | "exhibitions.json"
+  | "famous-swords.json"
+  | "lost-swords.json"
+  | "sword-groups.json";
 
 export interface Issue {
   file: DataFile | "data/*.json";
@@ -40,6 +49,8 @@ export interface RawData {
   famousSwords?: unknown;
   /** data/lost-swords.json（D-069）。省略すると確認しない */
   lostSwords?: unknown;
+  /** data/sword-groups.json（D-080）。省略すると確認しない */
+  swordGroups?: unknown;
 }
 
 export const ID_PATTERN = /^[a-z0-9-]+$/;
@@ -214,6 +225,25 @@ function checkLostSwords(raw: unknown, swords: readonly Sword[], venueIds: Reado
   }
 }
 
+/** まとまりの呼び名（D-080） */
+function checkSwordGroups(raw: unknown, swordIds: ReadonlySet<string>, lostIds: ReadonlySet<string>, errors: Issue[]): void {
+  const file = "sword-groups.json" as const;
+  const { items, rawItems } = parseArray<SwordGroup>(file, raw, swordGroupSchema, errors);
+  checkIds(file, rawItems, errors);
+  const seenNames = new Set<string>();
+  for (const group of items) {
+    const at = { file, target: group.id };
+    const members = [...group.sword_ids, ...(group.lost_sword_ids ?? [])];
+    for (const id of group.sword_ids) checkRef(swordIds, id, at, "sword_ids の刀剣", errors);
+    for (const id of group.lost_sword_ids ?? []) checkRef(lostIds, id, at, "lost_sword_ids の失われた刀", errors);
+    if (new Set(members).size < members.length) errors.push({ ...at, message: "同じ刀が2回入っています（D-080）" });
+    for (const name of new Set([group.name, group.reading, ...group.aliases].map(normalizeForSearch))) {
+      if (seenNames.has(name)) errors.push({ ...at, message: `「${name}」が、ほかのまとまりの呼び名と重なっています（D-080）` });
+      seenNames.add(name);
+    }
+  }
+}
+
 export function validateData(raw: RawData, today: IsoDate): ValidationResult {
   const errors: Issue[] = [];
   const warnings: Issue[] = [];
@@ -236,6 +266,10 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
 
   if (raw.famousSwords !== undefined) checkFamousSwords(raw.famousSwords, swordIds, errors);
   if (raw.lostSwords !== undefined) checkLostSwords(raw.lostSwords, swords.items, venueIds, errors, warnings);
+  if (raw.swordGroups !== undefined) {
+    const lostIds = idSet(Array.isArray(raw.lostSwords) ? raw.lostSwords : []);
+    checkSwordGroups(raw.swordGroups, swordIds, lostIds, errors);
+  }
 
   for (const venue of venues.items) {
     checkConfirmedSources("venues.json", venue, errors, warnings);

@@ -3,10 +3,10 @@
 // インデックスには、正規化済みの照合用の文字列（keys）と、結果の表示に必要な項目だけを入れる。
 import { MEI_UNKNOWN, bladeAndMei, catalogSwordName, smithDisplayName, swordDisplayName } from "./display-name";
 import { normalizeForSearch } from "./normalize";
-import type { AttributionBasis, LostSword, LostSwordState, Smith, Source, Sword } from "./schema";
+import type { AttributionBasis, BladeType, Designation, LostSword, LostSwordState, Smith, Source, Sword, SwordGroup } from "./schema";
 import { NO_DISPLAY_DATA, type SearchDisplayData, type SearchVenue } from "./search-display";
 
-export const SEARCH_INDEX_VERSION = 9;
+export const SEARCH_INDEX_VERSION = 10;
 
 export interface SmithIndexEntry {
   id: string;
@@ -25,6 +25,11 @@ export interface SwordIndexEntry {
   heading: string;
   /** 号がある刀の「種別＋銘」。号がない刀は見出しが「種別＋銘」なので空にし、代わりに刀匠（attributions）を名前に添える */
   subtitle: string;
+  type: BladeType;
+  /** 指定。指定のない刀と、分からない刀では省略 */
+  designation?: Designation;
+  /** 有名な刀（famous-swords.json）。出しきれないときに、先に選ぶ */
+  famous?: true;
   /** 所蔵先。展示の予定が分からない刀に、次の手がかりとして出す。不明なら省略 */
   holder?: string;
   /** 名前も銘も刀匠も同じ別の刀がある（例：2口ある庖丁正宗）。見分けられるように、所蔵先をいつも出す */
@@ -63,11 +68,26 @@ export interface LostIndexEntry {
   keys: string[];
 }
 
+/** まとまりの呼び名（「天下五剣」など。D-080） */
+export interface GroupIndexEntry {
+  id: string;
+  name: string;
+  text: string;
+  swordIds: string[];
+  /** 失われた刀など（LostIndexEntry の id）。なければ省略 */
+  lostIds?: string[];
+  sources: LostIndexEntry["sources"];
+  checked: string;
+  /** 照合用（name、reading、aliases を正規化したもの） */
+  keys: string[];
+}
+
 export interface SearchIndex {
   version: typeof SEARCH_INDEX_VERSION;
   smiths: SmithIndexEntry[];
   swords: SwordIndexEntry[];
   lost: LostIndexEntry[];
+  groups: GroupIndexEntry[];
   /** 会えるかどうかの判定に使う、開催中・開催予定の展覧会と、すべての館（search-display.ts） */
   display: SearchDisplayData;
 }
@@ -125,7 +145,7 @@ const uniqueNonEmpty = (values: readonly (string | null | undefined)[]): string[
 
 type SmithForIndex = Pick<Smith, "id" | "kind" | "name" | "reading" | "aliases" | "search_readings" | "generation" | "school">;
 type SwordForIndex = Pick<Sword, "id" | "go" | "go_reading" | "formal_name" | "aliases" | "search_readings" | "blade_type" | "mei" | "mei_kind" | "attributions" | "holder_text" | "search_terms" | "name_note"> &
-  Partial<Pick<Sword, "sources">>;
+  Partial<Pick<Sword, "sources" | "designation">>;
 
 /**
  * 検索用の読み（D-055）が、どの別名の読みなのかを返す。データに書いてあって確かに分かるときだけで、
@@ -167,6 +187,9 @@ function shortSources(sources: readonly Source[]): LostIndexEntry["sources"] {
   return [...byUrl].map(([url, title]) => ({ url, title }));
 }
 
+/** 出典を確かめた日。1つでも古い出典があれば、その日にする（新しく確かめたように見せないため） */
+const oldestCheck = (sources: readonly Source[]): string => sources.map((s) => s.retrieved_at).sort()[0];
+
 function lostIndexEntry(lost: LostSword): LostIndexEntry {
   const sources = [...lost.sources, ...(lost.copies ?? []).flatMap((c) => c.sources)];
   return {
@@ -177,9 +200,21 @@ function lostIndexEntry(lost: LostSword): LostIndexEntry {
     text: lost.text,
     ...(lost.copies ? { copies: lost.copies.map(({ text, venue_id }) => ({ text, ...(venue_id ? { venue_id } : {}) })) } : {}),
     sources: shortSources(sources),
-    // 1つでも古い出典があれば、その日を書く（新しく確かめたように見せないため）
-    checked: sources.map((s) => s.retrieved_at).sort()[0],
+    checked: oldestCheck(sources),
     keys: uniqueNonEmpty([lost.name, lost.reading, ...lost.aliases]),
+  };
+}
+
+function groupIndexEntry(group: SwordGroup): GroupIndexEntry {
+  return {
+    id: group.id,
+    name: group.name,
+    text: group.text,
+    swordIds: group.sword_ids,
+    ...(group.lost_sword_ids ? { lostIds: group.lost_sword_ids } : {}),
+    sources: shortSources(group.sources),
+    checked: oldestCheck(group.sources),
+    keys: uniqueNonEmpty([group.name, group.reading, ...group.aliases]),
   };
 }
 
@@ -188,7 +223,10 @@ export function buildSearchIndex(
   smiths: readonly SmithForIndex[],
   display: SearchDisplayData = NO_DISPLAY_DATA,
   lostSwords: readonly LostSword[] = [],
+  groups: readonly SwordGroup[] = [],
+  famousIds: readonly string[] = [],
 ): SearchIndex {
+  const famous = new Set(famousIds);
   const smithNameById = new Map(smiths.map((s) => [s.id, smithDisplayName(s)]));
   // 号がない刀は、目録と同じく銘の先頭だけを見出しにする（銘の全文は照合にだけ使う）
   const looks = swords.map((sw) => {
@@ -220,6 +258,9 @@ export function buildSearchIndex(
         id: sw.id,
         heading,
         subtitle,
+        type: sw.blade_type,
+        ...(sw.designation && sw.designation !== "未指定" && sw.designation !== "不明" ? { designation: sw.designation } : {}),
+        ...(famous.has(sw.id) ? { famous: true as const } : {}),
         ...(holder && holder !== HOLDER_UNKNOWN ? { holder } : {}),
         ...((lookCount.get(look) ?? 0) > 1 ? { twin: true as const } : {}),
         attributions: sw.attributions.map((a) => ({
@@ -236,6 +277,7 @@ export function buildSearchIndex(
       };
     }),
     lost: lostSwords.map(lostIndexEntry),
+    groups: groups.map(groupIndexEntry),
     display,
   };
 }

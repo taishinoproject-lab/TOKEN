@@ -1,0 +1,74 @@
+[
+  {
+    "id": "tenka-goken",
+    "name": "天下五剣",
+    "reading": "てんがごけん",
+    "aliases": [
+      "てんかごけん"
+    ],
+    "text": "室町時代以来、名刀に数えられてきた5口。",
+    "sword_ids": [
+      "mikazuki-munechika",
+      "dojigiri-yasutsuna",
+      "odenta",
+      "juzumaru-tsunetsugu",
+      "onimaru-kunitsuna"
+    ],
+    "sources": [
+      {
+        "url": "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000336423",
+        "title": "レファレンス協同データベース（東京国立博物館資料館の回答。天下五剣は三日月宗近、童子切安綱、大典太光世、数珠丸恒次、鬼丸国綱の5口）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/125494",
+        "title": "文化遺産オンライン「太刀〈銘三条（名物三日月宗近）〉」（室町時代以来「天下五剣」の一つに数えられること）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://intojapanwaraku.com/rock/craft-rock/118442/",
+        "title": "和樂web（「天下五剣」の読み「てんがごけん・てんかごけん」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ]
+  },
+  {
+    "id": "tenka-sanmeiso",
+    "name": "天下三名槍",
+    "reading": "てんがさんめいそう",
+    "aliases": [
+      "てんかさんめいそう",
+      "天下三槍"
+    ],
+    "text": "特に名高いとされる3口の槍。",
+    "sword_ids": [
+      "nihongo",
+      "tonbo-kiri"
+    ],
+    "lost_sword_ids": [
+      "otegine"
+    ],
+    "sources": [
+      {
+        "url": "https://intojapanwaraku.com/craft/95321/",
+        "title": "和樂web「天下三名槍のひとつ、蜻蛉切。」（3口が蜻蛉切・日本号・御手杵であること。読み「てんかさんめいそう」、別の呼び方「天下三槍」）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.city.kuwana.lg.jp/kanko/modelcourse/course008-touken.html",
+        "title": "桑名市「刀剣をめぐる桑名旅」（蜻蛉切が天下三名槍の一つであること）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.pref.fukuoka.lg.jp/somu/graph-f/2013autumn/walk",
+        "title": "福岡県「グラフふくおか」2013年秋号（日本号が天下三名槍に数えられること）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://challenge-ibaraki.jp/furusatojiman/%E5%B9%BB%E3%81%AE%E5%90%8D%E6%A7%8D-%E5%BE%A1%E6%89%8B%E6%9D%B5%E3%81%AE%E6%A7%8D/",
+        "title": "チャレンジいばらき県民運動「幻の名槍 御手杵の槍」（3口が御手杵・日本号・蜻蛉切であること。読み「てんがさんめいそう」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ]
+  }
+]

@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { venueClosures } from "./closures";
 import { addDays } from "./date";
 import type { Exhibition, Sword, Venue } from "./schema";
-import { searchPrefecture, swordDisplayLine, swordsAtVenues, toSearchDisplay } from "./search-display";
+import { searchPrefectures, swordDisplayLine, swordsAtVenues, toSearchDisplay } from "./search-display";
 import { swordStatus } from "./status";
 
 type Source = Parameters<typeof toSearchDisplay>[0][number];
@@ -162,7 +162,7 @@ describe("searchPrefecture（都道府県名で探す）", () => {
     exhibition("kyoto", { venue_id: "b", exhibits: [shows("elsewhere"), shows("coming1")] }),
   ];
   const search = (prefecture: string, today = "2026-12-23") =>
-    searchPrefecture(prefecture, swords, toSearchDisplay(list, venues, "2026-12-23"), today);
+    searchPrefectures([prefecture], swords, toSearchDisplay(list, venues, "2026-12-23"), today);
 
   it("展示中（終わりが近い順）→ 開催予定（始まりが近い順）→ 展示日の分からない出品の順に、その県のものだけを出す", () => {
     const result = search("福岡県");
