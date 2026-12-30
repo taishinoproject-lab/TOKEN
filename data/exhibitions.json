@@ -5814,5 +5814,105 @@
     "verified_at": "2026-12-30",
     "added_at": "2026-12-30",
     "confidence": "confirmed"
+  },
+  {
+    "id": "2027-tnm-sugawara-michizane",
+    "title": "特別展「菅原道真」",
+    "venue_id": "tnm",
+    "room": "平成館",
+    "start_date": "2027-07-17",
+    "end_date": "2027-09-12",
+    "official_url": "https://art.nikkei.com/michizane/",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "重要文化財 毛抜形太刀 伝菅公遺品",
+        "sword_id": "dazaifu-tenmangu-kenukigata-tachi",
+        "dates_unconfirmed": true,
+        "note": "太宰府天満宮蔵。東京と福岡の共通の公式サイトに載る。会場ごとの出品と展示日は未発表"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://art.nikkei.com/michizane/",
+        "title": "特別展「菅原道真」公式サイト（東京会場の会期と会場、「令和9年（2027） 7月17日（土）〜9月12日（日）」「東京国立博物館 平成館」）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://art.nikkei.com/michizane/",
+        "title": "特別展「菅原道真」公式サイト（掲載作品、「重要文化財 毛抜形太刀 伝菅公遺品」。「会期中、一部作品の展示替えを行います」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "verified_at": "2026-12-30",
+    "added_at": "2026-12-30",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-kyushu-national-museum-sugawara-michizane",
+    "title": "特別展「菅原道真」",
+    "venue_id": "kyushu-national-museum",
+    "room": "3階 特別展示室",
+    "start_date": "2027-10-09",
+    "end_date": "2027-12-05",
+    "official_url": "https://art.nikkei.com/michizane/",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "重要文化財 毛抜形太刀 伝菅公遺品",
+        "sword_id": "dazaifu-tenmangu-kenukigata-tachi",
+        "dates_unconfirmed": true,
+        "note": "太宰府天満宮蔵。東京と福岡の共通の公式サイトに載る。会場ごとの出品と展示日は未発表"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://art.nikkei.com/michizane/",
+        "title": "特別展「菅原道真」公式サイト（福岡会場の会期と会場、「令和9年（2027） 10月9日（土）〜12月5日（日）」「九州国立博物館 3階 特別展示室」）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://art.nikkei.com/michizane/",
+        "title": "特別展「菅原道真」公式サイト（掲載作品、「重要文化財 毛抜形太刀 伝菅公遺品」。「会期中、一部作品の展示替えを行います」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "verified_at": "2026-12-30",
+    "added_at": "2026-12-30",
+    "confidence": "confirmed"
+  },
+  {
+    "id": "2027-kyoto-national-museum-shimadzu-800",
+    "title": "特別展「薩摩島津家八〇〇年」",
+    "venue_id": "kyoto-national-museum",
+    "room": "平成知新館",
+    "start_date": "2027-10-08",
+    "end_date": "2027-12-05",
+    "official_url": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_shimadzu/",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "重要文化財 太刀 銘 波平行安（号 笹貫）",
+        "sword_id": "sasanuki",
+        "smith_id": "naminohira-yukiyasu",
+        "dates_unconfirmed": true,
+        "note": "京都国立博物館蔵。展覧会の公式サイトに載る。展示替えがあり、展示日は未発表"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_shimadzu/",
+        "title": "京都国立博物館 展覧会ページ（会期、「2027（令和9）年10月8日（金）～12月5日（日）」、会場、「会期中、一部の作品は展示替を行います」）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://art.nikkei.com/shimadzu800/",
+        "title": "特別展「薩摩島津家八〇〇年」公式サイト（掲載作品、「重要文化財 太刀 銘 波平行安 (号笹貫) 京都国立博物館蔵」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "verified_at": "2026-12-30",
+    "added_at": "2026-12-30",
+    "confidence": "confirmed"
   }
 ]

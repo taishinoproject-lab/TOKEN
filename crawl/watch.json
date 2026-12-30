@@ -58,8 +58,8 @@
       "todo": "人は見なくてよい。館のページが変わると、毎週月曜の巡回の PR に出る",
       "why": "館の公式ページが毎週の巡回に入っている",
       "basis": "公式",
-      "last_checked": "2026-12-22",
-      "last_result": "「銘に刻む」（2027-02-10〜03-22）に桑名江。笹貫・骨喰藤四郎の記載なし"
+      "last_checked": "2026-12-30",
+      "last_result": "「銘に刻む」（2027-02-10〜03-22）に桑名江。「薩摩島津家八〇〇年」（2027-10-08〜12-05）に笹貫（展示日は未発表）"
     },
     {
       "id": "auto-ishikawa",
@@ -574,8 +574,8 @@
       "todo": "2027年度の尊經閣文庫分館と企画展に刀剣があるか。毎週の巡回は当日の展覧会しか見ないので、先の日付（?ymd=YYYY-MM-DD）も開く",
       "why": "4月以降の展示が未掲載",
       "basis": "公式",
-      "last_checked": "2026-12-22",
-      "last_result": "2027-03-24までの展示に刀剣の記載なし"
+      "last_checked": "2026-12-30",
+      "last_result": "2027-03-24までの展示に刀剣の記載なし。2027年夏に大典太・富田江・前田藤四郎などが出るという話が刀剣ファンのブログにあるが、公式の発表は見つからない（登録していない）"
     },
     {
       "id": "wait-fukuyama-fy2027",
@@ -627,15 +627,15 @@
       "kind": "発表待ち",
       "place": "京都国立博物館「薩摩島津家八〇〇年」",
       "venue_id": "kyoto-national-museum",
-      "url": "https://www.kyohaku.go.jp/jp/exhibitions/",
+      "url": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_shimadzu/",
       "sword_ids": ["sasanuki"],
       "next_check": "2027-09-06",
       "interval_months": null,
-      "todo": "出品一覧（10/8〜12/5）に笹貫（太刀 銘 波平行安）があるか",
-      "why": "島津家の特別展。笹貫の出品は発表されておらず、可能性にすぎない",
-      "basis": "推定",
-      "last_checked": "2026-12-25",
-      "last_result": "出品作品は未発表。展覧会のページに笹貫の記載なし"
+      "todo": "出品一覧（10/8〜12/5）で、笹貫の展示日を見る。分かったら dates_unconfirmed を外す。ほかの刀が出るかも見る",
+      "why": "笹貫は展覧会の公式サイト（art.nikkei.com/shimadzu800/）に載るが、展示替えがあり、展示日は未発表",
+      "basis": "公式",
+      "last_checked": "2026-12-30",
+      "last_result": "展覧会と笹貫の出品を登録済み。展示日は未発表"
     },
     {
       "id": "wait-kasuga-token",
@@ -989,15 +989,15 @@
       "id": "browser-kashiwabara",
       "kind": "ブラウザ",
       "place": "柏原美術館（岩国市）",
-      "url": "https://www.kashiwabara-museum.or.jp/",
+      "url": "https://kashiwabara-museum.jp/",
       "sword_ids": ["inaba-go"],
       "next_check": "2027-06-21",
       "interval_months": 12,
       "todo": "稲葉江の展示の予定",
       "why": "自動では接続できない。長野県立美術館への出品（前期）が終わってから見る",
       "basis": "公式",
-      "last_checked": "2026-12-22",
-      "last_result": "2027年春の長野県立美術館への出品を登録済み"
+      "last_checked": "2026-12-30",
+      "last_result": "稲葉江の公開は 2026-12-27 まで（公式）。いまの「新春名品展」（2026-12-25〜2027-03-22）は、出品の刀の名前が出ていない。2027年春の長野県立美術館への出品は登録済み"
     },
     {
       "id": "rare-honebami",
@@ -1083,6 +1083,35 @@
       "basis": "推定",
       "last_checked": "2026-12-30",
       "last_result": "刀の記載なし。チラシは文字が取れず、読めていない"
+    },
+    {
+      "id": "wait-michizane-tnm",
+      "kind": "発表待ち",
+      "place": "特別展「菅原道真」（東京国立博物館・九州国立博物館）",
+      "venue_id": "tnm",
+      "url": "https://art.nikkei.com/michizane/",
+      "sword_ids": ["dazaifu-tenmangu-kenukigata-tachi"],
+      "next_check": "2027-06-28",
+      "interval_months": null,
+      "todo": "出品一覧で、毛抜形太刀がどちらの会場に、いつ出るか。東京は7/17〜9/12、福岡は10/9〜12/5。分かったら dates_unconfirmed を外すか、出ない会場の行を消す",
+      "why": "公式サイトは2会場共通で、会場ごとの出品と展示日が書かれていない",
+      "basis": "公式",
+      "last_checked": "2026-12-30",
+      "last_result": "展覧会は2会場とも登録済み。展示日は未発表"
+    },
+    {
+      "id": "add-tamana-kokoropia",
+      "kind": "ブラウザ",
+      "place": "玉名市立歴史博物館こころピア（熊本県）",
+      "url": "https://www.city.tamana.lg.jp/q/aview/457/27699.html",
+      "sword_ids": [],
+      "next_check": "2027-01-18",
+      "interval_months": null,
+      "todo": "2027年（令和9年）の月ごとの展示予定が出たか。出ていれば、館と、同田貫上野介などの展示を登録する。館の位置（緯度・経度）は国土地理院の住所検索で確かめる（NAVITIME では 32.934008, 130.56123）",
+      "why": "「同田貫にいつでも会える博物館」として、同田貫の刀を毎月入れ替えて展示している。いまの特集展示「同田貫の姿」は 2027-01-11 まで",
+      "basis": "公式",
+      "last_checked": "2026-12-30",
+      "last_result": "2026年の予定だけが載っている。館は未登録"
     }
   ]
 }
