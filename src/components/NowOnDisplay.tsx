@@ -1,8 +1,9 @@
 // トップの「いま会える刀」（T-207）。目録の形式（docs/design/system.md §9）で、今日展示されている刀を並べる。
-// 有名な刀を先に5件まで選んで、終わりが近い順に並べ（D-054、D-062）、30日以内に終わる刀には「あと○日」を添える（D-020）。日付の判定し直しは TopSwords.tsx で行う。
+// 有名な刀を先に5件まで選んで（会場が年末年始の休館中の刀は除く。D-079）、終わりが近い順に並べ（D-054、D-062）、30日以内に終わる刀には「あと○日」を添える（D-020）。日付の判定し直しは TopSwords.tsx で行う。
 import { formatMonthDayJa, untilLabel } from "../lib/date";
 import type { Confidence, Designation, NbthkRank } from "../lib/schema";
 import type { ExhibitionForStatus } from "../lib/status";
+import { closedDayText } from "../lib/status-view";
 import { nowOnDisplay, nowPicks, remainingText } from "../lib/top-page";
 import Catalog, { type CatalogRow, type CatalogSmith } from "./ui/Catalog";
 import ClosedDayNote from "./ClosedDayNote";
@@ -77,11 +78,16 @@ export function NowOnDisplayView({ swords, famousIds, exhibitions, today }: Prop
         <p className="empty">今日、展示されている刀は登録されていません。</p>
       ) : (
         <>
-          <ClosedDayNote today={today} />
-          <Catalog rows={rows} caption="いま会える刀の目録" layout="tiles" />
+          <ClosedDayNote
+            texts={[
+              closedDayText(today),
+              ...(items.some((i) => i.closedUntil) ? ["休館中と分かった館の刀は、下に入れていません。"] : []),
+            ]}
+          />
+          {rows.length > 0 && <Catalog rows={rows} caption="いま会える刀の目録" layout="tiles" />}
         </>
       )}
-      {limited && (
+      {rows.length < items.length && (
         <p className="more">
           <a href="/swords?display=1">いま会える刀をすべて見る（{items.length}件）</a>
         </p>

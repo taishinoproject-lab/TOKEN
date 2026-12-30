@@ -47,6 +47,9 @@ export const ID_PATTERN = /^[a-z0-9-]+$/;
 /** 再開未定のお知らせ（D-042）で、最後に確かめた日がこの日数より古いと警告する。 */
 export const OPEN_NOTICE_MAX_AGE_DAYS = 90;
 
+/** 年末年始の休館（D-079）で、これより長い期間はエラーにする。長い休館は notices に書く */
+export const CLOSURE_MAX_DAYS = 30;
+
 /** 開催中・開催予定の展覧会で、最終確認日がこの日数より古いと警告する。 */
 export const VERIFIED_AT_MAX_AGE_DAYS = 14;
 
@@ -151,6 +154,28 @@ function checkVenueGuide(venue: Venue, warnings: Issue[]): void {
   }
 }
 
+/** 年末年始の休館（D-079） */
+function checkClosures(venue: Venue, today: IsoDate, errors: Issue[], warnings: Issue[]): void {
+  const closures = venue.closures ?? [];
+  closures.forEach((closure, i) => {
+    const at = { file: "venues.json" as const, target: `${venue.id} の年末年始の休館 #${i}` };
+    const { start_date, end_date } = closure;
+    if (start_date > end_date) {
+      errors.push({ ...at, message: `開始日（${start_date}）が終了日（${end_date}）より後です` });
+      return;
+    }
+    if (daysBetween(start_date, end_date) + 1 > CLOSURE_MAX_DAYS) {
+      errors.push({ ...at, message: `期間（${start_date}〜${end_date}）が${CLOSURE_MAX_DAYS}日を超えています。長い休館は notices に書いてください（D-079）` });
+    }
+    if (closures.slice(0, i).some((c) => c.start_date <= end_date && start_date <= c.end_date)) {
+      errors.push({ ...at, message: `期間（${start_date}〜${end_date}）が、同じ館のほかの休館と重なっています` });
+    }
+    if (end_date < today) {
+      warnings.push({ ...at, message: `終了日（${end_date}）を過ぎた休館です。画面には出ないので、消してかまいません` });
+    }
+  });
+}
+
 function checkFamousSwords(raw: unknown, swordIds: ReadonlySet<string>, errors: Issue[]): void {
   const file = "famous-swords.json" as const;
   const result = famousSwordsSchema.safeParse(raw);
@@ -215,6 +240,7 @@ export function validateData(raw: RawData, today: IsoDate): ValidationResult {
   for (const venue of venues.items) {
     checkConfirmedSources("venues.json", venue, errors, warnings);
     checkVenueGuide(venue, warnings);
+    checkClosures(venue, today, errors, warnings);
 
     (venue.notices ?? []).forEach((notice, i) => {
       const at = { file: "venues.json" as const, target: `${venue.id} のお知らせ #${i}` };

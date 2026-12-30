@@ -424,6 +424,32 @@ describe("館のお知らせ（D-033）", () => {
   });
 });
 
+describe("館の年末年始の休館（D-079）", () => {
+  const source = { url: "https://example.com/n", retrieved_at: today };
+  const run = (...closures: Record<string, unknown>[]) => {
+    const data = validData();
+    (data.venues[0] as Record<string, unknown>).closures = closures.map((c) => ({ start_date: "2026-12-28", end_date: "2027-01-04", source, ...c }));
+    const { errors, warnings } = validateData(data as RawData, today);
+    return { errors: errors.map((e) => e.message).join("\n"), warnings: warnings.map((w) => w.message).join("\n") };
+  };
+
+  it("正しい期間はエラーにも警告にもならない。30日まで書ける", () => {
+    expect(run({}, { start_date: "2027-01-05", end_date: "2027-02-03" })).toEqual({ errors: "", warnings: "" });
+  });
+
+  it("開始日が終了日より後、出典なし、期間の重なり、30日を超える期間はエラー", () => {
+    expect(run({ end_date: "2026-12-27" }).errors).toContain("より後です");
+    expect(run({ source: undefined }).errors).not.toBe("");
+    expect(run({}, { start_date: "2027-01-04", end_date: "2027-01-05" }).errors).toContain("重なっています");
+    expect(run({ end_date: "2027-01-27" }).errors).toContain("30日を超えています");
+  });
+
+  it("終了日を過ぎたら、消してよいと警告する", () => {
+    expect(run({ start_date: "2026-10-01", end_date: today }).warnings).toBe("");
+    expect(run({ start_date: "2026-10-01", end_date: "2026-10-06" })).toMatchObject({ errors: "", warnings: expect.stringContaining("消してかまいません") });
+  });
+});
+
 describe("検索でだけ使う読み（D-055）", () => {
   const run = (fields: Record<string, unknown>) => {
     const data = validData();

@@ -40,6 +40,13 @@ export const noticeSchema = z.strictObject({
   sources: z.array(sourceSchema).min(1, { error: "お知らせには出典（sources）が1件以上必要です" }),
 });
 
+// 館の年末年始の休館（D-079）。毎週の休館日や、そのほかの臨時の休館は入れない。
+export const closureSchema = z.strictObject({
+  start_date: isoDateSchema,
+  end_date: isoDateSchema,
+  source: sourceSchema,
+});
+
 // 館の実用情報（D-040）の短い文。公式ページの記載に基づくので、出典は必須。
 export const sourcedTextSchema = z.strictObject({
   text: z.string().trim().min(1),
@@ -69,6 +76,7 @@ export const venueSchema = z.strictObject({
     })
     .optional(),
   notices: z.array(noticeSchema).optional(),
+  closures: z.array(closureSchema).optional(),
   verified_at: isoDateSchema,
   sources: z.array(sourceSchema),
   confidence: confidenceSchema,

@@ -88,7 +88,8 @@ function photoWhen(display: PhotoDisplay, exhibitions: readonly NowExhibition[])
   const ex = display && exhibitions.find((e) => e.id === display.exhibitionId);
   if (!display || !ex) return null;
   const date = display.kind === "coming" ? `${formatMonthDayWeek(display.from)}から` : untilLabel(display.until, display.permanent);
-  return `${date}　${venueWithPrefecture(ex.venueName, ex.prefecture)}`;
+  const closed = display.kind === "now" && display.closedUntil ? `（${formatMonthDayWeek(display.closedUntil)}まで休館）` : "";
+  return `${date}${closed}　${venueWithPrefecture(ex.venueName, ex.prefecture)}`;
 }
 
 export function PhotoSwordsView({

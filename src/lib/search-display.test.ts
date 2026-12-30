@@ -2,6 +2,7 @@
 // 名前は架空のもの。最後のテストだけ、実際のデータで刀のページと同じ判定になることを確かめる。
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { venueClosures } from "./closures";
 import { addDays } from "./date";
 import type { Exhibition, Sword, Venue } from "./schema";
 import { searchPrefecture, swordDisplayLine, swordsAtVenues, toSearchDisplay } from "./search-display";
@@ -43,6 +44,20 @@ describe("swordDisplayLine", () => {
     const open = { end_date: null, exhibits: [shows("s")] };
     expect(line([exhibition("x", { ...open, permanent: true })], "s").tail).toBe("常設展示");
     expect(line([exhibition("x", open)], "s").tail).toBe("会期未定（公式サイトで確認）");
+  });
+
+  it("会場が年末年始の休館中（D-079）：いま会えますと書かず、休館の最終日と展示の終わりを書く", () => {
+    const source = { url: "https://example.com/", retrieved_at: "2026-12-23" };
+    const closedVenues = [{ ...venues[0], closures: [{ start_date: "2026-12-20", end_date: "2026-12-25", source }] }];
+    const data = toSearchDisplay([exhibition("x", { exhibits: [shows("s")] })], closedVenues, "2026-12-23");
+    expect(swordDisplayLine("s", data, "2026-12-23")).toEqual({
+      kind: "closed",
+      lead: "12月25日（金）まで休館",
+      venue: venues[0],
+      tail: "展示は12月27日（日）まで",
+      unverified: false,
+    });
+    expect(swordDisplayLine("s", data, "2026-12-26").lead).toBe("いま会えます");
   });
 
   it("開催予定：始まりの日と館（県）", () => {
@@ -120,9 +135,11 @@ describe("toSearchDisplay", () => {
 
   it("実際のデータで、どの刀も、どの日でも、刀のページと同じ判定になる", () => {
     const read = <T,>(name: string) => JSON.parse(readFileSync(`data/${name}.json`, "utf-8")) as T[];
-    const exhibitions = read<Exhibition>("exhibitions");
     const buildDay = "2026-12-23";
-    const data = JSON.parse(JSON.stringify(toSearchDisplay(exhibitions, read<Venue>("venues"), buildDay)));
+    const allVenues = read<Venue>("venues");
+    // 刀のページと同じく、館の年末年始の休館（D-079）を添える
+    const exhibitions = read<Exhibition>("exhibitions").map((ex) => ({ ...ex, ...venueClosures(allVenues.find((v) => v.id === ex.venue_id), buildDay) }));
+    const data = JSON.parse(JSON.stringify(toSearchDisplay(exhibitions, allVenues, buildDay)));
     const swords = read<Sword>("swords");
     for (let day = 0; day <= 300; day += 7) {
       const today = addDays(buildDay, day);

@@ -2259,6 +2259,17 @@
         "retrieved_at": "2026-12-24"
       }
     },
+    "closures": [
+      {
+        "start_date": "2026-12-28",
+        "end_date": "2026-12-31",
+        "source": {
+          "url": "https://www.pref.okayama.lg.jp/site/kenhaku/1062898.html",
+          "title": "岡山県立博物館 テーマ展「あこがれの京都～洛中洛外図屏風を中心に～」（休館日「２８日（月曜日）～３１日（木曜日）」）",
+          "retrieved_at": "2026-12-30"
+        }
+      }
+    ],
     "verified_at": "2026-12-24",
     "sources": [
       {

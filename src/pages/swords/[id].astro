@@ -20,6 +20,7 @@ import { breadcrumbLd, exhibitionLd, swordDescription, swordLd, swordTitles } fr
 import { swordImageAsset } from "../../lib/sword-images";
 import { holderLine } from "../../lib/og/card";
 import { catalogSwordName, swordDisplayName, withKnownAs } from "../../lib/display-name";
+import { venueClosures } from "../../lib/closures";
 import { todayJst } from "../../lib/date";
 import type { SwordShareInput } from "../../lib/share-text";
 import { swordCalendarEvents } from "../../lib/ics";
@@ -57,6 +58,7 @@ const exhibitionViews: SwordExhibitionView[] = exhibitions.map((ex) => {
         period_ids: exhibit.period_ids,
         dates_unconfirmed: exhibit.dates_unconfirmed,
       })),
+    ...venueClosures(venue, todayJst()),
     venue: venue ? { name: venue.name, href: `/venues/${venue.id}`, prefecture: venue.prefecture, guide_url: venue.guide_url } : null,
     room: ex.room,
     admission: ex.admission,
@@ -76,8 +78,8 @@ const share: SwordShareInput = {
   swordId: sword.id,
   name: withKnownAs(catalogSwordName(sword, smiths).heading, sword.known_as),
   holder: sword.confidence === "unverified" ? null : holderTag,
-  exhibitions: exhibitionViews.map(({ id, title, start_date, end_date, status, periods, exhibits, venue, confidence }) => ({
-    id, title, start_date, end_date, status, periods, exhibits, confidence, venueName: venue?.name ?? "",
+  exhibitions: exhibitionViews.map(({ id, title, start_date, end_date, status, periods, exhibits, closures, venue, confidence }) => ({
+    id, title, start_date, end_date, status, periods, exhibits, closures, confidence, venueName: venue?.name ?? "",
   })),
 };
 // 「Google カレンダーに追加」のリンクに使う予定（.ics と同じ内容）

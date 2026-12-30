@@ -1,7 +1,8 @@
 // 検索結果に添える「会えるかどうか」の1行（data-model.md §10.4）。
 // 判定は status.ts の swordStatus をそのまま使い、刀のページやトップの「いま会える刀」と同じ結果にする。
 // 判定に必要な項目だけを /search-index.json に入れ、ブラウザで今日の日付（日本時間）を使って判定する。
-import { formatMonthDayWeek, untilLabel, type IsoDate } from "./date";
+import { venueClosures } from "./closures";
+import { displayPeriodLabel, formatMonthDayWeek, untilLabel, type IsoDate } from "./date";
 import type { Exhibition, Venue } from "./schema";
 import { exhibitionStatus, swordStatus, type ExhibitionForStatus, type SwordStatus } from "./status";
 import { compareStatus } from "./sword-filter";
@@ -37,7 +38,7 @@ type ExhibitionSource = Pick<
  */
 export function toSearchDisplay(
   exhibitions: readonly ExhibitionSource[],
-  venues: readonly SearchVenue[],
+  venues: readonly (SearchVenue & Pick<Venue, "closures">)[],
   buildToday: IsoDate,
 ): SearchDisplayData {
   const list = exhibitions.flatMap((ex): SearchExhibition[] => {
@@ -58,6 +59,7 @@ export function toSearchDisplay(
           ...(e.period_ids ? { period_ids: e.period_ids } : {}),
           ...(e.dates_unconfirmed ? { dates_unconfirmed: true as const } : {}),
         })),
+        ...venueClosures(venues.find((v) => v.id === ex.venue_id), buildToday),
         ...(ex.confidence === "unverified" ? { unverified: true as const } : {}),
       },
     ];
@@ -74,12 +76,13 @@ export function toSearchDisplay(
 }
 
 export interface SwordDisplayLine {
-  kind: SwordStatus["kind"];
+  /** closed：展示中だが、会場が年末年始の休館中（D-079） */
+  kind: SwordStatus["kind"] | "closed";
   /** 最初に出す言葉（「いま会えます」「1月8日（金）から」など） */
   lead: string;
   /** 会場。予定がなければ null */
   venue: SearchVenue | null;
-  /** 会場の後に出す言葉（いま会える刀の「12月27日（日）まで」「常設展示」）。なければ null */
+  /** 会場の後に出す言葉（いま会える刀の「12月27日（日）まで」「常設展示」、休館中の「展示は1月31日（日）まで」）。なければ null */
   tail: string | null;
   /** 展示情報が未確認なので「要確認」を付ける */
   unverified: boolean;
@@ -88,6 +91,9 @@ export interface SwordDisplayLine {
 function lineTexts(status: SwordStatus): Pick<SwordDisplayLine, "lead" | "tail"> {
   switch (status.kind) {
     case "on_display":
+      if (status.closedUntil) {
+        return { lead: `${formatMonthDayWeek(status.closedUntil)}まで休館`, tail: displayPeriodLabel(status.until, status.permanent) };
+      }
       return {
         lead: "いま会えます",
         tail: untilLabel(status.until, status.permanent),
@@ -106,7 +112,7 @@ function lineTexts(status: SwordStatus): Pick<SwordDisplayLine, "lead" | "tail">
 export function displayLine(status: SwordStatus, data: SearchDisplayData): SwordDisplayLine {
   const ex = status.kind === "none" ? undefined : data.exhibitions.find((e) => e.id === status.exhibitionId);
   return {
-    kind: status.kind,
+    kind: status.kind === "on_display" && status.closedUntil ? "closed" : status.kind,
     ...lineTexts(status),
     venue: data.venues.find((v) => v.id === ex?.venue_id) ?? null,
     unverified: ex?.unverified === true,

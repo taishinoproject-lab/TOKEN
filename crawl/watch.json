@@ -1025,6 +1025,20 @@
       "basis": "公式",
       "last_checked": "2026-12-25",
       "last_result": "4件とも一覧にある"
+    },
+    {
+      "id": "season-year-end-closures",
+      "kind": "時期",
+      "place": "会期が年末年始にかかる館（年末年始の休館）",
+      "url": null,
+      "sword_ids": [],
+      "next_check": "2027-12-13",
+      "interval_months": 12,
+      "todo": "刀の展示が年末年始にかかる館について、公式の利用案内で年末年始の休館の期間を調べ、data/venues.json の closures に足す。終わった年の分は消す（docs/self-maintenance.md）",
+      "why": "休館中の館の刀に「いま会えます」と出さないため（D-079）",
+      "basis": "推定",
+      "last_checked": "2026-12-30",
+      "last_result": "岡山県立博物館（2026-12-28〜31）を登録済み"
     }
   ]
 }

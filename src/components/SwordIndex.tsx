@@ -52,6 +52,15 @@ function DisplayDate({ status }: { status: Exclude<SwordStatus, { kind: "none" }
     );
   }
   if (status.kind !== "on_display") return <span className="from">{formatMonthDayJa(status.from)}から</span>;
+  if (status.closedUntil) {
+    // 緑は「いま会える」だけに使うので、これからの日付（from）と同じ色にする
+    return (
+      <>
+        <span className="from">{formatMonthDayJa(status.closedUntil)}まで休館</span>
+        <span className="note">{status.until ? `展示は${formatMonthDayJa(status.until)}まで` : status.permanent ? PERMANENT_LABEL : "会期未定"}</span>
+      </>
+    );
+  }
   if (status.until) return <span className="until">{formatMonthDayJa(status.until)}まで</span>;
   return <span className="until">{status.permanent ? PERMANENT_LABEL : "展示中（会期未定）"}</span>;
 }
