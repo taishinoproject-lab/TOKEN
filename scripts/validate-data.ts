@@ -31,6 +31,7 @@ const raw: RawData = {
   exhibitions: readJson("exhibitions.json"),
   famousSwords: readJson("famous-swords.json"),
   lostSwords: readJson("lost-swords.json"),
+  swordGroups: readJson("sword-groups.json"),
 };
 
 const today = todayJst();

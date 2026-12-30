@@ -97,6 +97,46 @@ export function matchPrefecture(query: string): Prefecture | undefined {
   return bySearchName.get(normalizeForSearch(query));
 }
 
+/** 検索で使う地方の呼び名（data-model.md §10.9）。画面には、どの県を含めたかをいつも出す */
+export interface SearchArea {
+  /** 見出しに出す名前（「関西」） */
+  name: string;
+  /** 含める都道府県の名前 */
+  prefectures: readonly string[];
+}
+
+const inRegion = (slug: string): string[] => PREFECTURES.filter((p) => p.region === slug).map((p) => p.name);
+
+/**
+ * 「九州」は沖縄県を、「関西」は三重県を含めない。範囲が人によって大きくちがう呼び名（首都圏など）は入れない。
+ * 「中国」だけでは国の名前と区別できないので、「中国地方」のときだけにする。
+ */
+const SEARCH_AREAS: readonly (SearchArea & { also?: readonly string[]; exactOnly?: true })[] = [
+  { name: "東北", prefectures: inRegion("tohoku") },
+  { name: "関東", prefectures: inRegion("kanto") },
+  { name: "中部", prefectures: inRegion("chubu") },
+  { name: "北陸", prefectures: ["富山県", "石川県", "福井県"] },
+  { name: "甲信越", prefectures: ["新潟県", "山梨県", "長野県"] },
+  { name: "東海", prefectures: ["岐阜県", "静岡県", "愛知県", "三重県"] },
+  { name: "近畿", prefectures: inRegion("kinki") },
+  { name: "関西", prefectures: inRegion("kinki").filter((name) => name !== "三重県") },
+  { name: "中国地方", prefectures: inRegion("chugoku"), exactOnly: true },
+  { name: "四国", prefectures: inRegion("shikoku") },
+  { name: "九州", prefectures: inRegion("kyushu-okinawa").filter((name) => name !== "沖縄県") },
+  { name: "九州・沖縄", prefectures: inRegion("kyushu-okinawa"), also: ["九州沖縄"] },
+];
+
+const areaByName = new Map(
+  SEARCH_AREAS.flatMap(({ name, prefectures, also = [], exactOnly }) =>
+    [name, ...also].flatMap((n) => (exactOnly ? [n] : [n, `${n}地方`])).map((n) => [normalizeForSearch(n), { name, prefectures }] as const),
+  ),
+);
+
+/** 検索語が地方の呼び名（「関西」「九州地方」）と完全に一致したら、その地方を返す */
+export function matchArea(query: string): SearchArea | undefined {
+  return areaByName.get(normalizeForSearch(query));
+}
+
 /** 都道府県コードの順の番号。一覧にない名前は最後に回す。 */
 export function prefectureOrder(name: string): number {
   return byName.get(name)?.order ?? PREFECTURES.length;

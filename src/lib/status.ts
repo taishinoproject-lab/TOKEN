@@ -153,7 +153,7 @@ export function swordStatus(
 }
 
 /** 中止・延期でない展覧会での、この刀の展示期間（展示日の分からない行は除く） */
-function datedRanges(swordId: string, exhibitions: readonly ExhibitionForStatus[]): (DateRange & { exhibitionId: string })[] {
+export function datedRanges(swordId: string, exhibitions: readonly ExhibitionForStatus[]): (DateRange & { exhibitionId: string })[] {
   return exhibitions
     .filter((ex) => !ex.status)
     .flatMap((ex) =>

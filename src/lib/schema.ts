@@ -307,6 +307,22 @@ export const lostSwordSchema = z.strictObject({
   sources: z.array(sourceSchema).min(1, { error: "出典（sources）が1件以上必要です（D-069）" }),
 });
 
+/**
+ * まとまりの呼び名（「天下五剣」など。data/sword-groups.json、D-080）。検索の答えにだけ使う。
+ * どの刀が入るかは、出典で確かめたものだけにする
+ */
+export const swordGroupSchema = z.strictObject({
+  id: idSchema,
+  name: z.string().min(1),
+  reading: z.string().regex(/^[ぁ-ゖー]+$/, { error: "読みは、ひらがなだけで書いてください" }),
+  aliases: z.array(z.string().min(1)),
+  text: z.string().trim().min(1).max(40, { error: "説明（text）は40字までにしてください（D-080）" }),
+  sword_ids: z.array(z.string()).min(1),
+  // 失われた刀など。lost-swords.json の ID
+  lost_sword_ids: z.array(z.string()).min(1).optional(),
+  sources: z.array(sourceSchema).min(1, { error: "出典（sources）が1件以上必要です（D-080）" }),
+});
+
 export type Source = z.infer<typeof sourceSchema>;
 export type Confidence = z.infer<typeof confidenceSchema>;
 export type Notice = z.infer<typeof noticeSchema>;
@@ -324,3 +340,4 @@ export type Exhibit = z.infer<typeof exhibitSchema>;
 export type Exhibition = z.infer<typeof exhibitionSchema>;
 export type LostSwordState = z.infer<typeof lostSwordStateSchema>;
 export type LostSword = z.infer<typeof lostSwordSchema>;
+export type SwordGroup = z.infer<typeof swordGroupSchema>;

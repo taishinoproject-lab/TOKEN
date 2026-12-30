@@ -82,7 +82,7 @@ const hideUntilReady = `(() => {
     <PageHeader title="刀剣" id="h-search" />
     <section class="sec" data-first aria-labelledby="h-search">
       <div class="max-w-[620px]">
-        <Search client:load />
+        <Search client:load buildToday={todayJst()} />
       </div>
     </section>
 

@@ -102,7 +102,7 @@ const photos: PhotoSword[] = await Promise.all(
       <h1 id="h-hero" class="t-display"><span>推しの刀に、</span><span>会いにゆく。</span></h1>
       <p class="lead"><span>いま、どこで、いつまで。</span><span>号・銘・刀匠の名や、行きたい県から探せます。</span></p>
       <div class="hero-search">
-        <Search client:load />
+        <Search client:load buildToday={buildToday} />
       </div>
     </div>
     {

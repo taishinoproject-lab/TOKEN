@@ -28,6 +28,18 @@ export function daysBetween(a: IsoDate, b: IsoDate): number {
   return Math.round(ms / 86_400_000);
 }
 
+/** 年と月。month は 1〜12 */
+export interface YearMonth {
+  year: number;
+  month: number;
+}
+
+/** その月の最初の日と最後の日 */
+export function monthRange({ year, month }: YearMonth): { start: IsoDate; end: IsoDate } {
+  const first = (y: number, m: number): IsoDate => `${y}-${String(m).padStart(2, "0")}-01`;
+  return { start: first(year, month), end: addDays(month === 12 ? first(year + 1, 1) : first(year, month + 1), -1) };
+}
+
 /** "2026-10-07" → "10/7" */
 export function formatMonthDay(date: IsoDate): string {
   const [, m, d] = date.split("-");

@@ -8,7 +8,7 @@ import { NOW_LIMIT, NowOnDisplayView, type NowExhibition, type NowSword } from "
 import { VenueListView } from "./map/VenueList";
 import VenueGuide from "./venue-guide/VenueGuide";
 import { VenueNoticesView } from "./VenueNotices";
-import { LostAnswer, LostNames, NotFound, PrefectureSection, SwordItem, VenueLinks, VenueSection } from "./Search";
+import { GroupSection, WordsSection, LostAnswer, LostNames, NotFound, PrefectureSection, SwordItem, VenueLinks, VenueSection } from "./Search";
 import { SwordIndexView } from "./SwordIndex";
 import { SwordExhibitView, type SwordExhibitionView } from "./SwordExhibit";
 import { SwordLeadView } from "./SwordLead";
@@ -628,6 +628,7 @@ describe("SwordItem（検索結果の刀）", () => {
       id: "s",
       heading: "架空丸",
       subtitle: "太刀 銘 架空",
+      type: "太刀" as const,
       attributions: [{ smith_id: "a", smith_name: "架空", basis: "極め" as const }],
       goKeys: [],
       keys: [],
@@ -697,7 +698,7 @@ describe("PrefectureSection（都道府県名で探した結果）", () => {
     renderToStaticMarkup(<PrefectureSection name="福岡県" result={result} />);
 
   it("会える刀と、館のページへのリンクを出す", () => {
-    const sword = { id: "s", heading: "架空丸", subtitle: "太刀", attributions: [], goKeys: [], keys: [], sortKey: "" };
+    const sword = { id: "s", heading: "架空丸", subtitle: "太刀", type: "太刀" as const, attributions: [], goKeys: [], keys: [], sortKey: "" };
     const line = { kind: "on_display" as const, lead: "いま会えます", venue, tail: "12月27日（日）まで", unverified: false };
     const out = render({ swords: [{ sword, line }], venues: [venue] });
     expect(out.replace(/<[^>]*>/g, "")).toContain("福岡県で会える刀（1件）");
@@ -719,7 +720,7 @@ describe("館の名前で探した結果（D-068）", () => {
   const text = (html: string) => html.replace(/<!-- -->|<[^>]*>/g, "");
 
   it("会える刀と、館のページへのリンクを出す。館名は見出しにあるので、刀の行では繰り返さない", () => {
-    const sword = { id: "s", heading: "架空丸", subtitle: "太刀", attributions: [], goKeys: [], keys: [], sortKey: "" };
+    const sword = { id: "s", heading: "架空丸", subtitle: "太刀", type: "太刀" as const, attributions: [], goKeys: [], keys: [], sortKey: "" };
     const line = { kind: "on_display" as const, lead: "いま会えます", venue, tail: "12月27日（日）まで", unverified: false };
     const out = renderToStaticMarkup(<VenueSection venue={venue} swords={[{ sword, line }]} />);
     expect(text(out)).toBe("館（1件）架空博物館福岡県架空博物館で会える刀（1件）架空丸太刀いま会えます 12月27日（日）まで");
@@ -739,6 +740,54 @@ describe("館の名前で探した結果（D-068）", () => {
     expect(text(out)).toContain("館（12件）");
     expect(out.match(/<a /g)).toHaveLength(10);
     expect(text(out)).toContain("ほか 2 件");
+  });
+});
+
+describe("月・地方・指定・まとまりの呼び名で探した結果（D-080）", () => {
+  const venue = { id: "a", name: "架空博物館", prefecture: "福岡県" };
+  const text = (html: string) => html.replace(/<!-- -->|<[^>]*>/g, "");
+  const line = { kind: "upcoming_exhibition" as const, lead: "1月8日（金）から", venue, tail: "3月20日（土）まで", unverified: false };
+  const row = (id: string) => ({
+    hit: { sword: { id, heading: "架空丸", subtitle: "太刀", type: "太刀" as const, attributions: [], goKeys: [], keys: [], sortKey: "" }, level: 0 as const, viaSmith: false, viaTerm: false },
+    line,
+  });
+  const base = { title: "1月に会える刀", swords: [row("s")], lost: [], areas: [], past: false, unconfirmed: 0 };
+
+  it("見出しに何の結果かと件数を書き、30件を超えたら、絞り込み方を添える", () => {
+    expect(text(renderToStaticMarkup(<WordsSection result={base} />))).toBe("1月に会える刀（1件）架空丸太刀1月8日（金）から 架空博物館（福岡県） 3月20日（土）まで");
+    const many = { ...base, swords: Array.from({ length: 32 }, (_, i) => row(`s${i}`)) };
+    const out = renderToStaticMarkup(<WordsSection result={many} hint="1月 京都" />);
+    expect(out.match(/<li>/g)).toHaveLength(30);
+    expect(text(out)).toContain("ほか 2 件。「1月 京都」のように、言葉を足すと絞り込めます。");
+  });
+
+  it("会える刀がないとき、過ぎた月のとき、展示日の分からない刀があるとき", () => {
+    expect(text(renderToStaticMarkup(<WordsSection result={{ ...base, swords: [], unconfirmed: 3 }} />))).toBe("1月に会える刀いまのところ見つかっていません。展示日が分からない刀（3件）は、入れていません。");
+    expect(text(renderToStaticMarkup(<WordsSection result={{ ...base, swords: [], past: true }} />))).toContain("過ぎた月の展示は出していません。");
+  });
+
+  it("目録は国宝と重要文化財をまとめて絞るので、リンクに件数を書かない", () => {
+    const out = renderToStaticMarkup(<WordsSection result={{ ...base, title: "国宝" }} catalog />);
+    expect(out).toContain('<a href="/swords?designated=1">目録で、国宝と重要文化財をまとめて見る</a>');
+  });
+
+  it("地方：含めた県を書き、刀の行には県名を添える。館は10館まで", () => {
+    const area = { name: "九州", prefectures: ["福岡県", "佐賀県"] };
+    const venues = Array.from({ length: 12 }, (_, i) => ({ ...venue, id: `v${i}`, name: `架空館${i}` }));
+    const out = renderToStaticMarkup(<PrefectureSection name="九州" area={area} result={{ swords: [{ sword: row("s").hit.sword, line }], venues }} />);
+    expect(text(out)).toContain("九州で会える刀（1件）九州：福岡・佐賀架空丸");
+    expect(text(out)).toContain("架空博物館（福岡県）");
+    expect(out.match(/href="\/venues\//g)).toHaveLength(10);
+    expect(text(out)).toContain("ほか 2 件");
+  });
+
+  it("まとまり：失われた刀も入れて数え、リンクにしない。出典を出す", () => {
+    const lost = { id: "l", name: "焼失丸", state: "失われた" as const, text: "焼けた。", sources: [], checked: "2026-12-30", keys: [] };
+    const group = { id: "g", name: "架空三剣", text: "名刀。", swordIds: ["s"], sources: [{ url: "https://example.com/", title: "架空の目録" }], checked: "2026-12-30", keys: [] };
+    const out = renderToStaticMarkup(<GroupSection group={group} members={{ swords: [row("s")], lost: [lost] }} />);
+    expect(text(out)).toContain("架空三剣（2口）名刀。架空丸");
+    expect(text(out)).toContain("焼失丸失われた刀焼けた。出典（2026年12月30日確認）：架空の目録 ↗");
+    expect(out.match(/href="\/swords\//g)).toHaveLength(1);
   });
 });
 

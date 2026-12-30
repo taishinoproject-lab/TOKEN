@@ -1,10 +1,10 @@
 // 検索結果に添える「会えるかどうか」の1行（data-model.md §10.4）。
 // 判定は status.ts の swordStatus をそのまま使い、刀のページやトップの「いま会える刀」と同じ結果にする。
 // 判定に必要な項目だけを /search-index.json に入れ、ブラウザで今日の日付（日本時間）を使って判定する。
-import { venueClosures } from "./closures";
-import { displayPeriodLabel, formatMonthDayWeek, untilLabel, type IsoDate } from "./date";
+import { closedUntil, venueClosures } from "./closures";
+import { addDays, displayPeriodLabel, formatMonthDayWeek, monthRange, untilLabel, type IsoDate, type YearMonth } from "./date";
 import type { Exhibition, Venue } from "./schema";
-import { exhibitionStatus, swordStatus, type ExhibitionForStatus, type SwordStatus } from "./status";
+import { datedRanges, exhibitionStatus, swordStatus, type DateRange, type ExhibitionForStatus, type SwordStatus } from "./status";
 import { compareStatus } from "./sword-filter";
 
 export interface SearchExhibition extends ExhibitionForStatus {
@@ -154,13 +154,74 @@ export function swordsAtVenues<S extends { id: string; sortKey: string }>(
     .map(({ sword, status }) => ({ sword, line: displayLine(status, data) }));
 }
 
-/** その都道府県で会える刀と、館（data-model.md §10.5） */
-export function searchPrefecture<S extends { id: string; sortKey: string }>(
-  prefecture: string,
+/** その都道府県（地方なら、その中の都道府県）で会える刀と、館（data-model.md §10.5） */
+export function searchPrefectures<S extends { id: string; sortKey: string }>(
+  prefectures: readonly string[],
   swords: readonly S[],
   data: SearchDisplayData,
   today: IsoDate,
 ): PrefectureResult<S> {
-  const venues = data.venues.filter((v) => v.prefecture === prefecture);
+  const venues = data.venues.filter((v) => prefectures.includes(v.prefecture));
   return { venues, swords: swordsAtVenues(venues, swords, data, today) };
+}
+
+/** 期間の中に、今日以降で、年末年始の休館（D-079）でない日が1日でもあるか */
+function hasOpenDay(range: DateRange, from: IsoDate, to: IsoDate, closures: ExhibitionForStatus["closures"]): boolean {
+  let day = range.start > from ? range.start : from;
+  const last = range.end !== null && range.end < to ? range.end : to;
+  while (day <= last) {
+    const closed = closedUntil(closures, day);
+    if (!closed) return true;
+    day = addDays(closed, 1);
+  }
+  return false;
+}
+
+export interface MonthDisplay {
+  status: SwordStatus;
+  line: SwordDisplayLine;
+}
+
+/**
+ * その月のうち、今日以降に1日でも会える刀の、その展示（data-model.md §10.9）。なければ null。
+ * 展示日の分からない出品（D-032）は入れない。候補が2つ以上あれば、いま展示中のもの、始まりが早いものの順に選ぶ。
+ * これから始まる展示にも、行く日を決められるように、終わりの日を添える。
+ */
+export function displayInMonth(swordId: string, data: SearchDisplayData, month: YearMonth, today: IsoDate): MonthDisplay | null {
+  const { start, end } = monthRange(month);
+  const from = start > today ? start : today;
+  const [best] = datedRanges(swordId, data.exhibitions)
+    .flatMap((range): { status: SwordStatus; tail: string | null }[] => {
+      const ex = data.exhibitions.find((e) => e.id === range.exhibitionId);
+      if (!ex || !hasOpenDay(range, from, end, ex.closures)) return [];
+      const { exhibitionId } = range;
+      if (range.start > today) return [{ status: { kind: "upcoming_exhibition", exhibitionId, from: range.start }, tail: untilLabel(range.end) }];
+      const closed = closedUntil(ex.closures, today);
+      const status: SwordStatus = {
+        kind: "on_display",
+        exhibitionId,
+        until: range.end,
+        ...(range.permanent ? { permanent: true as const } : {}),
+        ...(closed ? { closedUntil: closed } : {}),
+      };
+      return [{ status, tail: null }];
+    })
+    .sort((a, b) => compareStatus(a.status, b.status));
+  if (!best) return null;
+  const line = displayLine(best.status, data);
+  return { status: best.status, line: best.tail ? { ...line, tail: best.tail } : line };
+}
+
+/** 展示日の分からない出品（D-032）で、会期がその月にかかるものがあるか */
+export function announcedInMonth(swordId: string, data: SearchDisplayData, month: YearMonth, today: IsoDate): boolean {
+  const { start, end } = monthRange(month);
+  const from = start > today ? start : today;
+  return data.exhibitions.some(
+    (ex) =>
+      !ex.status &&
+      ex.start_date <= end &&
+      (ex.end_date === null || ex.end_date >= from) &&
+      from <= end &&
+      ex.exhibits.some((e) => e.sword_id === swordId && e.dates_unconfirmed),
+  );
 }

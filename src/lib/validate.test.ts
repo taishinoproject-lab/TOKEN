@@ -651,3 +651,33 @@ describe("常設展示（D-041）と再開未定のお知らせ（D-042）", () 
     expect(run("2026-01-01").warnings.map((w) => w.message).join()).toContain("90日");
   });
 });
+
+describe("まとまりの呼び名（data/sword-groups.json、D-080）", () => {
+  const source = { url: "https://example.com/group", title: "架空の目録", retrieved_at: "2026-10-01" };
+  const lost = { id: "lost-a", name: "架空切", reading: null, aliases: [], state: "失われた", text: "焼けたと伝わる。", sources: [source] };
+  const run = (...items: object[]) => {
+    const swordGroups = items.map((extra, i) => ({ id: `group-${i}`, name: `架空の剣${i}`, reading: `かくう${"あ".repeat(i + 1)}`, aliases: [], text: "名刀。", sword_ids: ["sword-a"], sources: [source], ...extra }));
+    const { errors } = validateData({ ...validData(), lostSwords: [lost], swordGroups } as RawData, today);
+    return errors.filter((e) => e.file === "sword-groups.json").map((e) => e.message).join("\n");
+  };
+
+  it("正しい形は通る", () => {
+    expect(run({}, { lost_sword_ids: ["lost-a"] })).toBe("");
+  });
+
+  it.each([
+    ["存在しない刀", { sword_ids: ["no"] }, 'sword_ids の刀剣 "no" が存在しません'],
+    ["存在しない失われた刀", { lost_sword_ids: ["no"] }, 'lost_sword_ids の失われた刀 "no" が存在しません'],
+    ["同じ刀が2回", { sword_ids: ["sword-a", "sword-a"] }, "同じ刀が2回"],
+    ["出典がない", { sources: [] }, "出典（sources）が1件以上"],
+    ["長い説明", { text: "あ".repeat(41) }, "40字まで"],
+    ["ひらがなでない読み", { reading: "カクウ" }, "ひらがなだけ"],
+  ])("%sはエラー", (_, extra, message) => {
+    expect(run(extra)).toContain(message);
+  });
+
+  it("ID と呼び名の重複はエラー（表記ゆれも見る）", () => {
+    expect(run({ id: "same" }, { id: "same" })).toContain("IDが重複");
+    expect(run({ aliases: ["架空ノ剣"] }, { name: "架空の剣" })).toContain("ほかのまとまりの呼び名と重なっています");
+  });
+});
