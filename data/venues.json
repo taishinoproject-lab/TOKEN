@@ -2427,5 +2427,41 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "geidai-art-museum",
+    "name": "東京藝術大学大学美術館",
+    "short_name": "藝大美術館",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "東京都台東区上野公園12-8",
+    "lat": 35.719269,
+    "lng": 139.772217,
+    "official_url": "https://museum.geidai.ac.jp/",
+    "exhibitions_page_url": "https://museum.geidai.ac.jp/exhibit/",
+    "guide_url": "https://museum.geidai.ac.jp/information/",
+    "access_url": "https://museum.geidai.ac.jp/information/",
+    "nearest_station": {
+      "text": "JR上野駅 公園口、東京メトロ千代田線 根津駅 1番出口から徒歩10分",
+      "source": {
+        "url": "https://museum.geidai.ac.jp/information/",
+        "title": "東京藝術大学大学美術館 総合案内（「JR上野駅（公園口）、東京メトロ千代田線根津駅（1番出口）より徒歩10分」）",
+        "retrieved_at": "2026-12-30"
+      }
+    },
+    "verified_at": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://museum.geidai.ac.jp/information/",
+        "title": "東京藝術大学大学美術館 総合案内（住所「〒110-8714 東京都台東区上野公園12-8」）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9212-8",
+        "title": "国土地理院 住所検索（「東京都台東区上野公園１２番８号」の代表点の緯度経度、「139.772217,35.719269」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

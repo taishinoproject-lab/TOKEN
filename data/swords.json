@@ -47271,5 +47271,71 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "dazaifu-tenmangu-kenukigata-tachi",
+    "go": null,
+    "go_reading": null,
+    "formal_name": "毛抜形太刀",
+    "aliases": [],
+    "search_readings": [
+      {
+        "reading": "けぬきがたたち",
+        "source_url": "https://www.city.dazaifu.lg.jp/site/bunkazai/2381.html",
+        "source_text": "読み/けぬきがたたち",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "blade_type": "太刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [],
+    "designation": "重要文化財",
+    "era": "平安時代・10〜11世紀",
+    "blade_length_cm": 66.4,
+    "sori_cm": 2.8,
+    "holder_text": "太宰府天満宮",
+    "story": "学問の神様として知られる菅原道真が身につけた太刀、と太宰府天満宮に伝わる。まっすぐな刀から反りのある日本刀へ移っていく時代の姿を残す。",
+    "highlights": [
+      {
+        "text": "柄に、昔の毛抜きの形をした透かしがある。「毛抜形太刀」の名は、ここから付いた。",
+        "source_urls": [
+          "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=1&id=19",
+          "https://www.city.dazaifu.lg.jp/site/bunkazai/2381.html"
+        ]
+      },
+      {
+        "text": "刀身だけでなく、柄も強く反っている。",
+        "source_urls": [
+          "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=1&id=19"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "戦国時代の天正6年（1578）、秋月種実の焼き討ちで天満宮の本殿が焼けたとき、この太刀も火にあったといわれる。",
+        "source_urls": [
+          "https://www.city.dazaifu.lg.jp/site/bunkazai/2381.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.fukuoka-bunkazai.jp/frmDetail.aspx?db=1&id=19",
+        "title": "福岡県文化財データベース「毛抜形太刀 無銘」（長さ66.4cm、道真の佩刀という言い伝え、名の由来、姿、大正12年3月28日指定）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.city.dazaifu.lg.jp/site/bunkazai/2381.html",
+        "title": "太宰府市「市内の指定文化財 工芸」（毛抜形太刀、重要文化財、太宰府天満宮所蔵、反り2.8cm、読み、焼き討ちの話）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://art.nikkei.com/michizane/",
+        "title": "特別展「菅原道真」公式サイト（「重要文化財 毛抜形太刀 伝菅公遺品 平安時代・10〜11世紀 福岡・太宰府天満宮蔵」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
