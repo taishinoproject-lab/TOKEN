@@ -61,4 +61,10 @@ describe("号の送り仮名と「斬」（表記ゆれ）", () => {
     expect(normalizeForSearch("一期一振り")).toBe("一期一振");
     expect(normalizeForSearch("庖丁正宗")).toBe(normalizeForSearch("包丁正宗"));
   });
+
+  it("脇指・脇差・脇差し・わきざしを、同じ形にそろえる", () => {
+    for (const text of ["脇指", "脇差", "脇差し", "脇指し", "わきざし", "ワキザシ"]) {
+      expect(normalizeForSearch(text)).toBe("脇差");
+    }
+  });
 });
