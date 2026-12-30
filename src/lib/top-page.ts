@@ -10,10 +10,12 @@ export interface NowOnDisplayItem {
   until: IsoDate | null;
   /** 常設展示（D-041）。until は null */
   permanent?: true;
+  /** 会場が今日、年末年始の休館中なら、休館の最終日（D-079） */
+  closedUntil?: IsoDate;
 }
 
 /**
- * 今日、展示されている刀（刀剣詳細の「いま会えます」と同じ判定）。
+ * 今日、展示されている刀（刀剣詳細の「いま会えます」と同じ判定。会場が年末年始の休館中の刀も含む）。
  * 終了日の近い順 → 終了日が未定のもの → 常設展示の順に並べる。同じ終了日なら swordIds の順。
  */
 export function nowOnDisplay(
@@ -32,6 +34,7 @@ export function nowOnDisplay(
         exhibitionId: status.exhibitionId,
         until: status.until,
         ...(status.permanent ? { permanent: true as const } : {}),
+        ...(status.closedUntil ? { closedUntil: status.closedUntil } : {}),
       });
     }
   }
@@ -79,10 +82,16 @@ export function famousFirstPicks<T extends { swordId: string }>(items: readonly 
 
 /**
  * 「いま会える刀」に出す分を選ぶ。期限のある刀を先に選び、常設展示の刀（D-041）は、それで足りないときだけ足す（D-062）。
+ * 会場が年末年始の休館中の刀は、選ばない（D-079）。
  */
-export function nowPicks<T extends { swordId: string; permanent?: true }>(items: readonly T[], famousIds: ReadonlySet<string>, limit: number): T[] {
-  const dated = famousFirstPicks(items.filter((i) => !i.permanent), famousIds, limit);
-  return [...dated, ...famousFirstPicks(items.filter((i) => i.permanent), famousIds, limit - dated.length)];
+export function nowPicks<T extends { swordId: string; permanent?: true; closedUntil?: IsoDate }>(
+  items: readonly T[],
+  famousIds: ReadonlySet<string>,
+  limit: number,
+): T[] {
+  const open = items.filter((i) => !i.closedUntil);
+  const dated = famousFirstPicks(open.filter((i) => !i.permanent), famousIds, limit);
+  return [...dated, ...famousFirstPicks(open.filter((i) => i.permanent), famousIds, limit - dated.length)];
 }
 
 /** 写真の下に出す、いま会える期限か、次に会える日。どちらもなければ null */

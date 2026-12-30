@@ -1,6 +1,7 @@
 // 状態の判定（data-model.md §9）。今日の日付（日本時間）を引数で受け取る。
 // ビルド時とブラウザ側の両方で同じ関数を使う。
 import { addDays, formatMonthDay, openEndLabel, type IsoDate } from "./date";
+import { closedUntil, type ClosurePeriod } from "./closures";
 import type { Exhibit, Exhibition } from "./schema";
 
 export type ExhibitionStatus = "upcoming" | "ongoing" | "ended" | "cancelled" | "postponed";
@@ -8,6 +9,8 @@ export type ExhibitionStatus = "upcoming" | "ongoing" | "ended" | "cancelled" | 
 type ExhibitionDates = Pick<Exhibition, "start_date" | "end_date" | "permanent" | "status">;
 export type ExhibitionForStatus = Pick<Exhibition, "id" | "start_date" | "end_date" | "permanent" | "status" | "periods"> & {
   exhibits: Pick<Exhibit, "sword_id" | "period_ids" | "dates_unconfirmed">[];
+  /** 会場の館の、年末年始の休館（D-079）。分かっている館だけ */
+  closures?: ClosurePeriod[];
 };
 
 export interface DateRange {
@@ -76,8 +79,8 @@ export function exhibitDisplayRanges(
 }
 
 export type SwordStatus =
-  /** 1. 今日、展示されている。until が null なら終了日は未定 */
-  | { kind: "on_display"; exhibitionId: string; until: IsoDate | null; permanent?: true }
+  /** 1. 今日、展示されている。until が null なら終了日は未定。closedUntil は、会場が今日、年末年始の休館中のときだけ付く、休館の最終日（D-079） */
+  | { kind: "on_display"; exhibitionId: string; until: IsoDate | null; permanent?: true; closedUntil?: IsoDate }
   /** 2. 展覧会は開催中だが、この刀の展示はこれから */
   | { kind: "coming_in_ongoing"; exhibitionId: string; from: IsoDate }
   /** 3. 開催予定の展覧会に出品される */
@@ -89,7 +92,7 @@ export type SwordStatus =
 
 /**
  * 刀剣ページでの状態（§9 の判定順）。
- * 同じ順位の候補が複数あるときは、1 は終了日が遅いもの（未定は最も遅いとみなす）、2・3 は開始日が早いものを選ぶ。
+ * 同じ順位の候補が複数あるときは、1 は休館中でない会場（D-079）、終了日が遅いもの（未定は最も遅いとみなす）の順に優先し、2・3 は開始日が早いものを選ぶ。
  * 4 は開催中を優先し、同じなら会期の開始日が早いものを選ぶ。展示日の分からない行（dates_unconfirmed）は、1〜3 の判定に使わない。
  */
 export function swordStatus(
@@ -118,11 +121,21 @@ export function swordStatus(
       }
     }
 
+    const closed = closedUntil(ex.closures, today);
     const ranges = mergeRanges(rows.filter((e) => !e.dates_unconfirmed).flatMap((e) => exhibitDisplayRanges(ex, e)));
     for (const r of ranges) {
       if (r.start <= today && (r.end === null || today <= r.end)) {
-        if (!onDisplay || compareEndDates(r.end, onDisplay.until) > 0) {
-          onDisplay = { kind: "on_display", exhibitionId: ex.id, until: r.end, ...(r.permanent ? { permanent: true as const } : {}) };
+        const better =
+          !onDisplay ||
+          (Boolean(onDisplay.closedUntil) === Boolean(closed) ? compareEndDates(r.end, onDisplay.until) > 0 : !closed);
+        if (better) {
+          onDisplay = {
+            kind: "on_display",
+            exhibitionId: ex.id,
+            until: r.end,
+            ...(r.permanent ? { permanent: true as const } : {}),
+            ...(closed ? { closedUntil: closed } : {}),
+          };
         }
       } else if (r.start > today) {
         if (exStatus === "ongoing") {

@@ -9,6 +9,11 @@ describe("collectLinks", () => {
     expect(links[0].locations[0].field).toBe("notices[0].sources[0].url");
   });
 
+  it("館の年末年始の休館の出典も集める", () => {
+    const links = collectLinks({ "venues.json": [{ id: "v", closures: [{ source: { url: "https://example.com/c" } }] }] });
+    expect(links[0].locations[0].field).toBe("closures[0].source.url");
+  });
+
   it("館の実用情報（利用案内・アクセス・最寄り駅・撮影の出典）も集める", () => {
     const links = collectLinks({
       "venues.json": [

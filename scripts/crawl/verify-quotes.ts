@@ -31,6 +31,8 @@ interface RecordLike {
   sources?: unknown;
   /** 館のお知らせ（D-033）。出典の引用も照合する */
   notices?: unknown;
+  /** 館の年末年始の休館（D-079）。出典の引用も照合する */
+  closures?: unknown;
   /** 館の最寄り駅・撮影の案内（D-040）。出典の引用も照合する */
   nearest_station?: unknown;
   photography?: unknown;
@@ -45,7 +47,7 @@ export interface DataFileInput {
 export interface VerifyOptions {
   /** 自動収集の対象館。これらの館の confirmed の展覧会に引用がなければ警告する */
   crawledVenueIds?: string[];
-  /** 今日の日付。渡すと、終了日を過ぎたお知らせの引用は、照合できなくても警告にする */
+  /** 今日の日付。渡すと、終了日を過ぎたお知らせ・休館の引用は、照合できなくても警告にする */
   today?: string;
 }
 
@@ -71,13 +73,14 @@ export function verifyQuotes(
       const id = typeof raw.id === "string" ? raw.id : "(id なし)";
       const toSources = (value: unknown) => (Array.isArray(value) ? (value as SourceLike[]) : []);
       const notices = Array.isArray(raw.notices) ? (raw.notices as { end_date?: unknown; sources?: unknown }[]) : [];
+      const closures = Array.isArray(raw.closures) ? (raw.closures as { end_date?: unknown; source?: SourceLike }[]) : [];
       const guideSources = [raw.nearest_station, raw.photography].flatMap((v) => {
         const source = (v as { source?: SourceLike } | undefined)?.source;
         return source ? [source] : [];
       });
       const sources = [
         ...[...toSources(raw.sources), ...guideSources].map((source) => ({ source, expired: false })),
-        ...notices.flatMap((n) => {
+        ...[...notices, ...closures.map((c) => ({ end_date: c.end_date, sources: c.source ? [c.source] : [] }))].flatMap((n) => {
           const expired = options.today !== undefined && typeof n.end_date === "string" && n.end_date < options.today;
           return toSources(n.sources).map((source) => ({ source, expired }));
         }),

@@ -1034,6 +1034,64 @@ describe("休館日の注意（D-066）", () => {
   });
 });
 
+describe("年末年始の休館中（D-079）", () => {
+  const closures = [{ start_date: "2026-12-28", end_date: "2026-12-31" }];
+  const guide_url = "https://example.com/guide";
+  const ex: SwordExhibitionView = { ...exhibitions[0], end_date: "2027-01-31", periods: [], exhibits: [{ sword_id: "s" }], closures };
+  const closed = [{ ...ex, venue: { name: "館A", prefecture: "岡山県", guide_url } }];
+  const note = "休館中と分かった館の刀は、下に入れていません。";
+
+  it("刀のページの先頭：「いま会えます」と緑を使わず、休館の最終日・館・展示の終わりを出す", () => {
+    const out = lead("2026-12-30", closed);
+    expect(text(out)).toBe("年末年始の休館中 12月31日（木）まで休館 館A（岡山県） 展示は1月31日（日）まで お出かけ前に 公式の利用案内 をご確認ください。");
+    expect(out).not.toContain('data-tone="ok"');
+    expect(text(lead("2027-01-01", closed))).toContain("いま会えます 1月31日（日）まで");
+  });
+
+  it("刀のページの先頭：休館の最終日が来年なら、年を付ける", () => {
+    expect(text(lead("2026-12-30", [{ ...closed[0], closures: [{ start_date: "2026-12-28", end_date: "2027-01-03" }] }]))).toContain("2027年1月3日（日）まで休館");
+  });
+
+  const sword = (id: string): NowSword => ({ id, heading: `${id}丸`, subtitle: "", designation: "未指定", smiths: [] });
+  const shows: NowExhibition[] = [
+    { ...ex, id: "closed", venueName: "館A", exhibits: [{ sword_id: "a" }] },
+    { ...ex, id: "open", venueName: "館B", exhibits: [{ sword_id: "b" }], closures: undefined },
+  ];
+  const now = (today: string) =>
+    renderToStaticMarkup(<NowOnDisplayView swords={[sword("a"), sword("b")]} famousIds={["a"]} exhibitions={shows} today={today} />).replaceAll("<!-- -->", "");
+
+  it("トップ：休館中の刀を一覧に入れず、そのことを1回書く。件数とすべて見るリンクには数える", () => {
+    const out = now("2026-12-30");
+    expect(out).not.toContain("a丸");
+    expect(out).toContain("b丸");
+    expect(out.split(note)).toHaveLength(2);
+    expect(out).toContain("2件を展示中");
+    expect(out).toContain("すべて見る（2件）");
+    expect(now("2027-01-01")).toContain("a丸");
+    expect(now("2027-01-01")).not.toContain(note);
+  });
+
+  it("目録と写真の欄：休館の最終日を書き、目録では緑（until）を使わない", () => {
+    const index = renderToStaticMarkup(
+      <SwordIndexView
+        swords={[{ ...sword("a"), holderText: "館A" }]}
+        exhibitions={shows}
+        today="2026-12-30"
+        famousIds={[]}
+        orderNote=""
+        filter={{ display: false, designated: false }}
+        sort="famous"
+      />,
+    );
+    expect(text(index)).toContain("12月31日まで休館 展示は1月31日まで");
+    expect(index).not.toContain('class="until"');
+    const photo: PhotoSword = { id: "a", heading: "a丸", subtitle: "", designation: "未指定", holderText: "館A", image: { src: "/a.webp", srcSet: "", width: 640, height: 60 } };
+    expect(renderToStaticMarkup(<PhotoSwordsView photos={[photo]} photoTotal={1} exhibitions={shows} today="2026-12-30" />)).toContain(
+      "1月31日（日）まで（12月31日（木）まで休館）",
+    );
+  });
+});
+
 describe("館の実用情報（D-040）", () => {
   const link = "開館時間・休館日を確認する";
   const guide_url = "https://example.com/guide";

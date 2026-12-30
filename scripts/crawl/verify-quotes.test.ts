@@ -143,6 +143,16 @@ describe("verifyQuotes（館のお知らせ）", () => {
   });
 });
 
+describe("verifyQuotes（館の年末年始の休館）", () => {
+  it("出典の引用も照合し、終了日を過ぎたら警告にする", () => {
+    const source = { url: URL_A, retrieved_at: "2026-10-07", quote: "本文にない年末年始の休館" };
+    const venue = { id: "museum", sources: [], closures: [{ end_date: "2027-01-03", source }] };
+    const run = (today: string) => verifyQuotes([{ file: "venues.json", records: [venue] }], manifest, read, { today });
+    expect(run("2027-01-03").errors).toHaveLength(1);
+    expect(run("2027-01-04")).toMatchObject({ checked: 1, errors: [], warnings: [{}] });
+  });
+});
+
 describe("verifyQuotes（館の最寄り駅・撮影の案内）", () => {
   it("出典の引用も照合する（引用がなければ照合しない）", () => {
     const run = (quote?: string) => {

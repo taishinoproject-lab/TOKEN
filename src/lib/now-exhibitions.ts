@@ -1,5 +1,6 @@
 // 刀の展示状況を画面側で判定するために渡す、展覧会のデータ（トップと刀剣の目録で使う）。
 import type { NowExhibition } from "../components/NowOnDisplay";
+import { venueClosures } from "./closures";
 import type { IsoDate } from "./date";
 import type { Exhibition, Venue } from "./schema";
 import { exhibitionStatus } from "./status";
@@ -32,6 +33,7 @@ export function toNowExhibitions(
       title: ex.title,
       venueName: venueById.get(ex.venue_id)?.name ?? ex.venue_id,
       prefecture: venueById.get(ex.venue_id)?.prefecture,
+      ...venueClosures(venueById.get(ex.venue_id), buildToday),
       room: ex.room,
       confidence: ex.confidence,
     }));

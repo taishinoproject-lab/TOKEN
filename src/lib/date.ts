@@ -54,6 +54,10 @@ export const openEndLabel = (permanent?: boolean): string => (permanent ? PERMAN
 export const untilLabel = (until: IsoDate | null, permanent?: boolean): string =>
   until === null ? openEndLabel(permanent) : `${formatMonthDayWeek(until)}まで`;
 
+/** 休館中の刀に添える、展示の終わり（D-079）。「展示は1月31日（日）まで」。終了日がなければ untilLabel と同じ */
+export const displayPeriodLabel = (until: IsoDate | null, permanent?: boolean): string =>
+  `${until === null ? "" : "展示は"}${untilLabel(until, permanent)}`;
+
 /**
  * 期間の表示。終了日が null（未定）なら「開始日〜 会期未定（公式サイトで確認）」にする。
  * 日付の書式は format で変えられる（既定は「2026年10月7日」）。
