@@ -431,6 +431,21 @@
       "last_result": "6月までの刀の展示予定なし"
     },
     {
+      "id": "wait-kitano-fuyu-no-tabi",
+      "kind": "発表待ち",
+      "place": "北野天満宮 宝物殿「京の冬の旅」の出品",
+      "venue_id": "kitano-tenmangu",
+      "url": "https://kitanotenmangu.or.jp/guidance/houmotsuden/",
+      "sword_ids": ["onikirimaru", "horikawa-kunihiro-tachi-1", "sukemori-tachi-1"],
+      "next_check": "2027-01-12",
+      "interval_months": null,
+      "todo": "約20振のうち、名前の分からない残りの刀（とくに助守と、応永九年の師光）。出ていると分かったものだけ出品に足す",
+      "why": "公式が名前を挙げているのは、鬼切丸・恒次・國広の3口だけ。会期が2027-01-08に始まると、出品が分かる見込み",
+      "basis": "推定",
+      "last_checked": "2026-12-30",
+      "last_result": "神社のページとチラシは鬼切丸と國広、京都市観光協会の発表は恒次も挙げる。助守は「展示中の御神宝」の欄にあるが、会期の記載がない"
+    },
+    {
       "id": "wait-tokugawa-museum-mito",
       "kind": "発表待ち",
       "place": "徳川ミュージアム（水戸）",
@@ -962,13 +977,13 @@
       "venue_id": "nagoya-touken-museum",
       "url": "https://www.meihaku.jp/",
       "sword_ids": [],
-      "next_check": "2027-01-18",
+      "next_check": "2027-03-15",
       "interval_months": 3,
       "todo": "次の特別展・企画展の題名と会期",
-      "why": "自動のアクセスは拒否される（HTTP 429、D-021）。いまの特別展が2027-01-17で終わる",
+      "why": "自動のアクセスは拒否される（HTTP 429、D-021）。次の企画展「刀剣の銘」が2027-03-14で終わる",
       "basis": "公式",
-      "last_checked": "2026-12-22",
-      "last_result": "「華麗なる刀身彫刻」（〜2027-01-17）を登録済み"
+      "last_checked": "2026-12-30",
+      "last_result": "「華麗なる刀身彫刻」（〜2027-01-17）と「刀剣の銘」（2027-01-23〜03-14、展示作品リストの全16口）を登録済み"
     },
     {
       "id": "browser-kashiwabara",

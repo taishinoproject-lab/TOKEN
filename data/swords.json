@@ -46895,5 +46895,382 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sugawara-tameto-tachi-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "太刀",
+    "mei": "備前国唐河住左兵衛尉菅原為遠／文保元年丁巳三月日",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "sugawara-tameto",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "鎌倉時代・文保元年（1317）",
+    "blade_length_cm": 79.5,
+    "sori_cm": 2.6,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "highlights": [
+      {
+        "text": "銘に、住んだ土地の「唐河」（現在の岡山市北区）、作者の名、文保元年（1317）3月の日付がそろっている。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/17498m/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/search/17498m/",
+        "title": "名古屋刀剣博物館「太刀 銘 備前国唐河住左兵衛尉菅原為遠 文保元年丁巳三月日」（重要美術品、長さ79.5・反り2.6、唐河の場所）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。No.3「▲ 太刀 銘 備前国唐河住左兵衛尉菅原為遠 文保元年丁巳三月日」、所蔵「名古屋刀剣博物館（東建コーポレーション株式会社）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-yoshitsugu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "備前国住吉次",
+    "mei_kind": "折返銘",
+    "attributions": [
+      {
+        "smith_id": "bizen-yoshitsugu",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "鎌倉時代",
+    "blade_length_cm": 67.6,
+    "sori_cm": 1.7,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "provenance": "徳川宗直→名古屋刀剣博物館",
+    "highlights": [
+      {
+        "text": "刀を短くするときに、銘が失われないよう、銘の部分を反対側へ折り返して残している（折返銘）。",
+        "source_urls": [
+          "https://www.touken-world.jp/search/38560/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "紀州徳川家の6代藩主で、将軍吉宗のいとこにあたる徳川宗直が、腰に差した刀と伝わる。",
+        "source_urls": [
+          "https://www.touken-world.jp/search/38560/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.touken-world.jp/search/38560/",
+        "title": "刀剣ワールド（東建コーポレーション）「刀 折返銘 備前国住吉次」（重要美術品、長さ67.6・反り1.7、伝来「徳川宗直→刀剣ワールド財団〔東建コーポレーション〕」、折返銘の説明）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。No.7「▲ 刀 折返銘 備前国住吉次」、所蔵「名古屋刀剣博物館（東建コーポレーション株式会社）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "shizu-kaneuji-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "無銘",
+    "mei_kind": "無銘",
+    "attributions": [
+      {
+        "smith_id": "shizu-kaneuji",
+        "basis": "伝"
+      }
+    ],
+    "designation": "重要美術品",
+    "era": "南北朝時代",
+    "blade_length_cm": 67,
+    "sori_cm": 1.3,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "highlights": [
+      {
+        "text": "もとは薙刀で、刀に仕立て直したもの。幅が広く、切先が大きい。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/8509m/"
+        ]
+      },
+      {
+        "text": "茎には、あとから刻まれた長い文がある。刀に霊力が宿るという信仰を示すものとされる。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/8509m/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/search/8509m/",
+        "title": "名古屋刀剣博物館「刀 無銘 伝志津（切付銘）」（重要美術品、長さ67・反り1.3、志津三郎兼氏の作との鑑定、薙刀からの仕立て直し、茎の切付銘）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。No.10「▲ 刀 無銘 伝志津（切付銘）」、所蔵「名古屋刀剣博物館（東建コーポレーション株式会社）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "ebijo-giri",
+    "go": "海老鎖切",
+    "go_reading": "えびじょうぎり",
+    "aliases": [],
+    "name_note": "作者は備中国の青江派の貞次とされる。貞次の名は代々受け継がれたため、どの貞次かは確かめていない。",
+    "blade_type": "刀",
+    "mei": "備中国住貞次　海老鎖切　三浦重代",
+    "mei_kind": "金象嵌銘",
+    "attributions": [],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "南北朝時代",
+    "blade_length_cm": 74.5,
+    "sori_cm": 1.2,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "story": "南北朝時代の武将の三浦時継が、中先代の乱のとき、鎌倉の宝蔵にあった海老錠（錠前）をこの刀で断ち切ったという言い伝えから、この名が付いたとされる。",
+    "provenance": "天海→三浦為時→名古屋刀剣博物館",
+    "highlights": [
+      {
+        "text": "もとは大きな薙刀で、あとから短くして刀に仕立て直したものとされる。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/129094m/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "寛永元年（1624）、紀州藩の家老の三浦為時が、主君の徳川頼宣と日光に参ったときに、僧の天海から贈られ、三浦家の宝として伝わったとされる。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/129094m/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/search/129094m/",
+        "title": "名古屋刀剣博物館「刀 金象嵌銘 備中国住貞次 海老鎖切 三浦重代（号：海老鎖切）」（重要刀剣、長さ74.5・反り1.2、号の読み「えびじょうぎり」と由来、刀工「青江貞次」、伝来）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。No.6「刀 金象嵌銘 備中国住貞次 海老鎖切 三浦重代」、所蔵「名古屋刀剣博物館（東建コーポレーション株式会社）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "raifujin",
+    "go": "雷風神",
+    "go_reading": null,
+    "aliases": [],
+    "name_note": "号は、館の展示作品リストによる。作者の康継の名は何代も続いた。何代目の作かは、館のページに書かれていない。",
+    "blade_type": "刀",
+    "mei": "於武州江戸越前康継／慶長十九年寅七月十一日二ツ筒落",
+    "mei_kind": "銘・金象嵌銘",
+    "attributions": [],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "江戸時代初期",
+    "blade_length_cm": 70.4,
+    "sori_cm": 1,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "provenance": "松平忠昌→名古屋刀剣博物館",
+    "highlights": [
+      {
+        "text": "茎に金で入れた文字は、慶長19年（1614）7月11日に、重ねた2人の遺体を断つ試し斬りをしたことを示す。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/15316m/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "越前松平家に伝わった刀。結城秀康の次男の松平忠昌が、大坂夏の陣で腰に差したとされる。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/15316m/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/search/15316m/",
+        "title": "名古屋刀剣博物館「刀 銘 於武州江戸越前康継（金象嵌）慶長十九年寅七月十一日二ツ筒落」（特別重要刀剣、長さ70.4・反り1、金象嵌の意味、松平忠昌の伝来。号の記載はない）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。No.15「刀 銘 於武州江戸越前康継（金象嵌銘「慶長十九年寅七月十一日二ツ筒落」、号：雷風神）」、所蔵「名古屋刀剣博物館（東建コーポレーション株式会社）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "hankei-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "繁慶",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "hankei",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "江戸時代初期",
+    "blade_length_cm": 69.3,
+    "sori_cm": 1.9,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "provenance": "久留米藩主・有馬家→名古屋刀剣博物館",
+    "highlights": [
+      {
+        "text": "刃文は、ゆるい波に互の目が交じる。作風は、鎌倉時代の刀工の則重にならったとみられている。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/12874m/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/search/12874m/",
+        "title": "名古屋刀剣博物館「刀 銘 繁慶」（特別重要刀剣、長さ69.3・反り1.9、地鉄と刃文、有馬家の伝来）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。No.4「刀 銘 繁慶」、所蔵「名古屋刀剣博物館（東建コーポレーション株式会社）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "taikei-naotane-katana-2",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "嘉永元戊申五月七十翁藤直胤（花押）／備中国千屋太田政方以製鉄応其需於同所作之（刻印・チヤ）",
+    "mei_kind": "銘",
+    "attributions": [
+      {
+        "smith_id": "taikei-naotane",
+        "basis": "在銘"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "重要刀剣",
+    "era": "江戸時代・嘉永元年（1848）",
+    "blade_length_cm": 69.1,
+    "sori_cm": 2,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "highlights": [
+      {
+        "text": "直胤が70歳のとき、備中国の千屋で、太田政方の求めに応じ、政方が作った鉄を使って打ったことが、銘から分かる。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/128525m/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/search/128525m/",
+        "title": "名古屋刀剣博物館「刀 銘 嘉永元戊申五月七十翁藤直胤（花押）…」（重要刀剣、長さ69.1・反り2、銘と「チヤ」の刻印の説明）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。No.2「刀 銘 嘉永元戊申五月七十翁藤直胤（花押）備中国千屋太田政方以製鉄応其需於同所作之（刻印・チヤ）」、所蔵「名古屋刀剣博物館（東建コーポレーション株式会社）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "osafune-kagemitsu-katana-1",
+    "go": null,
+    "go_reading": null,
+    "aliases": [],
+    "blade_type": "刀",
+    "mei": "織田弾正忠信秀摺上之",
+    "mei_kind": "切付銘",
+    "attributions": [
+      {
+        "smith_id": "osafune-kagemitsu",
+        "basis": "極め"
+      }
+    ],
+    "designation": "未指定",
+    "nbthk_rank": "特別重要刀剣",
+    "era": "鎌倉時代末期",
+    "blade_length_cm": 70.8,
+    "sori_cm": 1.7,
+    "holder_venue_id": "nagoya-touken-museum",
+    "holder_text": "名古屋刀剣博物館",
+    "provenance": "織田信秀→織田家→名古屋刀剣博物館",
+    "highlights": [
+      {
+        "text": "作者の銘はない。茎には、織田信秀がこの刀を短くしたことを示す文字が、あとから刻まれている。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/530m/"
+        ]
+      }
+    ],
+    "episodes": [
+      {
+        "text": "織田信長の父、信秀の愛刀とされる。のちに信長へ受け継がれたと推測されている。",
+        "source_urls": [
+          "https://www.meihaku.jp/search/530m/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/search/530m/",
+        "title": "名古屋刀剣博物館「刀 無銘 景光 織田弾正忠信秀摺上之」（特別重要刀剣、長さ70.8・反り1.7、光忠の孫で長光の子の景光の作とすること、織田信秀の伝来）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。No.9「刀 無銘 景光（切付銘「織田弾正忠信秀摺上之」）」、所蔵「名古屋刀剣博物館（東建コーポレーション株式会社）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]
