@@ -6618,5 +6618,48 @@
       }
     ],
     "confidence": "confirmed"
+  },
+  {
+    "id": "sugawara-tameto",
+    "name": "為遠",
+    "reading": "ためとお",
+    "aliases": [
+      "菅原為遠"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代末期",
+    "description": "備前国の唐河（現在の岡山市北区）に住んだ刀工。文保元年（1317）の銘のある太刀が、名古屋刀剣博物館にある。福岡一文字派の末流と伝わり、銘のある作はごく少ない（名古屋刀剣博物館による）。",
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/search/17498m/",
+        "title": "名古屋刀剣博物館「太刀 銘 備前国唐河住左兵衛尉菅原為遠 文保元年丁巳三月日」（刀工の読み「すがわらためとお」、住んだ土地、流派）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
+  },
+  {
+    "id": "bizen-yoshitsugu",
+    "name": "吉次",
+    "reading": "よしつぐ",
+    "aliases": [
+      "備前国住吉次"
+    ],
+    "province": "備前国",
+    "era": "鎌倉時代",
+    "description": "「備前国住吉次」と銘を切る刀工。古備前派とみられ、作風には備中国の青江派の影響もあるとされる（刀剣ワールドによる）。青江派など、ほかの「吉次」とは分けて登録した。読みは出典になく、一般的な読みを入れた。",
+    "sources": [
+      {
+        "url": "https://www.touken-world.jp/search/38560/",
+        "title": "刀剣ワールド（東建コーポレーション）「刀 折返銘 備前国住吉次」（刀工の流派と作風）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。No.7「刀 折返銘 備前国住吉次」、所蔵「名古屋刀剣博物館（東建コーポレーション株式会社）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "confidence": "confirmed"
   }
 ]

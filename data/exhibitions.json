@@ -4418,6 +4418,7 @@
     "start_date": "2026-12-26",
     "end_date": "2027-04-11",
     "official_url": "https://www.kasugataisha.or.jp/museum_exhibitions/17043/",
+    "flyer_url": "https://www.kasugataisha.or.jp/wp-content/uploads/2026/12/%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE%E3%81%AE%E5%88%80%E5%89%A3%E3%81%A8%E7%94%B2%E5%86%91%E3%81%AB%E3%81%BF%E3%82%8B%E4%BF%A1%E4%BB%B0%E3%81%A8%E7%BE%8E%E3%81%AE%E4%B8%96%E7%95%8C_261207-1-2.pdf",
     "admission": "一般 700円",
     "periods": [
       {
@@ -4435,30 +4436,103 @@
       {
         "label": "国宝 沃懸地酢漿平文兵庫鎖太刀",
         "sword_id": "ikakeji-katabami-hyogogusari-tachi",
-        "period_ids": [
-          "前期"
-        ]
+        "dates_unconfirmed": true,
+        "note": "展示の時期は要確認（公式サイトは前期、チラシは後期）。刀身も展示されるかは、公式の案内に書かれていない"
       },
       {
         "label": "国宝 沃懸地獅子文毛抜形太刀",
         "sword_id": "ikakeji-shishimon-kenukigata-tachi",
         "period_ids": [
           "後期"
-        ]
+        ],
+        "note": "刀身も展示されるかは、公式の案内に書かれていない"
       },
       {
         "label": "重要文化財 柏木菟腰刀",
         "sword_id": "kashiwa-mimizuku-koshigatana",
         "period_ids": [
           "前期"
+        ],
+        "note": "刀身も展示されるかは、公式の案内に書かれていない"
+      },
+      {
+        "label": "重要美術品 黒漆山金作太刀 無銘（古伯耆）",
+        "sword_id": "ko-hoki-tachi-1",
+        "period_ids": [
+          "前期"
+        ],
+        "note": "刀身も展示されるかは、公式の案内に書かれていない"
+      },
+      {
+        "label": "国宝 菱作打刀",
+        "sword_id": "hishizukuri-uchigatana",
+        "period_ids": [
+          "前期"
+        ],
+        "note": "刀身も展示されるかは、公式の案内に書かれていない"
+      },
+      {
+        "label": "国宝 金装花押散兵庫鎖太刀",
+        "sword_id": "kinso-kao-chirashi-hyogogusari-tachi",
+        "period_ids": [
+          "前期"
+        ],
+        "note": "刀身も展示されるかは、公式の案内に書かれていない"
+      },
+      {
+        "label": "国宝 金地螺鈿毛抜形太刀",
+        "sword_id": "kinji-raden-kenukigata-tachi",
+        "period_ids": [
+          "後期"
+        ],
+        "note": "刀身は錆びて、鞘から抜けないとされる（観光庁の解説文）"
+      },
+      {
+        "label": "重要文化財 赤銅造太刀（刀身銘友成）",
+        "sword_id": "ko-bizen-tomonari-tachi-3",
+        "smith_id": "ko-bizen-tomonari",
+        "period_ids": [
+          "後期"
+        ],
+        "note": "刀身も展示されるかは、公式の案内に書かれていない"
+      },
+      {
+        "label": "重要文化財 三鈷柄籐巻剣",
+        "sword_id": "sankozuka-tomaki-ken",
+        "period_ids": [
+          "後期"
+        ],
+        "note": "刀身も展示されるかは、公式の案内に書かれていない"
+      },
+      {
+        "label": "国宝 毛抜形太刀（紫檀地銀樋）",
+        "period_ids": [
+          "前期"
+        ]
+      },
+      {
+        "label": "国宝 黒漆平文飾剣（柄白鮫）",
+        "period_ids": [
+          "前期"
+        ]
+      },
+      {
+        "label": "国宝 紫檀地螺鈿飾剣（柄白鮫）",
+        "period_ids": [
+          "後期"
         ]
       }
     ],
     "sources": [
       {
         "url": "https://www.kasugataisha.or.jp/museum_exhibitions/17043/",
-        "title": "春日大社国宝殿 展示ページ（前期、「前期：2026年12月26日（土）〜2027年2月17日（水）」、後期、「後期：2027年2月20日（土）〜2027年4月11日（日）」、拝観料、「一般700円」）",
-        "retrieved_at": "2026-12-20"
+        "title": "春日大社国宝殿 展示ページ（前期、「前期：2026年12月26日（土）〜2027年2月17日（水）」、後期、「後期：2027年2月20日（土）〜2027年4月11日（日）」、展示替えの休館、「2027年2月18日（木）、2月19日（金）」、拝観料、「一般700円」）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.kasugataisha.or.jp/wp-content/uploads/2026/12/%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE%E3%81%AE%E5%88%80%E5%89%A3%E3%81%A8%E7%94%B2%E5%86%91%E3%81%AB%E3%81%BF%E3%82%8B%E4%BF%A1%E4%BB%B0%E3%81%A8%E7%BE%8E%E3%81%AE%E4%B8%96%E7%95%8C_261207-1-2.pdf",
+        "title": "春日大社国宝殿 冬季特別公開のチラシ（「主な展示作品と展示期間」の表。刀剣10件の名称・指定・前期後期。黒漆平文飾剣は写真の説明）",
+        "retrieved_at": "2026-12-30"
       },
       {
         "url": "https://www.kasugataisha.or.jp/museum/exhibitions/",
@@ -4467,7 +4541,7 @@
         "quote": "豪華絢爛 春日大社の刀剣と甲冑にみる信仰と美の世界 開催期間 前期：2026年12月26日（土）〜2027年2月17日（水） 後期：2027年2月20日（土）〜2027年4月11日（日）"
       }
     ],
-    "verified_at": "2026-12-24",
+    "verified_at": "2026-12-30",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -4583,6 +4657,9 @@
         "sword_id": "onikirimaru"
       },
       {
+        "label": "重要文化財「恒次」"
+      },
+      {
         "label": "重要文化財「國広」 豊臣秀頼奉納",
         "sword_id": "horikawa-kunihiro-tachi-1",
         "smith_id": "horikawa-kunihiro"
@@ -4599,9 +4676,14 @@
         "url": "https://ja.kyoto.travel/event/single.php?event_id=15855",
         "title": "京都観光Navi（主催: 京都市・京都市観光協会。会期、「2027年1月8日（金）～3月18日（木）」）",
         "retrieved_at": "2026-12-20"
+      },
+      {
+        "url": "https://www.kyokanko.or.jp/news/20261120_1",
+        "title": "京都市観光協会「第61回 京の冬の旅を開催します！」（2026-11-20。北野天満宮 宝物殿の見どころに「太刀「髭切（鬼切丸）」（重文）」「「恒次」（重文）」「「國広」（重文）」。公開期間「令和9年1月8日（金）～3月18日（木）」。「令和8年11月現在」の内容で、変更の場合がある）",
+        "retrieved_at": "2026-12-30"
       }
     ],
-    "verified_at": "2026-12-20",
+    "verified_at": "2026-12-30",
     "added_at": "2026-12-21",
     "confidence": "confirmed"
   },
@@ -5252,6 +5334,98 @@
     "confidence": "confirmed"
   },
   {
+    "id": "2027-nagoya-touken-museum-token-no-mei",
+    "title": "企画展「刀剣の銘」",
+    "venue_id": "nagoya-touken-museum",
+    "room": "北館4階特別展示室",
+    "start_date": "2027-01-23",
+    "end_date": "2027-03-14",
+    "official_url": "https://www.meihaku.jp/event-token-mei/",
+    "list_url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+    "admission": "一般 1,200円",
+    "periods": [],
+    "exhibits": [
+      {
+        "label": "太刀 銘 信包"
+      },
+      {
+        "label": "刀 銘 嘉永元戊申五月七十翁藤直胤（花押） 備中国千屋太田政方以製鉄応其需於同所作之（刻印・チヤ）",
+        "sword_id": "taikei-naotane-katana-2",
+        "smith_id": "taikei-naotane"
+      },
+      {
+        "label": "重要美術品 太刀 銘 備前国唐河住左兵衛尉菅原為遠 文保元年丁巳三月日",
+        "sword_id": "sugawara-tameto-tachi-1",
+        "smith_id": "sugawara-tameto"
+      },
+      {
+        "label": "刀 銘 繁慶",
+        "sword_id": "hankei-katana-1",
+        "smith_id": "hankei"
+      },
+      {
+        "label": "刀 金象嵌銘 三原正広"
+      },
+      {
+        "label": "刀 金象嵌銘 備中国住貞次 海老鎖切 三浦重代",
+        "sword_id": "ebijo-giri"
+      },
+      {
+        "label": "重要美術品 刀 折返銘 備前国住吉次",
+        "sword_id": "bizen-yoshitsugu-katana-1",
+        "smith_id": "bizen-yoshitsugu"
+      },
+      {
+        "label": "太刀 額銘 備州長船住元重",
+        "smith_id": "osafune-motoshige"
+      },
+      {
+        "label": "刀 無銘 景光（切付銘「織田弾正忠信秀摺上之」）",
+        "sword_id": "osafune-kagemitsu-katana-1",
+        "smith_id": "osafune-kagemitsu"
+      },
+      {
+        "label": "重要美術品 刀 無銘 伝志津（切付銘）",
+        "sword_id": "shizu-kaneuji-katana-1",
+        "smith_id": "shizu-kaneuji"
+      },
+      {
+        "label": "太刀 無銘 波平行安"
+      },
+      {
+        "label": "刀 無銘 中島来"
+      },
+      {
+        "label": "刀 金粉銘 備前国兼長 貞享三寅年七月代金子二十枚折紙"
+      },
+      {
+        "label": "短刀 朱銘 行光 本阿（花押）"
+      },
+      {
+        "label": "刀 銘 於武州江戸越前康継（金象嵌銘「慶長十九年寅七月十一日二ツ筒落」、号：雷風神）",
+        "sword_id": "raifujin"
+      },
+      {
+        "label": "刀 銘 出雲大掾藤原吉武 土生氏求之 長谷川氏重章所持之剣 両捨車五度切落"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.meihaku.jp/event-token-mei/",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」（会期「2027年1月23日（土）〜3月14日（日）」、会場、入館料「一般1,200円」）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.meihaku.jp/app/themes/wp-templ/event-token-mei/token-mei.pdf",
+        "title": "名古屋刀剣博物館 企画展「刀剣の銘」展示作品リスト（文字情報のないPDFを目で読み取り。全16口。「会期：2027年1月23日（土）〜3月14日（日）」「会場：北館4階特別展示室」「※▲：重要美術品」。▲はNo.3・7・10）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "verified_at": "2026-12-30",
+    "added_at": "2026-12-30",
+    "confidence": "confirmed"
+  },
+  {
     "id": "2026-hie-jinja-token-tokubetsuten",
     "title": "宝物殿 刀剣特別展（12月・令和9年1月）",
     "venue_id": "hie-jinja",
@@ -5590,5 +5764,30 @@
     "verified_at": "2026-12-25",
     "added_at": "2026-12-25",
     "confidence": "confirmed"
+  },
+  {
+    "id": "2027-seikado-bunko-art-museum-miyako-no-katana",
+    "title": "みやこのかたな―京物と大和物の系譜",
+    "venue_id": "seikado-bunko-art-museum",
+    "start_date": "2027-07-10",
+    "end_date": "2027-09-26",
+    "official_url": "https://www.seikado.or.jp/2027%E5%B9%B4%E5%BA%A6%E5%B1%95%E8%A6%A7%E4%BC%9A%E4%BA%88%E5%AE%9A/",
+    "periods": [],
+    "exhibits": [],
+    "sources": [
+      {
+        "url": "https://www.museum.or.jp/event/127266",
+        "title": "インターネットミュージアム「みやこのかたな ―京物と大和物の系譜」（題名、会場、会期、「2027年7月10日〜9月26日」。館の公式ページは未確認）",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.museum.or.jp/news/127099",
+        "title": "インターネットミュージアム「都内5美術館が合同発表！2027年の注目展覧会が一挙公開」（2026年10月5日掲載。会期、「2027年7月10日（土）～9月26日（日）」）",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "verified_at": "2026-12-30",
+    "added_at": "2026-12-30",
+    "confidence": "unverified"
   }
 ]
